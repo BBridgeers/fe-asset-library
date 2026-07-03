@@ -1,0 +1,122 @@
+owner_repo,category,lifecycle,priority,stars,last_pushed,ssr_safe,bundle_class,one_line_rationale
+vercel/next.js,core,build,A,,,yes,small,Next.js 15 core framework — SSR and server components
+facebook/react,core,build,A,,,yes,small,React 19 — component runtime
+tailwindlabs/tailwindcss,core,pre-build,A,,,yes,small,Utility-first CSS framework (Tailwind CSS 4)
+microsoft/TypeScript,core,pre-build,A,,,yes,small,TypeScript language support and typings
+withastro/astro,core,pre-build,B,,,yes,small,Static-first framework for content-heavy sites (Track A/C)
+shadcn-ui/ui,design,pre-build,A,,,yes,small,Tailwind-native component primitives built on Radix
+radix-ui/primitives,design,pre-build,A,,,yes,small,Accessible unstyled primitives for building design systems
+tailwindlabs/headlessui,design,pre-build,A,,,yes,small,Unstyled accessible components maintained by Tailwind Labs
+saadeghi/daisyui,design,pre-build,A,,,yes,small,Tailwind component plugin for rapid prototyping and themes
+lucide-icons/lucide,design,pre-build,A,,,yes,small,Lightweight tree-shakeable SVG icons
+greensock/GSAP,animation,build,A,,,yes,medium,High-performance timeline animations and ScrollTrigger
+framer/motion,animation,build,A,,,yes,medium,Declarative animation library for React and micro-interactions
+lottiefiles/lottie-web,animation,build,A,,,yes,small,JSON-based animations for lightweight motion sequences
+motionone/motion,animation,build,B,,,yes,small,Modern tiny runtime animation library (performance-first)
+pmndrs/react-spring,animation,build,B,,,yes,small,Physics-based animation library for natural motion
+animejs/anime,animation,build,B,,,yes,small,Compact animation library for performant micro-interactions
+mrdoob/three.js,animation,build,B,,,yes,large,3D rendering when immersive visuals are required
+supabase/supabase-js,backend,build,A,,,yes,small,Auth + Postgres + storage client for Supabase backend integration
+cloudflare/wrangler,backend,deploy,A,,,yes,small,Cloudflare Pages/Workers deploy tooling and CLI
+resendlabs/resend,backend,post-build,B,,,yes,small,Transactional email API client
+mikecao/umami,backend,post-build,B,,,yes,small,Privacy-first analytics; lightweight and self-hostable
+TanStack/query,data,build,A,,,yes,small,Powerful server-state caching and data fetching for React/Next
+vercel/swr,data,build,A,,,yes,small,Lightweight stale-while-revalidate data hook with Next.js patterns
+apollographql/apollo-client,data,build,A,,,yes,medium,Feature-rich GraphQL client with normalized cache and tooling
+urql-graphql/urql,data,build,A,,,yes,small,Lightweight GraphQL client with good SSR support
+prisma-labs/graphql-request,data,build,A,,,yes,small,Minimal TypeScript-friendly GraphQL client for simple requests
+axios/axios,data,build,A,,,yes,small,Universal HTTP client for REST; isomorphic and tiny
+mswjs/msw,testing,pre-build,A,,,yes,small,API mocking for tests and dev (service worker / node handlers)
+facebook/relay,data,build,A,,,yes,large,Relay GraphQL client — powerful and heavy; use when Relay model fits
+react-hook-form/react-hook-form,forms,build,A,,,yes,small,High-performance React form library with TypeScript support
+react-hook-form/resolvers,forms,build,A,,,yes,small,Resolvers to integrate schema validators (Zod/Yup) with RHF
+colinhacks/zod,forms,pre-build,A,,,yes,small,TypeScript-first schema validation used with RHF and resolvers
+formium/formik,forms,build,A,,,yes,small,Long-standing React form library for complex form flows
+jquense/yup,forms,pre-build,A,,,yes,small,Schema validation library commonly paired with Formik
+ianstormtaylor/superstruct,forms,pre-build,B,,,yes,small,Lightweight schema validation and parsing library
+gcanti/io-ts,forms,pre-build,B,,,yes,small,Runtime type validation and codecs for TypeScript
+ajv-validator/ajv,forms,pre-build,B,,,yes,small,JSON Schema validator for contract-first validation patterns
+final-form/final-form,forms,build,B,,,yes,small,Form engine for complex update flows
+react-final-form/react-final-form,forms,build,B,,,yes,small,React bindings for Final Form
+typestack/class-validator,forms,pre-build,B,,,yes,small,Decorator-based validation for class-transformer patterns
+ealush/vest,forms,pre-build,B,,,yes,small,Declarative validation framework inspired by unit tests
+validatorjs/validatorjs,forms,pre-build,B,,,yes,small,String validation utilities and ruleset
+alibaba/formily,forms,pre-build,B,,,yes,medium,Schema-driven form library popular in enterprise contexts
+TanStack/table,tables,build,A,,,yes,small,Headless performant table primitives that integrate with TanStack Query
+ag-grid/ag-grid,tables,build,A,,,yes,large,Enterprise-grade data grid with deep feature set
+mui/material-x,tables,build,A,,,yes,medium,MUI X DataGrid (high-quality grid solutions in MUI ecosystem)
+react-virtualized/react-virtualized,tables,build,A,,,yes,small,Windowing/virtualization for large lists and tables
+pmndrs/react-virtual,tables,build,B,,,yes,small,Lightweight virtualization primitives (performance-first)
+d3/d3,tables,visualization,A,,,yes,small,Canonical visualization toolkit for custom charts and SVG
+recharts/recharts,visualization,post-build,A,,,yes,small,React charting library for standard data visualizations
+plouc/nivo,visualization,post-build,A,,,yes,medium,Responsive charts for React dashboards
+airbnb/visx,visualization,post-build,B,,,yes,small,Low-level performant chart primitives (modular)
+plotly/plotly.js,visualization,post-build,A,,,yes,large,Feature-rich interactive charts for analytics
+mui/material,components,pre-build,A,,,yes,large,Enterprise-ready component library (Material UI)
+chakra-ui/chakra-ui,components,pre-build,A,,,yes,medium,Accessible, composable React components and theming
+ant-design/ant-design,components,pre-build,A,,,yes,large,Mature enterprise design system and components
+mantinedev/mantine,components,pre-build,A,,,yes,medium,Modern, performant React components with TS support
+react-bootstrap/react-bootstrap,components,pre-build,A,,,yes,medium,Bootstrap-based React components for legacy or quick builds
+primefaces/primereact,components,pre-build,A,,,yes,large,Rich UI widgets and complex data components for enterprise
+palantir/blueprint,components,pre-build,A,,,yes,large,Desktop-style, data-dense component set for internal tools
+segmentio/evergreen,components,pre-build,A,,,yes,medium,Polished components and examples for product UIs
+nextui-org/nextui,components,pre-build,A,,,yes,medium,Next.js-aligned modern React UI library
+heroui-inc/heroui,components,pre-build,A,,,yes,medium,Modern component set focused on performance and aesthetics
+adobe/react-spectrum,components,pre-build,A,,,yes,medium,Enterprise-grade, accessibility-first component set
+microsoft/fluentui,components,pre-build,A,,,yes,large,Microsoft's Fluent UI design system implementation
+ionic-team/ionic-framework,components,pre-build,B,,,yes,medium,Mobile-first component framework for hybrid apps
+stitchesjs/stitches,styling,pre-build,B,,,yes,small,Zero-runtime CSS-in-JS with near-zero bundle impact
+flowbite/flowbite,components,pre-build,B,,,yes,small,Tailwind component library and UI kit
+vercel/turbopack,build,build,A,,,yes,small,High-performance bundler aligned with Next.js 15
+evanw/esbuild,build,build,A,,,yes,small,Blazing-fast bundler/minifier used in modern toolchains
+swc-project/swc,build,build,A,,,yes,small,Rust-based TypeScript/JS compiler replacing Babel for speed
+vitejs/vite,build,build,A,,,yes,small,Modern dev server and build tool leveraging esbuild/rollup
+rollup/rollup,build,build,A,,,yes,small,Library bundler with excellent tree-shaking for packages
+parcel-bundler/parcel,build,build,B,,,yes,small,Zero-config bundler useful for tooling and prototyping
+parcel-bundler/lightningcss,build,build,B,,,yes,small,CSS compiler for modern workflows (fast)
+biomejs/biome,dx,pre-build,B,,,yes,small,Rust-based lint/format alternative to ESLint+Prettier
+pnpm/pnpm,dx,build,A,,,yes,small,Fast, disk-efficient package manager improving CI speed
+vercel/turborepo,dx,build,A,,,yes,small,Monorepo tooling from Vercel for scalable codebases
+lovell/sharp,build,build,A,,,yes,small,High-performance image processing for build pipelines
+imagemin/imagemin,build,build,A,,,yes,small,Image compression pipeline for asset shrinkage
+GoogleChromeLabs/squoosh,build,build,A,,,yes,small,Image compression tools & codecs for build pipelines
+GoogleChrome/lighthouse,perf,post-build,A,,,yes,small,Performance audit engine for LCP/INP/CLS metrics
+GoogleChrome/lighthouse-ci,perf,post-build,A,,,yes,small,CI automation for Lighthouse audits
+danvk/source-map-explorer,perf,build,A,,,yes,small,Analyze source maps to find large modules in bundles
+bundlewatch/bundlewatch,perf,build,B,,,yes,small,Automated bundle size monitoring and PR checks
+storybookjs/storybook,dx,pre-build,A,,,yes,medium,Component explorer and visual catalog for design systems
+eslint/eslint,dx,pre-build,A,,,yes,small,Pluggable linting utility for JS/TS codebases
+prettier/prettier,dx,pre-build,A,,,yes,small,Opinionated code formatter for consistent code style
+typicode/husky,dx,pre-build,A,,,yes,small,Git hooks runner for pre-commit checks
+okonet/lint-staged,dx,pre-build,A,,,yes,small,Run linters only on staged files for faster checks
+conventional-changelog/commitlint,dx,pre-build,A,,,yes,small,Enforce commit message conventions for changelogs
+changesets/changesets,dx,pre-build,A,,,yes,small,Release notes and changelog automation for packages
+vitest-dev/vitest,testing,pre-build,A,,,yes,small,Fast Vite-native unit test runner aligned with modern stack
+jestjs/jest,testing,pre-build,A,,,yes,medium,Popular JS test runner and ecosystem for unit tests
+testing-library/react,testing,pre-build,A,,,yes,small,React Testing Library for DOM-focused testing patterns
+microsoft/playwright,testing,post-build,A,,,yes,medium,Cross-browser E2E testing with CI integration
+cypress-io/cypress,testing,post-build,A,,,yes,medium,E2E testing with rich debugging tools
+axe-core/axe-core,testing,post-build,A,,,yes,small,Accessibility testing engine for automated checks
+jest-community/jest-axe,testing,post-build,B,,,yes,small,axe integration for Jest tests
+pa11y/pa11y,testing,post-build,B,,,yes,small,Automated accessibility testing toolkit
+reg-suit/reg-suit,testing,post-build,B,,,yes,small,Visual regression testing automation
+mapbox/pixelmatch,testing,post-build,B,,,yes,small,Image comparison library for visual diffing
+percy/percy-agent-js,testing,post-build,B,,,yes,small,Visual testing agent for Percy visual regression service
+webhintio/hint,testing,post-build,B,,,yes,small,Static analysis and best-practice hints for web apps
+sonarsource/sonar-scanner-cli,testing,post-build,B,,,yes,small,Static code analysis tool integration
+getsentry/sentry,observability,post-build,A,,,yes,small,Error tracking and release diagnostics with Next.js integrations
+open-telemetry/opentelemetry-js,observability,post-build,A,,,yes,small,Vendor-neutral telemetry for traces and metrics
+posthog/posthog,observability,post-build,A,,,yes,small,Self-hosted product analytics and session capture
+elastic/apm-agent-js-base,observability,post-build,B,,,yes,small,Elastic APM agent for browser/node performance traces
+grafana/grafana,infra,post-build,B,,,yes,medium,Visualization and dashboarding for metrics and traces
+prometheus/prometheus,infra,post-build,B,,,yes,medium,Metrics collection system for backend services
+honeycombio/beeline-js,observability,post-build,B,,,yes,small,Lightweight instrumentation for Honeycomb tracing
+tabler/tabler-icons,icons,pre-build,A,,,yes,small,Modern SVG icon set ready for React conversion
+iconify/iconify,icons,pre-build,A,,,yes,small,Huge unified icon catalog and runtime for on-demand icons
+tailwindlabs/heroicons,icons,pre-build,A,,,yes,small,Official Tailwind-compatible icon set
+FortAwesome/Font-Awesome,icons,pre-build,A,,,yes,large,Broad legacy icon coverage for brand compatibility
+react-icons/react-icons,icons,pre-build,A,,,yes,small,Package exposing many icon sets as React components
+Remix-Design/RemixIcon,icons,pre-build,B,,,yes,small,Modern icon set useful for marketing and product UIs
+simple-icons/simple-icons,icons,pre-build,B,,,yes,small,Canonical brand icons for partner logos and footers
+gregberge/svgr,icons,build,A,,,yes,small,Convert SVG to React components for inline usage and tree-shaking
+svg/svgo,build,build,A,,,yes,small,Optimize SVG assets during build for smaller payloads
