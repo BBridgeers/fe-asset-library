@@ -43,7 +43,7 @@ ashi-org,https://www.ashi.org,ashi.org,Home Inspection Services,ASHI,complete,,,
 asid-org,https://www.asid.org,asid.org,Interior Designers,ASID,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aspenarboriculture-com,https://www.aspenarboriculture.com,aspenarboriculture.com,Emergency Tree Removal,Aspen Arboriculture,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aspendental-com,https://www.aspendental.com,aspendental.com,Dental Practices,Aspen Dental,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-aspengrove-com,https://www.aspengrove.com,aspengrove.com,Emergency Tree Removal,Aspen Grove Tree Care,complete,,,,,,,,,,,,,complete,,,,,,,,,in_progress,4008,gemini_quota_exhausted,1,2026-07-04T07:56:54.845005+00:00,pending,,,,,phase3_complete
+aspengrove-com,https://www.aspengrove.com,aspengrove.com,Emergency Tree Removal,Aspen Grove Tree Care,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,39954,gemini_quota_exhausted,2,2026-07-04T08:36:49.928499+00:00,complete_with_warning,,11,3,2026-07-04T08:46:23.345757+00:00,phase3_complete; phase3_complete
 aspenmtnplumbing-com,https://aspenmtnplumbing.com/,aspenmtnplumbing.com,Plumbing,Aspenmtnplumbing Com,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 ataonline-com,https://www.ataonline.com,ataonline.com,Martial Arts Studios,ATA Martial Arts,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 atersmartsystems-com,https://watersmartsystems.com/,watersmartsystems.com,Plumbing,Atersmartsystems Com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -52,7 +52,7 @@ autotrader-com,https://www.autotrader.com,autotrader.com,Car Dealerships (Indepe
 avma-org,https://www.avma.org,avma.org,Veterinary Clinics,AVMA,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 awningboyservice-com,https://www.awningboyservice.com,awningboyservice.com,Awning & Canopy Installation,Awning Boys Service,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aws-org,https://www.aws.org,aws.org,Welding & Metal Fabrication,AWS,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-b-dry-com,https://www.b-dry.com,b-dry.com,Basement Waterproofing,B-Dry,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,5078,gemini_quota_exhausted,1,2026-07-04T07:57:38.666699+00:00,pending,,,,,phase3_complete
+b-dry-com,https://www.b-dry.com,b-dry.com,Basement Waterproofing,B-Dry,complete,,,,,,,,,,,,,complete,,,,,,,,,in_progress,5078,gemini_quota_exhausted,1,2026-07-04T07:57:38.666699+00:00,pending,,,,,phase3_complete
 banfield-com,https://www.banfield.com,banfield.com,Veterinary Clinics,Banfield Pet Hospital,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 bartlett-com,https://www.bartlett.com,bartlett.com,Emergency Tree Removal,Bartlett Tree Experts,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 basementsystems-com,https://www.basementsystems.com,basementsystems.com,Basement Waterproofing,Basement Systems,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
@@ -475,7 +475,7 @@ tide-com,https://www.tide.com/en-us/clean/tide-cleaners,tide.com/en-us/clean/tid
 tigerrock-com,https://www.tigerrock.com,tigerrock.com,Martial Arts Studios,Tiger Rock Martial Arts,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 timbertech-com,https://www.timbertech.com,timbertech.com,Deck & Patio Builders,TimberTech,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 timdeanplumbing-com,https://timdeanplumbing.com/,timdeanplumbing.com,Plumbing,Timdeanplumbing Com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-topnotchroofing-com,https://www.topnotchroofing.com,topnotchroofing.com,Roofing,Top Notch Roofing,complete,/root/workspace/dfw-web-design-now/staging/asset-library/topnotchroofing-com/phase1/topnotchroofing-com_home_mobile_390x5000.png,41038,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/topnotchroofing-com/phase1/topnotchroofing-com_home_desktop_1440x900.png,32669,1440,900,,42.48,2,2026-06-22T06:45:30.619237+00:00,complete_with_warning,70,True,True,True,,596.3,1,2026-06-22T09:54:44.845636+00:00,complete,10387,,1,2026-06-22T10:12:32.181941+00:00,complete,,6,0,2026-07-01T17:50:22.154751+00:00,playwright; playwright_ok; sync=ok; complete_with_warning; phase3_complete
+topnotchroofing-com,https://www.topnotchroofing.com,topnotchroofing.com,Roofing,Top Notch Roofing,complete,/root/workspace/dfw-web-design-now/staging/asset-library/topnotchroofing-com/phase1/topnotchroofing-com_home_mobile_390x5000.png,41038,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/topnotchroofing-com/phase1/topnotchroofing-com_home_desktop_1440x900.png,32669,1440,900,,42.48,2,2026-06-22T06:45:30.619237+00:00,complete_with_warning,70,True,True,True,,596.3,1,2026-06-22T09:54:44.845636+00:00,complete,10387,,1,2026-06-22T10:12:32.181941+00:00,complete,,6,0,2026-07-01T17:50:22.154751+00:00,archived to GitHub:dfw-donor-pipeline/topnotchroofing-com
 towingpros-com,https://www.towingpros.com,towingpros.com,Towing Services,TowingPros,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 trainerize-com,https://www.trainerize.com,trainerize.com,Personal Training,Trainerize,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 trainwell-net,https://www.trainwell.net,trainwell.net,Personal Training,Trainwell,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,

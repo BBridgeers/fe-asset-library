@@ -1,0 +1,327 @@
+<!--
+  Asset ID: landing-page-0771
+  Name: Domain Parking Page
+  Category: Landing Page
+  Vertical: Emergency Tree Removal
+  Position: full page
+  Conversion: navigation, direct-response
+  Tags: dark-theme, link-list, parking-page, full-screen
+  Reusability: low
+  Source Donor: aspengrove-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-domain-parking">
+  <style>
+    .comp-domain-parking {
+      /* Design Tokens */
+      --primary-bg: #10162c;
+      --text-white: #ffffff;
+      --text-grey: #888888;
+      --card-border: #888888;
+      --side-card-bg: #2a324d;
+      --font-main: 'Arial', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--primary-bg);
+      min-height: 100vh;
+      font-family: var(--font-main);
+      color: var(--text-white);
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    .comp-domain-parking * {
+      box-sizing: inherit;
+    }
+    
+    /* Header Section */
+    .comp-domain-parking .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 40px 60px;
+      width: 100%;
+    }
+    
+    .comp-domain-parking .logo {
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      color: var(--text-white);
+      margin: 0;
+    }
+    
+    .comp-domain-parking .header-right {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    
+    .comp-domain-parking .partner-logo-box {
+      background-color: #ffffff;
+      padding: 8px 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .comp-domain-parking .partner-logo-box svg {
+      height: 24px;
+      width: auto;
+      display: block;
+    }
+    
+    .comp-domain-parking .header-disclaimer {
+      color: var(--text-grey);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    
+    .comp-domain-parking .header-disclaimer a {
+      color: var(--text-grey);
+      text-decoration: underline;
+    }
+    
+    .comp-domain-parking .header-disclaimer a:hover {
+      color: var(--text-white);
+    }
+    
+    /* Main Content Area */
+    .comp-domain-parking .main-content {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      padding: 20px 0 80px;
+      position: relative;
+      width: 100%;
+    }
+    
+    .comp-domain-parking .layout-container {
+      display: flex;
+      gap: 40px;
+      width: 100%;
+      max-width: 1600px;
+      justify-content: center;
+      position: relative;
+    }
+    
+    /* Decorative Side Columns */
+    .comp-domain-parking .side-column {
+      width: 350px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .comp-domain-parking .side-column-spacer {
+      height: 25px; /* Aligns side cards with center cards below label */
+    }
+    
+    .comp-domain-parking .side-column.left {
+      align-items: flex-end;
+      margin-left: -100px;
+    }
+    
+    .comp-domain-parking .side-column.right {
+      align-items: flex-start;
+      margin-right: -100px;
+    }
+    
+    .comp-domain-parking .side-card {
+      background-color: var(--side-card-bg);
+      height: 85px;
+      width: 100%;
+      border-radius: 42px;
+    }
+    
+    .comp-domain-parking .side-column.left .side-card {
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0;
+    }
+    
+    .comp-domain-parking .side-column.right .side-card {
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+    
+    /* Center Interactive Column */
+    .comp-domain-parking .center-column {
+      width: 650px;
+      display: flex;
+      flex-direction: column;
+      z-index: 10;
+      flex-shrink: 0;
+    }
+    
+    .comp-domain-parking .section-label {
+      color: var(--text-grey);
+      font-size: 13px;
+      margin-bottom: 12px;
+      padding-left: 5px;
+    }
+    
+    .comp-domain-parking .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .comp-domain-parking .link-item {
+      border: 2px solid var(--card-border);
+      border-radius: 8px;
+      padding: 24px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+    
+    .comp-domain-parking .link-item:hover {
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+    
+    .comp-domain-parking .link-title {
+      color: var(--text-white);
+      font-size: 22px;
+      font-weight: bold;
+      margin: 0;
+    }
+    
+    .comp-domain-parking .link-icon {
+      width: 24px;
+      height: 24px;
+      color: var(--text-white);
+    }
+    
+    /* Responsive Adjustments */
+    @media (max-width: 1200px) {
+      .comp-domain-parking .side-column {
+        width: 200px;
+      }
+      .comp-domain-parking .center-column {
+        width: 550px;
+      }
+    }
+    
+    @media (max-width: 900px) {
+      .comp-domain-parking .side-column {
+        display: none;
+      }
+      .comp-domain-parking .center-column {
+        width: 90%;
+        max-width: 650px;
+      }
+      .comp-domain-parking .header {
+        padding: 30px 20px;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+      .comp-domain-parking .header-right {
+        align-items: center;
+        text-align: center;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .comp-domain-parking .link-item {
+        padding: 20px;
+      }
+      .comp-domain-parking .link-title {
+        font-size: 18px;
+      }
+    }
+  </style>
+  
+  <header class="header">
+    <h1 class="logo">[domain.com]</h1>
+    <div class="header-right">
+      <div class="partner-logo-box">
+        <svg viewBox="0 0 165 30" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="22" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#346e4a">network</text>
+          <text x="85" y="22" font-family="Arial, sans-serif" font-size="22" fill="#888888">solutions&#174;</text>
+        </svg>
+      </div>
+      <div class="header-disclaimer">
+        This Page Is Under Construction ? Coming Soon!<br>
+        <a href="#">Why am I seeing this 'Under Construction' page?</a>
+      </div>
+    </div>
+  </header>
+  
+  <main class="main-content">
+    <div class="layout-container">
+      
+      <!-- Left Decorative Column -->
+      <div class="side-column left" aria-hidden="true">
+        <div class="side-column-spacer"></div>
+        <div class="side-card"></div>
+        <div class="side-card"></div>
+        <div class="side-card"></div>
+        <div class="side-card"></div>
+        <div class="side-card"></div>
+      </div>
+      
+      <!-- Center Interactive Column -->
+      <div class="center-column">
+        <div class="section-label">Related Searches:</div>
+        <div class="link-list">
+          <a href="#" class="link-item">
+            <h2 class="link-title">Couples Counselling Tips</h2>
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+          <a href="#" class="link-item">
+            <h2 class="link-title">Child Counseling</h2>
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+          <a href="#" class="link-item">
+            <h2 class="link-title">Family Counseling Centers</h2>
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+          <a href="#" class="link-item">
+            <h2 class="link-title">Luxury Vacation Rentals Aspen</h2>
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+          <a href="#" class="link-item">
+            <h2 class="link-title">Vacation Condo Rentals</h2>
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Right Decorative Column -->
+      <div class="side-column right" aria-hidden="true">
+        <div class="side-column-spacer"></div>
+        <div class="side-card"></div>
+        <div class="side-card"></div>
+        <div class="side-card"></div>
+        <div class="side-card"></div>
+        <div class="side-card"></div>
+      </div>
+      
+    </div>
+  </main>
+</div>

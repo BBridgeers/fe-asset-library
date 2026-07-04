@@ -1,0 +1,52 @@
+<!--
+  Asset ID: error-page-0795
+  Name: Server Error Message
+  Category: Error Page
+  Vertical: Emergency Tree Removal
+  Position: full page
+  Conversion: informational
+  Tags: error, server-error, blank-page
+  Reusability: low
+  Source Donor: aspengrove-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #ffffff`, `--text-color: #000000`
+  - Spacing: `padding-top: 15px`
+  - Typography: `font-family: 'Times New Roman'`, `font-weight: bold`, `font-size: 16px`
+  ---
+  ## Page: Wide-Light.Png
+-->
+
+<div class="comp-server-error-page">
+  <style>
+    .comp-server-error-page {
+      --bg-color: #ffffff;
+      --text-color: #000000;
+      --font-family: 'Times New Roman', Times, serif;
+      
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-family);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding-top: 15px; /* Matches the slight offset from the top edge */
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    .comp-server-error-page .error-text {
+      font-size: 16px;
+      font-weight: bold;
+      text-align: center;
+      margin: 0;
+      padding: 0 20px;
+    }
+  </style>
+  
+  <p class="error-text">Error. Page cannot be displayed. Please contact your service provider for more details.</p>
+</div>

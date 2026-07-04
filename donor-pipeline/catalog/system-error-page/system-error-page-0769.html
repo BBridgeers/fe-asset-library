@@ -1,0 +1,65 @@
+<!--
+  Asset ID: system-error-page-0769
+  Name: Error Message Page
+  Category: System Error Page
+  Vertical: Emergency Tree Removal
+  Position: full page
+  Conversion: none (error state)
+  Tags: error, system-message, plain-text, minimal
+  Reusability: low
+  Source Donor: aspengrove-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-bg: #ffffff`, `--color-text: #000000`
+  - Spacing: `padding-top: 18px`
+  - Typography: `font-family: 'Times New Roman'`, `font-size: 16px`, `font-weight: bold`
+  ---
+  ## Page: Desktop-Light.Png
+-->
+
+<div class="comp-error-page">
+  <style>
+    .comp-error-page {
+      /* Design Tokens */
+      --color-bg: #ffffff;
+      --color-text: #000000;
+      --font-body: 'Times New Roman', Times, serif;
+      --font-size-base: 16px;
+      
+      /* Component Styles */
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding-top: 18px; /* Matches the slight offset from the top edge */
+      box-sizing: border-box;
+    }
+
+    .comp-error-page .error-text {
+      font-size: var(--font-size-base);
+      font-weight: bold;
+      text-align: center;
+      margin: 0;
+      padding: 0 20px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .comp-error-page {
+        padding-top: 15px;
+      }
+      .comp-error-page .error-text {
+        font-size: 14px;
+      }
+    }
+  </style>
+  
+  <p class="error-text">Error. Page cannot be displayed. Please contact your service provider for more details.</p>
+</div>

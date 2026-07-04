@@ -1,0 +1,91 @@
+<!--
+  Asset ID: footer-0778
+  Name: Footer Links
+  Category: Footer
+  Vertical: Emergency Tree Removal
+  Position: below fold
+  Conversion: navigation, legal
+  Tags: simple-footer, legal-links
+  Reusability: high
+  Source Donor: aspengrove-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-parked-footer">
+  <style>
+    .comp-parked-footer {
+      --bg-color: #10162c;
+      --text-muted: #6b7280; /* Slightly darker gray for footer */
+      --font-family: system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 40px 20px;
+      text-align: center;
+      font-family: var(--font-family);
+    }
+    
+    .comp-parked-footer__links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    
+    .comp-parked-footer__link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 13px;
+      padding: 0 12px;
+      border-right: 1px solid var(--text-muted);
+      line-height: 1;
+    }
+    
+    .comp-parked-footer__link:last-child {
+      border-right: none;
+    }
+    
+    .comp-parked-footer__link:hover {
+      text-decoration: underline;
+      color: #9ca3af;
+    }
+
+    .comp-parked-footer__privacy {
+      color: var(--text-muted);
+      font-size: 13px;
+      text-decoration: none;
+      display: block;
+      margin-top: 15px;
+    }
+    
+    .comp-parked-footer__privacy:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .comp-parked-footer__links {
+        flex-direction: column;
+        gap: 15px;
+      }
+      
+      .comp-parked-footer__link {
+        border-right: none;
+        padding: 0;
+      }
+    }
+  </style>
+  
+  <div class="comp-parked-footer__links">
+    <a href="#" class="comp-parked-footer__link">Trademark Free Notice</a>
+    <a href="#" class="comp-parked-footer__link">Review our Privacy Policy</a>
+    <a href="#" class="comp-parked-footer__link">Service Agreement</a>
+    <a href="#" class="comp-parked-footer__link">Legal Notice</a>
+  </div>
+  
+  <a href="#" class="comp-parked-footer__privacy">Privacy Policy</a>
+</div>
