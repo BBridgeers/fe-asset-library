@@ -1,0 +1,78 @@
+<!--
+  Asset ID: direct-response-1162
+  Name: Button Default
+  Category: Direct-Response
+  Vertical: Pest Control
+  Position: mid page
+  Conversion: social-proof
+  Tags: button, cta, reviews, primary-action
+  Reusability: high
+  Source Donor: greenhow-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #4d8c40`, `--color-text: #ffffff`
+  - Spacing: Custom padding based on visual proportions
+  - Typography: `--font-sans: 'open sans'`, `--font-size: 26px`, `--font-weight: 600`
+  - Border Radius: Custom `16px` (interpolated between available tokens for visual match)
+  ---
+  ## Page: Button-Default-2.Png
+-->
+
+<div class="comp-button-default">
+  <style>
+    .comp-button-default {
+      /* Design Tokens */
+      --color-primary: #4d8c40;
+      --color-text: #ffffff;
+      --font-sans: 'open sans', system-ui, -apple-system, sans-serif;
+      --font-size: 26px;
+      --font-weight: 600;
+      --radius: 16px; /* Approximated between md and full tokens */
+      --padding-y: 18px;
+      --padding-x: 36px;
+      
+      display: inline-block;
+    }
+    
+    .comp-button-default .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      text-decoration: none;
+      padding: var(--padding-y) var(--padding-x);
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+      line-height: 1.2;
+      text-align: center;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    
+    .comp-button-default .btn-primary:hover {
+      opacity: 0.9;
+    }
+    
+    .comp-button-default .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    @media (max-width: 768px) {
+      .comp-button-default .btn-primary {
+        font-size: 22px; /* Slightly smaller on mobile */
+        padding: 16px 32px;
+      }
+    }
+  </style>
+  
+  <a href="#reviews" class="btn-primary">Read Our Reviews</a>
+</div>

@@ -1,0 +1,68 @@
+<!--
+  Asset ID: button-1163
+  Name: Button Default
+  Category: Button
+  Vertical: Pest Control
+  Position: N/A
+  Conversion: direct-response
+  Tags: button, cta, solid, primary
+  Reusability: high
+  Source Donor: greenhow-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--primary: #4d8c40`, `--text-color: #ffffff`
+  - Typography: `font-family: 'open sans'`, `font-size: 26px`, `font-weight: 600`
+  - Spacing: `padding: 16px 32px`
+  - Radius: `border-radius: 12px` (approximated from visual, slightly larger than the 8px token)
+  ---
+  ## Page: Button.Png
+-->
+
+<div class="comp-button-default">
+  <style>
+    .comp-button-default {
+      --primary: #4d8c40;
+      --text-color: #ffffff;
+      --font-family: 'open sans', sans-serif;
+      --font-size: 26px;
+      --font-weight: 600;
+      --border-radius: 12px;
+      display: inline-block;
+    }
+    
+    .comp-button-default .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--primary);
+      color: var(--text-color);
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: var(--border-radius);
+      border: none;
+      cursor: pointer;
+      line-height: 1.2;
+      transition: background-color 0.2s ease-in-out;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    
+    .comp-button-default .btn:hover {
+      background-color: #3e7033; /* Slightly darker shade for hover interaction */
+    }
+    
+    @media (max-width: 768px) {
+      .comp-button-default .btn {
+        font-size: 22px;
+        padding: 14px 28px;
+      }
+    }
+  </style>
+  <a href="#" class="btn">Read Our Reviews</a>
+</div>

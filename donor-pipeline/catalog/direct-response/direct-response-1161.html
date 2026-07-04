@@ -1,0 +1,81 @@
+<!--
+  Asset ID: direct-response-1161
+  Name: [Primary CTA Button]
+  Category: Direct-Response
+  Vertical: Pest Control
+  Position: Any
+  Conversion: lead-gen
+  Tags: cta, button, primary-action, high-contrast
+  Reusability: high
+  Source Donor: greenhow-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #4d8c40`, `--color-text: #ffffff`
+  - Spacing: `padding: 16px 32px`
+  - Typography: `font-family: 'open sans'`, `font-size: 26px`, `font-weight: 600`
+  - Radius: `border-radius: 8px`
+  ---
+  ## Page: Button-Default-1.Png
+-->
+
+<div class="comp-primary-cta-button">
+  <style>
+    .comp-primary-cta-button {
+      /* Design Tokens */
+      --color-primary: #4d8c40;
+      --color-primary-hover: #3e7033;
+      --color-text: #ffffff;
+      --font-sans: 'open sans', system-ui, -apple-system, sans-serif;
+      --font-size-desktop: 26px;
+      --font-size-mobile: 22px;
+      --font-weight: 600;
+      --radius: 8px;
+      --padding-y: 16px;
+      --padding-x: 32px;
+      
+      /* Container styles for isolation */
+      display: inline-block;
+    }
+
+    .comp-primary-cta-button .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      font-size: var(--font-size-desktop);
+      font-weight: var(--font-weight);
+      text-decoration: none;
+      padding: var(--padding-y) var(--padding-x);
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      line-height: 1.2;
+      transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-align: center;
+    }
+
+    .comp-primary-cta-button .btn:hover {
+      background-color: var(--color-primary-hover);
+    }
+
+    .comp-primary-cta-button .btn:active {
+      transform: scale(0.98);
+    }
+
+    @media (max-width: 768px) {
+      .comp-primary-cta-button .btn {
+        font-size: var(--font-size-mobile);
+        padding: 14px 28px;
+      }
+    }
+  </style>
+  
+  <a href="#consultation" class="btn">Get a Free Consultation</a>
+</div>
