@@ -22692,5 +22692,33 @@
     "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/page-layout---content-grid/page-layout---content-grid-2247.html",
     "sanitization_passed": true,
     "warnings": []
+  },
+  {
+    "id": "[direct-response]-2249",
+    "name": "[Primary Call-to-Action Button]",
+    "category": "[Direct-Response]",
+    "vertical": "Mold Remediation",
+    "position": "[mid page]",
+    "conversion_function": "[lead-gen]",
+    "tags": "[button, cta, quote-request, primary-action]",
+    "reusability": "[high]",
+    "source_donor": "moldman-com",
+    "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/[direct-response]/[direct-response]-2249.html",
+    "sanitization_passed": true,
+    "warnings": []
+  },
+  {
+    "id": "direct-response-2250",
+    "name": "Button Default Small",
+    "category": "Direct-Response",
+    "vertical": "Mold Remediation",
+    "position": "Mid Page",
+    "conversion_function": "Lead-Gen",
+    "tags": "button, cta, request-quote",
+    "reusability": "High",
+    "source_donor": "moldman-com",
+    "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/direct-response/direct-response-2250.html",
+    "sanitization_passed": true,
+    "warnings": []
   }
 ]
