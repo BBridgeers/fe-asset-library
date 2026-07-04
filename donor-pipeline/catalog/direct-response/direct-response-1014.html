@@ -1,0 +1,669 @@
+<!--
+  Asset ID: direct-response-1014
+  Name: Get Started CTA
+  Category: Direct Response
+  Vertical: Solar Panel Installation
+  Position: Any
+  Conversion: lead-gen, direct-response
+  Tags: button, cta, primary-action, dark-theme
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #ffffff`, `--color-bg: #222633`
+  - Typography: `--font-sans: 'Plus Jakarta Sans'`, `font-size: 24px`, `font-weight: 600`
+  - Spacing: `gap: 16px`
+  ---
+  ## Page: Card-Default-0.Png
+  ```html
+  <div class="comp-service-carousel">
+    <!--
+      Category: Service Carousel
+      Position: mid page
+      Conversion Function: navigation, education, direct-response
+      Tags: carousel, service-cards, horizontal-scroll, image-cards
+      Reusability: high
+    -->
+    <style>
+      .comp-service-carousel {
+        --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        --color-white: #ffffff;
+        --color-primary: #2e46b9;
+        --color-primary-hover: #23358c;
+        --radius-lg: 16px;
+        --radius-md: 8px;
+        --spacing-20: 20px;
+        width: 100%;
+        overflow: hidden;
+        background-color: #ffffff;
+        font-family: var(--font-sans);
+        padding: 40px 0;
+        display: flex;
+        justify-content: center;
+        box-sizing: border-box;
+      }
+      .comp-service-carousel * {
+        box-sizing: border-box;
+      }
+      .comp-service-carousel .carousel-track {
+        display: flex;
+        gap: var(--spacing-20);
+        height: 560px;
+        /* Center the track to match the cropped screenshot look */
+        margin: 0 auto;
+      }
+      .comp-service-carousel .card {
+        position: relative;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        text-decoration: none;
+        color: var(--color-white);
+        flex-shrink: 0;
+        background-color: #222633; /* Fallback */
+      }
+      .comp-service-carousel .card-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        z-index: 1;
+        transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+      .comp-service-carousel .card:hover .card-bg {
+        transform: scale(1.04);
+      }
+      /* Dark gradient overlay for text readability */
+      .comp-service-carousel .card::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 75%;
+        background: linear-gradient(180deg, rgba(14, 19, 17, 0) 0%, rgba(14, 19, 17, 0.85) 100%);
+        z-index: 2;
+        pointer-events: none;
+      }
+      .comp-service-carousel .card-content {
+        position: relative;
+        z-index: 3;
+      }
+      /* Standard Card Styles */
+      .comp-service-carousel .standard-card {
+        width: 280px;
+      }
+      .comp-service-carousel .standard-card .card-content {
+        padding: 32px 24px;
+      }
+      .comp-service-carousel .standard-card h3 {
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 1.15;
+        margin: 0 0 12px 0;
+        letter-spacing: -0.5px;
+      }
+      .comp-service-carousel .standard-card .link {
+        font-size: 16px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        transition: gap 0.2s ease;
+      }
+      .comp-service-carousel .standard-card:hover .link {
+        gap: 12px;
+      }
+      /* Featured Card Styles */
+      .comp-service-carousel .featured-card {
+        width: 560px;
+      }
+      .comp-service-carousel .featured-card .card-content {
+        padding: 40px 32px;
+      }
+      .comp-service-carousel .featured-card h2 {
+        font-size: 44px;
+        font-weight: 700;
+        line-height: 1.1;
+        margin: 0 0 16px 0;
+        letter-spacing: -1px;
+      }
+      .comp-service-carousel .featured-card p {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 1.4;
+        margin: 0 0 32px 0;
+        opacity: 0.95;
+        max-width: 420px;
+      }
+      .comp-service-carousel .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background-color: var(--color-primary);
+        color: var(--color-white);
+        padding: 14px 24px;
+        border-radius: var(--radius-md);
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.2s ease, transform 0.2s ease;
+        border: none;
+        cursor: pointer;
+        width: fit-content;
+      }
+      .comp-service-carousel .btn-primary:hover {
+        background-color: var(--color-primary-hover);
+      }
+      .comp-service-carousel .arrow-icon {
+        width: 20px;
+        height: 20px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      /* Responsive adjustments */
+      @media (max-width: 1400px) {
+        .comp-service-carousel {
+          justify-content: flex-start;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+          padding: 40px 20px;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none; /* Firefox */
+        }
+        .comp-service-carousel::-webkit-scrollbar {
+          display: none; /* Chrome/Safari */
+        }
+        .comp-service-carousel .carousel-track {
+          margin: 0;
+        }
+        .comp-service-carousel .card {
+          scroll-snap-align: center;
+        }
+      }
+      @media (max-width: 768px) {
+        .comp-service-carousel .carousel-track {
+          height: 480px;
+        }
+        .comp-service-carousel .featured-card {
+          width: 85vw;
+        }
+        .comp-service-carousel .standard-card {
+          width: 75vw;
+        }
+        .comp-service-carousel .featured-card h2 {
+          font-size: 36px;
+        }
+        .comp-service-carousel .featured-card p {
+          font-size: 16px;
+        }
+      }
+    </style>
+    <div class="carousel-track">
+      <!-- Card 1: Heating + Cooling -->
+      <a href="#" class="card standard-card">
+        <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600');" aria-label="Interior with modern chair and AC unit"></div>
+        <div class="card-content">
+          <h3>Heating +<br>cooling</h3>
+          <span class="link">
+            Get started 
+            <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </div>
+      </a>
+      <!-- Card 2: Electricity Plans -->
+      <a href="#" class="card standard-card">
+        <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=600');" aria-label="Father and son smiling together"></div>
+        <div class="card-content">
+          <h3>Electricity<br>plans</h3>
+          <span class="link">
+            Get started 
+            <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </div>
+      </a>
+      <!-- Card 3: Solar (Featured) -->
+      <div class="card featured-card">
+        <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&q=80&w=1200');" aria-label="Modern house exterior with solar panels on the roof"></div>
+        <div class="card-content">
+          <h2>Lower your electric<br>bills for decades.</h2>
+          <p>Compare solar quotes and see long-term<br>savings for your home.</p>
+          <a href="#" class="btn-primary">
+            Get started 
+            <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <!-- Card 4: Home Battery -->
+      <a href="#" class="card standard-card">
+        <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&q=80&w=600');" aria-label="Home battery system mounted on an exterior wall"></div>
+        <div class="card-content">
+          <h3>Home<br>battery</h3>
+          <span class="link">
+            Get started 
+            <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </div>
+      </a>
+      <!-- Card 5: EV Charging -->
+      <a href="#" class="card standard-card">
+        <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1605152276897-4f618f831968?auto=format&fit=crop&q=80&w=600');" aria-label="Electric vehicle charging in a modern garage"></div>
+        <div class="card-content">
+          <h3>EV<br>charging</h3>
+          <span class="link">
+            Get started 
+            <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </div>
+      </a>
+    </div>
+  </div>
+  ```
+  ---
+  ## Page: Card-Default-1.Png
+  ```html
+  <div class="comp-review-carousel">
+    <style>
+      .comp-review-carousel {
+        /* Design Tokens */
+        --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        --color-bg-start: #5564a5; /* Approximated from visual gradient */
+        --color-bg-end: #23285a;   /* Approximated from visual gradient */
+        --color-white: #ffffff;
+        --color-text-dark: #222633;
+        --color-text-muted: #646776;
+        --color-star: #ff9d51;
+        --radius-card: 8px;
+        --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.05);
+        background: linear-gradient(90deg, var(--color-bg-start) 0%, var(--color-bg-end) 100%);
+        padding: 48px 24px;
+        font-family: var(--font-sans);
+        color: var(--color-white);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        box-sizing: border-box;
+        width: 100%;
+        overflow: hidden;
+      }
+      .comp-review-carousel * {
+        box-sizing: border-box;
+      }
+      .comp-review-carousel .carousel-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 32px;
+        font-size: 18px;
+      }
+      .comp-review-carousel .carousel-header .rating-text {
+        font-weight: 700;
+        font-size: 20px;
+      }
+      .comp-review-carousel .stars {
+        display: flex;
+        gap: 4px;
+        color: var(--color-star);
+      }
+      .comp-review-carousel .stars svg {
+        width: 18px;
+        height: 18px;
+        fill: currentColor;
+      }
+      .comp-review-carousel .carousel-header .review-count {
+        font-weight: 400;
+      }
+      .comp-review-carousel .carousel-header .review-count strong {
+        font-weight: 700;
+      }
+      .comp-review-carousel .carousel-body {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        max-width: 1400px;
+        gap: 24px;
+      }
+      .comp-review-carousel .nav-arrow {
+        background: none;
+        border: none;
+        color: var(--color-white);
+        cursor: pointer;
+        padding: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: opacity 0.2s ease;
+        flex-shrink: 0;
+        opacity: 0.8;
+      }
+      .comp-review-carousel .nav-arrow:hover {
+        opacity: 1;
+      }
+      .comp-review-carousel .nav-arrow svg {
+        width: 32px;
+        height: 32px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .comp-review-carousel .cards-container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        width: 100%;
+      }
+      .comp-review-carousel .review-card {
+        background: var(--color-white);
+        border-radius: var(--radius-card);
+        padding: 24px;
+        color: var(--color-text-dark);
+        display: flex;
+        flex-direction: column;
+        box-shadow: var(--shadow-card);
+        min-height: 280px;
+      }
+      .comp-review-carousel .card-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      .comp-review-carousel .reviewer-name {
+        font-weight: 700;
+        font-size: 18px;
+      }
+      .comp-review-carousel .card-header .stars svg {
+        width: 14px;
+        height: 14px;
+      }
+      .comp-review-carousel .verified-badge {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13px;
+        color: var(--color-text-dark);
+        margin-bottom: 20px;
+        font-weight: 500;
+      }
+      .comp-review-carousel .verified-badge svg {
+        width: 16px;
+        height: 16px;
+        fill: var(--color-text-dark);
+      }
+      .comp-review-carousel .review-text {
+        font-size: 16px;
+        line-height: 1.5;
+        margin: 0 0 24px 0;
+        flex-grow: 1;
+        color: var(--color-text-dark);
+      }
+      .comp-review-carousel .review-date {
+        font-size: 14px;
+        color: var(--color-text-muted);
+        text-align: right;
+        margin-top: auto;
+      }
+      .comp-review-carousel .carousel-footer {
+        width: 100%;
+        max-width: 1400px;
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 24px;
+        padding-right: 56px; /* Align roughly with the right arrow */
+      }
+      .comp-review-carousel .reviews-logo {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 18px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+      }
+      .comp-review-carousel .reviews-logo svg {
+        width: 24px;
+        height: 24px;
+      }
+      /* Responsive Adjustments */
+      @media (max-width: 1200px) {
+        .comp-review-carousel .cards-container {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .comp-review-carousel .review-card:nth-child(4) {
+          display: none;
+        }
+      }
+      @media (max-width: 900px) {
+        .comp-review-carousel .cards-container {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .comp-review-carousel .review-card:nth-child(3) {
+          display: none;
+        }
+      }
+      @media (max-width: 600px) {
+        .comp-review-carousel .cards-container {
+          grid-template-columns: 1fr;
+        }
+        .comp-review-carousel .review-card:nth-child(2) {
+          display: none;
+        }
+        .comp-review-carousel .carousel-header {
+          flex-direction: column;
+          text-align: center;
+          gap: 8px;
+        }
+        .comp-review-carousel .carousel-footer {
+          justify-content: center;
+          padding-right: 0;
+        }
+        .comp-review-carousel .nav-arrow {
+          display: none; /* Hide arrows on very small screens, assume swipe */
+        }
+      }
+    </style>
+    <div class="carousel-header">
+      <span class="rating-text">Excellent</span>
+      <div class="stars">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <span class="review-count"><strong>4.74</strong> based on <strong>736</strong> reviews</span>
+    </div>
+    <div class="carousel-body">
+      <button class="nav-arrow prev" aria-label="Previous reviews">
+        <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="cards-container">
+        <!-- Card 1 -->
+        <div class="review-card">
+          <div class="card-header">
+            <span class="reviewer-name">Peter.</span>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+          <div class="verified-badge">
+            <svg viewBox="0 0 24 24"><path d="M12 2l2.4 2.4 3.4-.7.7 3.4 2.4 2.4-2.4 2.4-.7 3.4-3.4-.7L12 22l-2.4-2.4-3.4.7-.7-3.4-2.4-2.4 2.4-2.4.7-3.4 3.4.7L12 2zm-2 10.5l-2.5-2.5-1.4 1.4 3.9 3.9 7.5-7.5-1.4-1.4-6.1 6.1z"/></svg>
+            <span>Verified Customer</span>
+          </div>
+          <p class="review-text">It is a very easy way to get a variety of quotes for your energy needs. Low pressure way to look at different configurations. Would highl...</p>
+          <div class="review-date">9 months ago</div>
+        </div>
+        <!-- Card 2 -->
+        <div class="review-card">
+          <div class="card-header">
+            <span class="reviewer-name">Julie.</span>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+          <div class="verified-badge">
+            <svg viewBox="0 0 24 24"><path d="M12 2l2.4 2.4 3.4-.7.7 3.4 2.4 2.4-2.4 2.4-.7 3.4-3.4-.7L12 22l-2.4-2.4-3.4.7-.7-3.4-2.4-2.4 2.4-2.4.7-3.4 3.4.7L12 2zm-2 10.5l-2.5-2.5-1.4 1.4 3.9 3.9 7.5-7.5-1.4-1.4-6.1 6.1z"/></svg>
+            <span>Verified Customer</span>
+          </div>
+          <p class="review-text">Great resourcew for helping figure out a reliable vendor to work with in our area :)</p>
+          <div class="review-date">9 months ago</div>
+        </div>
+        <!-- Card 3 -->
+        <div class="review-card">
+          <div class="card-header">
+            <span class="reviewer-name">Norine.</span>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+          <div class="verified-badge">
+            <svg viewBox="0 0 24 24"><path d="M12 2l2.4 2.4 3.4-.7.7 3.4 2.4 2.4-2.4 2.4-.7 3.4-3.4-.7L12 22l-2.4-2.4-3.4.7-.7-3.4-2.4-2.4 2.4-2.4.7-3.4 3.4.7L12 2zm-2 10.5l-2.5-2.5-1.4 1.4 3.9 3.9 7.5-7.5-1.4-1.4-6.1 6.1z"/></svg>
+            <span>Verified Customer</span>
+          </div>
+          <p class="review-text">Wow! What a great idea to have a neutral, knowledgeable advisor. The people at [Company Name] are quick to respond and look a...</p>
+          <div class="review-date">9 months ago</div>
+        </div>
+        <!-- Card 4 -->
+        <div class="review-card">
+          <div class="card-header">
+            <span class="reviewer-name">Joshua S.</span>
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+          <div class="verified-badge">
+            <svg viewBox="0 0 24 24"><path d="M12 2l2.4 2.4 3.4-.7.7 3.4 2.4 2.4-2.4 2.4-.7 3.4-3.4-.7L12 22l-2.4-2.4-3.4.7-.7-3.4-2.4-2.4 2.4-2.4.7-3.4 3.4.7L12 2zm-2 10.5l-2.5-2.5-1.4 1.4 3.9 3.9 7.5-7.5-1.4-1.4-6.1 6.1z"/></svg>
+            <span>Verified Customer</span>
+          </div>
+          <p class="review-text">Excellent service. The reviews of service providers and equipment are very helpful, the live consultants do a good job of going...</p>
+          <div class="review-date">10 months ago</div>
+        </div>
+      </div>
+      <button class="nav-arrow next" aria-label="Next reviews">
+        <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+    <div class="carousel-footer">
+      <div class="reviews-logo">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="12" fill="#00d1b2" />
+          <path d="M12 4l2.5 5 5.5.8-4 3.9 1 5.5-5-2.6-5 2.6 1-5.5-4-3.9 5.5-.8z" fill="#ffffff"/>
+        </svg>
+        REVIEWS.io
+      </div>
+    </div>
+  </div>
+  ```
+  ---
+  ## Page: Card-Default-2.Png
+-->
+
+<div class="comp-get-started-cta">
+  <style>
+    .comp-get-started-cta {
+      /* Design Tokens */
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --color-text: #ffffff;
+      --color-bg: #222633; /* Using neutral-50 for the dark background context */
+      
+      /* Component Container (added for visibility of white text) */
+      background-color: var(--color-bg);
+      padding: 24px 48px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 4px; /* Slight rounding for the container if used as a standalone block */
+    }
+
+    .comp-get-started-cta .cta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      text-decoration: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .comp-get-started-cta .cta-link:hover {
+      opacity: 0.9;
+      transform: translateX(4px); /* Subtle interaction cue */
+    }
+
+    .comp-get-started-cta .cta-text {
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 28px;
+      letter-spacing: -0.2px; /* Slight tightening for bold display text */
+    }
+
+    .comp-get-started-cta .cta-icon {
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .comp-get-started-cta .cta-icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .comp-get-started-cta {
+        padding: 16px 32px;
+      }
+      .comp-get-started-cta .cta-text {
+        font-size: 20px;
+        line-height: 24px;
+      }
+      .comp-get-started-cta .cta-icon {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  </style>
+  
+  <a href="#" class="cta-link" aria-label="Get started with our services">
+    <span class="cta-text">Get started</span>
+    <span class="cta-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 12H21M21 12L14 5M21 12L14 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </a>
+</div>

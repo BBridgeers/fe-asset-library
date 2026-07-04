@@ -1,0 +1,92 @@
+<!--
+  Asset ID: navigation-1040
+  Name: [Header Navigation]
+  Category: Navigation
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: navigation
+  Tags: mobile-responsive, sticky-bar, hamburger-menu
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --bg-color: #ffffff;
+      --icon-color: #222633;
+      --border-color: #eaecf4;
+      background-color: var(--bg-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .comp-header-nav .menu-btn {
+      background: none;
+      border: none;
+      padding: 8px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .comp-header-nav .menu-btn span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--icon-color);
+      border-radius: 2px;
+    }
+    .comp-header-nav .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #222633;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: -0.5px;
+    }
+    .comp-header-nav .logo svg {
+      width: 24px;
+      height: 24px;
+    }
+    .comp-header-nav .spacer {
+      width: 40px; /* To balance the flex layout with the hamburger */
+    }
+  </style>
+  
+  <button class="menu-btn" aria-label="Open menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  
+  <a href="#" class="logo">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2L2 12H9V22L19 12H12V2Z" fill="#ff9d51"/>
+      <path d="M12 2L2 12H9V22L19 12H12V2Z" fill="url(#paint0_linear)"/>
+      <defs>
+        <linearGradient id="paint0_linear" x1="2" y1="12" x2="19" y2="12" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#ff9133"/>
+          <stop offset="1" stop-color="#ffbf21"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    EnergySage
+  </a>
+  
+  <div class="spacer"></div>
+</div>

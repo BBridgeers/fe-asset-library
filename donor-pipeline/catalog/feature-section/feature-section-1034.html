@@ -1,0 +1,119 @@
+<!--
+  Asset ID: feature-section-1034
+  Name: Feature Section 3 (Heat Pumps)
+  Category: Feature Section
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education, direct-response
+  Tags: text-image-split, video-thumbnail
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-light-2">
+  <style>
+    .comp-feature-light-2 {
+      --primary: #2e46b9;
+      --text-main: #222633;
+      --text-muted: #555555;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      padding: 80px 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 64px;
+    }
+    .comp-feature-light-2__content {
+      flex: 1;
+    }
+    .comp-feature-light-2__title {
+      font-size: 38px;
+      font-weight: 400;
+      color: var(--text-main);
+      margin-bottom: 24px;
+      line-height: 1.2;
+    }
+    .comp-feature-light-2__text {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+    .comp-feature-light-2__btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: white;
+      padding: 14px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14.4px;
+      transition: background-color 0.2s;
+    }
+    .comp-feature-light-2__btn:hover {
+      background-color: #1d3297;
+    }
+    .comp-feature-light-2__media {
+      flex: 1;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+    }
+    .comp-feature-light-2__media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-feature-light-2__play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      background-color: rgba(34, 38, 51, 0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .comp-feature-light-2__play:hover {
+      transform: translate(-50%, -50%) scale(1.05);
+    }
+    .comp-feature-light-2__play svg {
+      width: 24px;
+      height: 24px;
+      fill: white;
+      margin-left: 4px;
+    }
+    @media (max-width: 992px) {
+      .comp-feature-light-2 {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 20px;
+        gap: 40px;
+      }
+    }
+  </style>
+  <div class="comp-feature-light-2__content">
+    <h2 class="comp-feature-light-2__title">Switch to energy-efficient heat pumps</h2>
+    <p class="comp-feature-light-2__text">Heat and cool your home with high-efficiency heat pumps to slash your energy bills and stay comfortable all year. ENERGYSAGEName connects homeowners with pre-screened, certified heat pump installers so you can easily compare your options and confidently make the switch.</p>
+    <a href="#" class="comp-feature-light-2__btn">Learn more about heat pumps</a>
+  </div>
+  <div class="comp-feature-light-2__media">
+    <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=800&q=80" alt="Heat pump installation">
+    <div class="comp-feature-light-2__play">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </div>
+  </div>
+</div>

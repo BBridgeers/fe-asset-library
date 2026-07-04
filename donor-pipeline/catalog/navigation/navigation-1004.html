@@ -1,0 +1,65 @@
+<!--
+  Asset ID: navigation-1004
+  Name: [Category Label]
+  Category: Navigation
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: navigation
+  Tags: label, category, text-block
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #1b1763`, `--color-bg: #f4f7fb`
+  - Spacing: `padding: 48px 64px`
+  - Typography: `font-size: 32px`, `font-weight: 700`, `font-family: 'Plus Jakarta Sans'`
+  ---
+  ## Page: Button-Default-2.Png
+-->
+
+<div class="comp-category-label">
+  <style>
+    .comp-category-label {
+      /* Design Tokens */
+      --color-text: #1b1763; /* Dark Navy from tokens */
+      --color-bg: #f4f7fb; /* Light grayish-blue background */
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      
+      /* Component Styles */
+      background-color: var(--color-bg);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 64px; /* Generous padding to match the screenshot's spatial proportions */
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 400px; /* Constrain width for demonstration */
+    }
+    
+    .comp-category-label .label-text {
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      font-size: 32px; /* Based on typography scale */
+      font-weight: 700; /* Bold weight */
+      line-height: 1.2;
+      margin: 0;
+      letter-spacing: -0.5px; /* Slight negative tracking for large bold text */
+      text-align: center;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .comp-category-label {
+        padding: 32px 24px;
+      }
+      .comp-category-label .label-text {
+        font-size: 28px;
+      }
+    }
+  </style>
+  
+  <h2 class="label-text">Home batteries</h2>
+</div>

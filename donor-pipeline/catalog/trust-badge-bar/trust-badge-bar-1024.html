@@ -1,0 +1,91 @@
+<!--
+  Asset ID: trust-badge-bar-1024
+  Name: Trust Bar
+  Category: Trust Badge Bar
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: trust-building
+  Tags: stats, grid
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-trust-bar">
+  <style>
+    .comp-trust-bar {
+      --bg: #eaecf4;
+      --text-dark: #222633;
+      --primary: #2e46b9;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .comp-trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+      max-width: 1200px;
+      width: 100%;
+    }
+    .comp-trust-item {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .comp-trust-line {
+      width: 24px;
+      height: 2px;
+      background-color: var(--primary);
+      margin-bottom: 16px;
+    }
+    .comp-trust-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 4px 0;
+    }
+    .comp-trust-desc {
+      font-size: 13px;
+      color: #555555;
+      margin: 0;
+      line-height: 1.4;
+    }
+    @media (max-width: 768px) {
+      .comp-trust-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+    }
+    @media (max-width: 480px) {
+      .comp-trust-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <div class="comp-trust-grid">
+    <div class="comp-trust-item">
+      <div class="comp-trust-line"></div>
+      <h4 class="comp-trust-title">Homeowners helped</h4>
+      <p class="comp-trust-desc">across all 50 states and D.C.</p>
+    </div>
+    <div class="comp-trust-item">
+      <div class="comp-trust-line"></div>
+      <h4 class="comp-trust-title">Avg. solar savings</h4>
+      <p class="comp-trust-desc">by comparing EnergySage quotes</p>
+    </div>
+    <div class="comp-trust-item">
+      <div class="comp-trust-line"></div>
+      <h4 class="comp-trust-title">Customer rating</h4>
+      <p class="comp-trust-desc">from 1,700+ reviews</p>
+    </div>
+    <div class="comp-trust-item">
+      <div class="comp-trust-line"></div>
+      <h4 class="comp-trust-title">Home energy marketplace</h4>
+      <p class="comp-trust-desc">in the U.S.</p>
+    </div>
+  </div>
+</div>

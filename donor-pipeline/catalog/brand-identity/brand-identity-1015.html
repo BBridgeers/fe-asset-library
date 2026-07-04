@@ -1,0 +1,65 @@
+<!--
+  Asset ID: brand-identity-1015
+  Name: Brand Logo
+  Category: Brand Identity
+  Vertical: Solar Panel Installation
+  Position: standalone
+  Conversion: trust-building
+  Tags: logo, brand, typography, primary-color
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #2e46b9`, `--bg-color: #ffffff`
+  - Typography: `--font-sans: 'Plus Jakarta Sans'`, `font-size: 64px`, `font-weight: 800`
+  - Spacing: `padding: 20px 40px`
+  ---
+  ## Page: Card-Default-Sm-0.Png
+-->
+
+<div class="comp-brand-logo">
+  <style>
+    .comp-brand-logo {
+      /* Design Tokens */
+      --color-primary: #2e46b9;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --bg-color: #ffffff;
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-color);
+      padding: 20px 40px; /* Added padding for presentation */
+    }
+
+    .comp-brand-logo__text {
+      font-family: var(--font-sans);
+      font-size: 64px; /* Scaled up for visibility, matching the cropped nature of the source */
+      font-weight: 800; /* Heaviest weight to match the thick letterforms */
+      color: var(--color-primary);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      line-height: 1;
+      margin: 0;
+      /* Note: The original logo uses custom letterforms (e.g., the rounded inner 'N'). 
+         This text-based approach provides a high-fidelity typographic approximation 
+         using the brand's primary font family and color tokens. */
+    }
+
+    @media (max-width: 768px) {
+      .comp-brand-logo__text {
+        font-size: 48px; /* Responsive scaling */
+      }
+      .comp-brand-logo {
+        padding: 16px 24px;
+      }
+    }
+  </style>
+  
+  <div class="comp-brand-logo__text">
+    INTUIT
+  </div>
+</div>

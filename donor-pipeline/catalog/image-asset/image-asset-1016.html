@@ -1,0 +1,75 @@
+<!--
+  Asset ID: image-asset-1016
+  Name: [Card Image Asset]
+  Category: Image Asset
+  Vertical: Solar Panel Installation
+  Position: Any
+  Conversion: visual-interest
+  Tags: image, card-header, rounded-corners, solar-panels
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #ffffff`
+  - Border Radius: `--radius-lg: 16px`
+  - Spacing: `padding-top: 40px`
+  ---
+  ## Page: Card-Default-Sm-1.Png
+-->
+
+<div class="comp-card-image-asset">
+  <style>
+    .comp-card-image-asset {
+      /* Design Tokens */
+      --bg-color: #ffffff;
+      --radius-lg: 16px;
+      
+      /* Canvas styling to match the screenshot's white space */
+      background-color: var(--bg-color);
+      width: 100%;
+      min-height: 400px;
+      padding-top: 40px;
+      display: flex;
+      justify-content: flex-end; /* Aligns the image to the right edge */
+      box-sizing: border-box;
+    }
+
+    .comp-card-image-asset .image-frame {
+      width: 85%; /* Proportional width based on screenshot */
+      max-width: 1000px;
+      height: 160px; /* Fixed height to maintain the wide aspect ratio */
+      
+      /* Specific border radius application */
+      border-top-left-radius: var(--radius-lg);
+      border-bottom-left-radius: var(--radius-lg);
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0;
+      
+      overflow: hidden;
+      position: relative;
+    }
+
+    .comp-card-image-asset img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 60%; /* Focuses on the panels and grass */
+      display: block;
+    }
+    
+    @media (max-width: 768px) {
+      .comp-card-image-asset .image-frame {
+        width: 95%;
+        height: 120px;
+      }
+    }
+  </style>
+  
+  <div class="image-frame">
+    <!-- Using a representative placeholder image for ground-mounted solar panels -->
+    <img src="https://images.unsplash.com/photo-1508514177221-188b1c77eca4?auto=format&fit=crop&q=80&w=1200" alt="Ground-mounted solar panels installed on a green lawn" />
+  </div>
+</div>

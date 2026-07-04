@@ -1,0 +1,71 @@
+<!--
+  Asset ID: navigation-1011
+  Name: Circular Arrow Button
+  Category: Navigation
+  Vertical: Solar Panel Installation
+  Position: any
+  Conversion: navigation
+  Tags: button, icon, arrow, circular, navigation
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #eaecf4`, `--icon-color: #2e46b9`
+  - Spacing/Sizing: `width: 48px`, `height: 48px`
+  - Border Radius: `50%` (circular)
+  ---
+  ## Page: Button-Primary-Md-0.Png
+-->
+
+<div class="comp-circular-arrow-button">
+  <style>
+    .comp-circular-arrow-button {
+      display: inline-block;
+    }
+    
+    .comp-circular-arrow-button__btn {
+      /* Design Tokens */
+      --bg-color: #eaecf4; /* Accent color */
+      --icon-color: #2e46b9; /* Primary color */
+      --size: 48px;
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--size);
+      height: var(--size);
+      background-color: var(--bg-color);
+      color: var(--icon-color);
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      outline: none;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+    }
+    
+    .comp-circular-arrow-button__btn:hover {
+      opacity: 0.9;
+    }
+    
+    .comp-circular-arrow-button__btn:active {
+      transform: scale(0.96);
+    }
+    
+    .comp-circular-arrow-button__btn svg {
+      width: 24px;
+      height: 24px;
+      display: block;
+    }
+  </style>
+  
+  <button class="comp-circular-arrow-button__btn" aria-label="Next">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="5" y1="12" x2="19" y2="12"></line>
+      <polyline points="12 5 19 12 12 19"></polyline>
+    </svg>
+  </button>
+</div>

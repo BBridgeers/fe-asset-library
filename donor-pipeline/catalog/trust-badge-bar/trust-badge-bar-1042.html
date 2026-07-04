@@ -1,0 +1,93 @@
+<!--
+  Asset ID: trust-badge-bar-1042
+  Name: [Stats Grid]
+  Category: Trust Badge Bar
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: trust-building
+  Tags: mobile-responsive, statistics, grid
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-stats-grid">
+  <style>
+    .comp-stats-grid {
+      --bg-color: #ddedff;
+      --primary: #2e46b9;
+      --text-main: #222633;
+      --text-dark: #1b1763;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      padding: 40px 20px;
+      margin: 0 20px;
+      border-radius: 12px;
+    }
+    .comp-stats-grid .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      text-align: center;
+    }
+    .comp-stats-grid .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .comp-stats-grid .stat-value {
+      font-size: 48px;
+      font-weight: 400;
+      color: var(--text-dark);
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .comp-stats-grid .stat-value svg {
+      width: 32px;
+      height: 32px;
+      fill: var(--text-dark);
+    }
+    .comp-stats-grid .stat-label {
+      font-size: 14px;
+      line-height: 1.4;
+      color: var(--text-main);
+      max-width: 200px;
+    }
+    @media (min-width: 480px) {
+      .comp-stats-grid .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+  
+  <div class="grid">
+    <div class="stat-item">
+      <div class="stat-value">957K+</div>
+      <div class="stat-label">Homeowners helped across all 50 states and D.C.</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">$10,000</div>
+      <div class="stat-label">Avg. solar savings by comparing EnergySage quotes</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">
+        4.8
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+      </div>
+      <div class="stat-label">Customer rating from 1,700+ reviews</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">#1</div>
+      <div class="stat-label">Home energy marketplace in the U.S.</div>
+    </div>
+  </div>
+</div>

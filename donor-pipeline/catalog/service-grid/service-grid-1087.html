@@ -1,0 +1,163 @@
+<!--
+  Asset ID: service-grid-1087
+  Name: Service Carousel
+  Category: Service Grid
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: navigation
+  Tags: carousel, image-cards, services
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-service-carousel">
+  <style>
+    .comp-service-carousel {
+      --primary: #2e46b9;
+      --text-dark: #222633;
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 80px 0;
+      background: #fff;
+      overflow: hidden;
+    }
+    .comp-service-carousel h2 {
+      text-align: center;
+      font-size: 38px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 40px;
+    }
+    .comp-service-carousel .carousel-track {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 0 20px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .comp-service-carousel .card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      flex: 0 0 220px;
+      height: 320px;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 24px;
+      color: white;
+      text-decoration: none;
+    }
+    .comp-service-carousel .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 60%);
+      z-index: 1;
+    }
+    .comp-service-carousel .card > * {
+      position: relative;
+      z-index: 2;
+    }
+    .comp-service-carousel .card.featured {
+      flex: 0 0 380px;
+      height: 420px;
+    }
+    .comp-service-carousel .card h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin: 0 0 8px 0;
+      line-height: 1.2;
+    }
+    .comp-service-carousel .card.featured h3 {
+      font-size: 28px;
+    }
+    .comp-service-carousel .card p {
+      font-size: 14px;
+      margin: 0 0 16px 0;
+      opacity: 0.9;
+      display: none;
+    }
+    .comp-service-carousel .card.featured p {
+      display: block;
+    }
+    .comp-service-carousel .card .link {
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .comp-service-carousel .card.featured .btn {
+      background: var(--primary);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .comp-service-carousel .controls {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 32px;
+    }
+    .comp-service-carousel .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #ccc;
+    }
+    .comp-service-carousel .dot.active {
+      background: var(--primary);
+    }
+    @media (max-width: 1024px) {
+      .comp-service-carousel .carousel-track {
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding-bottom: 20px;
+      }
+    }
+  </style>
+  <h2>Power your home, your way</h2>
+  <div class="carousel-track">
+    <a href="#" class="card" style="background-image: url('https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=400&q=80');">
+      <h3>Heating +<br>cooling</h3>
+      <div class="link">Get started &rarr;</div>
+    </a>
+    <a href="#" class="card" style="background-image: url('https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=400&q=80');">
+      <h3>Electricity<br>plans</h3>
+      <div class="link">Get started &rarr;</div>
+    </a>
+    <div class="card featured" style="background-image: url('https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80');">
+      <h3>Lower your electric<br>bills for decades.</h3>
+      <p>Compare solar quotes and see long-term savings for your home.</p>
+      <a href="#" class="btn">Get started &rarr;</a>
+    </div>
+    <a href="#" class="card" style="background-image: url('https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=400&q=80');">
+      <h3>Home<br>battery</h3>
+      <div class="link">Get started &rarr;</div>
+    </a>
+    <a href="#" class="card" style="background-image: url('https://images.unsplash.com/photo-1593941707882-a5bba14938cb?auto=format&fit=crop&w=400&q=80');">
+      <h3>EV<br>charging</h3>
+      <div class="link">Get started &rarr;</div>
+    </a>
+  </div>
+  <div class="controls">
+    <div class="dot"></div>
+    <div class="dot active"></div>
+    <div class="dot"></div>
+  </div>
+</div>

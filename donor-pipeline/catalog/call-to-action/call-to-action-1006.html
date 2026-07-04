@@ -1,0 +1,75 @@
+<!--
+  Asset ID: call-to-action-1006
+  Name: Button Default Large
+  Category: Call to Action
+  Vertical: Solar Panel Installation
+  Position: Any
+  Conversion: direct-response
+  Tags: button, cta, primary-action, large-button
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-button-bg: #ff9d51`, `--color-button-text: #1b1763`, `--color-container-bg: #222633`
+  - Spacing: `padding: 14px 32px`
+  - Typography: `font-size: 20px`, `font-weight: 600`, `line-height: 28px`, `font-family: 'Plus Jakarta Sans'`
+  - Borders: `border-radius: 24px`
+  ---
+  ## Page: Button-Default-Md-0.Png
+-->
+
+<div class="comp-button-default-lg">
+  <style>
+    .comp-button-default-lg {
+      /* Design Tokens */
+      --color-button-bg: #ff9d51; /* Secondary brand color */
+      --color-button-text: #1b1763; /* Primary dark color */
+      --color-container-bg: #222633; /* Dark background for contrast matching screenshot */
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius-button: 24px;
+      
+      /* Presentation container to match screenshot context */
+      background-color: var(--color-container-bg);
+      padding: 24px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .comp-button-default-lg .es-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-button-bg);
+      color: var(--color-button-text);
+      font-family: var(--font-sans);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 28px;
+      padding: 14px 32px;
+      border-radius: var(--radius-button);
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+      text-align: center;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .comp-button-default-lg .es-btn:hover {
+      opacity: 0.9;
+    }
+
+    .comp-button-default-lg .es-btn:active {
+      transform: scale(0.98);
+    }
+  </style>
+  
+  <button class="es-btn" type="button">
+    Shop local offers
+  </button>
+</div>

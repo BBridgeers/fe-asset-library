@@ -1,0 +1,72 @@
+<!--
+  Asset ID: button-1005
+  Name: Category Button
+  Category: Button
+  Vertical: Solar Panel Installation
+  Position: standalone
+  Conversion: navigation
+  Tags: button, category-link, default-state
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f4f7fb` (approximate), `--text-color: #1b1763` (from `--color-text-3`)
+  - Typography: `--font-family: 'Plus Jakarta Sans'`, `font-size: 30px` (from `--font-size-30`), `font-weight: 700`
+  - Spacing: `padding: 24px 48px`
+  - Border Radius: `border-radius: 8px` (from `--radius-md`)
+  ---
+  ## Page: Button-Default-Lg-0.Png
+-->
+
+<div class="comp-category-button">
+  <style>
+    .comp-category-button {
+      /* Design Tokens */
+      --bg-color: #f4f7fb; /* Approximated light blue/grey background from image */
+      --text-color: #1b1763; /* Exact match to --color-text-3 */
+      --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius: 8px; /* Standard button radius from tokens */
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-color);
+      padding: 24px 48px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+    
+    .comp-category-button:hover {
+      background-color: #e2e8f0;
+    }
+
+    .comp-category-button .btn-text {
+      color: var(--text-color);
+      font-family: var(--font-family);
+      font-size: 30px; /* Matched to --font-size-30 */
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0;
+      letter-spacing: -0.5px;
+    }
+
+    @media (max-width: 768px) {
+      .comp-category-button {
+        padding: 16px 32px;
+      }
+      .comp-category-button .btn-text {
+        font-size: 24px;
+      }
+    }
+  </style>
+  
+  <button class="comp-category-button" type="button">
+    <span class="btn-text">Heat pumps</span>
+  </button>
+</div>

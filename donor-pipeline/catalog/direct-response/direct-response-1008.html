@@ -1,0 +1,69 @@
+<!--
+  Asset ID: direct-response-1008
+  Name: Primary CTA Button
+  Category: Direct-Response
+  Vertical: Solar Panel Installation
+  Position: Any
+  Conversion: lead-gen
+  Tags: button, cta, primary-action, solid-button
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #2e46b9` (context background), `--color-secondary: #ff9d51` (button background), `--color-text-3: #1b1763` (button text)
+  - Typography: `font-family: 'Plus Jakarta Sans'`, `font-size: 22px`, `font-weight: 700`
+  - Border Radius: `--radius-lg: 16px`
+  ---
+  ## Page: Button-Default-Md-2.Png
+-->
+
+<div class="comp-primary-cta-button">
+  <style>
+    .comp-primary-cta-button {
+      /* Design Tokens */
+      --color-bg-context: #2e46b9; /* Primary brand color used as background context */
+      --color-btn-bg: #ff9d51; /* Secondary brand color */
+      --color-btn-text: #1b1763; /* Dark text color */
+      --font-sans: 'Plus Jakarta Sans', sans-serif;
+      --radius-lg: 16px; /* Approximated from visual */
+      
+      /* Container styling to match the screenshot's context */
+      background-color: var(--color-bg-context);
+      padding: 24px 48px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .comp-primary-cta-button .btn {
+      background-color: var(--color-btn-bg);
+      color: var(--color-btn-text);
+      font-family: var(--font-sans);
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.2;
+      padding: 16px 40px;
+      border: none;
+      border-radius: var(--radius-lg);
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+    }
+
+    .comp-primary-cta-button .btn:hover {
+      opacity: 0.95;
+    }
+    
+    .comp-primary-cta-button .btn:active {
+      transform: scale(0.98);
+    }
+  </style>
+  
+  <button class="btn">Get started</button>
+  
+</div>

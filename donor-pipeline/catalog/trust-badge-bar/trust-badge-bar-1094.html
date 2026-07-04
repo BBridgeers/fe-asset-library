@@ -1,0 +1,114 @@
+<!--
+  Asset ID: trust-badge-bar-1094
+  Name: Stats Bar
+  Category: Trust Badge Bar
+  Vertical: Solar Panel Installation
+  Position: below fold
+  Conversion: social-proof
+  Tags: statistics, metrics
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-stats-bar">
+  <style>
+    .comp-stats-bar {
+      --text-dark: #222633;
+      --text-light: #646776;
+      --border-color: #eaecf4;
+      --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-family);
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .comp-stats-bar .stat-item {
+      flex: 1;
+      text-align: center;
+      padding: 0 20px;
+      border-right: 1px solid var(--border-color);
+    }
+    
+    .comp-stats-bar .stat-item:last-child {
+      border-right: none;
+    }
+    
+    .comp-stats-bar .stat-value {
+      font-size: 38px;
+      font-weight: 400;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    
+    .comp-stats-bar .stat-value svg {
+      width: 24px;
+      height: 24px;
+      color: #2e46b9;
+    }
+    
+    .comp-stats-bar .stat-label {
+      font-size: 14px;
+      color: var(--text-light);
+      line-height: 1.4;
+    }
+    
+    .comp-stats-bar .stat-label strong {
+      color: var(--text-dark);
+      display: block;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .comp-stats-bar {
+        flex-wrap: wrap;
+        gap: 32px 0;
+      }
+      .comp-stats-bar .stat-item {
+        flex: 0 0 50%;
+        border-right: none;
+      }
+      .comp-stats-bar .stat-item:nth-child(odd) {
+        border-right: 1px solid var(--border-color);
+      }
+    }
+  </style>
+  
+  <div class="stat-item">
+    <div class="stat-value">79 K+</div>
+    <div class="stat-label"><strong>Homeowners helped</strong>across all 50 states and D.C.</div>
+  </div>
+  
+  <div class="stat-item">
+    <div class="stat-value">$826</div>
+    <div class="stat-label"><strong>Avg. solar savings</strong>by comparing quotes</div>
+  </div>
+  
+  <div class="stat-item">
+    <div class="stat-value">
+      0.4
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+    </div>
+    <div class="stat-label"><strong>Customer rating</strong>from 1,700+ reviews</div>
+  </div>
+  
+  <div class="stat-item">
+    <div class="stat-value">#23</div>
+    <div class="stat-label"><strong>Home energy marketplace</strong>in the U.S.</div>
+  </div>
+</div>

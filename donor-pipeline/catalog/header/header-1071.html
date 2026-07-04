@@ -1,0 +1,84 @@
+<!--
+  Asset ID: header-1071
+  Name: Header Navigation
+  Category: Header
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: navigation
+  Tags: mobile-responsive, sticky-bar, logo
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header">
+  <style>
+    .comp-header {
+      --bg-color: #ffffff;
+      --border-color: #eaecf4;
+      --icon-color: #222633;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .comp-header .menu-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .comp-header .menu-btn span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background-color: var(--icon-color);
+    }
+    .comp-header .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #ff9133; /* Brand orange */
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: -0.5px;
+    }
+    .comp-header .logo svg {
+      width: 24px;
+      height: 24px;
+    }
+    .comp-header .logo-text {
+      color: #222633;
+    }
+    .comp-header .spacer {
+      width: 36px; /* Balance the flex layout */
+    }
+  </style>
+  <button class="menu-btn" aria-label="Open menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <a href="#" class="logo">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 2L2 12h7v8l10-10h-7V2z"/>
+    </svg>
+    <span>EnergySage<span class="logo-text">Name</span></span>
+  </a>
+  <div class="spacer"></div>
+</div>

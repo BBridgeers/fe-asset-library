@@ -1,0 +1,128 @@
+<!--
+  Asset ID: feature-section-1033
+  Name: Feature Section 2 (EV Charging)
+  Category: Feature Section
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education, direct-response
+  Tags: text-image-split, dark-theme, video-thumbnail
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-dark">
+  <style>
+    .comp-feature-dark {
+      --bg-dark: #1b1763;
+      --secondary: #ff9d51;
+      --text-light: #ffffff;
+      --text-muted: #c8dfff;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-dark);
+      padding: 80px 40px;
+    }
+    .comp-feature-dark__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 64px;
+      flex-direction: row-reverse;
+    }
+    .comp-feature-dark__content {
+      flex: 1;
+      color: var(--text-light);
+    }
+    .comp-feature-dark__title {
+      font-size: 38px;
+      font-weight: 400;
+      margin-bottom: 24px;
+      line-height: 1.2;
+    }
+    .comp-feature-dark__text {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+    .comp-feature-dark__btn {
+      display: inline-block;
+      background-color: var(--secondary);
+      color: #222633;
+      padding: 14px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14.4px;
+      transition: opacity 0.2s;
+    }
+    .comp-feature-dark__btn:hover {
+      opacity: 0.9;
+    }
+    .comp-feature-dark__media {
+      flex: 1;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+    }
+    .comp-feature-dark__media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-feature-dark__play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      background-color: rgba(34, 38, 51, 0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .comp-feature-dark__play:hover {
+      transform: translate(-50%, -50%) scale(1.05);
+    }
+    .comp-feature-dark__play svg {
+      width: 24px;
+      height: 24px;
+      fill: white;
+      margin-left: 4px;
+    }
+    @media (max-width: 992px) {
+      .comp-feature-dark__container {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+      }
+      .comp-feature-dark {
+        padding: 60px 20px;
+      }
+    }
+  </style>
+  <div class="comp-feature-dark__container">
+    <div class="comp-feature-dark__content">
+      <h2 class="comp-feature-dark__title">Charge your EV—faster, safer, smarter—at home</h2>
+      <p class="comp-feature-dark__text">ENERGYSAGEName partners with Qmerit—North America's #1 EV Installer and the trusted EV charger installer for leading automakers like BMW, Ford, Audi, and more. Licensed, insured, and vetted electricians deliver expert service you can trust. Discover why ENERGYSAGEName and over 770,000 homeowners trust Qmerit.</p>
+      <a href="#" class="comp-feature-dark__btn">Learn more about EV charging</a>
+    </div>
+    <div class="comp-feature-dark__media">
+      <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=80" alt="EV Charging installation">
+      <div class="comp-feature-dark__play">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+  </div>
+</div>

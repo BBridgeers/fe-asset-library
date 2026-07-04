@@ -1,0 +1,112 @@
+<!--
+  Asset ID: feature-block-1028
+  Name: Feature Section: Heat Pumps
+  Category: Feature Block
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education
+  Tags: text-image, video-thumbnail
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-hp">
+  <style>
+    .comp-feature-hp {
+      --text-dark: #222633;
+      --text-light: #555555;
+      --primary: #2e46b9;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 60px;
+    }
+    .comp-feature-hp-content {
+      flex: 1;
+    }
+    .comp-feature-hp h2 {
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 20px 0;
+      line-height: 1.2;
+    }
+    .comp-feature-hp p {
+      font-size: 16px;
+      color: var(--text-light);
+      line-height: 1.6;
+      margin: 0 0 30px 0;
+    }
+    .comp-feature-hp-btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-feature-hp-btn:hover {
+      background-color: #1d3297;
+    }
+    .comp-feature-hp-media {
+      flex: 1;
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .comp-feature-hp-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .comp-play-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: #ffffff;
+      margin-left: 4px;
+    }
+    @media (max-width: 992px) {
+      .comp-feature-hp { flex-direction: column; gap: 40px; }
+      .comp-feature-hp-content { text-align: center; }
+    }
+  </style>
+  <div class="comp-feature-hp">
+    <div class="comp-feature-hp-content">
+      <h2>Switch to energy-efficient heat pumps</h2>
+      <p>Heat and cool your home with high-efficiency heat pumps to slash your energy bills and stay comfortable all year. EnergySage connects homeowners with pre-screened, certified heat pump installers so you can easily compare your options and confidently make the switch.</p>
+      <a href="#" class="comp-feature-hp-btn">Learn more about heat pumps</a>
+    </div>
+    <div class="comp-feature-hp-media">
+      <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=800" alt="Heat pump installation">
+      <div class="comp-play-btn">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+  </div>
+</div>

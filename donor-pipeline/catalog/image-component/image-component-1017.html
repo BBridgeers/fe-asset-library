@@ -1,0 +1,51 @@
+<!--
+  Asset ID: image-component-1017
+  Name: Card Image Fragment
+  Category: Image Component
+  Vertical: Solar Panel Installation
+  Position: Any
+  Conversion: visual-interest
+  Tags: image, rounded-corner, ground-mount-solar
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #ffffff` (implied by the surrounding whitespace in the crop)
+  - Border Radius: Custom `24px` used to match the specific visual curve of the bottom-left corner, as it appears larger than the standard `16px` token but smaller than the `46px` pill token.
+  ---
+  ## Page: Card-Default-Sm-2.Png
+-->
+
+<div class="comp-card-image-fragment">
+  <style>
+    .comp-card-image-fragment {
+      /* Design Tokens */
+      --bg-color: #ffffff;
+      --radius-custom: 24px; /* Estimated from visual to match the pronounced curve */
+      
+      /* Component Styles */
+      background-color: var(--bg-color);
+      display: flex;
+      justify-content: flex-end; /* Aligns the image to the top right as seen in the source crop */
+      align-items: flex-start;
+      width: 100%;
+      padding: 0;
+      margin: 0;
+    }
+
+    .comp-card-image-fragment img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      /* Apply the specific rounded corner seen in the image */
+      border-bottom-left-radius: var(--radius-custom);
+      object-fit: cover;
+    }
+  </style>
+  
+  <!-- Image placeholder representing the solar panels on grass -->
+  <img src="/images/ground-solar-panels.jpg" alt="Close up of black ground-mounted solar panels on a green grassy lawn" />
+</div>

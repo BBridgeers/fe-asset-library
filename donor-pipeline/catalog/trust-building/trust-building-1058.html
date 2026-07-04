@@ -1,0 +1,161 @@
+<!--
+  Asset ID: trust-building-1058
+  Name: Impact Stats Section
+  Category: Trust-Building
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: credibility
+  Tags: stats-grid, split-background
+  Reusability: low
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-impact-stats">
+  <style>
+    .comp-impact-stats {
+      --bg-top: #1b1763;
+      --bg-bottom: #ddedff;
+      --text-light: #ffffff;
+      --text-dark: #222633;
+      --primary: #2e46b9;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      position: relative;
+    }
+    .comp-impact-stats__bg-top {
+      background-color: var(--bg-top);
+      padding: 80px 20px 160px 20px;
+    }
+    .comp-impact-stats__bg-bottom {
+      background-color: var(--bg-bottom);
+      padding: 160px 20px 80px 20px;
+      margin-top: -120px; /* Overlap */
+    }
+    .comp-impact-stats__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+    .comp-impact-stats__title {
+      font-size: 38px;
+      font-weight: 500;
+      color: var(--text-light);
+      margin-bottom: 48px;
+      text-align: center;
+    }
+    .comp-impact-stats__card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 48px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      margin-bottom: -80px; /* Pull down into bottom section */
+    }
+    .comp-impact-stats__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      margin-bottom: 32px;
+    }
+    .comp-impact-stats__stat {
+      border-left: 4px solid var(--primary);
+      padding-left: 24px;
+    }
+    .comp-impact-stats__number {
+      font-size: 38px;
+      font-weight: 500;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+      line-height: 1.1;
+    }
+    .comp-impact-stats__label {
+      font-size: 16px;
+      color: #646776;
+    }
+    .comp-impact-stats__disclaimer {
+      font-size: 12px;
+      color: #878999;
+      margin-bottom: 24px;
+    }
+    .comp-impact-stats__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .comp-impact-stats__link svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+    .comp-impact-stats__image-wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+      margin-top: 40px;
+    }
+    .comp-impact-stats__image {
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      display: block;
+      object-fit: cover;
+      aspect-ratio: 21/9;
+    }
+
+    @media (min-width: 768px) {
+      .comp-impact-stats__title {
+        text-align: left;
+      }
+      .comp-impact-stats__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 64px 40px;
+      }
+    }
+  </style>
+  <div class="comp-impact-stats__bg-top">
+    <div class="comp-impact-stats__container">
+      <h2 class="comp-impact-stats__title">Building our clean energy future</h2>
+      <div class="comp-impact-stats__card">
+        <div class="comp-impact-stats__grid">
+          <div class="comp-impact-stats__stat">
+            <div class="comp-impact-stats__number">763 GWh</div>
+            <div class="comp-impact-stats__label">Of electricity produced every year</div>
+          </div>
+          <div class="comp-impact-stats__stat">
+            <div class="comp-impact-stats__number">24 million+</div>
+            <div class="comp-impact-stats__label">Equivalent number of trees planted*</div>
+          </div>
+          <div class="comp-impact-stats__stat">
+            <div class="comp-impact-stats__number">3 million+</div>
+            <div class="comp-impact-stats__label">Equivalent gas cars removed*</div>
+          </div>
+          <div class="comp-impact-stats__stat">
+            <div class="comp-impact-stats__number">13 million+</div>
+            <div class="comp-impact-stats__label">Tons of offset CO2 emissions*</div>
+          </div>
+        </div>
+        <div class="comp-impact-stats__disclaimer">*based on 25-year environmental offset estimates</div>
+        <a href="#" class="comp-impact-stats__link">
+          Our mission and values
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="comp-impact-stats__bg-bottom">
+    <div class="comp-impact-stats__image-wrapper">
+      <img src="https://images.unsplash.com/photo-1509391366360-1f95096ebfc4?auto=format&fit=crop&q=80&w=1200" alt="Solar farm with mountains" class="comp-impact-stats__image">
+    </div>
+  </div>
+</div>

@@ -1,0 +1,147 @@
+<!--
+  Asset ID: service-grid-1062
+  Name: [Feature Carousel]
+  Category: Service Grid
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education
+  Tags: carousel, image-card
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-carousel">
+  <style>
+    .comp-feature-carousel {
+      --primary: #2e46b9;
+      --text-dark: #222633;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      padding: 64px 24px;
+      background: #ffffff;
+      text-align: center;
+    }
+    .comp-feature-carousel h2 {
+      font-size: 30px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin: 0 0 40px 0;
+    }
+    .comp-feature-carousel .card-container {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    .comp-feature-carousel .card-image {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+    }
+    .comp-feature-carousel .card-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      background: linear-gradient(90deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%);
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+    @media (min-width: 768px) {
+      .comp-feature-carousel .card-overlay {
+        width: 60%;
+      }
+    }
+    .comp-feature-carousel .card-overlay h3 {
+      font-size: 38px;
+      font-weight: 400;
+      color: #ffffff;
+      margin: 0 0 16px 0;
+      line-height: 1.2;
+    }
+    .comp-feature-carousel .card-overlay p {
+      font-size: 16px;
+      color: #ffffff;
+      margin: 0 0 32px 0;
+      opacity: 0.9;
+    }
+    .comp-feature-carousel .btn {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      text-decoration: none;
+    }
+    .comp-feature-carousel .controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .comp-feature-carousel .control-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid #c8dfff;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--primary);
+    }
+    .comp-feature-carousel .dots {
+      display: flex;
+      gap: 8px;
+    }
+    .comp-feature-carousel .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #dfe1eb;
+    }
+    .comp-feature-carousel .dot.active {
+      background: var(--primary);
+    }
+  </style>
+  <h2>Power your home, your way</h2>
+  <div class="card-container">
+    <img src="/images/backup-power-home.jpg" alt="Home interior with backup power system" class="card-image">
+    <div class="card-overlay">
+      <h3>Backup power<br>for when it<br>matters most.</h3>
+      <p>Store energy and keep your home running during outages.</p>
+      <a href="#" class="btn">Get started <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+  <div class="controls">
+    <button class="control-btn" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+    <div class="dots">
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <button class="control-btn" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+  </div>
+</div>

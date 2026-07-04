@@ -1,0 +1,187 @@
+<!--
+  Asset ID: hero-carousel-1072
+  Name: Hero Carousel Section
+  Category: Hero Carousel
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: direct-response, education
+  Tags: carousel, cards, cta-button
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 3
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-carousel">
+  <style>
+    .comp-hero-carousel {
+      --text-main: #222633;
+      --text-light: #ffffff;
+      --primary-btn: #2e46b9;
+      --bg-color: #ffffff;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      padding: 40px 0 24px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .comp-hero-carousel h1 {
+      font-size: 30px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin: 0 0 32px;
+      padding: 0 24px;
+    }
+    .comp-hero-carousel .carousel-container {
+      display: flex;
+      gap: 16px;
+      padding: 0 24px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none; /* Firefox */
+    }
+    .comp-hero-carousel .carousel-container::-webkit-scrollbar {
+      display: none; /* Chrome/Safari */
+    }
+    .comp-hero-carousel .card {
+      flex: 0 0 85%;
+      max-width: 400px;
+      height: 480px;
+      border-radius: 16px;
+      position: relative;
+      scroll-snap-align: center;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      text-align: left;
+      background-color: #e0e0e0; /* Fallback */
+    }
+    .comp-hero-carousel .card-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+    .comp-hero-carousel .card-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(0,0,0,0) 40%, rgba(0,0,0,0.8) 100%);
+      z-index: 2;
+    }
+    .comp-hero-carousel .card-content {
+      position: relative;
+      z-index: 3;
+      padding: 32px;
+      color: var(--text-light);
+    }
+    .comp-hero-carousel .card h2 {
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.2;
+      margin: 0 0 12px;
+    }
+    .comp-hero-carousel .card p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0 0 24px;
+      opacity: 0.9;
+    }
+    .comp-hero-carousel .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--primary-btn);
+      color: var(--text-light);
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-hero-carousel .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .comp-hero-carousel .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: #c8dfff;
+    }
+    .comp-hero-carousel .dot.active {
+      background-color: var(--primary-btn);
+    }
+    .comp-hero-carousel .nav-arrow {
+      background: none;
+      border: none;
+      color: var(--primary-btn);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+    }
+    .comp-hero-carousel .nav-arrow svg {
+      width: 20px;
+      height: 20px;
+    }
+  </style>
+  
+  <h1>Power your home, your way</h1>
+  
+  <div class="carousel-container">
+    <!-- Partial Card (Left) -->
+    <div class="card" style="flex: 0 0 10%;">
+      <img src="https://picsum.photos/400/300" alt="Solar" class="card-bg" style="object-position: right;">
+      <div class="card-overlay"></div>
+    </div>
+    
+    <!-- Main Active Card -->
+    <div class="card">
+      <img src="https://picsum.photos/400/300" alt="Backup power" class="card-bg">
+      <div class="card-overlay"></div>
+      <div class="card-content">
+        <h2>Backup power<br>for when it<br>matters most.</h2>
+        <p>Store energy and keep your home running during outages.</p>
+        <a href="#" class="btn">
+          Get started
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+    
+    <!-- Partial Card (Right) -->
+    <div class="card" style="flex: 0 0 10%;">
+      <img src="https://picsum.photos/400/300" alt="Heat pump" class="card-bg" style="object-position: left;">
+      <div class="card-overlay"></div>
+    </div>
+  </div>
+  
+  <div class="pagination">
+    <button class="nav-arrow" aria-label="Previous">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="dot active"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <button class="nav-arrow" aria-label="Next">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+</div>

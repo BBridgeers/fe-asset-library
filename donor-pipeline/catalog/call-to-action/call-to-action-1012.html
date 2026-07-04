@@ -1,0 +1,72 @@
+<!--
+  Asset ID: call-to-action-1012
+  Name: Primary CTA Button
+  Category: Call to Action
+  Vertical: Solar Panel Installation
+  Position: Any
+  Conversion: lead-gen
+  Tags: button, primary, cta, direct-response
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #2e46b9`, `--color-text-inverse: #ffffff`
+  - Spacing: `padding: 16px 32px`
+  - Typography: `font-family: 'Plus Jakarta Sans'`, `font-size: 18px`, `font-weight: 700`
+  - Borders: `border-radius: 16px`
+  ---
+  ## Page: Button-Primary-Md-1.Png
+-->
+
+<div class="comp-primary-cta-button">
+  <style>
+    .comp-primary-cta-button {
+      /* Design Tokens */
+      --color-primary: #2e46b9;
+      --color-text-inverse: #ffffff;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-size-button: 18px;
+      --font-weight-button: 700;
+      --line-height-button: 24px;
+      --radius-lg: 16px;
+      --spacing-y: 16px;
+      --spacing-x: 32px;
+      
+      display: inline-block;
+    }
+    
+    .comp-primary-cta-button .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: var(--color-text-inverse);
+      font-family: var(--font-sans);
+      font-size: var(--font-size-button);
+      font-weight: var(--font-weight-button);
+      line-height: var(--line-height-button);
+      padding: var(--spacing-y) var(--spacing-x);
+      border-radius: var(--radius-lg);
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    
+    .comp-primary-cta-button .btn-primary:hover {
+      opacity: 0.95;
+    }
+    
+    .comp-primary-cta-button .btn-primary:active {
+      transform: scale(0.98);
+    }
+  </style>
+  
+  <a href="#" class="btn-primary" role="button">Get your free estimate</a>
+</div>
