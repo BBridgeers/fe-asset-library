@@ -19,18 +19,18 @@ adt-com,https://www.adt.com,adt.com,Home Security & Alarm Systems,ADT,complete,,
 aecom-com,https://www.aecom.com,aecom.com,Engineering & Surveying,AECOM,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 agero-com,https://www.agero.com,agero.com,Towing Services,Agero,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aia-org,https://www.aia.org,aia.org,Architecture Firms,American Institute of Architects,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-aicpa-org,https://www.aicpa.org,aicpa.org,Accounting & CPA Firms,AICPA,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,184401,degraded_output_quarantined,1,2026-07-04T07:04:32.417742+00:00,pending,,,,,phase3_complete
+aicpa-org,https://www.aicpa.org,aicpa.org,Accounting & CPA Firms,AICPA,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,184438,,1,2026-07-04T07:04:32.417742+00:00,complete,,44,0,2026-07-04T08:31:03.842010+00:00,phase3_complete
 allergan-com,https://www.allergan.com,allergan.com,Med Spas & Aesthetic Clinics,Allergan Aesthetics,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 allstarsports-com,https://www.allstarsports.com/fencing,allstarsports.com/fencing,Fencing - Sport & Recreation,AllStar Fencing,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 allstate-com,https://www.allstate.com,allstate.com,Insurance Agencies,Allstate,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 alluremedspa-com,https://www.alluremedspa.com,alluremedspa.com,Med Spas & Aesthetic Clinics,Allure MedSpa,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-aloa-org,https://www.aloa.org,aloa.org,Locksmith Services,ALOA,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,378241,degraded_output_quarantined,1,2026-07-04T07:35:50.128295+00:00,pending,,,,,phase3_complete
+aloa-org,https://www.aloa.org,aloa.org,Locksmith Services,ALOA,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,378366,,1,2026-07-04T07:35:50.128295+00:00,complete_with_warning,,29,34,2026-07-04T08:31:04.068133+00:00,phase3_complete
 alohaplumbingatx-com,https://alohaplumbingatx.com/,alohaplumbingatx.com,Plumbing,Alohaplumbingatx Com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 alside-com,https://www.alside.com,alside.com,Siding Contractors,Alside,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 americanelevator-com,https://www.americanelevator.com,americanelevator.com,Elevator Installation & Repair,American Elevator Group,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 americanfencecompany-com,https://www.americanfencecompany.com,americanfencecompany.com,Fencing Contractors,American Fence Company,complete,,,,,,,,,,,,,complete,,,,,,,,,in_progress,,,,,,,,,,
 amtamassage-org,https://www.amtamassage.org,amtamassage.org,Massage Therapy & Wellness,AMTA,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-andersencorporation-com,https://www.andersencorporation.com,andersencorporation.com,Window & Door Replacement,Andersen Windows,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,303473,degraded_output_quarantined,1,2026-07-04T07:56:49.403303+00:00,pending,,,,,phase3_complete
+andersencorporation-com,https://www.andersencorporation.com,andersencorporation.com,Window & Door Replacement,Andersen Windows,complete,,,,,,,,,,,,,complete,,,,,,,,,complete_with_warning,10365_lines,partial_quota_failure_1_page,1,2026-07-04T07:56:49.403303+00:00,complete_with_warning,,84,1,2026-07-04T08:31:04.301393+00:00,phase3_complete
 anytimefitness-com,https://www.anytimefitness.com,anytimefitness.com,Fitness Centers & Gyms,Anytime Fitness,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aoa-org,https://www.aoa.org,aoa.org,Optometry Practices,American Optometric Association,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 apdt-com,https://www.apdt.com,apdt.com,Dog Training,APDT,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -43,7 +43,7 @@ ashi-org,https://www.ashi.org,ashi.org,Home Inspection Services,ASHI,complete,,,
 asid-org,https://www.asid.org,asid.org,Interior Designers,ASID,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aspenarboriculture-com,https://www.aspenarboriculture.com,aspenarboriculture.com,Emergency Tree Removal,Aspen Arboriculture,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aspendental-com,https://www.aspendental.com,aspendental.com,Dental Practices,Aspen Dental,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-aspengrove-com,https://www.aspengrove.com,aspengrove.com,Emergency Tree Removal,Aspen Grove Tree Care,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,4008,degraded_output_quarantined,1,2026-07-04T07:56:54.845005+00:00,pending,,,,,phase3_complete
+aspengrove-com,https://www.aspengrove.com,aspengrove.com,Emergency Tree Removal,Aspen Grove Tree Care,complete,,,,,,,,,,,,,complete,,,,,,,,,in_progress,4008,gemini_quota_exhausted,1,2026-07-04T07:56:54.845005+00:00,pending,,,,,phase3_complete
 aspenmtnplumbing-com,https://aspenmtnplumbing.com/,aspenmtnplumbing.com,Plumbing,Aspenmtnplumbing Com,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 ataonline-com,https://www.ataonline.com,ataonline.com,Martial Arts Studios,ATA Martial Arts,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 atersmartsystems-com,https://watersmartsystems.com/,watersmartsystems.com,Plumbing,Atersmartsystems Com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -52,7 +52,7 @@ autotrader-com,https://www.autotrader.com,autotrader.com,Car Dealerships (Indepe
 avma-org,https://www.avma.org,avma.org,Veterinary Clinics,AVMA,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 awningboyservice-com,https://www.awningboyservice.com,awningboyservice.com,Awning & Canopy Installation,Awning Boys Service,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aws-org,https://www.aws.org,aws.org,Welding & Metal Fabrication,AWS,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-b-dry-com,https://www.b-dry.com,b-dry.com,Basement Waterproofing,B-Dry,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,5078,degraded_output_quarantined,1,2026-07-04T07:57:38.666699+00:00,pending,,,,,phase3_complete
+b-dry-com,https://www.b-dry.com,b-dry.com,Basement Waterproofing,B-Dry,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,5078,gemini_quota_exhausted,1,2026-07-04T07:57:38.666699+00:00,pending,,,,,phase3_complete
 banfield-com,https://www.banfield.com,banfield.com,Veterinary Clinics,Banfield Pet Hospital,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 bartlett-com,https://www.bartlett.com,bartlett.com,Emergency Tree Removal,Bartlett Tree Experts,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 basementsystems-com,https://www.basementsystems.com,basementsystems.com,Basement Waterproofing,Basement Systems,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
@@ -71,7 +71,7 @@ bloomnation-com,https://www.bloomnation.com,bloomnation.com,Florists,BloomNation
 bluefrogplumbing-com,https://www.bluefrogplumbing.com,bluefrogplumbing.com,Plumbing,bluefrog Plumbing + Drain,complete,/root/workspace/dfw-web-design-now/staging/asset-library/bluefrogplumbing-com/phase1_playwright/bluefrogplumbing-com_home_mobile_390x5000.png,1190662,390,11386,/root/workspace/dfw-web-design-now/staging/asset-library/bluefrogplumbing-com/phase1_playwright/bluefrogplumbing-com_home_desktop_1440x900.png,2181401,1440,7067,,25.0,1,2026-06-14T16:47:52.039223+00:00,complete_with_warning,71,True,True,True,,227.9,1,2026-06-22T08:40:41.470754+00:00,pending,,,0,,,,,,,complete_with_warning
 bluepearlvet-com,https://www.bluepearlvet.com,bluepearlvet.com,Veterinary Clinics,BluePearl Specialty + Emergency,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 boatus-com,https://www.boatus.com,boatus.com,Boat Repair & Marine Services,BoatUS,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-bomanite-com,https://www.bomanite.com,bomanite.com,Concrete Contractors,Bomanite,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,8740,degraded_output_quarantined,1,2026-07-04T07:57:48.923428+00:00,pending,,,,,phase3_complete
+bomanite-com,https://www.bomanite.com,bomanite.com,Concrete Contractors,Bomanite,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,8740,gemini_quota_exhausted,1,2026-07-04T07:57:48.923428+00:00,pending,,,,,phase3_complete
 booksy-com,https://www.booksy.com,booksy.com,Massage Therapy & Wellness,Booksy,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 bosley-com,https://www.bosley.com,bosley.com,Hair Restoration Clinics,Bosley,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 bostonivf-com,https://www.bostonivf.com,bostonivf.com,Fertility Clinics,Boston IVF,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -149,9 +149,9 @@ designtrends2024-ronasit-com,https://designtrends2024.ronasit.com,designtrends20
 detailxperts-net,https://www.detailxperts.net,detailxperts.net,Car Wash & Detailing,DetailXPerts,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 dichfashion-com,https://www.dichfashion.com,dichfashion.com,Design Inspiration,DICH Fashion,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 distinctplumbing-com-au,https://distinctplumbing.com.au/,distinctplumbing.com.au,Plumbing,Distinctplumbing Com Au,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-dolmanlaw-com,https://www.dolmanlaw.com,dolmanlaw.com,Law Firms / Legal Services,Dolman Law Group,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,9304,degraded_output_quarantined,1,2026-07-04T07:58:37.086922+00:00,pending,,,,,phase3_complete
+dolmanlaw-com,https://www.dolmanlaw.com,dolmanlaw.com,Law Firms / Legal Services,Dolman Law Group,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,9304,gemini_quota_exhausted,1,2026-07-04T07:58:37.086922+00:00,pending,,,,,phase3_complete
 doordash-com,https://www.doordash.com,doordash.com,Restaurants & Hospitality,DoorDash,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-dozr-com,https://www.dozr.com,dozr.com,Concrete Contractors,DOZR,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,11232,degraded_output_quarantined,1,2026-07-04T07:58:48.594887+00:00,pending,,,,,phase3_complete
+dozr-com,https://www.dozr.com,dozr.com,Concrete Contractors,DOZR,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,11232,gemini_quota_exhausted,1,2026-07-04T07:58:48.594887+00:00,pending,,,,,phase3_complete
 dreammaker-remodel-com,https://www.dreammaker-remodel.com,dreammaker-remodel.com,Kitchen & Bath Remodeling,DreamMaker Bath & Kitchen,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 dumpsters-com,https://www.dumpsters.com,dumpsters.com,Dumpster Rental,Dumpsters.com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 dwell-com,https://www.dwell.com,dwell.com,Interior Designers,Dwell,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -162,7 +162,7 @@ electriciansfinder-com,https://www.electriciansfinder.com,electriciansfinder.com
 elemassage-com,https://www.elemassage.com,elemassage.com,Massage Therapy & Wellness,Elements Massage,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 elledecor-com,https://www.elledecor.com,elledecor.com,Interior Designers,Elle Decor,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 empire-today-com,https://www.empire-today.com,empire-today.com,Flooring Contractors,Empire Today,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-energysage-com,https://www.energysage.com,energysage.com,Solar Panel Installation,EnergySage,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,16969,degraded_output_quarantined,1,2026-07-04T07:59:29.959717+00:00,pending,,,,,phase3_complete
+energysage-com,https://www.energysage.com,energysage.com,Solar Panel Installation,EnergySage,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,16969,gemini_quota_exhausted,1,2026-07-04T07:59:29.959717+00:00,pending,,,,,phase3_complete
 entrenousaesthetics-com,https://www.entrenousaesthetics.com,entrenousaesthetics.com,Med Spas & Aesthetic Clinics,Entre Nous Aesthetics,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 epa-gov,https://www.epa.gov/mold,epa.gov/mold,Mold Remediation,EPA Mold,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 equinox-com,https://www.equinox.com,equinox.com,Fitness Centers & Gyms,Equinox,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -176,7 +176,7 @@ ey-com,https://www.ey.com,ey.com,Accounting & CPA Firms,EY,complete,,,,,,,,,,,,,
 ezcater-com,https://www.ezcater.com,ezcater.com,Catering Services,ezCater,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 fairfieldorthodontics-com,https://www.fairfieldorthodontics.com,fairfieldorthodontics.com,Orthodontic Practices,Fairfield Orthodontics,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 feehanplumbing-com,https://feehanplumbing.com/,feehanplumbing.com,Plumbing,Feehanplumbing Com,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-fenceworks-com,https://www.fenceworks.com,fenceworks.com,Fencing Contractors,Fence Works,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,11438,degraded_output_quarantined,1,2026-07-04T07:59:45.010301+00:00,pending,,,,,phase3_complete
+fenceworks-com,https://www.fenceworks.com,fenceworks.com,Fencing Contractors,Fence Works,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,11438,gemini_quota_exhausted,1,2026-07-04T07:59:45.010301+00:00,pending,,,,,phase3_complete
 fencingequipment-com,https://www.fencingequipment.com,fencingequipment.com,Fencing - Sport & Recreation,Fencing Equipment,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 fencingtime-com,https://www.fencingtime.com,fencingtime.com,Fencing - Sport & Recreation,Fencing Time,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 fiberon-com,https://www.fiberon.com,fiberon.com,Deck & Patio Builders,Fiberon,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -191,8 +191,8 @@ forefront-com,https://www.forefront.com,forefront.com,Dermatology Practices,Fore
 foundationsfirstnw-com,https://www.foundationsfirstnw.com,foundationsfirstnw.com,Foundation Repair,Foundations First NW,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 freshcoatpainters-com,https://www.freshcoatpainters.com,freshcoatpainters.com,Painting Contractors,Fresh Coat Painters,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 ftd-com,https://www.ftd.com,ftd.com,Florists,FTD,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-gaf-com,https://www.gaf.com,gaf.com,Roofing,GAF,complete,/root/workspace/dfw-web-design-now/staging/asset-library/gaf-com/phase1/gaf-com_home_mobile_390x5000.png,31440,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/gaf-com/phase1/gaf-com_home_desktop_1440x900.png,21695,1440,900,,10.49,2,2026-06-22T06:44:41.152404+00:00,complete_with_warning,53,True,True,True,,21.3,1,2026-06-22T09:31:01.591916+00:00,complete,5779,degraded_output_quarantined,1,2026-07-04T07:59:49.662337+00:00,pending,,1,0,2026-07-01T17:50:21.967200+00:00,playwright; low_internal_coverage (0 < 2); sync=ok; complete_with_warning; phase3_complete; phase3_complete
-garagedoornation-com,https://www.garagedoornation.com,garagedoornation.com,Garage Door Repair,Garage Door Nation,complete,/root/workspace/dfw-web-design-now/staging/asset-library/garagedoornation-com/phase1/garagedoornation-com_home_mobile_390x5000.png,112712,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/garagedoornation-com/phase1/garagedoornation-com_home_desktop_1440x900.png,103178,1440,900,,10.2,1,2026-06-22T06:45:46.503851+00:00,complete_with_warning,61,True,True,True,,20.4,1,2026-06-22T09:49:14.093959+00:00,complete,6749,degraded_output_quarantined,1,2026-07-04T07:59:55.953648+00:00,pending,,1,0,2026-07-01T17:50:30.530537+00:00,playwright; low_internal_coverage (0 < 2); sync=ok; complete_with_warning; phase3_complete; phase3_complete
+gaf-com,https://www.gaf.com,gaf.com,Roofing,GAF,complete,/root/workspace/dfw-web-design-now/staging/asset-library/gaf-com/phase1/gaf-com_home_mobile_390x5000.png,31440,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/gaf-com/phase1/gaf-com_home_desktop_1440x900.png,21695,1440,900,,10.49,2,2026-06-22T06:44:41.152404+00:00,complete_with_warning,53,True,True,True,,21.3,1,2026-06-22T09:31:01.591916+00:00,failed,5779,gemini_quota_exhausted,1,2026-07-04T07:59:49.662337+00:00,pending,,1,0,2026-07-01T17:50:21.967200+00:00,playwright; low_internal_coverage (0 < 2); sync=ok; complete_with_warning; phase3_complete; phase3_complete
+garagedoornation-com,https://www.garagedoornation.com,garagedoornation.com,Garage Door Repair,Garage Door Nation,complete,/root/workspace/dfw-web-design-now/staging/asset-library/garagedoornation-com/phase1/garagedoornation-com_home_mobile_390x5000.png,112712,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/garagedoornation-com/phase1/garagedoornation-com_home_desktop_1440x900.png,103178,1440,900,,10.2,1,2026-06-22T06:45:46.503851+00:00,complete_with_warning,61,True,True,True,,20.4,1,2026-06-22T09:49:14.093959+00:00,failed,6749,gemini_quota_exhausted,1,2026-07-04T07:59:55.953648+00:00,pending,,1,0,2026-07-01T17:50:30.530537+00:00,playwright; low_internal_coverage (0 < 2); sync=ok; complete_with_warning; phase3_complete; phase3_complete
 geico-com,https://www.geico.com,geico.com,Insurance Agencies,GEICO,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 generac-com,https://www.generac.com,generac.com,Electricians,Generac,complete,/tmp/asset-library-staging/generac-com/phase1/generac-com_mobile_390x5000.png,744329,390,5009,,0,0,0,timeout,76.8,1,2026-06-14T10:25:26.629249+00:00,complete_with_warning,80,True,True,True,,1060.4,1,2026-06-22T09:43:32.598885+00:00,pending,,,0,,,,,,,
 gensler-com,https://www.gensler.com,gensler.com,Architecture Firms,Gensler,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -203,7 +203,7 @@ godly-website,https://godly.website,godly.website,Design Inspiration,Godly Websi
 goodcart-design,https://www.goodcart.design,goodcart.design,Design Inspiration,Good Cart,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 grandplumbing-net,https://grandplumbing.net/,grandplumbing.net,Plumbing,Grandplumbing Net,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 greatclips-com,https://www.greatclips.com,greatclips.com,Salon & Barber Shops,Great Clips,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-greenhow-com,https://www.greenhow.com,greenhow.com,Pest Control,Greenhow,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,10930,degraded_output_quarantined,1,2026-07-04T08:00:30.496990+00:00,pending,,,,,phase3_complete
+greenhow-com,https://www.greenhow.com,greenhow.com,Pest Control,Greenhow,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,10930,gemini_quota_exhausted,1,2026-07-04T08:00:30.496990+00:00,pending,,,,,phase3_complete
 groundlink-com,https://www.groundlink.com,groundlink.com,Limousine & Car Services,GroundLink,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 groundmaster-com,https://www.groundmaster.com,groundmaster.com,Landscaping & Lawn Care,Ground Master,complete,,,,,,,,,,,,,complete,,,,,,,,,pending,,,,,,,,,,
 groundworks-com,https://www.groundworks.com,groundworks.com,Foundation Repair,Groundworks,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -231,7 +231,7 @@ hpba-org,https://www.hpba.org,hpba.org,Chimney & Fireplace Services,HPBA,complet
 httpster-net,https://httpster.net,httpster.net,Design Inspiration,Httpster,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 iicrc-org,https://www.iicrc.org,iicrc.org,Water Damage Restoration,IICRC,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 iii-org,https://www.iii.org,iii.org,Insurance Agencies,Insurance Information Institute,complete,,,,,,,,,,,,,complete,,,,,,,,,pending,,,,,,,,,,
-ikea-com,https://www.ikea.com/us/en/rooms/kitchen,ikea.com/us/en/rooms/kitchen,Kitchen & Bath Remodeling,IKEA Kitchen,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,29256,degraded_output_quarantined,1,2026-07-04T08:02:30.101530+00:00,pending,,,,,phase3_complete
+ikea-com,https://www.ikea.com/us/en/rooms/kitchen,ikea.com/us/en/rooms/kitchen,Kitchen & Bath Remodeling,IKEA Kitchen,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,29256,gemini_quota_exhausted,1,2026-07-04T08:02:30.101530+00:00,pending,,,,,phase3_complete
 iko-com,https://www.iko.com,iko.com,Roofing,IKO Roofing,complete,/tmp/asset-library-staging/iko-com/phase1/iko-com_mobile_390x5000.png,1505373,390,10074,/tmp/asset-library-staging/iko-com/phase1/iko-com_desktop_1440.png,4433521,1440,6872,,42.2,1,2026-06-14T10:59:29.950408+00:00,complete_with_warning,76,True,True,True,,914.8,1,2026-06-22T09:46:08.202144+00:00,pending,,,0,,,,,,,complete_with_warning
 impetusplumbingheating-com,https://impetusplumbingheating.com/,impetusplumbingheating.com,Plumbing,Impetusplumbingheating Com,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 inceptiononlinemarketing-com,https://www.inceptiononlinemarketing.com,inceptiononlinemarketing.com,Chiropractors,Inception Online Marketing,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -282,7 +282,7 @@ lipsum-com,,,,,complete,,,,,,,,,,,,,complete,,,,,,,,,pending,,,,,,,,,,
 ll-com,https://www.ll.com,ll.com,Flooring Contractors,LL Flooring,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 llumar-com,https://www.llumar.com,llumar.com,Window Tinting,LLumar,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 loadup-com,https://www.loadup.com,loadup.com,Junk Removal Services,LoadUp,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-locksmithledger-com,https://www.locksmithledger.com,locksmithledger.com,Locksmith Services,Locksmith Ledger,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,10550,degraded_output_quarantined,1,2026-07-04T08:03:01.120055+00:00,pending,,,,,phase3_complete
+locksmithledger-com,https://www.locksmithledger.com,locksmithledger.com,Locksmith Services,Locksmith Ledger,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,10550,gemini_quota_exhausted,1,2026-07-04T08:03:01.120055+00:00,pending,,,,,phase3_complete
 logicalis-com,https://www.logicalis.com,logicalis.com,IT Support / MSP,Logicalis,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 london-plumber-co-uk,https://london-plumber.co.uk/,london-plumber.co.uk,Plumbing,London Plumber Co Uk,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 loves-com,https://www.loves.com/truck-care,loves.com/truck-care,Diesel Repair,Love's Truck Care,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -312,7 +312,7 @@ mobbin-com,https://www.mobbin.com,mobbin.com,Design Inspiration,Mobbin,complete,
 modsy-com,https://www.modsy.com,modsy.com,Interior Designers,Modsy,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 mohawkflooring-com,https://www.mohawkflooring.com,mohawkflooring.com,Flooring Contractors,Mohawk Flooring,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 mojo-agency-com,https://mojo-agency.com/auto-detailing-website-designs,mojo-agency.com/auto-detailing-website-designs,Car Wash & Detailing,Mojo Media Detailing Showcase,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-moldman-com,https://www.moldman.com,moldman.com,Mold Remediation,Mold Man,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,10442,degraded_output_quarantined,1,2026-07-04T08:03:29.552669+00:00,pending,,,,,phase3_complete
+moldman-com,https://www.moldman.com,moldman.com,Mold Remediation,Mold Man,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,10442,gemini_quota_exhausted,1,2026-07-04T08:03:29.552669+00:00,pending,,,,,phase3_complete
 moldremediation-com,https://www.moldremediation.com,moldremediation.com,Mold Remediation,MoldRemediation.com,complete,,,,,,,,,,,,,complete,,,,,,,,,pending,,,,,,,,,,
 mollymaids-com,https://www.mollymaids.com,mollymaids.com,Cleaning Services,Molly Maid,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 morganlewis-com,https://www.morganlewis.com,morganlewis.com,Law Firms / Legal Services,Morgan Lewis,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -340,7 +340,7 @@ olshanfoundation-com,https://www.olshanfoundation.com,olshanfoundation.com,Found
 omarochoalaw-com,https://www.omarochoalaw.com,omarochoalaw.com,Law Firms / Legal Services,Omar Ochoa Law Firm,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 onehourheatandair-com,https://www.onehourheatandair.com,onehourheatandair.com,HVAC,One Hour Heating & Air,complete,/tmp/asset-library-staging/onehourheatandair-com/phase1/onehourheatandair-com_mobile_390x5000.png,855953,390,6600,/tmp/asset-library-staging/onehourheatandair-com/phase1/onehourheatandair-com_desktop_1440.png,2050015,1440,5075,,23.1,1,2026-06-14T16:48:49.125838+00:00,complete_with_warning,67,True,True,True,,258.5,1,2026-06-22T09:20:13.886502+00:00,pending,,,0,,,,,,,complete_with_warning
 onepagelove-com,https://onepagelove.com,onepagelove.com,Design Inspiration,One Page Love,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-orkin-com,https://www.orkin.com,orkin.com,Pest Control,Orkin,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,15088,degraded_output_quarantined,1,2026-07-04T08:03:43.145594+00:00,pending,,,,,phase3_complete
+orkin-com,https://www.orkin.com,orkin.com,Pest Control,Orkin,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,15088,gemini_quota_exhausted,1,2026-07-04T08:03:43.145594+00:00,pending,,,,,phase3_complete
 otis-com,https://www.otis.com,otis.com,Elevator Installation & Repair,Otis Elevator,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 overheaddoor-com,https://www.overheaddoor.com,overheaddoor.com,Garage Door Repair,Overhead Door,complete,/tmp/asset-library-staging/overheaddoor-com/phase1/overheaddoor-com_mobile_390x5000.png,88576,390,5000,/tmp/asset-library-staging/overheaddoor-com/phase1/overheaddoor-com_desktop_1440.png,80998,1440,1021,,19.5,1,2026-06-14T11:20:11.454473+00:00,complete_with_warning,57,True,True,True,,21.7,1,2026-06-22T09:47:22.478095+00:00,pending,,,0,,,,,,,complete_with_warning
 owenscorning-com,https://www.owenscorning.com,owenscorning.com,Roofing,Owens Corning,complete,/root/workspace/dfw-web-design-now/staging/asset-library/owenscorning-com/phase1/owenscorning-com_home_mobile_390x5000.png,524560,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/owenscorning-com/phase1/owenscorning-com_home_desktop_1440x900.png,1075060,1440,900,,60.73,2,2026-06-22T06:45:32.672568+00:00,complete_with_warning,68,True,True,True,,731.8,1,2026-06-22T09:42:50.008351+00:00,complete,38937,,1,2026-06-22T10:08:43.731576+00:00,complete,,6,0,2026-07-01T17:50:21.876712+00:00,playwright; playwright_ok; sync=ok; complete_with_warning; phase3_complete
@@ -368,28 +368,28 @@ plumbgurus-com,https://plumbgurus.com/,plumbgurus.com,Plumbing,Plumbgurus Com,co
 plumbingplusny-com,https://plumbingplusny.com/,plumbingplusny.com,Plumbing,Plumbingplusny Com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 pods-com,https://www.pods.com,pods.com,Moving Companies,PODS,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 policygenius-com,https://www.policygenius.com,policygenius.com,Insurance Agencies,Policygenius,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-poolcorp-com,https://www.poolcorp.com,poolcorp.com,Swimming Pool Builders & Service,Pool Corporation,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,19442,degraded_output_quarantined,1,2026-07-04T08:04:30.068025+00:00,pending,,,,,phase3_complete
+poolcorp-com,https://www.poolcorp.com,poolcorp.com,Swimming Pool Builders & Service,Pool Corporation,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,19442,gemini_quota_exhausted,1,2026-07-04T08:04:30.068025+00:00,pending,,,,,phase3_complete
 pop-a-lock-com,https://www.pop-a-lock.com,pop-a-lock.com,Locksmith Services,Pop-A-Lock,complete,/root/workspace/dfw-web-design-now/staging/asset-library/pop-a-lock-com/phase1/pop-a-lock-com_home_mobile_390x5000.png,1587673,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/pop-a-lock-com/phase1/pop-a-lock-com_home_desktop_1440x900.png,3247340,1440,900,,13.84,1,2026-06-22T06:45:58.390934+00:00,complete_with_warning,73,True,True,True,,239.3,1,2026-06-22T09:52:57.435969+00:00,complete,32949,output_too_short,6,2026-06-29T13:46:31.170174+00:00,complete_with_warning,,10,1,2026-07-01T20:41:29.806065+00:00,playwright; low_internal_coverage (0 < 2); sync=ok; complete_with_warning; phase3_complete; phase3_complete
 precisiondoor-com,https://www.precisiondoor.com,precisiondoor.com,Garage Door Repair,Precision Door Service,complete,/root/workspace/dfw-web-design-now/staging/asset-library/precisiondoor-com/phase1/precisiondoor-com_home_mobile_390x5000.png,2670586,390,13115,/root/workspace/dfw-web-design-now/staging/asset-library/precisiondoor-com/phase1/precisiondoor-com_home_desktop_1440x900.png,5215566,1440,8839,,150.82,4,2026-06-20T23:25:59.530752+00:00,complete_with_warning,78,True,True,True,,696.2,3,2026-06-17T01:45:46.841445+00:00,complete,35451,,1,2026-06-17T01:49:00.028408+00:00,complete,,9,0,2026-07-01T17:50:30.320541+00:00,Firecrawl: 8/8 screenshots
 pressbox-com,https://www.pressbox.com,pressbox.com,Dry Cleaning & Laundry Services,Pressbox,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 primer-com,https://primer.com,primer.com,Design Inspiration,Primer,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-progressive-com,https://www.progressive.com,progressive.com,Insurance Agencies,Progressive,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,12430,degraded_output_quarantined,1,2026-07-04T08:04:42.785542+00:00,pending,,,,,phase3_complete
+progressive-com,https://www.progressive.com,progressive.com,Insurance Agencies,Progressive,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,12430,gemini_quota_exhausted,1,2026-07-04T08:04:42.785542+00:00,pending,,,,,phase3_complete
 prometheusfuels-com,https://www.prometheusfuels.com,prometheusfuels.com,Design Inspiration,Prometheus Fuels,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 publicstorage-com,https://www.publicstorage.com,publicstorage.com,Storage Facilities,Public Storage,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 puroclean-com,https://www.puroclean.com,puroclean.com,Water Damage Restoration,PuroClean,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 pwc-com,https://www.pwc.com,pwc.com,Accounting & CPA Firms,PwC,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 rainesplumbingllc-com,https://rainesplumbingllc.com/,rainesplumbingllc.com,Plumbing,Rainesplumbingllc Com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-ramjack-com,https://www.ramjack.com,ramjack.com,Foundation Repair,Ram Jack,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,15261,degraded_output_quarantined,1,2026-07-04T08:04:58.121028+00:00,pending,,,,,phase3_complete
+ramjack-com,https://www.ramjack.com,ramjack.com,Foundation Repair,Ram Jack,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,15261,gemini_quota_exhausted,1,2026-07-04T08:04:58.121028+00:00,pending,,,,,phase3_complete
 re-bath-com,https://www.re-bath.com,re-bath.com,Kitchen & Bath Remodeling,Re-Bath,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 realself-com,https://www.realself.com,realself.com,Med Spas & Aesthetic Clinics,RealSelf,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 rebrand-gallery,https://www.rebrand.gallery,rebrand.gallery,Design Inspiration,Rebrand Gallery,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 regency-fire-com,https://www.regency-fire.com,regency-fire.com,Chimney & Fireplace Services,Regency Fireplace Products,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 regiscorp-com,https://www.regiscorp.com,regiscorp.com,Salon & Barber Shops,Regis Corporation,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-renewalbyandersen-com,https://www.renewalbyandersen.com,renewalbyandersen.com,Window & Door Replacement,Renewal by Andersen,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,18825,degraded_output_quarantined,1,2026-07-04T08:05:32.166307+00:00,pending,,,,,phase3_complete
+renewalbyandersen-com,https://www.renewalbyandersen.com,renewalbyandersen.com,Window & Door Replacement,Renewal by Andersen,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,18825,gemini_quota_exhausted,1,2026-07-04T08:05:32.166307+00:00,pending,,,,,phase3_complete
 rentokil-com,https://www.rentokil.com,rentokil.com,Pest Control,Rentokil,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 residentialplumbing-biz,https://residentialplumbing.biz/,residentialplumbing.biz,Plumbing,Residentialplumbing Biz,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 resolve-org,https://www.resolve.org,resolve.org,Fertility Clinics,RESOLVE,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-restorationlocal-com,https://www.restorationlocal.com,restorationlocal.com,Water Damage Restoration,Restoration Local,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,15916,degraded_output_quarantined,1,2026-07-04T08:05:46.243898+00:00,pending,,,,,phase3_complete
+restorationlocal-com,https://www.restorationlocal.com,restorationlocal.com,Water Damage Restoration,Restoration Local,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,15916,gemini_quota_exhausted,1,2026-07-04T08:05:46.243898+00:00,pending,,,,,phase3_complete
 restorationmaster-com,https://www.restorationmaster.com,restorationmaster.com,Water Damage Restoration,RestorationMaster,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 resy-com,https://resy.com,resy.com,Restaurants & Hospitality,Resy,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 revzilla-com,https://www.revzilla.com,revzilla.com,Motorcycle Repair,RevZilla,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -402,14 +402,14 @@ rover-com,https://www.rover.com,rover.com,Pet Grooming & Boarding,Rover,pending,
 rsmus-com,https://www.rsmus.com,rsmus.com,Accounting & CPA Firms,RSM,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 rvia-org,https://www.rvia.org,rvia.org,RV Repair & Service,RVIA,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 rvrepair-com,https://www.rvrepair.com,rvrepair.com,RV Repair & Service,RVRepair.com,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-s-f-concrete-com,https://www.s-f-concrete.com,s-f-concrete.com,Concrete Contractors,S&F Concrete Contractors,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,13813,degraded_output_quarantined,1,2026-07-04T08:06:54.748181+00:00,pending,,,,,phase3_complete
+s-f-concrete-com,https://www.s-f-concrete.com,s-f-concrete.com,Concrete Contractors,S&F Concrete Contractors,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,13813,gemini_quota_exhausted,1,2026-07-04T08:06:54.748181+00:00,pending,,,,,phase3_complete
 saaspo-com,https://saaspo.com,saaspo.com,Design Inspiration,Saaspo,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 safelite-com,https://www.safelite.com,safelite.com,Glass Repair & Installation,Safelite AutoGlass,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 saltwaterdigital-com,https://www.saltwaterdigital.com/best-self-storage-websites,saltwaterdigital.com/best-self-storage-websites,Self-Storage (Mom & Pop),Saltwater Digital Storage,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 sart-org,https://www.sart.org,sart.org,Fertility Clinics,SART,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 schindler-com,https://www.schindler.com,schindler.com,Elevator Installation & Repair,Schindler,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 schlage-com,https://www.schlage.com,schlage.com,Locksmith Services,Schlage,complete,/root/workspace/dfw-web-design-now/staging/asset-library/schlage-com/phase1/schlage-com_home_mobile_390x5000.png,1220298,390,5000,/root/workspace/dfw-web-design-now/staging/asset-library/schlage-com/phase1/schlage-com_home_desktop_1440x900.png,3634424,1440,900,,86.67,1,2026-06-22T08:20:00.758950+00:00,complete_with_warning,78,True,True,True,,251.2,1,2026-06-22T09:54:10.434679+00:00,complete,42400,,1,2026-06-22T10:18:29.480571+00:00,complete,,14,0,2026-07-01T17:50:30.642580+00:00,playwright; playwright_ok; sync=ok; complete_with_warning; phase3_complete
-schwab-com,https://www.schwab.com,schwab.com,Financial Advisors,Charles Schwab,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,5569,degraded_output_quarantined,1,2026-07-04T08:06:59.259009+00:00,pending,,,,,phase3_complete
+schwab-com,https://www.schwab.com,schwab.com,Financial Advisors,Charles Schwab,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,5569,gemini_quota_exhausted,1,2026-07-04T08:06:59.259009+00:00,pending,,,,,phase3_complete
 scotts-com,https://www.scotts.com,scotts.com,Landscaping & Lawn Care,Scotts,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 screenrepair-com,https://www.screenrepair.com,screenrepair.com,Screen Repair & Installation,ScreenRepair.com,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 scrippsrockdental-com,https://www.scrippsrockdental.com,scrippsrockdental.com,Dental Practices,Scripps Rock Dental,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -418,9 +418,9 @@ seesaw-website,https://www.seesaw.website,seesaw.website,Design Inspiration,Sees
 selectmedical-com,https://www.selectmedical.com,selectmedical.com,Physical Therapy Clinics,Select Medical,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 selfstorage-com,https://www.selfstorage.com,selfstorage.com,Storage Facilities,SelfStorage.com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 semrush-com,https://www.semrush.com,semrush.com,Design Inspiration,SEMrush,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-septicsolutions-com,https://www.septicsolutions.com,septicsolutions.com,Septic Tank Services,Septic Solutions,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,13241,degraded_output_quarantined,1,2026-07-04T08:07:43.339160+00:00,pending,,,,,phase3_complete
+septicsolutions-com,https://www.septicsolutions.com,septicsolutions.com,Septic Tank Services,Septic Solutions,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,13241,gemini_quota_exhausted,1,2026-07-04T08:07:43.339160+00:00,pending,,,,,phase3_complete
 serviceexperts-com,https://www.serviceexperts.com,serviceexperts.com,HVAC,Service Experts Heating & Air,complete,/tmp/asset-library-staging/serviceexperts-com/phase1/serviceexperts-com_mobile_390x5000.png,1135379,391,11333,/tmp/asset-library-staging/serviceexperts-com/phase1/serviceexperts-com_desktop_1440.png,2811846,1440,6956,,38.9,1,2026-06-14T16:49:32.260604+00:00,complete_with_warning,66,True,True,True,,743.1,1,2026-06-22T09:28:18.496713+00:00,pending,,,0,,,,,,,complete_with_warning
-servicemaster-com,https://www.servicemaster.com,servicemaster.com,Water Damage Restoration,ServiceMaster Restore,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,11845,degraded_output_quarantined,1,2026-07-04T08:07:54.036107+00:00,pending,,,,,phase3_complete
+servicemaster-com,https://www.servicemaster.com,servicemaster.com,Water Damage Restoration,ServiceMaster Restore,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,11845,gemini_quota_exhausted,1,2026-07-04T08:07:54.036107+00:00,pending,,,,,phase3_complete
 servpro-com,https://www.servpro.com,servpro.com,Water Damage Restoration,SERVPRO,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,complete_with_warning,,20,1,2026-07-01T17:50:30.872405+00:00,
 shadygrovefertility-com,https://www.shadygrovefertility.com,shadygrovefertility.com,Fertility Clinics,Shady Grove Fertility,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 simplisafe-com,https://www.simplisafe.com,simplisafe.com,Home Security & Alarm Systems,SimpliSafe,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -450,8 +450,8 @@ stripe-com,https://stripe.com,stripe.com,Design Inspiration,Stripe,complete,,,,,
 stylemepretty-com,https://www.stylemepretty.com,stylemepretty.com,Wedding Photography & Videography,Style Me Pretty,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 sunbeltrentals-com,https://www.sunbeltrentals.com,sunbeltrentals.com,Equipment Rental,Sunbelt Rentals,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 sunesta-com,https://www.sunesta.com,sunesta.com,Awning & Canopy Installation,Sunesta,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-sunnova-com,https://www.sunnova.com,sunnova.com,Solar Panel Installation,Sunnova,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,6708,degraded_output_quarantined,1,2026-07-04T08:08:00.230726+00:00,pending,,,,,phase3_complete
-sunpower-com,https://www.sunpower.com,sunpower.com,Solar Panel Installation,SunPower,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,12127,degraded_output_quarantined,1,2026-07-04T08:08:40.165327+00:00,pending,,,,,phase3_complete
+sunnova-com,https://www.sunnova.com,sunnova.com,Solar Panel Installation,Sunnova,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,6708,gemini_quota_exhausted,1,2026-07-04T08:08:00.230726+00:00,pending,,,,,phase3_complete
+sunpower-com,https://www.sunpower.com,sunpower.com,Solar Panel Installation,SunPower,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,12127,gemini_quota_exhausted,1,2026-07-04T08:08:40.165327+00:00,pending,,,,,phase3_complete
 sunrun-com,https://www.sunrun.com,sunrun.com,Solar Panel Installation,Sunrun,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 sunsetter-com,https://www.sunsetter.com,sunsetter.com,Awning & Canopy Installation,SunSetter,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 suntek-com,https://www.suntek.com,suntek.com,Window Tinting,SunTek,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -496,7 +496,7 @@ usdermatologypartners-com,https://www.usdermatologypartners.com,usdermatologypar
 usfencing-org,https://www.usfencing.org,usfencing.org,Fencing - Sport & Recreation,USA Fencing,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 uswaterproofing-com,https://www.uswaterproofing.com,uswaterproofing.com,Basement Waterproofing,U.S. Waterproofing,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 vagaro-com,https://www.vagaro.com,vagaro.com,Salon & Barber Shops,Vagaro,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-vanguard-com,https://www.vanguard.com,vanguard.com,Financial Advisors,Vanguard,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,8644,degraded_output_quarantined,1,2026-07-04T08:08:47.773276+00:00,pending,,,,,phase3_complete
+vanguard-com,https://www.vanguard.com,vanguard.com,Financial Advisors,Vanguard,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,8644,gemini_quota_exhausted,1,2026-07-04T08:08:47.773276+00:00,pending,,,,,phase3_complete
 vca-com,https://www.vca.com,vca.com,Veterinary Clinics,VCA Animal Hospitals,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 vercel-com,https://www.vercel.com,vercel.com,Design Inspiration,Vercel,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 vetstreet-com,https://www.vetstreet.com,vetstreet.com,Veterinary Clinics,VetStreet,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -507,13 +507,13 @@ vivint-com,https://www.vivint.com/solar,vivint.com/solar,Solar Panel Installatio
 vroom-com,https://www.vroom.com,vroom.com,Car Dealerships (Independent),Vroom,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 wag-com,https://www.wag.com,wag.com,Pet Grooming & Boarding,Wag!,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 walthamservices-com,https://www.walthamservices.com,walthamservices.com,Pest Control,Waltham Pest Services,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-wambaugh-com,https://www.wambaugh.com,wambaugh.com,Fencing Contractors,Wambaugh Fence,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,6351,degraded_output_quarantined,1,2026-07-04T08:08:52.285400+00:00,pending,,,,,phase3_complete
+wambaugh-com,https://www.wambaugh.com,wambaugh.com,Fencing Contractors,Wambaugh Fence,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,6351,gemini_quota_exhausted,1,2026-07-04T08:08:52.285400+00:00,pending,,,,,phase3_complete
 warbyparker-com,https://www.warbyparker.com,warbyparker.com,Optometry Practices,Warby Parker,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 waterqualityassociation-org,https://www.waterqualityassociation.org,waterqualityassociation.org,Well Drilling & Water Treatment,Water Quality Association,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-watertechonline-com,https://www.watertechonline.com,watertechonline.com,Well Drilling & Water Treatment,Water Technology,complete,,,,,,,,,,,,,complete,,,,,,,,,in_progress,,degraded_output_quarantined,0,,pending,,,,,
+watertechonline-com,https://www.watertechonline.com,watertechonline.com,Well Drilling & Water Treatment,Water Technology,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,19647,gemini_quota_exhausted,1,2026-07-04T08:09:45.337696+00:00,pending,,,,,phase3_complete
 waterwelljournal-com,https://www.waterwelljournal.com,waterwelljournal.com,Well Drilling & Water Treatment,Water Well Journal,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 weaintplastic-com,https://weaintplastic.com,weaintplastic.com,Design Inspiration,We Ain't Plastic,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-wealthfront-com,https://www.wealthfront.com,wealthfront.com,Financial Advisors,Wealthfront,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,,degraded_output_quarantined,0,,pending,,,,,
+wealthfront-com,https://www.wealthfront.com,wealthfront.com,Financial Advisors,Wealthfront,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,14948,gemini_quota_exhausted,1,2026-07-04T08:10:01.134776+00:00,pending,,,,,phase3_complete
 weathershield-com,https://www.weathershield.com,weathershield.com,Window & Door Replacement,WeatherShield,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 webpt-com,https://www.webpt.com,webpt.com,Physical Therapy Clinics,WebPT,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 websitevice-com,https://www.websitevice.com,websitevice.com,Design Inspiration,Website Vice,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
