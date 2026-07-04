@@ -1,0 +1,160 @@
+<!--
+  Asset ID: utility-navigation-1255
+  Name: Utility Navigation Bar
+  Category: Utility Navigation
+  Vertical: Pest Control
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: utility-bar, tap-to-call, location-selector, segment-control, dark-theme
+  Reusability: high
+  Source Donor: orkin-com
+  Sanitization Passed: True
+  Text Substitutions: 5
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-utility-nav">
+  <style>
+    .comp-utility-nav {
+      /* Design Tokens */
+      --bg-color: #767676; /* Approximated medium gray from visual */
+      --text-color: #ffffff;
+      --accent-red: #cc092f; /* --color-secondary */
+      --tab-dark: #231f20; /* --color-neutral-100 */
+      --font-family: 'Founders Grotesk', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-family);
+      font-size: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      height: 48px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .comp-utility-nav__left {
+      display: flex;
+      align-items: center;
+      padding-left: 40px;
+      gap: 40px;
+    }
+
+    .comp-utility-nav__item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      transition: opacity 0.2s ease;
+    }
+    
+    .comp-utility-nav__item:hover {
+      opacity: 0.8;
+    }
+
+    .comp-utility-nav__icon {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-utility-nav__text {
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: 0.2px;
+    }
+
+    .comp-utility-nav__text strong {
+      font-weight: 700;
+    }
+
+    .comp-utility-nav__tabs {
+      display: flex;
+      align-items: stretch;
+    }
+
+    .comp-utility-nav__tab {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 40px;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+      color: var(--text-color);
+      transition: background-color 0.2s ease;
+    }
+
+    .comp-utility-nav__tab--active {
+      background-color: var(--accent-red);
+    }
+
+    .comp-utility-nav__tab--inactive {
+      background-color: var(--tab-dark);
+    }
+
+    .comp-utility-nav__tab--inactive:hover {
+      background-color: #000000;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .comp-utility-nav {
+        flex-direction: column;
+        height: auto;
+      }
+      .comp-utility-nav__left {
+        padding: 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+      .comp-utility-nav__tabs {
+        width: 100%;
+      }
+      .comp-utility-nav__tab {
+        flex: 1;
+        padding: 16px 0;
+      }
+    }
+  </style>
+
+  <div class="comp-utility-nav__left">
+    <a href="tel:855-478-3217" class="comp-utility-nav__item">
+      <div class="comp-utility-nav__icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"></path></svg>
+      </div>
+      <span class="comp-utility-nav__text">Call (555) 000-0000</span>
+    </a>
+    
+    <div class="comp-utility-nav__item" role="button" tabindex="0">
+      <div class="comp-utility-nav__icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg>
+      </div>
+      <span class="comp-utility-nav__text">Service for <strong>00000</strong> Orkin Local, CA</span>
+      <div class="comp-utility-nav__icon" style="margin-left: 4px; width: 20px; height: 20px;">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"></path></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="comp-utility-nav__tabs">
+    <a href="#" class="comp-utility-nav__tab comp-utility-nav__tab--active" aria-current="page">
+      Residential
+    </a>
+    <a href="#" class="comp-utility-nav__tab comp-utility-nav__tab--inactive">
+      Commercial
+    </a>
+  </div>
+</div>

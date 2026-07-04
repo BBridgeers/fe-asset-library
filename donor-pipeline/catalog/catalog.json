@@ -10638,5 +10638,19 @@
     "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/direct-response/direct-response-1254.html",
     "sanitization_passed": true,
     "warnings": []
+  },
+  {
+    "id": "utility-navigation-1255",
+    "name": "Utility Navigation Bar",
+    "category": "Utility Navigation",
+    "vertical": "Pest Control",
+    "position": "above fold",
+    "conversion_function": "navigation, direct-response",
+    "tags": "utility-bar, tap-to-call, location-selector, segment-control, dark-theme",
+    "reusability": "high",
+    "source_donor": "orkin-com",
+    "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/utility-navigation/utility-navigation-1255.html",
+    "sanitization_passed": true,
+    "warnings": []
   }
 ]
