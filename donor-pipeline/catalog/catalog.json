@@ -9028,5 +9028,61 @@
     "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/footer/footer-1126.html",
     "sanitization_passed": true,
     "warnings": []
+  },
+  {
+    "id": "error-page-1128",
+    "name": "Access Denied Error Page",
+    "category": "Error Page",
+    "vertical": "Roofing",
+    "position": "full page",
+    "conversion_function": "none (system error)",
+    "tags": "error-page, unstyled, system-message, text-only",
+    "reusability": "low",
+    "source_donor": "gaf-com",
+    "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/error-page/error-page-1128.html",
+    "sanitization_passed": true,
+    "warnings": []
+  },
+  {
+    "id": "error-page-1132",
+    "name": "Access Denied Error Page",
+    "category": "Error Page",
+    "vertical": "Roofing",
+    "position": "full page",
+    "conversion_function": "none",
+    "tags": "error, access-denied, system-message, plain-text",
+    "reusability": "low",
+    "source_donor": "gaf-com",
+    "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/error-page/error-page-1132.html",
+    "sanitization_passed": true,
+    "warnings": []
+  },
+  {
+    "id": "error-page-1134",
+    "name": "Error Page",
+    "category": "Error Page",
+    "vertical": "Roofing",
+    "position": "full page",
+    "conversion_function": "none",
+    "tags": "error, access-denied, generic, system-message",
+    "reusability": "low",
+    "source_donor": "gaf-com",
+    "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/error-page/error-page-1134.html",
+    "sanitization_passed": true,
+    "warnings": []
+  },
+  {
+    "id": "system-message-1136",
+    "name": "Error Page",
+    "category": "System Message",
+    "vertical": "Roofing",
+    "position": "full page",
+    "conversion_function": "navigation",
+    "tags": "error, access-denied, system-message, plain-text",
+    "reusability": "low",
+    "source_donor": "gaf-com",
+    "filepath": "/root/workspace/dfw-web-design-now/staging/asset-library/catalog/system-message/system-message-1136.html",
+    "sanitization_passed": true,
+    "warnings": []
   }
 ]

@@ -1,0 +1,62 @@
+<!--
+  Asset ID: error-page-1134
+  Name: Error Page
+  Category: Error Page
+  Vertical: Roofing
+  Position: full page
+  Conversion: none
+  Tags: error, access-denied, generic, system-message
+  Reusability: low
+  Source Donor: gaf-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #000000`, `--bg-color: #ffffff`
+  - Typography: `--font-family: 'Times New Roman'`, `--font-size-h1: 32px`, `--font-size-body: 16px`
+  - Spacing: `padding: 8px`, `margin-bottom: 16px`
+  ---
+  ## Page: Wide-Dark.Png
+-->
+
+<div class="comp-error-page">
+  <style>
+    .comp-error-page {
+      /* Design Tokens */
+      --color-text: #000000;
+      --bg-color: #ffffff;
+      --font-family: 'Times New Roman', Times, serif;
+      --font-size-h1: 32px;
+      --font-size-body: 16px;
+
+      /* Component Styles */
+      background-color: var(--bg-color);
+      color: var(--color-text);
+      font-family: var(--font-family);
+      padding: 8px; /* Mimics default browser body margin */
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    .comp-error-page h1 {
+      font-size: var(--font-size-h1);
+      font-weight: 700;
+      margin-top: 0; /* Tight to the top as seen in screenshot */
+      margin-bottom: 16px;
+      line-height: normal;
+    }
+
+    .comp-error-page p {
+      font-size: var(--font-size-body);
+      margin-top: 0;
+      margin-bottom: 16px;
+      line-height: normal;
+    }
+  </style>
+  
+  <h1>Access Denied</h1>
+  <p>You don't have permission to access "http://www.GAF.com/" on this server.</p>
+  <p>Reference #18.111bd017.1782120654.f48b14d</p>
+  <p>https://errors.edgesuite.net/18.111bd017.1782120654.f48b14d</p>
+</div>

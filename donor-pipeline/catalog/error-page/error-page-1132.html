@@ -1,0 +1,67 @@
+<!--
+  Asset ID: error-page-1132
+  Name: Access Denied Error Page
+  Category: Error Page
+  Vertical: Roofing
+  Position: full page
+  Conversion: none
+  Tags: error, access-denied, system-message, plain-text
+  Reusability: low
+  Source Donor: gaf-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #000000`
+  - Typography: `font-family: 'Times New Roman', serif`, `font-size: 32px` (h1), `font-size: 16px` (body)
+  - Spacing: `margin-bottom: 24px` for block elements
+  ---
+  ## Page: Tablet-Dark.Png
+-->
+
+<div class="comp-access-denied-error">
+  <style>
+    .comp-access-denied-error {
+      /* Design Tokens */
+      --color-text: #000000;
+      --font-family: 'Times New Roman', serif;
+      --font-size-h1: 32px;
+      --font-size-body: 16px;
+      
+      /* Component Styles */
+      font-family: var(--font-family);
+      color: var(--color-text);
+      background-color: #ffffff;
+      padding: 8px;
+      box-sizing: border-box;
+      width: 100%;
+      min-height: 100vh;
+    }
+
+    .comp-access-denied-error h1 {
+      font-size: var(--font-size-h1);
+      font-weight: 700;
+      margin: 0 0 24px 0;
+      line-height: normal;
+    }
+
+    .comp-access-denied-error p {
+      font-size: var(--font-size-body);
+      font-weight: 400;
+      margin: 0 0 24px 0;
+      line-height: 1.2;
+    }
+  </style>
+  
+  <h1>Access Denied</h1>
+  
+  <p>
+    You don't have permission to access<br>
+    "http://www.GAF.com/" on this server.
+  </p>
+  
+  <p>Reference #18.111bd017.1782120652.f48b118</p>
+  
+  <p>https://errors.edgesuite.net/18.111bd017.1782120652.f48b118</p>
+</div>
