@@ -1,0 +1,7722 @@
+{
+  "source": "recent.design (formerly godly.website)",
+  "scraped_at": "2026-07-04",
+  "total_items": 445,
+  "categories": {
+    "Motion": 53,
+    "Interface": 55,
+    "3D": 14,
+    "Print": 18,
+    "Branding": 45,
+    "Web": 20,
+    "Typography": 3,
+    "Illustration": 8,
+    "Editorial": 2,
+    "Product": 7,
+    "Packaging": 1,
+    "Technology": 4,
+    "Agency": 16,
+    "AI": 14,
+    "SaaS": 12,
+    "Portfolio": 7,
+    "Ecommerce": 6,
+    "Entertainment": 6,
+    "Art": 1,
+    "Web3": 1,
+    "Finance": 12,
+    "Community": 2,
+    "Health": 1,
+    "Music": 2,
+    "Health &amp; Fitness": 20,
+    "Utilities": 5,
+    "Photo &amp; Video": 10,
+    "Social Networking": 13,
+    "Lifestyle": 6,
+    "Developer Tools": 3,
+    "Business": 4,
+    "Productivity": 21,
+    "Travel": 3,
+    "Graphics &amp; Design": 3,
+    "Education": 6,
+    "Games": 4,
+    "Food &amp; Drink": 1,
+    "Books": 1,
+    "Reference": 1,
+    "uncategorized": 34
+  },
+  "items": [
+    {
+      "slug": "s3iaq1r-particle-cube",
+      "title": "Particle Cube \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Geometric",
+        "Abstract"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "dave",
+      "image": "images/s3iaq1r-particle-cube.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "eo2zyqk-iridescent-home-button",
+      "title": "Iridescent Home Button \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Jakub Wuzik",
+      "image": "images/eo2zyqk-iridescent-home-button.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "to1fo4d-vinyl-digging-app",
+      "title": "Vinyl Digging App \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Typographic",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Vanya Gorbachev",
+      "image": "images/to1fo4d-vinyl-digging-app.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "6hm8w5s-brick-button",
+      "title": "Brick Button \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Playful"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Camden",
+      "image": "images/6hm8w5s-brick-button.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "dek2hud-glassy-space-sphere",
+      "title": "Glassy Space Sphere \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Abstract",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Benji Taylor",
+      "image": "images/dek2hud-glassy-space-sphere.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "l79xrlx-nexus-core-01-gadget",
+      "title": "Nexus Core 01 Gadget \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Geometric",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "Dilum Sanjaya",
+      "image": "images/l79xrlx-nexus-core-01-gadget.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "6i8ma9r-animated-number-concepts",
+      "title": "Animated Number Concepts \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "ange (\u02f6\u2661\u1d17\u2661)",
+      "image": "images/6i8ma9r-animated-number-concepts.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "5vu6yk8-wonder-what-s-possible",
+      "title": "Wonder What&#x27;s Possible \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "3D"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Wonder",
+      "image": "images/5vu6yk8-wonder-what-s-possible.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "4x12djt-border-beam-ui",
+      "title": "Border Beam UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Jakub Antalik",
+      "image": "images/4x12djt-border-beam-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "yrm537c-kinetic-tile-study",
+      "title": "Kinetic Tile Study \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Shiv",
+      "image": "images/yrm537c-kinetic-tile-study.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "jyrugbr-visual-diaries-vd01",
+      "title": "Visual Diaries VD01 \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Experimental",
+        "Editorial",
+        "Textured"
+      ],
+      "colors": [
+        "Dark",
+        "Muted"
+      ],
+      "creator": "Aina",
+      "image": "images/jyrugbr-visual-diaries-vd01.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "nimhnp1-noa-poster-system",
+      "title": "NOA Poster System \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial",
+        "High Contrast"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Nguyen Le",
+      "image": "images/nimhnp1-noa-poster-system.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "84iaorg-ring-mac-app",
+      "title": "Ring Mac App \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "James McDonald",
+      "image": "images/84iaorg-ring-mac-app.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "086yx2y-about-page-design",
+      "title": "About Page Design \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Editorial"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "MEK.txt",
+      "image": "images/086yx2y-about-page-design.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "z58blc8-blue-things-series",
+      "title": "Blue Things Series \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Illustrative",
+        "Editorial",
+        "Textured"
+      ],
+      "colors": [],
+      "creator": "Oliver \u0ceb",
+      "image": "images/z58blc8-blue-things-series.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "rqk19e0-workflow-acceleration",
+      "title": "Workflow Acceleration \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Kyle Anthony Miller",
+      "image": "images/rqk19e0-workflow-acceleration.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "s3vdak3-typography-series",
+      "title": "Typography Series \u2014 Recent",
+      "category": "Typography",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Minimal"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "\u5e02\u5ddd\u592e",
+      "image": "images/s3vdak3-typography-series.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "1fte7j2-solcard-app-icon",
+      "title": "SolCard App Icon \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Zipzap Design",
+      "image": "images/1fte7j2-solcard-app-icon.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zqjqaj3-card-onboarding-ui",
+      "title": "Card Onboarding UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "prakash",
+      "image": "images/zqjqaj3-card-onboarding-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "bujkuct-wild-week-poster",
+      "title": "Wild Week Poster \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Editorial"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "madebywild",
+      "image": "images/bujkuct-wild-week-poster.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "fbp3782-veyronix-identity-system",
+      "title": "Veyronix Identity System \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Retro"
+      ],
+      "colors": [
+        "Dark",
+        "Light"
+      ],
+      "creator": "kushal",
+      "image": "images/fbp3782-veyronix-identity-system.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "g53lpt4-audio-stem-section",
+      "title": "Audio Stem Section \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "SIDOKU",
+      "image": "images/g53lpt4-audio-stem-section.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "nr46ccm-framer-folders",
+      "title": "Framer Folders \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "benjamin",
+      "image": "images/nr46ccm-framer-folders.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "a5gma5e-connected",
+      "title": "Connected \u2014 Recent",
+      "category": "Illustration",
+      "styles": [
+        "Illustrative"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Camden",
+      "image": "images/a5gma5e-connected.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "hrny21x-editorial-campaign-concepts",
+      "title": "Editorial Campaign Concepts \u2014 Recent",
+      "category": "Editorial",
+      "styles": [
+        "Typographic",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Light"
+      ],
+      "creator": "Oliver Gareis",
+      "image": "images/hrny21x-editorial-campaign-concepts.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ekck88i-thinking-states",
+      "title": "Thinking States \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Minimal"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "XchylerDrenth",
+      "image": "images/ekck88i-thinking-states.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "dueyvnn-blue-gothic-posters",
+      "title": "Blue Gothic Posters \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Editorial",
+        "High Contrast",
+        "Textured"
+      ],
+      "colors": [
+        "Monochrome"
+      ],
+      "creator": "lost in latency",
+      "image": "images/dueyvnn-blue-gothic-posters.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "m51ac3f-logo-mark-study",
+      "title": "Logo Mark Study \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Minimal"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "RIO",
+      "image": "images/m51ac3f-logo-mark-study.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "53hcjjc-magazine-cover-redesign",
+      "title": "Magazine Cover Redesign \u2014 Recent",
+      "category": "Editorial",
+      "styles": [
+        "Typographic",
+        "Experimental"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "min",
+      "image": "images/53hcjjc-magazine-cover-redesign.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "slwg0ri-minimal-invoice-design",
+      "title": "Minimal Invoice Design \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Fons Mans",
+      "image": "images/slwg0ri-minimal-invoice-design.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "a6vrl2b-portrait-poster-series",
+      "title": "Portrait Poster Series \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Lorenzo Cabra",
+      "image": "images/a6vrl2b-portrait-poster-series.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "sthlbzr-frozen-card-concept",
+      "title": "Frozen Card Concept \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Tim Gabe",
+      "image": "images/sthlbzr-frozen-card-concept.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "x97ktju-album-carousel-ui",
+      "title": "Album Carousel UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "3D",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "liuyi0922",
+      "image": "images/x97ktju-album-carousel-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "0afvbmx-factory-droid-identity",
+      "title": "Factory Droid Identity \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Retro",
+        "High Contrast"
+      ],
+      "colors": [
+        "Vibrant",
+        "Black &amp; White"
+      ],
+      "creator": "Kyle Anthony Miller",
+      "image": "images/0afvbmx-factory-droid-identity.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "qpuv91r-ramp-stack-campaign",
+      "title": "Ramp Stack Campaign \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Fons Mans",
+      "image": "images/qpuv91r-ramp-stack-campaign.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "n2vc3b4-object-detector-shader",
+      "title": "Object Detector Shader \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Piers Cowburn",
+      "image": "images/n2vc3b4-object-detector-shader.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "llz48sy-visual-stepper-demo",
+      "title": "Visual Stepper Demo \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Nitish Khagwal",
+      "image": "images/llz48sy-visual-stepper-demo.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "6tjky6l-dot-field-motion",
+      "title": "Dot Field Motion \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "Brian",
+      "image": "images/6tjky6l-dot-field-motion.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "dpvtpho-netflix-aims-identity",
+      "title": "Netflix AIMS Identity \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Editorial",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Scott Bair",
+      "image": "images/dpvtpho-netflix-aims-identity.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "1w1flrs-scribble-camera-ui",
+      "title": "Scribble Camera UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "sam",
+      "image": "images/1w1flrs-scribble-camera-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "utd32t8-gradient-pattern",
+      "title": "Gradient Pattern \u2014 Recent",
+      "category": "Illustration",
+      "styles": [
+        "Geometric",
+        "Abstract",
+        "Clean"
+      ],
+      "colors": [
+        "Vibrant",
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "Jerry-Lee Bosmans",
+      "image": "images/utd32t8-gradient-pattern.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "9ufb2j9-page-curl-demo",
+      "title": "Page Curl Demo \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Experimental",
+        "3D"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Abhiram",
+      "image": "images/9ufb2j9-page-curl-demo.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "24dlm62-jarvie-brand-system",
+      "title": "Jarvie Brand System \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "Shane Levine",
+      "image": "images/24dlm62-jarvie-brand-system.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "6l6nbep-industrial-type-studies",
+      "title": "Industrial Type Studies \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "Serge",
+      "image": "images/6l6nbep-industrial-type-studies.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "5l0j6wu-opacity-logo-motion",
+      "title": "Opacity Logo Motion \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Experimental",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient",
+        "Neon"
+      ],
+      "creator": "brian benitez",
+      "image": "images/5l0j6wu-opacity-logo-motion.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "793rg17-gradient-collection",
+      "title": "Gradient Collection \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Basit A. Khan",
+      "image": "images/793rg17-gradient-collection.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "fcpwx3m-radiant-beams",
+      "title": "Radiant Beams \u2014 Recent",
+      "category": "Illustration",
+      "styles": [
+        "Abstract",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "Jorge",
+      "image": "images/fcpwx3m-radiant-beams.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "o50y4q0-fifa-world-cup-posters",
+      "title": "FIFA World Cup Posters \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Retro",
+        "Editorial",
+        "Textured"
+      ],
+      "colors": [
+        "Light",
+        "Gradient",
+        "Muted"
+      ],
+      "creator": "Agu Segu\u00ed",
+      "image": "images/o50y4q0-fifa-world-cup-posters.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "79aiioi-connection-signal",
+      "title": "Connection Signal \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Geometric"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Lorenzo Cabra",
+      "image": "images/79aiioi-connection-signal.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "eq54zcc-living-letters",
+      "title": "Living Letters \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Minimal"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Enzo Manuel Mangano",
+      "image": "images/eq54zcc-living-letters.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "3k5f9jj-typographic-poster-studies",
+      "title": "Typographic Poster Studies \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Pastel"
+      ],
+      "creator": "Tony",
+      "image": "images/3k5f9jj-typographic-poster-studies.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "d0q7bmx-planet-select-motion",
+      "title": "Planet Select Motion \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Experimental",
+        "3D",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Paul Lapkin",
+      "image": "images/d0q7bmx-planet-select-motion.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "requ47g-galaxy-system",
+      "title": "galaXy System \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "aron",
+      "image": "images/requ47g-galaxy-system.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "gb11uv7-iridescent-button-motion",
+      "title": "Iridescent Button Motion \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Experimental",
+        "Clean",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Jakub Wuzik",
+      "image": "images/gb11uv7-iridescent-button-motion.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "el0qw5a-trippy-waitlist-reveal",
+      "title": "Trippy Waitlist Reveal \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Abstract",
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Light",
+        "Gradient"
+      ],
+      "creator": "Jeff Broderick",
+      "image": "images/el0qw5a-trippy-waitlist-reveal.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "jwogjse-boost-post-ui",
+      "title": "Boost Post UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Light"
+      ],
+      "creator": "Jackson",
+      "image": "images/jwogjse-boost-post-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "l6ckg0o-honk-onboarding",
+      "title": "Honk Onboarding \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Honk",
+      "image": "images/l6ckg0o-honk-onboarding.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "5jcqg0y-calculating-burst",
+      "title": "Calculating Burst \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Jakub Wuzik",
+      "image": "images/5jcqg0y-calculating-burst.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "hv27ef2-x-money-card",
+      "title": "X Money Card \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "",
+      "image": "images/hv27ef2-x-money-card.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "wurg7y9-virtual-card-ui",
+      "title": "Virtual Card UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Textured",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Dark",
+        "Light",
+        "Monochrome"
+      ],
+      "creator": "T. Costa",
+      "image": "images/wurg7y9-virtual-card-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "83770on-the-last-dollar",
+      "title": "The Last Dollar \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "Guillaume",
+      "image": "images/83770on-the-last-dollar.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "9rilb9z-voice-settings-ui",
+      "title": "Voice Settings UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "High Contrast",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "ege",
+      "image": "images/9rilb9z-voice-settings-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ob2i8co-refracted-type-motion",
+      "title": "Refracted Type Motion \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Studio Dumbar",
+      "image": "images/ob2i8co-refracted-type-motion.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "hmllsor-half-time",
+      "title": "Half Time \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Neon"
+      ],
+      "creator": "EbubeRPG",
+      "image": "images/hmllsor-half-time.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "upoe7c0-app-icon-set",
+      "title": "App Icon Set \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Geometric",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Katya N.",
+      "image": "images/upoe7c0-app-icon-set.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "qfr9bhg-nike-design-annual",
+      "title": "Nike Design Annual \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Editorial",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "Yung AIGA",
+      "image": "images/qfr9bhg-nike-design-annual.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "vxckqhk-spatial-depth-effect",
+      "title": "Spatial Depth Effect \u2014 Recent",
+      "category": "Illustration",
+      "styles": [
+        "Abstract",
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient",
+        "Neon"
+      ],
+      "creator": "A. Hassan",
+      "image": "images/vxckqhk-spatial-depth-effect.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "r36dnfb-map-discovery-app",
+      "title": "Map Discovery App \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "amoamoamo",
+      "image": "images/r36dnfb-map-discovery-app.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "idm4pun-system-studies",
+      "title": "System Studies \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Brutalist"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Black &amp; White"
+      ],
+      "creator": "Kyle Anthony Miller",
+      "image": "images/idm4pun-system-studies.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "cvhuzrl-wavy-carousel",
+      "title": "Wavy Carousel \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Janum Trivedi",
+      "image": "images/cvhuzrl-wavy-carousel.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "9gpy40a-glossy-toggle",
+      "title": "Glossy Toggle \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "Soft UI"
+      ],
+      "colors": [
+        "Light",
+        "Pastel"
+      ],
+      "creator": "Zayden",
+      "image": "images/9gpy40a-glossy-toggle.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "4v43t3i-framer-ai-sidebar",
+      "title": "Framer AI Sidebar \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "benjamin",
+      "image": "images/4v43t3i-framer-ai-sidebar.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "2elj01x-ticket-reveal",
+      "title": "Ticket Reveal \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Retro",
+        "High Contrast",
+        "Textured"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "the_world",
+      "image": "images/2elj01x-ticket-reveal.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "46zv2lt-blue-horse",
+      "title": "Blue Horse \u2014 Recent",
+      "category": "Illustration",
+      "styles": [
+        "Abstract",
+        "Playful",
+        "Textured"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "^^",
+      "image": "images/46zv2lt-blue-horse.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "z0eie9v-trestle-inc",
+      "title": "Trestle Inc. \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "Jake Dow-Smith",
+      "image": "images/z0eie9v-trestle-inc.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "xxhpr44-trestle-inc",
+      "title": "Trestle Inc. \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Reijo",
+      "image": "images/xxhpr44-trestle-inc.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "bp32wr8-out-of-place",
+      "title": "Out of Place \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Retro",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "MANSOOR",
+      "image": "images/bp32wr8-out-of-place.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "mfayb35-liquid-glass-ui",
+      "title": "Liquid Glass UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Experimental",
+        "High Contrast",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "benjamin",
+      "image": "images/mfayb35-liquid-glass-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "odkvopa-topographic-lines",
+      "title": "Topographic Lines \u2014 Recent",
+      "category": "Illustration",
+      "styles": [
+        "Geometric",
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Martin Strba",
+      "image": "images/odkvopa-topographic-lines.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "b95vlq2-kinetic-letterform",
+      "title": "Kinetic Letterform \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Figma",
+      "image": "images/b95vlq2-kinetic-letterform.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "bed13jq-3d-paint",
+      "title": "3D Paint \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Experimental",
+        "Y2K"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "perfectloop",
+      "image": "images/bed13jq-3d-paint.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "2w23v8l-imposter-game-icon",
+      "title": "Imposter Game Icon \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Matthew Skiles",
+      "image": "images/2w23v8l-imposter-game-icon.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "9cwgtef-industrial-modernization",
+      "title": "Industrial Modernization \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Editorial",
+        "Textured"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "Serge",
+      "image": "images/9cwgtef-industrial-modernization.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "tt8zwxi-compass-icon-ios-27",
+      "title": "Compass Icon iOS 27 \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Abstract",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Apple",
+      "image": "images/tt8zwxi-compass-icon-ios-27.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "snf2gf0-x-toasts",
+      "title": "X Toasts \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Benji Taylor",
+      "image": "images/snf2gf0-x-toasts.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "7ko9qpp-six-bespoke-typefaces",
+      "title": "Six Bespoke Typefaces \u2014 Recent",
+      "category": "Typography",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "Made By Six",
+      "image": "images/7ko9qpp-six-bespoke-typefaces.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "oy5mnw0-diagrams",
+      "title": "Diagrams \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "margo",
+      "image": "images/oy5mnw0-diagrams.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "qnarorr-turboclaim",
+      "title": "TurboClaim \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light",
+        "Pastel"
+      ],
+      "creator": "Mo\u011fuz B\u00fclb\u00fcl",
+      "image": "images/qnarorr-turboclaim.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "yufcmz0-flames-in-glass",
+      "title": "Flames in Glass \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Neon"
+      ],
+      "creator": "Minsang Choi",
+      "image": "images/yufcmz0-flames-in-glass.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "98guloy-le-marais-popup-store",
+      "title": "Le Marais Popup Store \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Textured"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "Sam Stoof",
+      "image": "images/98guloy-le-marais-popup-store.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "why09ef-corgi-times",
+      "title": "Corgi Times \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Playful",
+        "Editorial",
+        "Textured"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light",
+        "Gradient"
+      ],
+      "creator": "Alyx",
+      "image": "images/why09ef-corgi-times.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "3kayfk3-make-interfaces-feel-better",
+      "title": "Make Interfaces Feel Better \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Jakub Krehel",
+      "image": "images/3kayfk3-make-interfaces-feel-better.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "xdsom4o-tatra-house",
+      "title": "Tatra House \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Abstract",
+        "Playful",
+        "Textured"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "Lorenzo Cabra",
+      "image": "images/xdsom4o-tatra-house.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "76whu69-natured-headlines",
+      "title": "Natured Headlines \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Experimental",
+        "Editorial",
+        "Textured"
+      ],
+      "colors": [
+        "Dark",
+        "Muted"
+      ],
+      "creator": "Dom",
+      "image": "images/76whu69-natured-headlines.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "y9t3t04-sticker-01-50",
+      "title": "Sticker.01-50 \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Abstract",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "\u5e02\u5ddd\u592e",
+      "image": "images/y9t3t04-sticker-01-50.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "h0xhuv4-css-count-up-animations",
+      "title": "CSS Count Up Animations \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light",
+        "Monochrome"
+      ],
+      "creator": "yui540",
+      "image": "images/h0xhuv4-css-count-up-animations.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "d9hgagq-songs-to-posters",
+      "title": "Songs to Posters \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Illustrative",
+        "Editorial",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Oliver \u0ceb",
+      "image": "images/d9hgagq-songs-to-posters.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ywybt1k-config-2026",
+      "title": "Config 2026 \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Figma",
+      "image": "images/ywybt1k-config-2026.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "garicnm-agentmail-brand-identity",
+      "title": "AgentMail Brand Identity \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Light"
+      ],
+      "creator": "Joel Rosen",
+      "image": "images/garicnm-agentmail-brand-identity.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "vcivv1x-realistic-page-turn",
+      "title": "Realistic Page Turn \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Kelindi",
+      "image": "images/vcivv1x-realistic-page-turn.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "25nrh9v-flame-in-a-glass",
+      "title": "Flame in a Glass \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Minsang Choi",
+      "image": "images/25nrh9v-flame-in-a-glass.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "q4dp7o4-lil-guys-app-icons",
+      "title": "Lil Guys App Icons \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "3D",
+        "Playful",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Katya N.",
+      "image": "images/q4dp7o4-lil-guys-app-icons.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "nr8sfrh-typography-11-20",
+      "title": "Typography.11-20 \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Minimal"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "\u5e02\u5ddd\u592e",
+      "image": "images/nr8sfrh-typography-11-20.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "xm2fobf-haoqi-wen",
+      "title": "Haoqi Wen \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "3D",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "HaoqiWen",
+      "image": "images/xm2fobf-haoqi-wen.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "j7bjpwq-goodflix",
+      "title": "Goodflix \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Editorial",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Vamsi Batchu",
+      "image": "images/j7bjpwq-goodflix.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "trh860p-gooey-letter-morph",
+      "title": "Gooey Letter Morph \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "Manu",
+      "image": "images/trh860p-gooey-letter-morph.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "9m51f1y-button-pile",
+      "title": "Button Pile \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "Rauno Freiberg",
+      "image": "images/9m51f1y-button-pile.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "4gt05vk-dialkit-1-3",
+      "title": "DialKit 1.3 \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Josh Puckett",
+      "image": "images/4gt05vk-dialkit-1-3.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "sjiaq5j-holographic-ticket",
+      "title": "Holographic Ticket \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Experimental",
+        "3D",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "the_world",
+      "image": "images/sjiaq5j-holographic-ticket.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "k30jz40-logo-collection",
+      "title": "Logo Collection \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light",
+        "Pastel"
+      ],
+      "creator": "Lance",
+      "image": "images/k30jz40-logo-collection.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "r20q235-fragments-in-motion",
+      "title": "Fragments in Motion \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Geometric",
+        "3D",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Siddhant Jaokar",
+      "image": "images/r20q235-fragments-in-motion.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ujj4vkv-mort-creative-direction",
+      "title": "Mort Creative Direction \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Minimal",
+        "Editorial"
+      ],
+      "colors": [
+        "Light",
+        "Muted"
+      ],
+      "creator": "",
+      "image": "images/ujj4vkv-mort-creative-direction.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "b2j86jc-iridescent-foil-effect",
+      "title": "Iridescent Foil Effect \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Abstract",
+        "Experimental",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Light",
+        "Gradient"
+      ],
+      "creator": "JP",
+      "image": "images/b2j86jc-iridescent-foil-effect.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "finw3p9-framer-3-0-icons",
+      "title": "Framer 3.0 Icons \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "benjamin",
+      "image": "images/finw3p9-framer-3-0-icons.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "44isz13-ai-data-mesh",
+      "title": "AI Data Mesh \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Light",
+        "Monochrome"
+      ],
+      "creator": "andres",
+      "image": "images/44isz13-ai-data-mesh.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "8xteq7j-credit-card-concept",
+      "title": "Credit Card Concept \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Borys",
+      "image": "images/8xteq7j-credit-card-concept.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "jotjvo7-css-hover-reveal",
+      "title": "CSS Hover Reveal \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "jhey \u0295\u2022\u1d25\u2022\u0294",
+      "image": "images/jotjvo7-css-hover-reveal.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "a58atg5-leading-and-measure",
+      "title": "Leading and Measure \u2014 Recent",
+      "category": "Typography",
+      "styles": [
+        "Typographic",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Josh Puckett",
+      "image": "images/a58atg5-leading-and-measure.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "rpngpoy-creative-reference-library",
+      "title": "Creative Reference Library \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Typographic",
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Bimo Tri. P",
+      "image": "images/rpngpoy-creative-reference-library.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "d1hsofz-henry-labs",
+      "title": "Henry Labs \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Abstract",
+        "Clean",
+        "3D",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "Daksh",
+      "image": "images/d1hsofz-henry-labs.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "hkdxzbf-guillaume-portfolio",
+      "title": "Guillaume Portfolio \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "Guillaume",
+      "image": "images/hkdxzbf-guillaume-portfolio.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "2891q5f-bmrks-cmdk-oklch",
+      "title": "bmrks, cmdk, oklch \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Minimal",
+        "Playful",
+        "Organic"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Lance",
+      "image": "images/2891q5f-bmrks-cmdk-oklch.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "44itrhx-caption-controls-ui",
+      "title": "Caption Controls UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light",
+        "Pastel"
+      ],
+      "creator": "max.jpg",
+      "image": "images/44itrhx-caption-controls-ui.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "k90fmqh-tacit-labs-brand",
+      "title": "Tacit Labs Brand \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Textured"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "Tacit Labs",
+      "image": "images/k90fmqh-tacit-labs-brand.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "0w22k4n-workout-in-3d",
+      "title": "Workout in 3D \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "Hieu Dinh",
+      "image": "images/0w22k4n-workout-in-3d.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "n07wljf-framer-ask-me",
+      "title": "Framer /ask-me \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Abstract",
+        "Minimal",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Joran Entjes",
+      "image": "images/n07wljf-framer-ask-me.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "x3z61z8-wip-logo",
+      "title": "WIP Logo \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "Drice",
+      "image": "images/x3z61z8-wip-logo.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ph5hzie-wabi",
+      "title": "Wabi \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Experimental",
+        "Minimal",
+        "Clean",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "wabi",
+      "image": "images/ph5hzie-wabi.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "eoi2dlq-organic-modulation",
+      "title": "Organic Modulation \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Black &amp; White"
+      ],
+      "creator": "Sha",
+      "image": "images/eoi2dlq-organic-modulation.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "9c2gwkn-spring-animation-navigation-ui",
+      "title": "Spring animation navigation UI \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/9c2gwkn-spring-animation-navigation-ui.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "rprjlcg-nomad-systems-label-design",
+      "title": "Nomad Systems Label design \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Minimal",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "",
+      "image": "images/rprjlcg-nomad-systems-label-design.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "om75ghd-doron-supply-rebrand",
+      "title": "Doron Supply Rebrand \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Editorial",
+        "High Contrast",
+        "Textured"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "",
+      "image": "images/om75ghd-doron-supply-rebrand.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "i7wow0d-ando",
+      "title": "Ando \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/i7wow0d-ando.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "zek7cpj-means-methods",
+      "title": "Means &amp; Methods \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Josh Puckett",
+      "image": "images/zek7cpj-means-methods.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "xb5b2cn-homemade-birthday-invite",
+      "title": "Homemade Birthday Invite \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "",
+      "image": "images/xb5b2cn-homemade-birthday-invite.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "wjze8tp-noble-machines-rebrand",
+      "title": "Noble Machines Rebrand \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "",
+      "image": "images/wjze8tp-noble-machines-rebrand.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "3gfph72-framer-3-0",
+      "title": "Framer 3.0 \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Neon"
+      ],
+      "creator": "",
+      "image": "images/3gfph72-framer-3-0.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "o28e7vc-apple-intelligence-animation",
+      "title": "Apple Intelligence Animation \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Abstract"
+      ],
+      "colors": [
+        "Dark",
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "Apple",
+      "image": "images/o28e7vc-apple-intelligence-animation.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "olaobds-atlas-for-iphone",
+      "title": "Atlas for iPhone \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/olaobds-atlas-for-iphone.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "x6y67l6-immersive-ar-typography-exploration",
+      "title": "Immersive AR Typography Exploration \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "3D",
+        "High Contrast"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/x6y67l6-immersive-ar-typography-exploration.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "k15rn3o-eve",
+      "title": "Eve \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Minimal",
+        "3D",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "",
+      "image": "images/k15rn3o-eve.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "8s35cu1-grids-make-everything-easier",
+      "title": "Grids Make Everything Easier \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "Editorial"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/8s35cu1-grids-make-everything-easier.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "mkozhk7-3d-image-globe",
+      "title": "3D Image Globe \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/mkozhk7-3d-image-globe.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "0h0clcf-3d-tornado-card-stream",
+      "title": "3D Tornado Card Stream \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "",
+      "image": "images/0h0clcf-3d-tornado-card-stream.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "69azqa8-framer-3-0-teaser",
+      "title": "Framer 3.0 Teaser \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/69azqa8-framer-3-0-teaser.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "3ohfgr3-ultra-op-1-robotics-identity",
+      "title": "Ultra OP-1 Robotics Identity \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Kyle Anthony Miller",
+      "image": "images/3ohfgr3-ultra-op-1-robotics-identity.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "o7r25ux-stampstack",
+      "title": "Stampstack \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Geometric",
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/o7r25ux-stampstack.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "hdsvc27-webgl-interactive-explorer",
+      "title": "WebGL Interactive Explorer \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Geometric",
+        "Abstract",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/hdsvc27-webgl-interactive-explorer.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "8827h55-ios-27-siri-animation",
+      "title": "iOS 27 Siri Animation \u2014 Recent",
+      "category": "Product",
+      "styles": [
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "Apple",
+      "image": "images/8827h55-ios-27-siri-animation.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "vw0jxf0-siri-on-apple-vision-pro",
+      "title": "Siri on Apple Vision Pro \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Experimental",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Apple",
+      "image": "images/vw0jxf0-siri-on-apple-vision-pro.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ovghzcw-cursor-compile-26",
+      "title": "Cursor Compile 26 \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Abstract",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/ovghzcw-cursor-compile-26.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "9cl5xr5-app-icons",
+      "title": "App Icons \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Clean",
+        "3D",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Katya N.",
+      "image": "images/9cl5xr5-app-icons.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "j23nhl0-recent-design-assets",
+      "title": "Recent Design Assets \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Clean"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/j23nhl0-recent-design-assets.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "cmvv5l1-recent-logos-collection",
+      "title": "Recent Logos Collection \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "",
+      "image": "images/cmvv5l1-recent-logos-collection.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "j5731r1-encrypter",
+      "title": "Encrypter \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "Reijo",
+      "image": "images/j5731r1-encrypter.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "01pzlu8-travel-memories-app-icon",
+      "title": "Travel Memories App Icon \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Muted"
+      ],
+      "creator": "Katya N.",
+      "image": "images/01pzlu8-travel-memories-app-icon.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "srv5y5e-burberry-stamp-exploration",
+      "title": "Burberry Stamp Exploration \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Textured"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "",
+      "image": "images/srv5y5e-burberry-stamp-exploration.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "u2g5him-cyanotype-fish-vortex",
+      "title": "Cyanotype Fish Vortex \u2014 Recent",
+      "category": "Illustration",
+      "styles": [
+        "Abstract",
+        "Illustrative",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "",
+      "image": "images/u2g5him-cyanotype-fish-vortex.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "9ngpa7v-good-air-india",
+      "title": "Good Air India \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/9ngpa7v-good-air-india.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "r01g0hc-curved-browser-tabs",
+      "title": "Curved Browser Tabs \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/r01g0hc-curved-browser-tabs.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "hl2n9mb-the-last-scroll",
+      "title": "The Last Scroll \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Abstract",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient",
+        "Monochrome",
+        "Neon"
+      ],
+      "creator": "",
+      "image": "images/hl2n9mb-the-last-scroll.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ci0kue8-family-inspired-trash-interaction",
+      "title": "Family-Inspired Trash Interaction \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Soft UI"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/ci0kue8-family-inspired-trash-interaction.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ew0spl2-siri-light-reflection",
+      "title": "Siri Light Reflection \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean",
+        "3D",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Light",
+        "Gradient"
+      ],
+      "creator": "Apple",
+      "image": "images/ew0spl2-siri-light-reflection.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ltfrzqh-creature-app-icon-explorations",
+      "title": "Creature App Icon Explorations \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Clean",
+        "3D",
+        "Playful",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light",
+        "Pastel"
+      ],
+      "creator": "",
+      "image": "images/ltfrzqh-creature-app-icon-explorations.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "s6itzal-interfaces-stamp-card-builder",
+      "title": "Interfaces Stamp Card Builder \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Jakub Krehel",
+      "image": "images/s6itzal-interfaces-stamp-card-builder.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "p19o2pw-knicks-championship-posters",
+      "title": "Knicks Championship Posters \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Retro",
+        "Playful",
+        "Textured"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Oliver \u0ceb",
+      "image": "images/p19o2pw-knicks-championship-posters.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "pco7kxu-sona-music-protocol-identity",
+      "title": "Sona Music Protocol Identity \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "",
+      "image": "images/pco7kxu-sona-music-protocol-identity.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "6cz6i4i-airbrush-typography",
+      "title": "Airbrush Typography \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Neon"
+      ],
+      "creator": "",
+      "image": "images/6cz6i4i-airbrush-typography.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "log5nr0-spcx-logo-warp-speed",
+      "title": "SPCX Logo Warp Speed \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Alyx",
+      "image": "images/log5nr0-spcx-logo-warp-speed.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "c6vkvqy-woven-generative-typeface",
+      "title": "Woven Generative Typeface \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Illustrative",
+        "Textured"
+      ],
+      "colors": [
+        "Light",
+        "Muted"
+      ],
+      "creator": "",
+      "image": "images/c6vkvqy-woven-generative-typeface.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "5z7mtjx-receipt-style-studio-invoice",
+      "title": "Receipt-Style Studio Invoice \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "High Contrast"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Monochrome"
+      ],
+      "creator": "",
+      "image": "images/5z7mtjx-receipt-style-studio-invoice.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ze7i7wm-spacex-ipo-posters",
+      "title": "SpaceX IPO Posters \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Editorial",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "Oliver \u0ceb",
+      "image": "images/ze7i7wm-spacex-ipo-posters.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "furku0z-chatgpt-images-billboards",
+      "title": "ChatGPT Images Billboards \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/furku0z-chatgpt-images-billboards.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "phi4abz-ai-generated-posters",
+      "title": "AI Generated Posters \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "",
+      "image": "images/phi4abz-ai-generated-posters.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "4pq08kl-nikeair-lab-exhibition-posters",
+      "title": "NikeAir_Lab Exhibition Posters \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Abstract",
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient",
+        "Neon"
+      ],
+      "creator": "Yung AIGA",
+      "image": "images/4pq08kl-nikeair-lab-exhibition-posters.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "npgxz8v-studio-seven-agency-archive",
+      "title": "Studio Seven Agency Archive \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/npgxz8v-studio-seven-agency-archive.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "l0jwq9m-card-component",
+      "title": "Card Component \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/l0jwq9m-card-component.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "i9vazab-gradient-strips",
+      "title": "Gradient Strips \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/i9vazab-gradient-strips.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "84p1vkw-seed-packet",
+      "title": "Seed Packet \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/84p1vkw-seed-packet.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "egiqsjf-slot-text-motion-library",
+      "title": "Slot-Text Motion Library \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/egiqsjf-slot-text-motion-library.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "4473ijd-robinhood-ipo-access",
+      "title": "Robinhood IPO Access \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/4473ijd-robinhood-ipo-access.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "353a943-rewind-room-posters",
+      "title": "Rewind Room Posters \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "Playful",
+        "Illustrative",
+        "Textured"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "",
+      "image": "images/353a943-rewind-room-posters.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "96xbnko-wild-rendered",
+      "title": "Wild Rendered \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Lorenzo Cabra",
+      "image": "images/96xbnko-wild-rendered.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "bi55rho-grinta-luxe-branding",
+      "title": "Grinta Luxe Branding \u2014 Recent",
+      "category": "Packaging",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "Guillaume",
+      "image": "images/bi55rho-grinta-luxe-branding.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zgannql-omou-stamp-characters",
+      "title": "Omou Stamp Characters \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/zgannql-omou-stamp-characters.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "uilo6kx-thunderstone-specimen",
+      "title": "Thunderstone Specimen \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Neon"
+      ],
+      "creator": "",
+      "image": "images/uilo6kx-thunderstone-specimen.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "a3ydqaw-a-happier-404-state",
+      "title": "A Happier 404 State \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Minimal",
+        "Clean",
+        "Illustrative"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/a3ydqaw-a-happier-404-state.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "wt4nuxb-timeframe-slider",
+      "title": "Timeframe Slider \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/wt4nuxb-timeframe-slider.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "hn3uksb-stamps-brand-identity",
+      "title": "Stamps Brand Identity \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Retro",
+        "Playful",
+        "Textured"
+      ],
+      "colors": [
+        "Dark",
+        "Muted"
+      ],
+      "creator": "Sam Stoof",
+      "image": "images/hn3uksb-stamps-brand-identity.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "yd3atiy-highlighters",
+      "title": "Highlighters \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/yd3atiy-highlighters.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "q4bjxh6-composio-electric-brand-system",
+      "title": "Composio Electric Brand System \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Neon"
+      ],
+      "creator": "",
+      "image": "images/q4bjxh6-composio-electric-brand-system.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "sfm76e1-markie-dropdown",
+      "title": "Markie Dropdown \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Soft UI"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/sfm76e1-markie-dropdown.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "pzuxff0-brass-hands-showreel",
+      "title": "Brass Hands Showreel \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Retro",
+        "Editorial",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Kyle Anthony Miller",
+      "image": "images/pzuxff0-brass-hands-showreel.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "iyjn3tg-glass-toolbar",
+      "title": "Glass Toolbar \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Soft UI"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/iyjn3tg-glass-toolbar.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "i2qnivc-folio-site-layouts",
+      "title": "Folio Site Layouts \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/i2qnivc-folio-site-layouts.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ults62t-ios-27-emergency-sos-slider",
+      "title": "iOS 27 Emergency SOS Slider \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Neon"
+      ],
+      "creator": "Apple",
+      "image": "images/ults62t-ios-27-emergency-sos-slider.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "34jwytn-ramp-stack-explorations",
+      "title": "Ramp Stack Explorations \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Light",
+        "Pastel"
+      ],
+      "creator": "",
+      "image": "images/34jwytn-ramp-stack-explorations.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "prkf39n-photo-library-into-mosaic-art",
+      "title": "Photo Library Into Mosaic Art \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Enzo Manuel Mangano",
+      "image": "images/prkf39n-photo-library-into-mosaic-art.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "vg8ncea-milano-design-week-2026",
+      "title": "Milano Design Week 2026 \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Black &amp; White"
+      ],
+      "creator": "Yung AIGA",
+      "image": "images/vg8ncea-milano-design-week-2026.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "00aws7d-slot-text-animation-library",
+      "title": "Slot-Text Animation Library \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "",
+      "image": "images/00aws7d-slot-text-animation-library.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "cw2vnxt-folder-animation-in-framer",
+      "title": "Folder Animation in Framer \u2014 Recent",
+      "category": "Product",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "",
+      "image": "images/cw2vnxt-folder-animation-in-framer.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "tdlct6a-moodboard-animation",
+      "title": "Moodboard Animation \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light",
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/tdlct6a-moodboard-animation.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "lp2oq7p-clocks-liquid-glass",
+      "title": "Clocks Liquid Glass \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Abstract",
+        "Glassmorphism"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/lp2oq7p-clocks-liquid-glass.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "vrioaas-portal-dither-study",
+      "title": "Portal Dither Study \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "",
+      "image": "images/vrioaas-portal-dither-study.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "x28hyxb-poetic-brand-identity",
+      "title": "Poetic Brand Identity \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/x28hyxb-poetic-brand-identity.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "7acnr3e-morphing-404-robot",
+      "title": "Morphing 404 Robot \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/7acnr3e-morphing-404-robot.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "g9qd85s-the-cash-app-wand",
+      "title": "The Cash App Wand \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Clean",
+        "3D",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/g9qd85s-the-cash-app-wand.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "o0xdpho-patch",
+      "title": "Patch \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Clean",
+        "3D",
+        "Playful",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/o0xdpho-patch.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "kgpcnbr-stap-cc-mobile-app",
+      "title": "STAP.CC Mobile App \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/kgpcnbr-stap-cc-mobile-app.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "cqmicuo-custom-ad-library-interface",
+      "title": "Custom Ad Library Interface \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Clean"
+      ],
+      "colors": [
+        "Light"
+      ],
+      "creator": "",
+      "image": "images/cqmicuo-custom-ad-library-interface.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "clatf1m-portal-landscape-renders",
+      "title": "Portal Landscape Renders \u2014 Recent",
+      "category": "3D",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/clatf1m-portal-landscape-renders.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "0fvzm3h-salmon-typography",
+      "title": "Salmon Typography \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Typographic",
+        "Abstract",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "",
+      "image": "images/0fvzm3h-salmon-typography.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "sm4t2bq-vercel-agent-snake",
+      "title": "Vercel Agent Snake \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Rauno Freiberg",
+      "image": "images/sm4t2bq-vercel-agent-snake.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "k3r5u5k-milana-app-icon",
+      "title": "Milana App Icon \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "3D",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/k3r5u5k-milana-app-icon.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "o5zj037-aave-graph-markers",
+      "title": "Aave Graph Markers \u2014 Recent",
+      "category": "Interface",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light",
+        "Pastel"
+      ],
+      "creator": "",
+      "image": "images/o5zj037-aave-graph-markers.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ius9quu-gradient-explorations-for-lovable",
+      "title": "Gradient Explorations for Lovable \u2014 Recent",
+      "category": "Illustration",
+      "styles": [
+        "Geometric",
+        "Abstract",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "",
+      "image": "images/ius9quu-gradient-explorations-for-lovable.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "mlulao4-new-sf-symbols-icon-set",
+      "title": "New SF Symbols Icon Set \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light",
+        "Monochrome"
+      ],
+      "creator": "Apple",
+      "image": "images/mlulao4-new-sf-symbols-icon-set.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "oobmd44-glimm-documentation-site",
+      "title": "Glimm Documentation Site \u2014 Recent",
+      "category": "Web",
+      "styles": [
+        "Abstract",
+        "Experimental",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Light",
+        "Gradient"
+      ],
+      "creator": "",
+      "image": "images/oobmd44-glimm-documentation-site.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "ca1gihc-kinetic-energy-visualization",
+      "title": "Kinetic Energy Visualization \u2014 Recent",
+      "category": "Motion",
+      "styles": [
+        "Abstract",
+        "Experimental"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Brian",
+      "image": "images/ca1gihc-kinetic-energy-visualization.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "7yio1ee-shopify-design",
+      "title": "Shopify Design \u2014 Recent",
+      "category": "Technology",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Large Type",
+        "Long Scrolling"
+      ],
+      "colors": [],
+      "creator": "shopify.design",
+      "image": "images/7yio1ee-shopify-design.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "304vxat-corporate-wellness-satire",
+      "title": "Corporate Wellness Satire \u2014 Recent",
+      "category": "Print",
+      "styles": [
+        "Typographic",
+        "Playful",
+        "Illustrative",
+        "Editorial"
+      ],
+      "colors": [
+        "Vibrant",
+        "Light"
+      ],
+      "creator": "Oliver \u0ceb",
+      "image": "images/304vxat-corporate-wellness-satire.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "z52y4qn-juniq-brand-identity",
+      "title": "Juniq Brand Identity \u2014 Recent",
+      "category": "Branding",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Editorial",
+        "High Contrast"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "",
+      "image": "images/z52y4qn-juniq-brand-identity.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "yqc9ady-displace",
+      "title": "Displace \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Interactive",
+        "Animation",
+        "Dark"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "displace.agency",
+      "image": "images/yqc9ady-displace.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "erz4438-augen",
+      "title": "Augen \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Big Background Image",
+        "Large Type",
+        "Long Scrolling"
+      ],
+      "colors": [],
+      "creator": "augen.pro",
+      "image": "images/erz4438-augen.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "m3vqhz2-x-advertising",
+      "title": "X Advertising \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Animation",
+        "Dark"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "business.x.com",
+      "image": "images/m3vqhz2-x-advertising.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "fjoqfqm-gregor-collienne",
+      "title": "Gregor Collienne \u2014 Recent",
+      "category": "Portfolio",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [],
+      "creator": "gregorcollienne.com",
+      "image": "images/fjoqfqm-gregor-collienne.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "1s74lok-becane-paris",
+      "title": "Becane Paris \u2014 Recent",
+      "category": "Ecommerce",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [],
+      "creator": "becaneparis.com",
+      "image": "images/1s74lok-becane-paris.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "mysyrbt-interfere",
+      "title": "Interfere \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Editorial"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "interfere.com",
+      "image": "images/mysyrbt-interfere.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "6wmr7uw-nothing-to-watch",
+      "title": "Nothing to Watch \u2014 Recent",
+      "category": "Entertainment",
+      "styles": [
+        "3D",
+        "Interactive",
+        "Animation"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "nothing-to-watch.port80.ch",
+      "image": "images/6wmr7uw-nothing-to-watch.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "kj4b7fu-shopify-editions",
+      "title": "Shopify Editions \u2014 Recent",
+      "category": "Ecommerce",
+      "styles": [
+        "Typographic",
+        "Animation",
+        "Big Background Image",
+        "Editorial"
+      ],
+      "colors": [],
+      "creator": "shopify.com",
+      "image": "images/kj4b7fu-shopify-editions.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "r4jmjhc-shopify-editions-spring-26",
+      "title": "Shopify Editions Spring \u201926 \u2014 Recent",
+      "category": "Ecommerce",
+      "styles": [
+        "Experimental",
+        "3D",
+        "Interactive",
+        "Animation",
+        "Large Type",
+        "Editorial",
+        "Big Background Video"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "shopify.com",
+      "image": "images/r4jmjhc-shopify-editions-spring-26.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "gxi9ddp-podium",
+      "title": "Podium \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Long Scrolling"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "podium.global",
+      "image": "images/gxi9ddp-podium.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "i1mq7nk-meech213",
+      "title": "Meech213 \u2014 Recent",
+      "category": "Portfolio",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [],
+      "creator": "meech213.com",
+      "image": "images/i1mq7nk-meech213.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "xa3v96i-icebug",
+      "title": "Icebug \u2014 Recent",
+      "category": "Ecommerce",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Big Background Image",
+        "Large Type",
+        "Editorial"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "icebug.com",
+      "image": "images/xa3v96i-icebug.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "9b18jw0-harry-atkins",
+      "title": "Harry Atkins \u2014 Recent",
+      "category": "Portfolio",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "harryjatkins.com",
+      "image": "images/9b18jw0-harry-atkins.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "rlgsqpq-astro-dither",
+      "title": "Astro Dither \u2014 Recent",
+      "category": "Art",
+      "styles": [
+        "Experimental",
+        "3D",
+        "Interactive",
+        "Animation"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "astrodither.robertborghesi.is",
+      "image": "images/rlgsqpq-astro-dither.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "sayzd67-cathy-dolle",
+      "title": "Cathy Dolle \u2014 Recent",
+      "category": "Portfolio",
+      "styles": [
+        "Experimental",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [],
+      "creator": "cathydolle.com",
+      "image": "images/sayzd67-cathy-dolle.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "22utv8y-area-technology",
+      "title": "Area Technology \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Experimental",
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Animation",
+        "Big Background Image",
+        "Large Type"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "area.tech",
+      "image": "images/22utv8y-area-technology.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "si1eikw-belen-jones",
+      "title": "Belen Jones \u2014 Recent",
+      "category": "Portfolio",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "3D",
+        "Interactive",
+        "Editorial"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "belenjones.com",
+      "image": "images/si1eikw-belen-jones.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "chfdsc3-silo",
+      "title": "Silo \u2014 Recent",
+      "category": "Ecommerce",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Interactive",
+        "Big Background Video"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Muted"
+      ],
+      "creator": "silosilosilo.com",
+      "image": "images/chfdsc3-silo.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "bxucrd4-aside",
+      "title": "Aside \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Interactive",
+        "Animation",
+        "Big Background Image",
+        "Light"
+      ],
+      "colors": [
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "aside.com",
+      "image": "images/bxucrd4-aside.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "fy46ezj-orior-ai",
+      "title": "Orior AI \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Large Type"
+      ],
+      "colors": [],
+      "creator": "oriorai.com",
+      "image": "images/fy46ezj-orior-ai.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "bimlbnk-avara",
+      "title": "Avara \u2014 Recent",
+      "category": "Web3",
+      "styles": [
+        "Minimal",
+        "Playful",
+        "Interactive",
+        "Animation"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "avara.xyz",
+      "image": "images/bimlbnk-avara.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "1of4fz4-dirt",
+      "title": "dirt \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "Interactive",
+        "Animation",
+        "Big Background Image",
+        "Large Type",
+        "Editorial"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "dirtverse.co",
+      "image": "images/1of4fz4-dirt.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "cxrtfmi-aave",
+      "title": "Aave \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Big Background Image",
+        "Big Background Video",
+        "Long Scrolling"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "aave.com",
+      "image": "images/cxrtfmi-aave.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "4hdoto0-topology",
+      "title": "Topology \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Experimental",
+        "Minimal",
+        "3D",
+        "Interactive",
+        "Animation"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "topology.vc",
+      "image": "images/4hdoto0-topology.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "pw6bwd5-pacome-pertant",
+      "title": "Pac\u00f4me Pertant \u2014 Recent",
+      "category": "Portfolio",
+      "styles": [
+        "Experimental",
+        "Minimal",
+        "Playful",
+        "Interactive",
+        "Animation",
+        "Large Type",
+        "Big Background Video"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "pacomepertant.com",
+      "image": "images/pw6bwd5-pacome-pertant.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "dmlu08p-we",
+      "title": "We \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Editorial"
+      ],
+      "colors": [],
+      "creator": "we-are.mx",
+      "image": "images/dmlu08p-we.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "cn91uhn-ragged-edge",
+      "title": "Ragged Edge \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "raggededge.com",
+      "image": "images/cn91uhn-ragged-edge.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "5sgwo6x-contra",
+      "title": "Contra \u2014 Recent",
+      "category": "Community",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [],
+      "creator": "contra.com",
+      "image": "images/5sgwo6x-contra.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "me1vq8t-mintlify",
+      "title": "Mintlify \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Animation",
+        "Long Scrolling"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "mintlify.com",
+      "image": "images/me1vq8t-mintlify.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "jsz1o56-ragged-edge",
+      "title": "Ragged Edge \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Minimal",
+        "Clean",
+        "Playful",
+        "Animation",
+        "Large Type",
+        "Dark",
+        "Long Scrolling"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "raggededge.com",
+      "image": "images/jsz1o56-ragged-edge.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "1tlhktw-ingamana",
+      "title": "Ingamana \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Light",
+        "Black &amp; White"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "ingamana.com",
+      "image": "images/1tlhktw-ingamana.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "iwn6tqm-brightscout",
+      "title": "Brightscout \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Muted"
+      ],
+      "creator": "brightscout.com",
+      "image": "images/iwn6tqm-brightscout.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "4dr81kx-runner",
+      "title": "Runner \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Editorial",
+        "Black &amp; White"
+      ],
+      "colors": [
+        "Muted"
+      ],
+      "creator": "runner.now",
+      "image": "images/4dr81kx-runner.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "v1vzgza-notion",
+      "title": "Notion \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [],
+      "creator": "notion.com",
+      "image": "images/v1vzgza-notion.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "l0gvyr4-puck",
+      "title": "Puck \u2014 Recent",
+      "category": "Community",
+      "styles": [
+        "Clean",
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "careerpuck.com",
+      "image": "images/l0gvyr4-puck.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "573f7cd-mobbin",
+      "title": "Mobbin \u2014 Recent",
+      "category": "Product",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Grid"
+      ],
+      "colors": [],
+      "creator": "mobbin.com",
+      "image": "images/573f7cd-mobbin.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "hlcf75a-paper",
+      "title": "Paper \u2014 Recent",
+      "category": "Product",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Grid"
+      ],
+      "colors": [],
+      "creator": "paper.design",
+      "image": "images/hlcf75a-paper.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "dzjioj7-steel",
+      "title": "Steel \u2014 Recent",
+      "category": "Technology",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "3D",
+        "Dark"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "steel.dev",
+      "image": "images/dzjioj7-steel.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "b1hu8sh-rre",
+      "title": "RRE \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Typographic"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "rre.com",
+      "image": "images/b1hu8sh-rre.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "cj8u37m-granola",
+      "title": "Granola \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Typographic",
+        "Colourful",
+        "Editorial"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "granola.ai",
+      "image": "images/cj8u37m-granola.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "g31uk1n-flim",
+      "title": "Flim \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Grid"
+      ],
+      "colors": [],
+      "creator": "flim.ai",
+      "image": "images/g31uk1n-flim.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "plxzywb-opus",
+      "title": "opus \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Interactive"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "opus.so",
+      "image": "images/plxzywb-opus.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "bbmh3k2-chutes",
+      "title": "Chutes \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "3D",
+        "Colourful",
+        "Dark"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "chutes.ai",
+      "image": "images/bbmh3k2-chutes.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "p7kbc1q-handhold",
+      "title": "Handhold \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Light"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "handhold.io",
+      "image": "images/p7kbc1q-handhold.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "on9ey9n-warp",
+      "title": "Warp \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "warp.dev",
+      "image": "images/on9ey9n-warp.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "pakrpmj-dirt",
+      "title": "Dirt \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "dirtverse.co",
+      "image": "images/pakrpmj-dirt.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "q8qm4rh-steno-ai",
+      "title": "Steno.ai \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Earthy"
+      ],
+      "creator": "steno.ai",
+      "image": "images/q8qm4rh-steno-ai.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "nbozwhy-defiant",
+      "title": "Defiant \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Editorial",
+        "3D Illustration",
+        "Dark"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Monochrome"
+      ],
+      "creator": "defiant.vc",
+      "image": "images/nbozwhy-defiant.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "8j16dzl-p-cv",
+      "title": "P.CV \u2014 Recent",
+      "category": "Portfolio",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Black &amp; White"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "p.cv",
+      "image": "images/8j16dzl-p-cv.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "326mvbu-sketch",
+      "title": "Sketch \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "sketch.com",
+      "image": "images/326mvbu-sketch.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "nvtaa3v-opal-electronics",
+      "title": "Opal Electronics \u2014 Recent",
+      "category": "Technology",
+      "styles": [
+        "Experimental",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Dark",
+        "Muted"
+      ],
+      "creator": "op.al",
+      "image": "images/nvtaa3v-opal-electronics.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "hv2famb-infinite-machine",
+      "title": "Infinite Machine \u2014 Recent",
+      "category": "Product",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Vibrant",
+        "Black &amp; White"
+      ],
+      "creator": "infinitemachine.com",
+      "image": "images/hv2famb-infinite-machine.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "l0uysp1-framer",
+      "title": "Framer \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "3D",
+        "Interactive"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "framer.com",
+      "image": "images/l0uysp1-framer.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "ejg4nut-clay",
+      "title": "Clay \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Clean",
+        "3D",
+        "Playful",
+        "Illustrative",
+        "Textured"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "clay.com",
+      "image": "images/ejg4nut-clay.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "huprmuk-attio",
+      "title": "Attio \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "attio.com",
+      "image": "images/huprmuk-attio.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "ps5kedn-internets-gashapon",
+      "title": "Internets Gashapon \u2014 Recent",
+      "category": "Entertainment",
+      "styles": [
+        "Retro",
+        "3D",
+        "Playful",
+        "Interactive",
+        "Animation"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "internetsgashapon.com",
+      "image": "images/ps5kedn-internets-gashapon.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "u1g29vl-basement-studio",
+      "title": "basement.studio \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Retro",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "basement.studio",
+      "image": "images/u1g29vl-basement-studio.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "0k3qtrw-bakken-baeck",
+      "title": "Bakken &amp; Baeck \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Playful",
+        "Colourful",
+        "Illustrative",
+        "Editorial"
+      ],
+      "colors": [
+        "Vibrant",
+        "Neon"
+      ],
+      "creator": "bakkenbaeck.com",
+      "image": "images/0k3qtrw-bakken-baeck.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "rhwzsle-lovi",
+      "title": "Lovi \u2014 Recent",
+      "category": "Health",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Light"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "lovi.care",
+      "image": "images/rhwzsle-lovi.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "24qvwrl-60fps-design",
+      "title": "60fps.design \u2014 Recent",
+      "category": "Product",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Illustrative"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Muted"
+      ],
+      "creator": "60fps.design",
+      "image": "images/24qvwrl-60fps-design.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "ooym34r-fin",
+      "title": "Fin \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "3D",
+        "3D Illustration"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Muted"
+      ],
+      "creator": "fin.ai",
+      "image": "images/ooym34r-fin.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "dqmftur-shopify-editions",
+      "title": "Shopify Editions \u2014 Recent",
+      "category": "Ecommerce",
+      "styles": [
+        "Playful",
+        "Illustrative",
+        "Editorial"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "shopify.com",
+      "image": "images/dqmftur-shopify-editions.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "nfdajoe-twelvelabs",
+      "title": "TwelveLabs \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Dark"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "twelvelabs.io",
+      "image": "images/nfdajoe-twelvelabs.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "kzfxhrf-cash-app",
+      "title": "Cash App \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Playful",
+        "Illustrative",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant",
+        "Neon"
+      ],
+      "creator": "cash.app",
+      "image": "images/kzfxhrf-cash-app.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "0wo3ann-norgram",
+      "title": "Norgram \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Minimal"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "norgram.co",
+      "image": "images/0wo3ann-norgram.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "gxdyq10-magma",
+      "title": "Magma \u2014 Recent",
+      "category": "Music",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Organic"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "magmamusicagency.com",
+      "image": "images/gxdyq10-magma.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "go402gs-new-genre",
+      "title": "New Genre \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "3D Illustration"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "newgenre.studio",
+      "image": "images/go402gs-new-genre.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "h7ljggb-ribbit",
+      "title": "Ribbit \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Playful",
+        "Colourful",
+        "3D Illustration"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "ribbit.dk",
+      "image": "images/h7ljggb-ribbit.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "nvg7rah-dia",
+      "title": "Dia \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Dark"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Gradient"
+      ],
+      "creator": "diabrowser.com",
+      "image": "images/nvg7rah-dia.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "bxiebmb-cosmos",
+      "title": "Cosmos \u2014 Recent",
+      "category": "Product",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Animation"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Monochrome"
+      ],
+      "creator": "cosmos.so",
+      "image": "images/bxiebmb-cosmos.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "pl1e6bi-denim",
+      "title": "Denim \u2014 Recent",
+      "category": "Music",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Playful",
+        "Colourful",
+        "Editorial"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Denim",
+      "image": "images/pl1e6bi-denim.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "2f8wxyv-lovable",
+      "title": "Lovable \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Interactive"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "lovable.dev",
+      "image": "images/2f8wxyv-lovable.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "rb4iut2-popcorn",
+      "title": "Popcorn \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Clean",
+        "Illustrative",
+        "Editorial",
+        "Light"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Muted"
+      ],
+      "creator": "popcorn.space",
+      "image": "images/rb4iut2-popcorn.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "1vdt6k9-locomotive",
+      "title": "Locomotive \u2014 Recent",
+      "category": "Agency",
+      "styles": [
+        "Typographic",
+        "Experimental",
+        "Minimal",
+        "3D Illustration"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "locomotive.ca",
+      "image": "images/1vdt6k9-locomotive.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "63iawqb-equals",
+      "title": "Equals \u2014 Recent",
+      "category": "SaaS",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Pastel"
+      ],
+      "creator": "equals.com",
+      "image": "images/63iawqb-equals.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "5u5q9sv-zeitgeist-journal-diary",
+      "title": "Zeitgeist Journal &amp; Diary \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Clean",
+        "Playful",
+        "Light"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Zeitgeist Journal &amp; Diary",
+      "image": "images/5u5q9sv-zeitgeist-journal-diary.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "iq6bple-until",
+      "title": "until \u2014 Recent",
+      "category": "Technology",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Big Background Image",
+        "Editorial",
+        "Textured"
+      ],
+      "colors": [
+        "Dark",
+        "Earthy"
+      ],
+      "creator": "untillabs.com",
+      "image": "images/iq6bple-until.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "arzhkxh-comet",
+      "title": "Comet \u2014 Recent",
+      "category": "Utilities",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "3D",
+        "Editorial"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Comet",
+      "image": "images/arzhkxh-comet.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "10vllc7-picky-ai",
+      "title": "Picky AI \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Playful",
+        "Colourful",
+        "Interactive",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Picky AI",
+      "image": "images/10vllc7-picky-ai.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "p0vhgll-cognition",
+      "title": "Cognition \u2014 Recent",
+      "category": "AI",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Textured",
+        "Grid"
+      ],
+      "colors": [
+        "Muted",
+        "Monochrome"
+      ],
+      "creator": "cognition.com",
+      "image": "images/p0vhgll-cognition.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "y3rh4ml-orb-social",
+      "title": "Orb Social \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Playful",
+        "Colourful",
+        "Interactive",
+        "Editorial",
+        "Dark"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Orb Social",
+      "image": "images/y3rh4ml-orb-social.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "9ekcmlx-pure",
+      "title": "PURE \u2014 Recent",
+      "category": "Lifestyle",
+      "styles": [
+        "Typographic",
+        "Playful",
+        "Illustrative",
+        "Editorial",
+        "Fun"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "PURE",
+      "image": "images/9ekcmlx-pure.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "3fx6gpg-cursor",
+      "title": "Cursor \u2014 Recent",
+      "category": "Developer Tools",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Cursor",
+      "image": "images/3fx6gpg-cursor.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "6lc4ss0-linear-mobile",
+      "title": "Linear Mobile \u2014 Recent",
+      "category": "Business",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Black &amp; White"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Linear Mobile",
+      "image": "images/6lc4ss0-linear-mobile.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zcqnicz-perplexity",
+      "title": "Perplexity \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Typographic",
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Editorial"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Perplexity",
+      "image": "images/zcqnicz-perplexity.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "0srb1jt-tripadvisor",
+      "title": "Tripadvisor \u2014 Recent",
+      "category": "Travel",
+      "styles": [
+        "Clean",
+        "Interactive",
+        "Big Background Image"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Tripadvisor",
+      "image": "images/0srb1jt-tripadvisor.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zrqcu5t-tolan",
+      "title": "Tolan \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Clean",
+        "Playful",
+        "Illustrative",
+        "Fun"
+      ],
+      "colors": [
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "Tolan",
+      "image": "images/zrqcu5t-tolan.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "nmcq2sc-eight-sleep",
+      "title": "Eight Sleep \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Dark"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "Eight Sleep",
+      "image": "images/nmcq2sc-eight-sleep.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "c3dqkw5-granola",
+      "title": "Granola \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Editorial",
+        "Light"
+      ],
+      "colors": [],
+      "creator": "Granola",
+      "image": "images/c3dqkw5-granola.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "xueaxs4-wise",
+      "title": "Wise \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Colourful",
+        "Interactive",
+        "Animation",
+        "Light"
+      ],
+      "colors": [],
+      "creator": "Wise",
+      "image": "images/xueaxs4-wise.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "8fcukfl-joi",
+      "title": "Joi \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Interactive"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Joi",
+      "image": "images/8fcukfl-joi.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "xc6t617-grok",
+      "title": "Grok \u2014 Recent",
+      "category": "Utilities",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Interactive",
+        "Dark"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Grok",
+      "image": "images/xc6t617-grok.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "z31k7m0-vsco",
+      "title": "VSCO \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "VSCO",
+      "image": "images/z31k7m0-vsco.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "9849j8q-sway",
+      "title": "sway \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Retro",
+        "Playful",
+        "Interactive",
+        "Animation",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "sway",
+      "image": "images/9849j8q-sway.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "9t299dt-pico-cam",
+      "title": "pico cam \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Retro",
+        "Playful",
+        "Colourful",
+        "Interactive",
+        "Animation",
+        "Fun"
+      ],
+      "colors": [],
+      "creator": "pico cam",
+      "image": "images/9t299dt-pico-cam.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "6abwxq8-methods",
+      "title": "Methods \u2014 Recent",
+      "category": "Business",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "Interactive",
+        "3D Illustration"
+      ],
+      "colors": [
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "Methods",
+      "image": "images/6abwxq8-methods.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "t96yk3g-linktree",
+      "title": "Linktree \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Playful",
+        "Colourful",
+        "Interactive"
+      ],
+      "colors": [],
+      "creator": "Linktree",
+      "image": "images/t96yk3g-linktree.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "a6v6nz0-twitch",
+      "title": "Twitch \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Clean",
+        "3D",
+        "Playful",
+        "Interactive"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Twitch",
+      "image": "images/a6v6nz0-twitch.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "gnchqqe-sugar",
+      "title": "Sugar \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Playful",
+        "Colourful",
+        "Illustrative",
+        "Big Background Image",
+        "Fun"
+      ],
+      "colors": [],
+      "creator": "Sugar - chat beyond the bubble",
+      "image": "images/gnchqqe-sugar.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "fy330ie-claude",
+      "title": "Claude \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Interactive",
+        "Animation",
+        "Editorial"
+      ],
+      "colors": [],
+      "creator": "Claude",
+      "image": "images/fy330ie-claude.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "235w27y-numo",
+      "title": "Numo \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Playful",
+        "Colourful",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "Numo",
+      "image": "images/235w27y-numo.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "wd1wpm2-instagram",
+      "title": "Instagram \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Colourful",
+        "Interactive"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Instagram",
+      "image": "images/wd1wpm2-instagram.jpg",
+      "has_video": true,
+      "is_tool": false
+    },
+    {
+      "slug": "54mg16i-thru",
+      "title": "Thru \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Colourful",
+        "Illustrative",
+        "Interactive",
+        "Animation",
+        "Big Background Image",
+        "Bento Grid"
+      ],
+      "colors": [],
+      "creator": "Thru",
+      "image": "images/54mg16i-thru.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "2ks4rqn-cosmos",
+      "title": "Cosmos \u2014 Recent",
+      "category": "Graphics &amp; Design",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Editorial",
+        "Light"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Gradient",
+        "Muted"
+      ],
+      "creator": "Cosmos",
+      "image": "images/2ks4rqn-cosmos.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "dhhndtx-mymind",
+      "title": "mymind \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Editorial",
+        "Dark",
+        "Organic"
+      ],
+      "colors": [
+        "Pastel",
+        "Gradient",
+        "Muted"
+      ],
+      "creator": "mymind",
+      "image": "images/dhhndtx-mymind.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "a53letz-outfit-planner-lookscope",
+      "title": "Outfit Planner Lookscope \u2014 Recent",
+      "category": "Lifestyle",
+      "styles": [
+        "Typographic",
+        "Minimal"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Outfit Planner Lookscope",
+      "image": "images/a53letz-outfit-planner-lookscope.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "b2uk51z-open",
+      "title": "Open \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Animation",
+        "Big Background Image"
+      ],
+      "colors": [],
+      "creator": "Open",
+      "image": "images/b2uk51z-open.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "mb6xx29-bump",
+      "title": "Bump \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Clean"
+      ],
+      "colors": [],
+      "creator": "Bump",
+      "image": "images/mb6xx29-bump.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "v3k71g3-baby-einstein",
+      "title": "Baby Einstein \u2014 Recent",
+      "category": "Entertainment",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Playful",
+        "Illustrative",
+        "Fun"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Baby Einstein",
+      "image": "images/v3k71g3-baby-einstein.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ne2tza9-grug",
+      "title": "grug \u2014 Recent",
+      "category": "Lifestyle",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Playful",
+        "Illustrative",
+        "Interactive",
+        "Drag &amp; Drop"
+      ],
+      "colors": [
+        "Pastel",
+        "Monochrome"
+      ],
+      "creator": "grug",
+      "image": "images/ne2tza9-grug.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ndecnff-arc-search",
+      "title": "Arc Search \u2014 Recent",
+      "category": "Utilities",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Animation"
+      ],
+      "colors": [
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "Arc Search",
+      "image": "images/ndecnff-arc-search.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "8cqr9rl-promova",
+      "title": "Promova \u2014 Recent",
+      "category": "Education",
+      "styles": [
+        "Typographic",
+        "Clean",
+        "Playful",
+        "Colourful",
+        "Illustrative",
+        "Interactive",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Promova",
+      "image": "images/8cqr9rl-promova.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "vq4chlb-slumber",
+      "title": "Slumber \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Playful",
+        "Colourful",
+        "Illustrative",
+        "3D Illustration"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Slumber",
+      "image": "images/vq4chlb-slumber.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "lmno5mk-sleepiest",
+      "title": "Sleepiest \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "3D",
+        "Playful",
+        "Illustrative",
+        "Fun"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Sleepiest",
+      "image": "images/lmno5mk-sleepiest.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "osvqaev-google-gemini",
+      "title": "Google Gemini \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "Google Gemini",
+      "image": "images/osvqaev-google-gemini.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "2mg4sis-lovi",
+      "title": "Lovi \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Playful"
+      ],
+      "colors": [
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "Lovi",
+      "image": "images/2mg4sis-lovi.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "yeqnybf-cursor",
+      "title": "Cursor \u2014 Recent",
+      "category": "Developer Tools",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Cursor",
+      "image": "images/yeqnybf-cursor.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "equ38vv-linear-mobile",
+      "title": "Linear Mobile \u2014 Recent",
+      "category": "Business",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Interactive",
+        "Black &amp; White"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Linear Mobile",
+      "image": "images/equ38vv-linear-mobile.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "vuj1mvw-manus",
+      "title": "Manus \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Interactive",
+        "Light"
+      ],
+      "colors": [
+        "Monochrome"
+      ],
+      "creator": "Manus",
+      "image": "images/vuj1mvw-manus.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "fjxlwe1-happit",
+      "title": "Happit \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Geometric",
+        "3D",
+        "Fun"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Happit",
+      "image": "images/fjxlwe1-happit.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "h9olk8c-logoist-6",
+      "title": "Logoist 6 \u2014 Recent",
+      "category": "Graphics &amp; Design",
+      "styles": [
+        "Geometric",
+        "3D",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "Logoist 6",
+      "image": "images/h9olk8c-logoist-6.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "m0h2cm6-splat",
+      "title": "Splat \u2014 Recent",
+      "category": "Graphics &amp; Design",
+      "styles": [
+        "3D",
+        "Playful",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Splat",
+      "image": "images/m0h2cm6-splat.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "a6c9ufh-loona",
+      "title": "Lo\u00f3na \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "3D",
+        "Playful",
+        "Illustrative",
+        "Dark"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Lo\u00f3na",
+      "image": "images/a6c9ufh-loona.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "mwfk2d2-raycast",
+      "title": "Raycast \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Geometric",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Raycast",
+      "image": "images/mwfk2d2-raycast.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "nwxqhh5-hey-email",
+      "title": "HEY Email \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "HEY Email",
+      "image": "images/nwxqhh5-hey-email.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "68pwfd5-pixel-flow",
+      "title": "Pixel Flow! \u2014 Recent",
+      "category": "Games",
+      "styles": [
+        "3D",
+        "Playful",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Pixel Flow!",
+      "image": "images/68pwfd5-pixel-flow.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "0ijk3b3-tv-show-tracker",
+      "title": "TV Show Tracker \u2014 Recent",
+      "category": "Entertainment",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Retro"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "TV Show Tracker",
+      "image": "images/0ijk3b3-tv-show-tracker.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zhmctf9-zeitgeist-journal-diary",
+      "title": "Zeitgeist Journal &amp; Diary \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Clean",
+        "Playful",
+        "Light"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Zeitgeist Journal &amp; Diary",
+      "image": "images/zhmctf9-zeitgeist-journal-diary.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "oy2khyx-commons",
+      "title": "Commons \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "Commons",
+      "image": "images/oy2khyx-commons.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zfmw64a-invoice-maker-estimates-app",
+      "title": "Invoice Maker &amp; Estimates App \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [],
+      "creator": "Invoice Maker &amp; Estimates App",
+      "image": "images/zfmw64a-invoice-maker-estimates-app.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zj460vs-fabric",
+      "title": "Fabric \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Fabric",
+      "image": "images/zj460vs-fabric.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "9uxnwmt-skillsta",
+      "title": "Skillsta \u2014 Recent",
+      "category": "Education",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "Skillsta",
+      "image": "images/9uxnwmt-skillsta.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "6paxx6c-unwind",
+      "title": "Unwind \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Unwind",
+      "image": "images/6paxx6c-unwind.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "reem1j6-colorize-black-white-photo",
+      "title": "Colorize Black &amp; White Photo \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Clean",
+        "3D",
+        "Playful",
+        "Colourful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Gradient"
+      ],
+      "creator": "Colorize Black &amp; White Photo",
+      "image": "images/reem1j6-colorize-black-white-photo.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "6vugmkm-ahead",
+      "title": "Ahead \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant",
+        "Pastel"
+      ],
+      "creator": "Ahead",
+      "image": "images/6vugmkm-ahead.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "q99nyih-pieter-pot-supermarkt",
+      "title": "Pieter Pot Supermarkt \u2014 Recent",
+      "category": "Food &amp; Drink",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "Playful",
+        "Light"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Pieter Pot Supermarkt",
+      "image": "images/q99nyih-pieter-pot-supermarkt.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "teqoouo-comet",
+      "title": "Comet \u2014 Recent",
+      "category": "Utilities",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Clean",
+        "3D",
+        "Editorial"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "Comet",
+      "image": "images/teqoouo-comet.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ij0lfte-genk",
+      "title": "GenK \u2014 Recent",
+      "category": "Education",
+      "styles": [
+        "3D",
+        "Playful",
+        "Fun"
+      ],
+      "colors": [
+        "Dark"
+      ],
+      "creator": "GenK",
+      "image": "images/ij0lfte-genk.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "e5mbrpz-dion",
+      "title": "Dion \u2014 Recent",
+      "category": "Entertainment",
+      "styles": [
+        "Retro",
+        "3D"
+      ],
+      "colors": [
+        "Dark",
+        "Vibrant"
+      ],
+      "creator": "Dion",
+      "image": "images/e5mbrpz-dion.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "3rq14gz-flowie",
+      "title": "Flowie \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Clean",
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Flowie",
+      "image": "images/3rq14gz-flowie.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "e9pyqp4-firefly",
+      "title": "Firefly \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Minimal",
+        "Retro",
+        "Playful"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Firefly",
+      "image": "images/e9pyqp4-firefly.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "qorcvd7-perplexity",
+      "title": "Perplexity \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "3D",
+        "Dark"
+      ],
+      "colors": [
+        "Dark",
+        "Monochrome"
+      ],
+      "creator": "Perplexity",
+      "image": "images/qorcvd7-perplexity.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "6p7wqyt-pico-cam",
+      "title": "pico cam \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [],
+      "colors": [],
+      "creator": "pico cam",
+      "image": "images/6p7wqyt-pico-cam.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "fd8zmew-tolan",
+      "title": "Tolan \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Clean",
+        "Playful",
+        "Illustrative",
+        "Fun"
+      ],
+      "colors": [
+        "Pastel",
+        "Gradient"
+      ],
+      "creator": "Tolan",
+      "image": "images/fd8zmew-tolan.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ocnpezv-knitflow",
+      "title": "Knitflow \u2014 Recent",
+      "category": "Lifestyle",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Knitflow",
+      "image": "images/ocnpezv-knitflow.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "bfw8gvu-orb-social",
+      "title": "Orb Social \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Clean",
+        "Colourful",
+        "Dark"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Orb Social",
+      "image": "images/bfw8gvu-orb-social.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "jmd1twf-daimon",
+      "title": "Daimon \u2014 Recent",
+      "category": "Lifestyle",
+      "styles": [
+        "Clean",
+        "3D",
+        "Playful",
+        "Colourful"
+      ],
+      "colors": [],
+      "creator": "Daimon",
+      "image": "images/jmd1twf-daimon.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "n0ib13w-royal-match",
+      "title": "Royal Match \u2014 Recent",
+      "category": "Games",
+      "styles": [
+        "3D",
+        "Playful",
+        "Colourful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Royal Match",
+      "image": "images/n0ib13w-royal-match.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ijkzvko-summ",
+      "title": "Summ \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "Summ",
+      "image": "images/ijkzvko-summ.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "3irjcw3-amazon-kindle",
+      "title": "Amazon Kindle \u2014 Recent",
+      "category": "Books",
+      "styles": [
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [
+        "Dark",
+        "Gradient"
+      ],
+      "creator": "Amazon Kindle",
+      "image": "images/3irjcw3-amazon-kindle.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "z51mjw1-yukee",
+      "title": "Yukee \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Yukee",
+      "image": "images/z51mjw1-yukee.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zj8x8xj-grok",
+      "title": "Grok \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Dark"
+      ],
+      "colors": [
+        "Dark",
+        "Black &amp; White"
+      ],
+      "creator": "Grok",
+      "image": "images/zj8x8xj-grok.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "sqii0j9-imposter-game",
+      "title": "Imposter Game! \u2014 Recent",
+      "category": "Games",
+      "styles": [
+        "3D",
+        "Playful",
+        "Illustrative",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Imposter Game!",
+      "image": "images/sqii0j9-imposter-game.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "mzbvntw-granola",
+      "title": "Granola \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Minimal",
+        "Organic"
+      ],
+      "colors": [
+        "Monochrome"
+      ],
+      "creator": "Granola",
+      "image": "images/mzbvntw-granola.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "3u43tqc-one-year",
+      "title": "One Year \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Illustrative",
+        "Light"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "One Year",
+      "image": "images/3u43tqc-one-year.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "rjtgiyc-dogo",
+      "title": "Dogo \u2014 Recent",
+      "category": "Education",
+      "styles": [
+        "3D",
+        "Playful",
+        "Colourful",
+        "Illustrative",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Dogo",
+      "image": "images/rjtgiyc-dogo.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "2399rxd-vsco",
+      "title": "VSCO \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Black &amp; White",
+        "Monochromatic"
+      ],
+      "colors": [],
+      "creator": "VSCO",
+      "image": "images/2399rxd-vsco.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "549j85j-claude",
+      "title": "Claude \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Colourful",
+        "Monochromatic"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Claude",
+      "image": "images/549j85j-claude.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "c44il8c-tripadvisor",
+      "title": "Tripadvisor \u2014 Recent",
+      "category": "Travel",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Black &amp; White"
+      ],
+      "colors": [
+        "Vibrant",
+        "Neon"
+      ],
+      "creator": "Tripadvisor",
+      "image": "images/c44il8c-tripadvisor.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "a3ivh86-sudoku-a-day",
+      "title": "Sudoku a Day \u2014 Recent",
+      "category": "Games",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Colourful",
+        "Light",
+        "Fun"
+      ],
+      "colors": [],
+      "creator": "Sudoku a Day",
+      "image": "images/a3ivh86-sudoku-a-day.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "o5c504w-not-boring-camera",
+      "title": "Not Boring Camera \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "3D Illustration",
+        "Monochromatic"
+      ],
+      "colors": [],
+      "creator": "Not Boring Camera",
+      "image": "images/o5c504w-not-boring-camera.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "rbd8q8r-amie",
+      "title": "Amie \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [],
+      "creator": "Amie",
+      "image": "images/rbd8q8r-amie.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "7exh47y-aave",
+      "title": "Aave \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "Monochromatic"
+      ],
+      "colors": [],
+      "creator": "Aave",
+      "image": "images/7exh47y-aave.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "kmvw73w-twitch",
+      "title": "Twitch \u2014 Recent",
+      "category": "Entertainment",
+      "styles": [
+        "Minimal"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Twitch",
+      "image": "images/kmvw73w-twitch.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ko0zchq-methods",
+      "title": "Methods \u2014 Recent",
+      "category": "Business",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [],
+      "creator": "Methods",
+      "image": "images/ko0zchq-methods.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "qbt41pi-raycast",
+      "title": "Raycast \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "3D"
+      ],
+      "colors": [],
+      "creator": "Raycast",
+      "image": "images/qbt41pi-raycast.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "yu63bif-popcorn",
+      "title": "Popcorn \u2014 Recent",
+      "category": "Travel",
+      "styles": [],
+      "colors": [],
+      "creator": "Popcorn",
+      "image": "images/yu63bif-popcorn.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "65unavp-linktree",
+      "title": "Linktree \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean"
+      ],
+      "colors": [],
+      "creator": "Linktree",
+      "image": "images/65unavp-linktree.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "ca7h71b-sugar",
+      "title": "Sugar \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Clean",
+        "3D",
+        "Playful",
+        "Fun"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Sugar - chat beyond the bubble",
+      "image": "images/ca7h71b-sugar.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "7k6uuf1-uglycash",
+      "title": "UGLYCASH \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Minimal",
+        "Playful",
+        "Illustrative",
+        "Black &amp; White"
+      ],
+      "colors": [],
+      "creator": "UGLYCASH",
+      "image": "images/7k6uuf1-uglycash.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "f0gonl9-thru",
+      "title": "Thru \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Black &amp; White"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Thru",
+      "image": "images/f0gonl9-thru.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "tv0bxsy-xchat",
+      "title": "XChat \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "Monochromatic"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "Adam Whitcroft",
+      "image": "images/tv0bxsy-xchat.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "hvu3qme-cosmos",
+      "title": "Cosmos \u2014 Recent",
+      "category": "Reference",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Black &amp; White",
+        "Monochromatic"
+      ],
+      "colors": [],
+      "creator": "Cosmos",
+      "image": "images/hvu3qme-cosmos.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "38xyn9l-sway",
+      "title": "sway \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Colourful"
+      ],
+      "colors": [],
+      "creator": "sway",
+      "image": "images/38xyn9l-sway.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "pgikyec-instagram",
+      "title": "Instagram \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "3D"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Instagram",
+      "image": "images/pgikyec-instagram.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "4yofjx7-promova",
+      "title": "Promova \u2014 Recent",
+      "category": "Education",
+      "styles": [],
+      "colors": [],
+      "creator": "Promova",
+      "image": "images/4yofjx7-promova.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "g96dcuq-bump",
+      "title": "Bump \u2014 Recent",
+      "category": "Social Networking",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "3D",
+        "Playful",
+        "Colourful"
+      ],
+      "colors": [],
+      "creator": "Bump",
+      "image": "images/g96dcuq-bump.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "neh07es-numo",
+      "title": "Numo \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [],
+      "colors": [],
+      "creator": "Numo",
+      "image": "images/neh07es-numo.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "v8bbcu9-arc-search",
+      "title": "Arc Search \u2014 Recent",
+      "category": "Utilities",
+      "styles": [
+        "Minimal",
+        "Playful"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "Arc Search",
+      "image": "images/v8bbcu9-arc-search.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "6jbkcr5-wise",
+      "title": "Wise \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Minimal"
+      ],
+      "colors": [],
+      "creator": "Wise",
+      "image": "images/6jbkcr5-wise.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "iyyuku1-retro",
+      "title": "Retro \u2014 Recent",
+      "category": "Photo &amp; Video",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "Retro",
+        "3D",
+        "3D Illustration",
+        "Vintage"
+      ],
+      "colors": [
+        "Black &amp; White",
+        "Monochrome"
+      ],
+      "creator": "Retro",
+      "image": "images/iyyuku1-retro.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "lqv1rmb-pillow",
+      "title": "Pillow \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "Light"
+      ],
+      "colors": [],
+      "creator": "Pillow",
+      "image": "images/lqv1rmb-pillow.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "e4b7wvz-open",
+      "title": "Open \u2014 Recent",
+      "category": "Health &amp; Fitness",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "Black &amp; White",
+        "Monochromatic"
+      ],
+      "colors": [],
+      "creator": "Open",
+      "image": "images/e4b7wvz-open.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "bs4x5r9-grug",
+      "title": "grug \u2014 Recent",
+      "category": "Lifestyle",
+      "styles": [
+        "Typographic",
+        "Minimal",
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Black &amp; White"
+      ],
+      "creator": "grug",
+      "image": "images/bs4x5r9-grug.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "92myeg6-mymind",
+      "title": "mymind \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Minimal",
+        "3D",
+        "Textured",
+        "Organic"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "mymind",
+      "image": "images/92myeg6-mymind.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "vn3k6xg-raycast",
+      "title": "Raycast \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/vn3k6xg-raycast.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "0d560an-family",
+      "title": "Family \u2014 Recent",
+      "category": "Finance",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Clean",
+        "3D"
+      ],
+      "colors": [
+        "Vibrant",
+        "Gradient"
+      ],
+      "creator": "Family",
+      "image": "images/0d560an-family.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "snt59qt-granola",
+      "title": "Granola \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/snt59qt-granola.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "ohwmhnq-duolingo",
+      "title": "Duolingo \u2014 Recent",
+      "category": "Education",
+      "styles": [
+        "Geometric",
+        "Minimal",
+        "Playful",
+        "Illustrative"
+      ],
+      "colors": [
+        "Vibrant"
+      ],
+      "creator": "Duolingo",
+      "image": "images/ohwmhnq-duolingo.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zca1p85-elevenlabs",
+      "title": "ElevenLabs \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/zca1p85-elevenlabs.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "1dnd9nw-helm",
+      "title": "Helm \u2014 Recent",
+      "category": "Developer Tools",
+      "styles": [],
+      "colors": [],
+      "creator": "Helm for App Store Connect",
+      "image": "images/1dnd9nw-helm.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "5ajtak6-manus",
+      "title": "Manus \u2014 Recent",
+      "category": "Productivity",
+      "styles": [
+        "Minimal",
+        "Clean",
+        "3D",
+        "3D Illustration",
+        "Black &amp; White"
+      ],
+      "colors": [
+        "Monochrome"
+      ],
+      "creator": "Manus",
+      "image": "images/5ajtak6-manus.jpg",
+      "has_video": false,
+      "is_tool": false
+    },
+    {
+      "slug": "zaxc7rj-framer",
+      "title": "Framer \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/zaxc7rj-framer.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "slgnikr-central-icon-system",
+      "title": "Central Icons \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/slgnikr-central-icon-system.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "r37684t-fontshare",
+      "title": "Fontshare \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/r37684t-fontshare.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "nyqisar-screen-studio",
+      "title": "Screen Studio \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/nyqisar-screen-studio.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "cv02bie-bolt",
+      "title": "Bolt \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/cv02bie-bolt.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "mdlme6f-krea",
+      "title": "Krea \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/mdlme6f-krea.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "un49uiz-geist-font",
+      "title": "Geist Font \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/un49uiz-geist-font.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "tju278h-sketch",
+      "title": "Sketch \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/tju278h-sketch.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "g742fpe-unicorn-studio",
+      "title": "Unicorn Studio \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/g742fpe-unicorn-studio.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "6erclcb-motion",
+      "title": "Motion \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/6erclcb-motion.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "ujuyn13-shadcn-ui",
+      "title": "shadcn/ui \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/ujuyn13-shadcn-ui.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "212ylif-reve",
+      "title": "Reve \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/212ylif-reve.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "vwpi6b8-cavalry",
+      "title": "Cavalry \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/vwpi6b8-cavalry.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "sewodam-grilli-type",
+      "title": "Grilli Type \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/sewodam-grilli-type.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "5ytf4u4-vercel",
+      "title": "Vercel \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/5ytf4u4-vercel.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "hi42h9v-inter",
+      "title": "Inter \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/hi42h9v-inter.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "h3x0sst-klim-type-foundry",
+      "title": "Klim Type Foundry \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/h3x0sst-klim-type-foundry.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "go3t3w5-are-na",
+      "title": "Are.na \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/go3t3w5-are-na.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "gmbewuo-cursor",
+      "title": "Cursor \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/gmbewuo-cursor.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "xs4pf0e-jitter",
+      "title": "Jitter \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/xs4pf0e-jitter.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "ub70xvj-rive",
+      "title": "Rive \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/ub70xvj-rive.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "599yg74-base-ui",
+      "title": "Base UI \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/599yg74-base-ui.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "upqttho-tailwind-css",
+      "title": "Tailwind CSS \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/upqttho-tailwind-css.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "eqkc6dc-lovable",
+      "title": "Lovable \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/eqkc6dc-lovable.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "q52mrrj-figma",
+      "title": "Figma \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/q52mrrj-figma.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "l1yhgl6-cleanshot-x",
+      "title": "CleanShot X \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/l1yhgl6-cleanshot-x.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "8t4mjvp-mobbin",
+      "title": "Mobbin \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/8t4mjvp-mobbin.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "df6121c-runway",
+      "title": "Runway \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/df6121c-runway.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "fx4scg4-readymag",
+      "title": "Readymag \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/fx4scg4-readymag.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "xdg8ai5-v0",
+      "title": "v0 \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/xdg8ai5-v0.jpg",
+      "has_video": false,
+      "is_tool": true
+    },
+    {
+      "slug": "07cnexh-webflow",
+      "title": "Webflow \u2014 Recent",
+      "category": "",
+      "styles": [],
+      "colors": [],
+      "creator": "",
+      "image": "images/07cnexh-webflow.jpg",
+      "has_video": false,
+      "is_tool": true
+    }
+  ]
+}
