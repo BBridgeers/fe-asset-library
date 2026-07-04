@@ -1,0 +1,66 @@
+<!--
+  Asset ID: ui-element-2242
+  Name: Solid Button
+  Category: UI Element
+  Vertical: Locksmith Services
+  Position: variable
+  Conversion: direct-response
+  Tags: button, cta, solid, primary
+  Reusability: high
+  Source Donor: locksmithledger-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-solid-button">
+  <style>
+    .comp-solid-button {
+      /* Design Tokens */
+      --color-primary: #c3161c;
+      --color-text: #ffffff;
+      --font-sans: 'Inter', sans-serif;
+      --radius-sm: 4px;
+      --spacing-10: 10px;
+      --spacing-23: 23px;
+      
+      display: inline-block;
+    }
+
+    .comp-solid-button .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      font-size: 14px; 
+      font-weight: 600;
+      padding: var(--spacing-10) var(--spacing-23);
+      border-radius: var(--radius-sm);
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: opacity 0.2s ease;
+      line-height: 1.2;
+      box-sizing: border-box;
+    }
+
+    .comp-solid-button .btn:hover {
+      opacity: 0.9;
+    }
+    
+    .comp-solid-button .btn:focus {
+      outline: 2px solid #000000;
+      outline-offset: 2px;
+    }
+  </style>
+  <button class="btn" type="button">
+    Join Now
+  </button>
+</div>
