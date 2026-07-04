@@ -1,0 +1,1 @@
+{"identity":{"name":"[YOUR_AGENT_NAME]"},"version":1,"epistemic_status":{"overall":"scaffolding built, measurements pending"},"role_indexed_sub_models":{"operator":{"reliability":0.5},"observer":{"reliability":0.5},"strategist":{"reliability":0.5},"creative":{"reliability":0.5}}}

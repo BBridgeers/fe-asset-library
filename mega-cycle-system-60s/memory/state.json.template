@@ -1,0 +1,20 @@
+{
+  "_comment": "Session-state file. Agent updates at session end. Reads at session start.",
+  "last_session": {
+    "id": 0,
+    "date": "YYYY-MM-DD",
+    "title": "<short title of session>",
+    "summary": "<2-4 sentence summary of what shipped + what's pending>",
+    "shipped_count": 0,
+    "self_mods_added": []
+  },
+  "current_focus": [
+    "<one-line strategic focus>",
+    "<another focus item>"
+  ],
+  "meta": {
+    "agent_name": "Agent",
+    "model": "claude-opus-4-7",
+    "totalSessions": 0
+  }
+}

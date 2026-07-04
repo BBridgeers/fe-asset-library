@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1400" width="1400" height="1400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg-eye" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#F2EFE7"/>
+      <stop offset="60%" stop-color="#EDEAE3"/>
+      <stop offset="100%" stop-color="#DDD9D0"/>
+    </radialGradient>
+    <linearGradient id="frame-eye" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="lens-eye" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1e1e"/>
+      <stop offset="40%" stop-color="#050505"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="1400" fill="url(#bg-eye)"/>
+  <!-- Contact shadow -->
+  <ellipse cx="700" cy="900" rx="440" ry="28" fill="#000" opacity="0.2"/>
+  <!-- Glasses silhouette, quarter-turned -->
+  <g transform="translate(700 700)">
+    <!-- Left lens -->
+    <ellipse cx="-220" cy="0" rx="200" ry="140" fill="url(#lens-eye)" stroke="#0a0a0a" stroke-width="14"/>
+    <!-- Right lens -->
+    <ellipse cx="220" cy="0" rx="200" ry="140" fill="url(#lens-eye)" stroke="#0a0a0a" stroke-width="14"/>
+    <!-- Bridge -->
+    <path d="M -20 -8 Q 0 -24 20 -8" fill="none" stroke="url(#frame-eye)" stroke-width="14" stroke-linecap="round"/>
+    <!-- Temples -->
+    <path d="M -420 -20 L -500 -60" stroke="url(#frame-eye)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 420 -20 L 500 -60" stroke="url(#frame-eye)" stroke-width="14" stroke-linecap="round"/>
+    <!-- Lens highlights -->
+    <ellipse cx="-260" cy="-45" rx="60" ry="22" fill="#4a4a4a" opacity="0.5"/>
+    <ellipse cx="-280" cy="-55" rx="22" ry="8" fill="#8a8a8a" opacity="0.7"/>
+    <ellipse cx="180" cy="-45" rx="60" ry="22" fill="#4a4a4a" opacity="0.5"/>
+    <ellipse cx="160" cy="-55" rx="22" ry="8" fill="#8a8a8a" opacity="0.7"/>
+  </g>
+  <!-- Meta corner -->
+  <text x="40" y="1360" font-family="ui-monospace, monospace" font-size="16" fill="#6B6B6B" letter-spacing="3">B¹ · EYE · HEADS-UP</text>
+  <text x="1360" y="1360" font-family="ui-monospace, monospace" font-size="16" fill="#6B6B6B" letter-spacing="3" text-anchor="end">02</text>
+</svg>

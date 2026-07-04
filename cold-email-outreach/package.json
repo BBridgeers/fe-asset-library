@@ -1,0 +1,29 @@
+{
+  "name": "cold-email-outreach",
+  "version": "1.0.0",
+  "description": "Scrape local business leads, generate per-lead mockups, send a 4-email cold sequence with reply detection. Sanitized share — bring your own data + keys.",
+  "main": "scripts/send-cold-outreach.cjs",
+  "scripts": {
+    "enrich": "node scripts/enrich-contacts-free.cjs",
+    "verify": "node scripts/verify-emails.cjs",
+    "send": "node scripts/send-cold-outreach.cjs",
+    "send:dry": "node scripts/send-cold-outreach.cjs --dry-run",
+    "followup:2": "node scripts/send-email2-batch.cjs",
+    "followup:3": "node scripts/send-followup-email3.cjs",
+    "followup:4": "node scripts/send-followup-email4.cjs",
+    "replies:check": "node scripts/check-replies.cjs",
+    "replies:categorize": "node scripts/reply-categorizer.cjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "imapflow": "^1.0.180",
+    "mailparser": "^3.6.5",
+    "nodemailer": "^6.9.13"
+  },
+  "optionalDependencies": {
+    "puppeteer": "^22.0.0"
+  },
+  "license": "MIT"
+}

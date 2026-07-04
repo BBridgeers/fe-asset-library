@@ -1,0 +1,39 @@
+# Secrets — never commit
+.env
+.env.local
+.env.production
+*.pem
+*.key
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Live data — keep your CRM private
+data/outreach-tracker.json
+data/send-batch-runs.jsonl
+data/recent-sends.jsonl
+data/email-cap.json
+data/dead-domains.json
+
+# Logs
+memory/*.jsonl
+memory/*.json
+memory/*.log
+memory/soft-failures.jsonl
+
+# Mockups (generated per-lead; large + contains lead names)
+mockups/
+out/
+generated/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

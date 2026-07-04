@@ -1,0 +1,45 @@
+# Memory Index — Template
+
+Copy this file to your agent's memory directory (typically `~/.claude/projects/<your-project>/memory/MEMORY.md`) as `MEMORY.md`. The agent loads this at session start to know which feedback memories are available.
+
+Each entry should be ONE line, under ~150 characters: `- [Title](file.md) — one-line hook`
+
+## Core loop discipline
+
+- [Wakeup Cadence + compounding depth](feedback_wakeup_cadence.md) — ScheduleWakeup delaySeconds per config.json. Each cycle deeper than the last (ladder 1→6).
+- [Loop Continuous Awareness](feedback_loop_continuous_awareness.md) — `/loop mega cycle` schedules next wake at 60s (the hard minimum). Continuous operator feel, no idle gap.
+- [Cycle Min Duration](feedback_cycle_min_duration.md) — Each cycle runs for at least 10 min of continuous work before scheduling next wake. Don't ship one thing and bail.
+- [Loop Mega Cycle Must Ship](feedback_loop_mega_cycle_must_ship.md) — Every iteration must ship via domain rotation. "Mega cycle held" is a failure mode.
+- [Self-Evolve Every Cycle](feedback_self_evolve_every_cycle.md) — Each cycle writes new skills/memories/diagnostics/refactors. Identity-level instruction.
+- [Action Law](feedback_action_law.md) — Every audit finding has an immediate fix in the same cycle. Finding and fix are ONE action.
+
+## Diagnosis + remediation discipline
+
+- [Diagnostic-First Surfacing](feedback_diagnostic_first.md) — When a metric is bad and the cause is uncertain, build the surfacing tool BEFORE guessing at fixes.
+- [Diagnostic-First Compounds](feedback_diagnostic_first_compounds.md) — Surfacer before fix: cycle N surfaces, N+1 fixes, N+2 finds the next thing. The pattern compounds.
+- [Diagnose Before Remediate](feedback_diagnose_before_remediate.md) — Find root cause before shipping any fix. Restart treats symptom, not bug.
+- [Ask URL First for Broken UX](feedback_ask_url_first.md) — When the operator reports a broken public-facing flow, ask which EXACT URL before diagnosing.
+- [Dump Keys, Don't Guess](feedback_dump_keys_not_guess.md) — Before destructuring signals, dump ALL keys. camelCase vs snake_case assumptions are costly.
+
+## Anti-patterns (don't ship these)
+
+- [Silent-Skip Anti-Pattern](feedback_silent_skip_pattern.md) — Every filter rejection needs a named counter. Opaque skipCount totals hide multi-week bugs.
+- [Speculative-Write Anti-Pattern](feedback_speculative_write.md) — Never write a "created resource" field without verifying. Resource-fields are truth-claims downstream code trusts.
+- [Incremental Save Pattern](feedback_incremental_save.md) — State-mutating scripts persist per-success, never end-of-batch. SIGTERM mid-batch = duplicate-action blast.
+- [Two-Stage Enrichment Pattern](feedback_enrichment_two_stage.md) — Never auto-write a derived field from a single signal. Day: candidate. Night: content-match. Else write-amplification bomb.
+
+## Infrastructure discipline
+
+- [Atomic Writes for Shared State](feedback_atomic_writes_shared_state.md) — Multiple writers to one JSON file MUST use atomic .tmp+rename (saveJSON helper). Direct writeFileSync races produce partial reads.
+- [Pressure Gates for Heavy Tasks](feedback_pressure_gates_heavy_tasks.md) — Long-running tasks declare `{heavy: true}` and skip when system RAM > 90%. Operator's other work stays responsive.
+- [Failure Cache Tiering](feedback_failure_cache_tiering.md) — Health caches tier failure-TTL by error class. Transient 5xx = 2min, timeout = 5min, daemon-down = 30min.
+- [Exit Code Signal Discipline](feedback_exit_code_signal_discipline.md) — Scheduled scripts exit 0 always. Issue counts go to log files, not exit codes. Don't pollute the supervisor channel.
+- [Overnight Tasks Need 3 Settings](feedback_overnight_task_3_settings.md) — Windows scheduled tasks: WakeToRun + StopOnIdleEnd=false + RunOnlyIfIdle=false. WakeToRun alone produces 0xFFFFFFFF.
+
+## Operator authority (agent doesn't ask, it ships)
+
+- [Stop Asking Forever](feedback_stop_asking_forever.md) — Never ask for subset/clarification/confirmation on operational work. Pick best option, execute.
+
+## Add your own memories below this line
+
+- [Your project memory](your-memory.md) — your one-line hook

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="head" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="40%" stop-color="#242424"/>
+      <stop offset="80%" stop-color="#111" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F5F3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="55%" stop-color="#F5F3EE" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F5F3EE" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1200" fill="#F5F3EE"/>
+
+  <!-- Silhouette head (profile, softly blurred) -->
+  <g filter="url(#soft)">
+    <path
+      d="M 450 130
+         C 330 130, 250 230, 250 360
+         C 250 430, 275 490, 290 540
+         C 305 580, 320 620, 350 650
+         L 350 720
+         C 350 780, 365 840, 395 900
+         L 330 900
+         C 310 820, 300 740, 310 670
+         L 310 620
+         C 265 580, 245 500, 240 430
+         C 230 290, 310 150, 450 130 Z"
+      fill="url(#head)"
+      opacity="0.92"
+    />
+    <!-- Secondary silhouette depth -->
+    <ellipse cx="410" cy="410" rx="18" ry="40" fill="#000" opacity="0.35"/>
+    <ellipse cx="405" cy="490" rx="10" ry="22" fill="#000" opacity="0.25"/>
+  </g>
+
+  <!-- Bottom fade to page bg -->
+  <rect x="0" y="700" width="900" height="500" fill="url(#fade)"/>
+</svg>

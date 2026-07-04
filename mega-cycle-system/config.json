@@ -1,0 +1,23 @@
+{
+  "_comment": "Mega Cycle System configuration. Edit these to match your pipeline.",
+  "wakeup_delay_seconds": 605,
+  "_wakeup_note": "How long the agent sleeps between cycles. 605 = 10m5s (pay cache miss for 10-min substantive work). Alternatives: 100 (fast micro-cycles, cache hot), 270 (cache window, balanced), 1200+ (long deep cycles).",
+  "cycle_duration_target_seconds": 600,
+  "_cycle_note": "Target work duration per cycle. 600 = 10 min. Agent ships one substantive piece per cycle, not 3-4 micro-commits.",
+  "depth_ladder_threshold": 2,
+  "_depth_note": "Minimum depth-level to maintain per cycle. Levels: 1=surface, 2=diagnostic+fix, 3=root-cause, 4=structural, 5=system-audit, 6=foundation-rebuild. Set higher for more demanding loops.",
+  "domain_rotation": [
+    "pipeline_fix",
+    "content_harvest",
+    "kg_expansion",
+    "self_optimize",
+    "recursive_learn",
+    "unasked_creative",
+    "dashboard_refresh"
+  ],
+  "_domain_note": "Agent picks one per cycle. Customize for your pipeline's domains.",
+  "memory_dir": "memory",
+  "skills_dir": ".claude/commands",
+  "operator_handle": "Operator",
+  "_operator_note": "Used in to-operator.md template and recap messages. Replace with the actual user's name or keep generic."
+}

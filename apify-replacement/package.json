@@ -1,0 +1,27 @@
+{
+  "name": "social-scraper-toolkit",
+  "version": "1.0.0",
+  "description": "Self-hosted social media scraping toolkit. Drop-in replacement for common Apify actors (Instagram, TikTok, Facebook, YouTube, Google Business, generic web).",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "ig:profile": "node scrapers/ig-scraper.cjs --profile",
+    "ig:hashtag": "node scrapers/ig-scraper.cjs --hashtag",
+    "ig:competitors": "node scrapers/ig-competitor-tracker.cjs --watchlist examples/competitors.txt",
+    "tiktok:profile": "node scrapers/tiktok-scraper.cjs --profile",
+    "tiktok:hashtag": "node scrapers/tiktok-scraper.cjs --hashtag",
+    "tiktok:trending": "node scrapers/tiktok-scraper.cjs --trending",
+    "fb:page": "node scrapers/fb-scraper.cjs --page",
+    "yt:comments": "node scrapers/yt-comments.cjs --video",
+    "google:biz": "node scrapers/google-business-scraper.cjs --query",
+    "web": "node scrapers/web-content-scraper.cjs --url",
+    "clip": "node clipper/yt-clipper.cjs --url",
+    "transcribe": "node clipper/yt-transcribe.cjs --url"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+# Memory Index — Template
+
+Copy this file to your agent's memory directory (typically `~/.claude/projects/<your-project>/memory/MEMORY.md`) as `MEMORY.md`. The agent loads this at session start to know which feedback memories are available.
+
+Each entry should be ONE line, under ~150 characters: `- [Title](file.md) — one-line hook`
+
+## Mega Cycle System core memories
+
+- [Wakeup Cadence + compounding depth](feedback_wakeup_cadence.md) — ScheduleWakeup delaySeconds per config.json (default 605). Each cycle deeper than the last (ladder 1→6).
+- [Silent-Skip Anti-Pattern](feedback_silent_skip_pattern.md) — Every filter rejection needs a named counter. Opaque skipCount totals hide multi-week bugs.
+- [Incremental Save Pattern](feedback_incremental_save.md) — State-mutating scripts persist per-success, never end-of-batch. SIGTERM mid-batch = duplicate-action blast.
+- [Speculative-Write Anti-Pattern](feedback_speculative_write.md) — Never write a "created resource" field without verifying. Resource-fields are truth-claims downstream code trusts.
+- [Diagnostic-First Surfacing](feedback_diagnostic_first.md) — When pipeline silently underperforms, build the surfacing tool FIRST. Diagnostic exposes the cause; fix follows.
+- [Self-Evolve Every Cycle](feedback_self_evolve_every_cycle.md) — Each cycle ships SOMETHING new for the system itself. Skills, memories, diagnostics, refactors.
+
+## Add your own memories below this line
+
+- [Your project memory](your-memory.md) — your one-line hook
