@@ -1,0 +1,297 @@
+<!--
+  Asset ID: service-grid-0925
+  Name: Equipment Category Grid
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: navigation
+  Tags: grid-layout, category-cards, floating-widget, chat-prompt, responsive
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-category-grid">
+  <style>
+    .comp-category-grid {
+      /* Design Tokens */
+      --primary: #0000ee;
+      --accent: #9a7d32;
+      --bg-card: #f7f7f7;
+      --bg-white: #ffffff;
+      --text-main: #383733;
+      --text-dark: #000000;
+      --radius-md: 6px;
+      --shadow-lg: rgba(0, 0, 0, 0.1) 0px 3px 15px 0px;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+
+      font-family: var(--font-sans);
+      padding: 20px;
+      background-color: var(--bg-white);
+      position: relative;
+      /* Min height to ensure the fixed widget doesn't overlap content in preview */
+      min-height: 600px; 
+    }
+
+    .comp-category-grid .grid-container {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+
+    /* Responsive Grid */
+    @media (max-width: 1200px) {
+      .comp-category-grid .grid-container { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .comp-category-grid .grid-container { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .comp-category-grid .grid-container { grid-template-columns: 1fr; }
+    }
+
+    .comp-category-grid .grid-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px; /* Small gap between image box and text box */
+      text-decoration: none;
+      color: var(--text-main);
+      transition: transform 0.2s ease;
+    }
+
+    .comp-category-grid .grid-item:hover {
+      transform: translateY(-2px);
+    }
+
+    .comp-category-grid .image-box {
+      background-color: var(--bg-card);
+      border-radius: var(--radius-md);
+      height: 180px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .comp-category-grid .image-box img {
+      max-width: 95%;
+      max-height: 95%;
+      object-fit: contain;
+    }
+
+    .comp-category-grid .text-box {
+      background-color: var(--bg-card);
+      border-radius: var(--radius-md);
+      padding: 16px 10px;
+      text-align: center;
+      min-height: 72px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .comp-category-grid .text-box span {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    /* "NEW" Ribbon Badge */
+    .comp-category-grid .ribbon-wrapper {
+      width: 75px;
+      height: 75px;
+      overflow: hidden;
+      position: absolute;
+      top: 0;
+      left: 0;
+      border-top-left-radius: var(--radius-md);
+    }
+
+    .comp-category-grid .ribbon {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      text-align: center;
+      transform: rotate(-45deg);
+      position: relative;
+      padding: 5px 0;
+      left: -32px;
+      top: 12px;
+      width: 110px;
+      background-color: var(--accent);
+      letter-spacing: 0.5px;
+    }
+
+    /* Floating Help Widget */
+    .comp-category-grid .help-widget {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      display: flex;
+      align-items: flex-end;
+      gap: 16px;
+      z-index: 50;
+    }
+
+    .comp-category-grid .help-bubble {
+      background-color: var(--bg-white);
+      border-radius: 8px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow-lg);
+      max-width: 280px;
+      position: relative;
+      border: 1px solid #f0f0f0;
+    }
+
+    .comp-category-grid .help-bubble p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text-dark);
+    }
+
+    .comp-category-grid .help-logo {
+      position: absolute;
+      top: -10px;
+      right: 20px;
+      background: var(--bg-white);
+      padding: 0 8px;
+      color: var(--accent);
+      font-weight: 900;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .comp-category-grid .help-button {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background-color: #262522; /* Dark neutral from tokens */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: var(--shadow-lg);
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .comp-category-grid .help-button:hover {
+      transform: scale(1.05);
+    }
+
+    .comp-category-grid .help-button svg {
+      width: 28px;
+      height: 28px;
+      fill: var(--bg-white);
+    }
+
+    @media (max-width: 768px) {
+      .comp-category-grid .help-bubble {
+        display: none; /* Often hidden on mobile to save space */
+      }
+      .comp-category-grid .help-widget {
+        bottom: 16px;
+        right: 16px;
+      }
+    }
+  </style>
+
+  <div class="grid-container">
+    <!-- Item 1 -->
+    <a href="#" class="grid-item">
+      <div class="image-box">
+        <img src="/images/compact-track-loader.png" alt="Compact Track Loader" />
+      </div>
+      <div class="text-box">
+        <span>Compact Track<br>Loader</span>
+      </div>
+    </a>
+
+    <!-- Item 2 -->
+    <a href="#" class="grid-item">
+      <div class="image-box">
+        <img src="/images/excavator.png" alt="Excavator" />
+      </div>
+      <div class="text-box">
+        <span>Excavator</span>
+      </div>
+    </a>
+
+    <!-- Item 3 -->
+    <a href="#" class="grid-item">
+      <div class="image-box">
+        <img src="/images/articulating-boom-lift.png" alt="Articulating Boom Lift" />
+      </div>
+      <div class="text-box">
+        <span>Articulating<br>Boom Lift</span>
+      </div>
+    </a>
+
+    <!-- Item 4 -->
+    <a href="#" class="grid-item">
+      <div class="image-box">
+        <img src="/images/scissor-lift.png" alt="Scissor Lift" />
+      </div>
+      <div class="text-box">
+        <span>Scissor Lift</span>
+      </div>
+    </a>
+
+    <!-- Item 5 -->
+    <a href="#" class="grid-item">
+      <div class="image-box">
+        <img src="/images/forklift.png" alt="Forklift" />
+      </div>
+      <div class="text-box">
+        <span>Forklift</span>
+      </div>
+    </a>
+
+    <!-- Item 6 -->
+    <a href="#" class="grid-item">
+      <div class="image-box">
+        <div class="ribbon-wrapper">
+          <div class="ribbon">NEW</div>
+        </div>
+        <img src="/images/truck.png" alt="Truck" />
+      </div>
+      <div class="text-box">
+        <span>Truck</span>
+      </div>
+    </a>
+
+    <!-- Item 7 -->
+    <a href="#" class="grid-item">
+      <div class="image-box">
+        <img src="/images/dozer.png" alt="Dozer" />
+      </div>
+      <div class="text-box">
+        <span>Dozer</span>
+      </div>
+    </a>
+  </div>
+
+  <!-- Floating Help Widget -->
+  <div class="help-widget">
+    <div class="help-bubble">
+      <div class="help-logo">SUPPORT</div>
+      <p>Equipment questions? Help with rentals, let us know!</p>
+    </div>
+    <div class="help-button" aria-label="Open chat">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.2L4 17.2V4h16v12z"/>
+      </svg>
+    </div>
+  </div>
+</div>

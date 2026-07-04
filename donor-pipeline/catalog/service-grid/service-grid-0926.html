@@ -1,0 +1,120 @@
+<!--
+  Asset ID: service-grid-0926
+  Name: Equipment Category Card
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: navigation
+  Tags: service-card, category-link, visual-navigation
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #383733` (from `--color-neutral-50`), custom background hexes `#f8f8f8` and `#f4f5f6` to match the exact visual split and contrast.
+  - Typography: `Roboto`, `34px` size, `700` weight, `1.25` line-height.
+  - Spacing: `4px` gap for the separator line, generous padding (`40px`, `35px`) to match the airy feel of the original card.
+  - Border Radius: `12px` (from `--radius-lg`).
+  ---
+  ## Page: Card-Default-2.Png
+-->
+
+<div class="comp-equipment-category-card">
+  <style>
+    .comp-equipment-category-card {
+      /* Design Tokens */
+      --color-text: #383733;
+      --bg-image-area: #f8f8f8;
+      --bg-text-area: #f4f5f6;
+      --bg-gap: #ffffff;
+      --card-radius: 12px;
+      --font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      /* Component Styles */
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 380px; /* Sized to match proportions and force text wrap */
+      border-radius: var(--card-radius);
+      overflow: hidden;
+      font-family: var(--font-family);
+      background-color: var(--bg-gap);
+      gap: 4px; /* Creates the white separator line between sections */
+      
+      /* Subtle interaction */
+      cursor: pointer;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .comp-equipment-category-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .comp-equipment-category-card__image-wrapper {
+      background-color: var(--bg-image-area);
+      padding: 40px 20px 30px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 240px;
+    }
+
+    .comp-equipment-category-card__image {
+      width: 90%;
+      max-width: 280px;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .comp-equipment-category-card__content {
+      background-color: var(--bg-text-area);
+      padding: 35px 20px 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .comp-equipment-category-card__title {
+      color: var(--color-text);
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0;
+      max-width: 280px; /* Forces the specific wrap seen in the design */
+      letter-spacing: -0.5px;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 480px) {
+      .comp-equipment-category-card {
+        max-width: 100%;
+      }
+      .comp-equipment-category-card__title {
+        font-size: 28px;
+      }
+      .comp-equipment-category-card__image-wrapper {
+        padding: 30px 15px 20px 15px;
+        min-height: 200px;
+      }
+      .comp-equipment-category-card__content {
+        padding: 25px 15px 30px 15px;
+      }
+    }
+  </style>
+  
+  <div class="comp-equipment-category-card__image-wrapper">
+    <!-- Placeholder image matching the visual characteristics of the original -->
+    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=600&h=450" 
+         alt="Compact Track Loader" 
+         class="comp-equipment-category-card__image"
+         style="mix-blend-mode: multiply; filter: contrast(1.1) brightness(1.05); clip-path: inset(10% 0 10% 0);">
+  </div>
+  
+  <div class="comp-equipment-category-card__content">
+    <h3 class="comp-equipment-category-card__title">Compact Track Loader</h3>
+  </div>
+</div>

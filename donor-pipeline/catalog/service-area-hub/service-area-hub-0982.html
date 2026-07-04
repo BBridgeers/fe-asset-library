@@ -1,0 +1,171 @@
+<!--
+  Asset ID: service-area-hub-0982
+  Name: Popular Rental Locations
+  Category: Service Area Hub
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: local-seo
+  Tags: location-grid, text-cards
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-locations-grid">
+  <style>
+    .comp-locations-grid {
+      --color-bg: #f7f7f7;
+      --color-card-bg: #ffffff;
+      --color-text-dark: #383733;
+      --color-text-muted: #4f4e4a;
+      --color-accent: #9a7d32;
+      --font-sans: 'Roboto', sans-serif;
+      
+      background-color: var(--color-bg);
+      padding: 60px 20px;
+      font-family: var(--font-sans);
+    }
+
+    .comp-locations-grid__container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-locations-grid__title {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--color-text-dark);
+      margin-bottom: 12px;
+    }
+
+    .comp-locations-grid__subtitle {
+      font-size: 16px;
+      color: var(--color-text-muted);
+      margin-bottom: 32px;
+      max-width: 600px;
+      line-height: 1.5;
+    }
+
+    .comp-locations-grid__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .comp-locations-grid__card {
+      background-color: var(--color-card-bg);
+      border: 1px solid #e8e8e8;
+      border-radius: 6px;
+      padding: 24px;
+      text-align: center;
+      text-decoration: none;
+      color: var(--color-text-dark);
+      font-weight: 700;
+      font-size: 16px;
+      transition: box-shadow 0.2s;
+    }
+
+    .comp-locations-grid__card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .comp-locations-grid__show-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--color-text-dark);
+      text-decoration: none;
+      font-size: 14px;
+      margin-bottom: 48px;
+    }
+
+    .comp-locations-grid__show-more-icon {
+      background-color: #e8e8e8;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #7d7c78;
+    }
+
+    .comp-locations-grid__cta-area {
+      text-align: center;
+      border-top: 1px solid #e8e8e8;
+      padding-top: 48px;
+    }
+
+    .comp-locations-grid__cta-text {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      margin-bottom: 16px;
+    }
+
+    .comp-locations-grid__cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--color-accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+
+    .comp-locations-grid__cta-btn:hover {
+      background-color: #826929;
+    }
+
+    @media (max-width: 600px) {
+      .comp-locations-grid__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+
+  <div class="comp-locations-grid__container">
+    <h2 class="comp-locations-grid__title">Popular Rental Locations</h2>
+    <p class="comp-locations-grid__subtitle">Rent equipment from over 15,000+ rental partners across North America.</p>
+    
+    <div class="comp-locations-grid__grid">
+      <a href="#" class="comp-locations-grid__card">Dallas, TX</a>
+      <a href="#" class="comp-locations-grid__card">Miami, FL</a>
+      <a href="#" class="comp-locations-grid__card">Atlanta, GA</a>
+      <a href="#" class="comp-locations-grid__card">Toronto, ON</a>
+      <a href="#" class="comp-locations-grid__card">Los Angeles, CA</a>
+      <a href="#" class="comp-locations-grid__card">Houston, TX</a>
+      <a href="#" class="comp-locations-grid__card">Orlando, FL</a>
+      <a href="#" class="comp-locations-grid__card">Charlotte, NC</a>
+    </div>
+
+    <a href="#" class="comp-locations-grid__show-more">
+      Show more locations
+      <span class="comp-locations-grid__show-more-icon">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </span>
+    </a>
+
+    <div class="comp-locations-grid__cta-area">
+      <p class="comp-locations-grid__cta-text">Don't see your city? Search for rental companies near you:</p>
+      <a href="#" class="comp-locations-grid__cta-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        Search near you
+      </a>
+    </div>
+  </div>
+</div>

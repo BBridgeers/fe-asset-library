@@ -1,0 +1,172 @@
+<!--
+  Asset ID: education-1000
+  Name: How Renting Online Works
+  Category: Education
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education
+  Tags: steps, light-bg
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-how-it-works">
+  <style>
+    .comp-how-it-works {
+      --font-sans: 'Roboto', sans-serif;
+      --text-dark: #383733;
+      --text-muted: #4f4e4a;
+      --bg-light: #f7f7f7;
+      --accent-color: #9a7d32;
+      
+      font-family: var(--font-sans);
+      padding: 64px 24px;
+      background-color: var(--bg-light);
+    }
+
+    .comp-how-it-works .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .comp-how-it-works h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-how-it-works p.intro {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0 0 32px 0;
+      max-width: 500px;
+    }
+
+    .comp-how-it-works .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .comp-how-it-works .step {
+      display: flex;
+      gap: 16px;
+    }
+
+    .comp-how-it-works .step-number {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid var(--accent-color);
+      color: var(--accent-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .comp-how-it-works .step-content h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 8px 0;
+    }
+
+    .comp-how-it-works .step-content p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .comp-how-it-works .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .comp-how-it-works .link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .comp-how-it-works .link svg {
+      width: 16px;
+      height: 16px;
+      fill: #94928f;
+      background: #e8e8e8;
+      border-radius: 50%;
+      padding: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .comp-how-it-works .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="content-left">
+      <h2>How Renting Online Works</h2>
+      <p class="intro">Through our rental partners, you can find machines from construction equipment suppliers like Bobcat, John Deere, Cat, Genie, JLG, Lull, and more in just a few clicks.</p>
+      
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Search Equipment</h3>
+            <p>Find the heavy equipment and machinery you need to get the job done and sort equipment by their specs.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Compare Prices</h3>
+            <p>Set your location to see prices, rental companies, and construction equipment suppliers available in the area.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Rent Equipment Online</h3>
+            <p>Book your equipment rental through our secure checkout and we'll do the rest.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="links">
+        <a href="#" class="link">
+          See all brands available for rent
+          <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+        </a>
+        <a href="#" class="link">
+          See DOZR's rental partners
+          <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="content-right">
+      <!-- Empty space as per design -->
+    </div>
+  </div>
+</div>

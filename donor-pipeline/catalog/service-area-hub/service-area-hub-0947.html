@@ -1,0 +1,172 @@
+<!--
+  Asset ID: service-area-hub-0947
+  Name: Popular Rental Locations
+  Category: Service Area Hub
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: local-seo, navigation
+  Tags: location-grid
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-locations">
+  <style>
+    .comp-locations {
+      --bg-section: #f7f7f7;
+      --bg-card: #ffffff;
+      --text-dark: #383733;
+      --text-muted: #4f4e4a;
+      --accent-color: #9a7d32;
+      --font-sans: 'Roboto', system-ui, sans-serif;
+      
+      background-color: var(--bg-section);
+      padding: 60px 40px;
+      font-family: var(--font-sans);
+    }
+
+    .comp-locations .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-locations h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 12px 0;
+    }
+
+    .comp-locations p.subtitle {
+      font-size: 16px;
+      color: var(--text-muted);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-locations .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .comp-locations .card {
+      background: var(--bg-card);
+      border-radius: 6px;
+      padding: 32px 20px;
+      text-align: center;
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 700;
+      font-size: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+      transition: box-shadow 0.2s;
+    }
+
+    .comp-locations .card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .comp-locations .show-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      margin-bottom: 48px;
+    }
+
+    .comp-locations .show-more svg {
+      width: 16px;
+      height: 16px;
+      background: #e8e8e8;
+      border-radius: 50%;
+      padding: 2px;
+    }
+
+    .comp-locations .search-cta {
+      text-align: center;
+      border-top: 1px solid #e8e8e8;
+      padding-top: 40px;
+    }
+
+    .comp-locations .search-cta p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-locations .btn-search {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-color);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: opacity 0.2s;
+    }
+
+    .comp-locations .btn-search:hover {
+      opacity: 0.9;
+    }
+
+    .comp-locations .btn-search svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    @media (max-width: 992px) {
+      .comp-locations .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 500px) {
+      .comp-locations {
+        padding: 40px 20px;
+      }
+      .comp-locations .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <h2>Popular Rental Locations</h2>
+    <p class="subtitle">Rent equipment from over 15,000+ rental partners across North America.</p>
+    
+    <div class="grid">
+      <a href="#" class="card">Dallas, TX</a>
+      <a href="#" class="card">Miami, FL</a>
+      <a href="#" class="card">Atlanta, GA</a>
+      <a href="#" class="card">Toronto, ON</a>
+      <a href="#" class="card">Los Angeles, CA</a>
+      <a href="#" class="card">Houston, TX</a>
+      <a href="#" class="card">Orlando, FL</a>
+      <a href="#" class="card">Charlotte, NC</a>
+    </div>
+
+    <a href="#" class="show-more">
+      Show more locations
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </a>
+
+    <div class="search-cta">
+      <p>Don't see your city? Search for rental companies near you:</p>
+      <a href="#" class="btn-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        Search near you
+      </a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,155 @@
+<!--
+  Asset ID: service-grid-0961
+  Name: How Renting Online Works
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education
+  Tags: numbered-list, step-by-step
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-how-it-works">
+  <style>
+    .comp-how-it-works {
+      --bg-color: #f7f7f7;
+      --text-main: #000000;
+      --text-body: #4f4e4a;
+      --accent-color: #9a7d32;
+      
+      background-color: var(--bg-color);
+      padding: 40px 20px;
+      font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+    }
+    /* Adding a subtle gradient top border to match screenshot transition */
+    .comp-how-it-works::before {
+      content: '';
+      display: block;
+      height: 60px;
+      margin: -40px -20px 20px -20px;
+      background: linear-gradient(to bottom, #e8e8e8, #f7f7f7);
+    }
+    .comp-how-it-works__title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 16px 0;
+    }
+    .comp-how-it-works__intro {
+      font-size: 16px;
+      color: var(--text-body);
+      line-height: 1.5;
+      margin: 0 0 32px 0;
+    }
+    .comp-how-it-works__list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+    .comp-how-it-works__item {
+      display: flex;
+      gap: 16px;
+    }
+    .comp-how-it-works__number {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      border: 2px solid var(--accent-color);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-color);
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .comp-how-it-works__content {
+      padding-top: 4px;
+    }
+    .comp-how-it-works__item-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 8px 0;
+    }
+    .comp-how-it-works__item-text {
+      font-size: 14px;
+      color: var(--text-body);
+      line-height: 1.5;
+      margin: 0;
+    }
+    .comp-how-it-works__links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .comp-how-it-works__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-body);
+      font-size: 16px;
+      text-decoration: none;
+    }
+    .comp-how-it-works__link-icon {
+      background-color: var(--text-body);
+      border-radius: 50%;
+      width: 16px;
+      height: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+    }
+  </style>
+  
+  <h2 class="comp-how-it-works__title">How Renting Online Works</h2>
+  <p class="comp-how-it-works__intro">Through our rental partners, you can find machines from construction equipment suppliers like Bobcat, John Deere, Cat, Genie, JLG, Lull, and more in just a few clicks.</p>
+  
+  <div class="comp-how-it-works__list">
+    <div class="comp-how-it-works__item">
+      <div class="comp-how-it-works__number">1</div>
+      <div class="comp-how-it-works__content">
+        <h3 class="comp-how-it-works__item-title">Search Equipment</h3>
+        <p class="comp-how-it-works__item-text">Find the heavy equipment and machinery you need to get the job done and sort equipment by their specs.</p>
+      </div>
+    </div>
+    <div class="comp-how-it-works__item">
+      <div class="comp-how-it-works__number">2</div>
+      <div class="comp-how-it-works__content">
+        <h3 class="comp-how-it-works__item-title">Compare Prices</h3>
+        <p class="comp-how-it-works__item-text">Set your location to see prices, rental companies, and construction equipment suppliers available in the area.</p>
+      </div>
+    </div>
+    <div class="comp-how-it-works__item">
+      <div class="comp-how-it-works__number">3</div>
+      <div class="comp-how-it-works__content">
+        <h3 class="comp-how-it-works__item-title">Rent Equipment Online</h3>
+        <p class="comp-how-it-works__item-text">Book your equipment rental through our secure checkout and we'll do the rest.</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="comp-how-it-works__links">
+    <a href="#" class="comp-how-it-works__link">
+      See all brands available for rent
+      <span class="comp-how-it-works__link-icon">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </span>
+    </a>
+    <a href="#" class="comp-how-it-works__link">
+      See DOZR's rental partners
+      <span class="comp-how-it-works__link-icon">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </span>
+    </a>
+  </div>
+</div>

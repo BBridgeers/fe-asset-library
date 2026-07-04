@@ -1,0 +1,163 @@
+<!--
+  Asset ID: service-area-hub-0939
+  Name: [Popular Rental Locations]
+  Category: Service Area Hub
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: local-seo, navigation
+  Tags: location-grid, cta-button
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-popular-locations">
+  <style>
+    .comp-popular-locations {
+      --bg-color: #f7f7f7;
+      --card-bg: #ffffff;
+      --text-dark: #383733;
+      --text-muted: #7d7c78;
+      --accent-color: #9a7d32;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 64px 24px;
+      font-family: var(--font-sans);
+    }
+
+    .comp-popular-locations .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-popular-locations h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 8px 0;
+    }
+
+    .comp-popular-locations p.subtitle {
+      font-size: 16px;
+      color: var(--text-muted);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-popular-locations .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .comp-popular-locations .card {
+      background-color: var(--card-bg);
+      border-radius: 6px;
+      padding: 32px 16px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-dark);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      cursor: pointer;
+      transition: box-shadow 0.2s;
+    }
+
+    .comp-popular-locations .card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .comp-popular-locations .show-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text-dark);
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 48px;
+    }
+
+    .comp-popular-locations .show-more svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--text-muted);
+      background: #e8e8e8;
+      border-radius: 50%;
+      padding: 4px;
+    }
+
+    .comp-popular-locations .cta-section {
+      text-align: center;
+      border-top: 1px solid #e8e8e8;
+      padding-top: 48px;
+    }
+
+    .comp-popular-locations .cta-section p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-popular-locations .btn-search {
+      background-color: var(--accent-color);
+      color: #ffffff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-size: 16px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .comp-popular-locations .btn-search:hover {
+      background-color: #826929;
+    }
+
+    .comp-popular-locations .btn-search svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+  </style>
+
+  <div class="container">
+    <h2>Popular Rental Locations</h2>
+    <p class="subtitle">Rent equipment from over 15,000+ rental partners across North America.</p>
+    
+    <div class="grid">
+      <div class="card">[City 1], [State 1]</div>
+      <div class="card">[City 2], [State 2]</div>
+      <div class="card">[City 3], [State 3]</div>
+      <div class="card">[City 4], [State 4]</div>
+      <div class="card">[City 5], [State 5]</div>
+      <div class="card">[City 6], [State 6]</div>
+      <div class="card">[City 7], [State 7]</div>
+      <div class="card">[City 8], [State 8]</div>
+    </div>
+
+    <a class="show-more">
+      Show more locations
+      <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+    </a>
+
+    <div class="cta-section">
+      <p>Don't see your city? Search for rental companies near you:</p>
+      <button class="btn-search">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        Search near you
+      </button>
+    </div>
+  </div>
+</div>

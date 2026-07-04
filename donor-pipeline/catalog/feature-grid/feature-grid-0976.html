@@ -1,0 +1,100 @@
+<!--
+  Asset ID: feature-grid-0976
+  Name: [Why Choose Us Features]
+  Category: Feature Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: trust-building
+  Tags: value-props, grid
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-features-grid">
+  <style>
+    .comp-features-grid {
+      --bg-white: #ffffff;
+      --bg-card: #f7f7f7;
+      --text-dark: #383733;
+      --text-muted: #4f4e4a;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-white);
+      padding: 64px 24px;
+      font-family: var(--font-sans);
+    }
+
+    .comp-features-grid__container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-features-grid__title {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 40px 0;
+    }
+
+    .comp-features-grid__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .comp-features-grid__card {
+      background-color: var(--bg-card);
+      border-radius: 6px;
+      padding: 32px;
+    }
+
+    .comp-features-grid__card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-features-grid__card-desc {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    @media (min-width: 768px) {
+      .comp-features-grid__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+
+  <div class="comp-features-grid__container">
+    <h2 class="comp-features-grid__title">Why Contractors Choose DOZR</h2>
+    
+    <div class="comp-features-grid__grid">
+      <div class="comp-features-grid__card">
+        <h3 class="comp-features-grid__card-title">More Options</h3>
+        <p class="comp-features-grid__card-desc">Explore equipment across North America from nationwide, regional, and local rental partners, giving you more options than ever before.</p>
+      </div>
+      <div class="comp-features-grid__card">
+        <h3 class="comp-features-grid__card-title">Transparent Prices</h3>
+        <p class="comp-features-grid__card-desc">Compare rates and availability from multiple rental companies with the touch of a button.</p>
+      </div>
+      <div class="comp-features-grid__card">
+        <h3 class="comp-features-grid__card-title">Convenient & Easy</h3>
+        <p class="comp-features-grid__card-desc">Book, track, and manage your orders anytime from any device with our online rental platform.</p>
+      </div>
+      <div class="comp-features-grid__card">
+        <h3 class="comp-features-grid__card-title">We've Got Your Back</h3>
+        <p class="comp-features-grid__card-desc">Need help with your order, or have an issue with your rental? Our knowledgeable support team is here to help you with every detail.</p>
+      </div>
+    </div>
+  </div>
+</div>

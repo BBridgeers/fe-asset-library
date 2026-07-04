@@ -1,0 +1,152 @@
+<!--
+  Asset ID: education-0933
+  Name: How It Works Section
+  Category: Education
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education, trust-building
+  Tags: steps, process-list
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-how-it-works">
+  <style>
+    .comp-how-it-works {
+      --bg-color: #f7f7f7;
+      --text-main: #000000;
+      --text-body: #4f4e4a;
+      --accent: #9a7d32;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg-color);
+      padding: 80px 24px;
+    }
+    .comp-how-it-works .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+    }
+    .comp-how-it-works .left-col h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 24px 0;
+    }
+    .comp-how-it-works .left-col p {
+      font-size: 16px;
+      color: var(--text-body);
+      line-height: 1.6;
+      margin: 0;
+    }
+    .comp-how-it-works .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+    .comp-how-it-works .step {
+      display: flex;
+      gap: 16px;
+    }
+    .comp-how-it-works .step-number {
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .comp-how-it-works .step-content h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 8px 0;
+      padding-top: 6px;
+    }
+    .comp-how-it-works .step-content p {
+      font-size: 14px;
+      color: var(--text-body);
+      line-height: 1.5;
+      margin: 0;
+    }
+    .comp-how-it-works .links {
+      margin-top: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .comp-how-it-works .link-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-body);
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .comp-how-it-works .link-item svg {
+      background: #e8e8e8;
+      border-radius: 50%;
+      padding: 2px;
+      color: var(--text-main);
+    }
+    @media (max-width: 768px) {
+      .comp-how-it-works .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+  </style>
+  <div class="container">
+    <div class="left-col">
+      <h2>How Renting Online Works</h2>
+      <p>Through our rental partners, you can find machines from construction equipment suppliers like Bobcat, John Deere, Cat, Genie, JLG, Lull, and more in just a few clicks.</p>
+      
+      <div class="links">
+        <a href="#" class="link-item">
+          See all brands available for rent
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </a>
+        <a href="#" class="link-item">
+          See EQUIPRENT's rental partners
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </a>
+      </div>
+    </div>
+    
+    <div class="right-col">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>Search Equipment</h3>
+          <p>Find the heavy equipment and machinery you need to get the job done and sort equipment by their specs.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>Compare Prices</h3>
+          <p>Set your location to see prices, rental companies, and construction equipment suppliers available in the area.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>Rent Equipment Online</h3>
+          <p>Book your equipment rental through our secure checkout and we'll do the rest.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

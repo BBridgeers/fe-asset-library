@@ -1,0 +1,329 @@
+<!--
+  Asset ID: article-grid-0919
+  Name: Browse by Topic Grid
+  Category: Article Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education, navigation
+  Tags: filter-tags, card-grid
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-browse-topic">
+  <style>
+    .comp-browse-topic {
+      --text-main: #383733;
+      --text-dark: #000000;
+      --text-gray: #7d7c78;
+      --bg-tag: #f7f7f7;
+      --bg-tag-active: #4f4e4a;
+      --text-tag-active: #ffffff;
+      --border-color: #e8e8e8;
+      --font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-family);
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 48px 24px;
+      color: var(--text-main);
+      text-align: center;
+    }
+
+    .comp-browse-topic .section-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-browse-topic .filter-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 48px;
+    }
+
+    .comp-browse-topic .filter-tag {
+      background-color: var(--bg-tag);
+      color: var(--text-main);
+      font-size: 14px;
+      padding: 8px 16px;
+      border-radius: 50px;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: all 0.2s;
+    }
+
+    .comp-browse-topic .filter-tag:hover {
+      border-color: var(--border-color);
+    }
+
+    .comp-browse-topic .filter-tag.active {
+      background-color: var(--bg-tag-active);
+      color: var(--text-tag-active);
+    }
+
+    .comp-browse-topic .article-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      text-align: left;
+      margin-bottom: 48px;
+    }
+
+    .comp-browse-topic .article-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .comp-browse-topic .card-img-wrapper {
+      width: 100%;
+      aspect-ratio: 16/10;
+      border-radius: 6px;
+      overflow: hidden;
+      background-color: var(--bg-tag);
+    }
+
+    .comp-browse-topic .card-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .comp-browse-topic .article-card:hover .card-img-wrapper img {
+      transform: scale(1.05);
+    }
+
+    .comp-browse-topic .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .comp-browse-topic .card-excerpt {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-main);
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .comp-browse-topic .card-meta {
+      font-size: 12px;
+      color: var(--text-gray);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: auto;
+    }
+
+    .comp-browse-topic .meta-dot {
+      font-size: 10px;
+    }
+
+    .comp-browse-topic .btn-see-more {
+      display: inline-block;
+      background: transparent;
+      border: 1px solid var(--text-main);
+      color: var(--text-main);
+      padding: 12px 32px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: all 0.2s;
+    }
+
+    .comp-browse-topic .btn-see-more:hover {
+      background: var(--text-main);
+      color: #ffffff;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-browse-topic .article-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .comp-browse-topic .article-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      
+      .comp-browse-topic .article-card {
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+      }
+      
+      .comp-browse-topic .card-img-wrapper {
+        width: 120px;
+        flex-shrink: 0;
+        aspect-ratio: 16/10;
+      }
+      
+      .comp-browse-topic .card-excerpt {
+        display: none; /* Hide excerpt on mobile list view to match screenshot */
+      }
+      
+      .comp-browse-topic .filter-tags {
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding-bottom: 8px;
+        flex-wrap: nowrap;
+        -webkit-overflow-scrolling: touch;
+      }
+      
+      .comp-browse-topic .filter-tags::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  </style>
+
+  <h2 class="section-title">Browse by Topic</h2>
+  
+  <div class="filter-tags">
+    <a href="#" class="filter-tag active">All</a>
+    <a href="#" class="filter-tag">Backhoes</a>
+    <a href="#" class="filter-tag">Boom Lifts</a>
+    <a href="#" class="filter-tag">Compact Track Loaders</a>
+    <a href="#" class="filter-tag">Construction Techniques and Basics</a>
+    <a href="#" class="filter-tag">Dozers</a>
+    <a href="#" class="filter-tag">Excavators</a>
+    <a href="#" class="filter-tag">Forklifts</a>
+    <a href="#" class="filter-tag">Equipment</a>
+    <a href="#" class="filter-tag">Mini Excavators</a>
+    <a href="#" class="filter-tag">Straight Boom Lifts</a>
+    <a href="#" class="filter-tag">Telehandlers</a>
+    <a href="#" class="filter-tag">Towable Boom Lifts</a>
+    <a href="#" class="filter-tag">Tractors</a>
+  </div>
+
+  <div class="article-grid">
+    <!-- Card 1 -->
+    <a href="#" class="article-card">
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&q=80&w=400" alt="Bulldozer">
+      </div>
+      <h3 class="card-title">How Much Does It Cost to Rent a Bulldozer? [2026 Prices]</h3>
+      <p class="card-excerpt">The average bulldozer rental cost is $1,011/day, $2,828/week, or $7,571/month. Real pricing data from 1,089 rental quotes on DOZR. Compare by size class and city.</p>
+      <div class="card-meta">
+        <span class="meta-dot">&#8226;</span>
+        <span>Mar 19, 2026</span>
+      </div>
+    </a>
+
+    <!-- Card 2 -->
+    <a href="#" class="article-card">
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1572293007244-8b603ea47659?auto=format&fit=crop&q=80&w=400" alt="Backhoe">
+      </div>
+      <h3 class="card-title">How Much Does It Cost to Rent a Backhoe? [2026 Prices]</h3>
+      <p class="card-excerpt">The average backhoe rental cost is $582/day, $1,434/week, or $3,103/month. Real pricing data from 723 rental quotes on DOZR. Compare backhoe vs excavator pricing.</p>
+      <div class="card-meta">
+        <span class="meta-dot">&#8226;</span>
+        <span>Mar 19, 2026</span>
+      </div>
+    </a>
+
+    <!-- Card 3 -->
+    <a href="#" class="article-card">
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&q=80&w=400" alt="Telehandler">
+      </div>
+      <h3 class="card-title">How Much Does It Cost to Rent a Telehandler? [2026 Prices]</h3>
+      <p class="card-excerpt">The average telehandler rental cost is $665/day, $1,644/week, or $3,592/month. Real pricing data from 2,380 rental quotes on DOZR. Compare by reach and capacity.</p>
+      <div class="card-meta">
+        <span class="meta-dot">&#8226;</span>
+        <span>Mar 19, 2026</span>
+      </div>
+    </a>
+
+    <!-- Card 4 -->
+    <a href="#" class="article-card">
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&q=80&w=400" alt="Forklift">
+      </div>
+      <h3 class="card-title">How Much Does It Cost to Rent a Forklift? [2026 Prices]</h3>
+      <p class="card-excerpt">The average forklift rental cost is $391/day based on 2,847 rental quotes on DOZR. Compare electric, counterbalance, and rough terrain forklift rental prices.</p>
+      <div class="card-meta">
+        <span class="meta-dot">&#8226;</span>
+        <span>Mar 19, 2026</span>
+      </div>
+    </a>
+
+    <!-- Card 5 -->
+    <a href="#" class="article-card">
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356f58?auto=format&fit=crop&q=80&w=400" alt="Scissor Lift">
+      </div>
+      <h3 class="card-title">How Much Does It Cost to Rent a Scissor Lift? [2026 Prices]</h3>
+      <p class="card-excerpt">The average scissor lift rental cost is $223/day, $495/week, or $984/month. Real pricing data from 4,460 rental quotes on DOZR. Compare by height and terrain type.</p>
+      <div class="card-meta">
+        <span class="meta-dot">&#8226;</span>
+        <span>Mar 19, 2026</span>
+      </div>
+    </a>
+
+    <!-- Card 6 -->
+    <a href="#" class="article-card">
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1541888086925-0c13d4f47c54?auto=format&fit=crop&q=80&w=400" alt="Boom Lift">
+      </div>
+      <h3 class="card-title">How Much Does It Cost to Rent a Boom Lift? [2026 Prices]</h3>
+      <p class="card-excerpt">The average boom lift rental cost is $580/day, $1,484/week, or $3,058/month. Real pricing data from 2,992 rental quotes on DOZR. Compare articulating vs telescopic.</p>
+      <div class="card-meta">
+        <span class="meta-dot">&#8226;</span>
+        <span>Mar 19, 2026</span>
+      </div>
+    </a>
+
+    <!-- Card 7 -->
+    <a href="#" class="article-card">
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80&w=400" alt="Excavator">
+      </div>
+      <h3 class="card-title">How Much Does It Cost to Rent an Excavator? [2026 Prices]</h3>
+      <p class="card-excerpt">The average excavator rental cost is $719/day, $2,021/week, or $5,108/month. Real pricing data from 1,193 rental quotes on DOZR. Compare by size, city, and duration.</p>
+      <div class="card-meta">
+        <span class="meta-dot">&#8226;</span>
+        <span>Mar 19, 2026</span>
+      </div>
+    </a>
+
+    <!-- Card 8 -->
+    <a href="#" class="article-card">
+      <div class="card-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=400" alt="Construction Plans">
+      </div>
+      <h3 class="card-title">Top 200 Construction Acronyms You Need To Know</h3>
+      <p class="card-excerpt">The construction industry can be hard to navigate because of all the custom language and terminology. In this blog, we highlight some of the most popular construction terms and acronyms and what they could mean.</p>
+      <div class="card-meta">
+        <span>5 minute read</span>
+        <span class="meta-dot">&#8226;</span>
+        <span>May 21, 2024</span>
+      </div>
+    </a>
+  </div>
+
+  <a href="#" class="btn-see-more">SEE MORE</a>
+</div>

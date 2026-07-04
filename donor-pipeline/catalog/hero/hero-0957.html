@@ -1,0 +1,128 @@
+<!--
+  Asset ID: hero-0957
+  Name: Hero Section
+  Category: Hero
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: lead-gen, direct-response
+  Tags: mobile-responsive, search-form, background-image
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero">
+  <style>
+    .comp-hero {
+      --bg-overlay: linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4));
+      --text-light: #ffffff;
+      --accent-color: #9a7d32;
+      --input-bg: #ffffff;
+      --input-text: #383733;
+      --input-icon: #7d7c78;
+      --radius-md: 6px;
+      
+      position: relative;
+      padding: 60px 20px 40px;
+      background-image: var(--bg-overlay), url('https://images.unsplash.com/photo-1541888086425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+      background-size: cover;
+      background-position: center;
+      font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      color: var(--text-light);
+    }
+    .comp-hero__content {
+      position: relative;
+      z-index: 2;
+    }
+    .comp-hero__title {
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.1;
+      margin: 0 0 16px 0;
+    }
+    .comp-hero__subtitle {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.4;
+      margin: 0 0 24px 0;
+    }
+    .comp-hero__form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .comp-hero__input-group {
+      background: var(--input-bg);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      padding: 12px 16px;
+      color: var(--input-text);
+    }
+    .comp-hero__input-icon {
+      color: var(--input-icon);
+      margin-right: 12px;
+      display: flex;
+    }
+    .comp-hero__input-text {
+      flex-grow: 1;
+      font-size: 16px;
+    }
+    .comp-hero__input-arrow {
+      color: var(--input-icon);
+      display: flex;
+    }
+    .comp-hero__submit {
+      background-color: var(--accent-color);
+      color: var(--text-light);
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 4px;
+    }
+  </style>
+  <div class="comp-hero__content">
+    <h1 class="comp-hero__title">Rent the Equipment You Need, When You Need it</h1>
+    <p class="comp-hero__subtitle">Search construction equipment rental companies and book heavy equipment online.</p>
+    
+    <div class="comp-hero__form">
+      <div class="comp-hero__input-group">
+        <div class="comp-hero__input-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        </div>
+        <span class="comp-hero__input-text">Set your Location</span>
+        <div class="comp-hero__input-arrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+      </div>
+      
+      <div class="comp-hero__input-group">
+        <div class="comp-hero__input-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        </div>
+        <span class="comp-hero__input-text">Tue, Jun 30 – Wed, Jul 1</span>
+        <div class="comp-hero__input-arrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+      </div>
+      
+      <button class="comp-hero__submit">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        Search
+      </button>
+    </div>
+  </div>
+</div>

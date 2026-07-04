@@ -1,0 +1,194 @@
+<!--
+  Asset ID: service-grid-0958
+  Name: Popular Rental Equipment
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: navigation, direct-response
+  Tags: grid-layout, image-cards, floating-widget
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-equipment-grid">
+  <style>
+    .comp-equipment-grid {
+      --bg-color: #ffffff;
+      --card-bg: #f7f7f7;
+      --text-main: #000000;
+      --text-muted: #4f4e4a;
+      --radius-md: 6px;
+      --icon-bg: #383733;
+      
+      background-color: var(--bg-color);
+      padding: 40px 20px;
+      font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      position: relative;
+    }
+    .comp-equipment-grid__title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 24px 0;
+    }
+    .comp-equipment-grid__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .comp-equipment-grid__card {
+      background-color: var(--card-bg);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+    .comp-equipment-grid__card-img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+    .comp-equipment-grid__card-text {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .comp-equipment-grid__see-all {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      font-size: 16px;
+      text-decoration: none;
+    }
+    .comp-equipment-grid__see-all-icon {
+      background-color: #d9d9d9;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+    }
+    
+    /* Floating Chat Widget */
+    .comp-equipment-grid__chat-widget {
+      position: absolute;
+      bottom: -20px; /* Overlaps next section slightly */
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 12px;
+      z-index: 50;
+    }
+    .comp-equipment-grid__chat-tooltip {
+      background-color: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 12px 32px 12px 16px;
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+      font-size: 14px;
+      color: var(--text-main);
+      position: relative;
+      max-width: 220px;
+      line-height: 1.4;
+    }
+    .comp-equipment-grid__chat-tooltip::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      right: 24px;
+      width: 12px;
+      height: 12px;
+      background-color: #ffffff;
+      transform: rotate(45deg);
+      box-shadow: 4px 4px 4px rgba(0,0,0,0.05);
+    }
+    .comp-equipment-grid__chat-close {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 4px;
+    }
+    .comp-equipment-grid__chat-btn {
+      background-color: var(--icon-bg);
+      color: #ffffff;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      box-shadow: rgba(0, 0, 0, 0.15) 0px 4px 12px;
+      cursor: pointer;
+    }
+  </style>
+  
+  <h2 class="comp-equipment-grid__title">Popular Rental Equipment</h2>
+  
+  <div class="comp-equipment-grid__grid">
+    <a href="#" class="comp-equipment-grid__card">
+      <img src="https://images.unsplash.com/photo-1579738148866-224443422079?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Compact Track Loader" class="comp-equipment-grid__card-img">
+      <span class="comp-equipment-grid__card-text">Compact Track Loader</span>
+    </a>
+    <a href="#" class="comp-equipment-grid__card">
+      <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Excavator" class="comp-equipment-grid__card-img">
+      <span class="comp-equipment-grid__card-text">Excavator</span>
+    </a>
+    <a href="#" class="comp-equipment-grid__card">
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356f12?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Articulating Boom Lift" class="comp-equipment-grid__card-img">
+      <span class="comp-equipment-grid__card-text">Articulating Boom Lift</span>
+    </a>
+    <a href="#" class="comp-equipment-grid__card">
+      <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Scissor Lift" class="comp-equipment-grid__card-img">
+      <span class="comp-equipment-grid__card-text">Scissor Lift</span>
+    </a>
+    <a href="#" class="comp-equipment-grid__card">
+      <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Forklift" class="comp-equipment-grid__card-img">
+      <span class="comp-equipment-grid__card-text">Forklift</span>
+    </a>
+    <a href="#" class="comp-equipment-grid__card">
+      <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Skid Steer" class="comp-equipment-grid__card-img">
+      <span class="comp-equipment-grid__card-text">Skid Steer</span>
+    </a>
+    <a href="#" class="comp-equipment-grid__card">
+      <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Dozer" class="comp-equipment-grid__card-img">
+      <span class="comp-equipment-grid__card-text">Dozer</span>
+    </a>
+  </div>
+  
+  <a href="#" class="comp-equipment-grid__see-all">
+    See all
+    <span class="comp-equipment-grid__see-all-icon">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </span>
+  </a>
+
+  <div class="comp-equipment-grid__chat-widget">
+    <div class="comp-equipment-grid__chat-tooltip">
+      <button class="comp-equipment-grid__chat-close" aria-label="Close">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      Equipment questions? Help on rentals, let us know!
+    </div>
+    <button class="comp-equipment-grid__chat-btn" aria-label="Open Chat">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+    </button>
+  </div>
+</div>

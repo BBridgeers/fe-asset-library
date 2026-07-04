@@ -1,0 +1,113 @@
+<!--
+  Asset ID: review-carousel-0935
+  Name: Testimonial Carousel
+  Category: Review Carousel
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: social-proof
+  Tags: testimonials, reviews
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-testimonials">
+  <style>
+    .comp-testimonials {
+      --bg-color: #f7f7f7;
+      --card-bg: #ffffff;
+      --text-main: #000000;
+      --text-body: #4f4e4a;
+      --accent: #9a7d32;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg-color);
+      padding: 80px 24px;
+      text-align: center;
+    }
+    .comp-testimonials .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-testimonials h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 48px 0;
+    }
+    .comp-testimonials .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 40px;
+      text-align: left;
+    }
+    .comp-testimonials .card {
+      background: var(--card-bg);
+      border-radius: 6px;
+      padding: 40px;
+      box-shadow: rgba(0, 0, 0, 0.02) 0px 4px 12px;
+    }
+    .comp-testimonials .card h3 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 16px 0;
+    }
+    .comp-testimonials .card p {
+      font-size: 14px;
+      color: var(--text-body);
+      line-height: 1.6;
+      margin: 0;
+    }
+    .comp-testimonials .controls {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+    }
+    .comp-testimonials .control-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    @media (max-width: 768px) {
+      .comp-testimonials .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <div class="container">
+    <h2>What contractors are saying about EQUIPRENT</h2>
+    
+    <div class="grid">
+      <div class="card">
+        <h3>Silverfern Landscaping Group</h3>
+        <p>"EQUIPRENT shopped the market for me, giving us a broad choice of equipment. This is what differentiates them from a rental house. They are there to help with everything ... fixing things, insurance, all the details. EQUIPRENT allowed me to scale up and down without overhead challenges."</p>
+      </div>
+      <div class="card">
+        <h3>UFC Contracting Inc</h3>
+        <p>"The way that the EQUIPRENT platform is set-up - it's risk-free. They take care of the whole process and have an established team behind them. The folks at EQUIPRENT are a bunch of friendly, professional people that genuinely want to help you and your business succeed."</p>
+      </div>
+    </div>
+    
+    <div class="controls">
+      <button class="control-btn" aria-label="Previous">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      </button>
+      <button class="control-btn" aria-label="Next">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</div>

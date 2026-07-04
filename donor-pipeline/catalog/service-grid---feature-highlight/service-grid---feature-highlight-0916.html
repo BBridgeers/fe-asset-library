@@ -1,0 +1,102 @@
+<!--
+  Asset ID: service-grid---feature-highlight-0916
+  Name: Service Split Sections (Management & Support)
+  Category: Service Grid / Feature Highlight
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education, trust-building
+  Tags: split-layout, alternating-rows, light-gray-bg
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f7f7f7`, `--text-main: #383733`, `--text-gray: #4f4e4a`
+  - Typography: `font-size: 36px`, `font-size: 16px`, `font-weight: 700`
+  - Spacing: `padding: 100px 20px`, `gap: 100px`
+  ---
+-->
+
+<div class="comp-service-splits">
+  <style>
+    .comp-service-splits {
+      --bg-color: #f7f7f7;
+      --text-main: #383733;
+      --text-gray: #4f4e4a;
+      --font-main: 'Roboto', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      padding: 100px 20px;
+      font-family: var(--font-main);
+      display: flex;
+      flex-direction: column;
+      gap: 100px;
+    }
+    .comp-split-row {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      width: 100%;
+    }
+    .comp-split-row.reverse {
+      flex-direction: row-reverse;
+    }
+    .comp-split-img {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+    .comp-split-img img {
+      max-width: 100%;
+      height: auto;
+    }
+    .comp-split-text {
+      flex: 1;
+    }
+    .comp-split-text h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 20px 0;
+      line-height: 1.2;
+    }
+    .comp-split-text p {
+      font-size: 16px;
+      color: var(--text-gray);
+      line-height: 1.6;
+      margin: 0;
+    }
+    @media (max-width: 900px) {
+      .comp-split-row, .comp-split-row.reverse {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+      }
+      .comp-service-splits { gap: 60px; padding: 60px 20px; }
+      .comp-split-text h2 { font-size: 28px; }
+    }
+  </style>
+  
+  <div class="comp-split-row">
+    <div class="comp-split-img">
+      <img src="/images/illustration-trucks-equipment.png" alt="Trucks carrying construction equipment">
+    </div>
+    <div class="comp-split-text">
+      <h2>We Manage Your Entire Rental</h2>
+      <p>We take care of all the details including delivery, invoices, and rental insurance, regardless of your location. Remove the headaches and let us get you the equipment you need.</p>
+    </div>
+  </div>
+
+  <div class="comp-split-row reverse">
+    <div class="comp-split-img">
+      <img src="/images/illustration-customer-service.png" alt="Customer service representative">
+    </div>
+    <div class="comp-split-text">
+      <h2>Exceptional Customer Service</h2>
+      <p>We've got your back. After you place your order online or over the phone, we do the rest. The EQUIPCO support team handles communications with all vendors associated with your rental. Questions? You can call or chat with us anytime.</p>
+    </div>
+  </div>
+</div>

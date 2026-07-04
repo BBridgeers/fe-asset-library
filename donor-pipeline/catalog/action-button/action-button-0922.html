@@ -1,0 +1,78 @@
+<!--
+  Asset ID: action-button-0922
+  Name: Action Button
+  Category: Action Button
+  Vertical: Concrete Contractors
+  Position: standalone
+  Conversion: navigation, direct-response
+  Tags: button, search, dark-theme, call-to-action
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-action-button">
+  <style>
+    .comp-action-button {
+      /* Design Tokens */
+      --color-bg: #262522;
+      --color-text: #ffffff;
+      --color-border: #ffffff;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+      --font-size: 28px;
+      --font-weight: 700;
+      --radius: 6px;
+      --spacing-gap: 16px;
+      --padding-y: 16px;
+      --padding-x: 28px;
+    }
+
+    .comp-action-button .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--spacing-gap);
+      padding: var(--padding-y) var(--padding-x);
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      font-family: var(--font-sans);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      text-decoration: none;
+      cursor: pointer;
+      line-height: 1.2;
+      box-sizing: border-box;
+      letter-spacing: 0.5px;
+      transition: background-color 0.2s ease;
+    }
+
+    .comp-action-button .btn:hover {
+      background-color: #383733;
+    }
+
+    .comp-action-button .icon {
+      width: 28px;
+      height: 28px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+  </style>
+  <a href="#" class="btn">
+    <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <circle cx="10.5" cy="10.5" r="7.5"></circle>
+      <line x1="21" y1="21" x2="15.8" y2="15.8"></line>
+    </svg>
+    <span>Browse Rentals</span>
+  </a>
+</div>

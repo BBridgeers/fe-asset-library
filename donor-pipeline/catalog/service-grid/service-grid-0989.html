@@ -1,0 +1,154 @@
+<!--
+  Asset ID: service-grid-0989
+  Name: Popular Rental Equipment Grid
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: navigation, education
+  Tags: product-grid, categories
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-equipment-grid">
+  <style>
+    .comp-equipment-grid {
+      --bg-color: #ffffff;
+      --card-bg: #f7f7f7;
+      --text-main: #000000;
+      --text-muted: #6c6a65;
+      --font-sans: 'Roboto', sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 60px 20px;
+      font-family: var(--font-sans);
+    }
+
+    .comp-equipment-grid .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-equipment-grid h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 32px;
+    }
+
+    .comp-equipment-grid .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .comp-equipment-grid .card {
+      background-color: var(--card-bg);
+      border-radius: 6px;
+      padding: 24px 16px;
+      text-align: center;
+      text-decoration: none;
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      transition: transform 0.2s;
+    }
+
+    .comp-equipment-grid .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .comp-equipment-grid .card img {
+      width: 100px;
+      height: 80px;
+      object-fit: contain;
+      margin-bottom: 16px;
+    }
+
+    .comp-equipment-grid .card span {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .comp-equipment-grid .badge-new {
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-color: #9a7d32;
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-top-left-radius: 6px;
+      border-bottom-right-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .comp-equipment-grid .see-all {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .comp-equipment-grid .see-all svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+      background: #e8e8e8;
+      border-radius: 50%;
+      padding: 2px;
+    }
+  </style>
+
+  <div class="container">
+    <h2>Popular Rental Equipment</h2>
+    <div class="grid">
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Compact Track Loader" style="filter: grayscale(100%) contrast(1.2);">
+        <span>Compact Track<br>Loader</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Excavator" style="filter: sepia(100%) hue-rotate(10deg) saturate(300%);">
+        <span>Excavator</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Articulating Boom Lift" style="filter: sepia(100%) hue-rotate(-50deg) saturate(300%);">
+        <span>Articulating<br>Boom Lift</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Scissor Lift" style="filter: sepia(100%) hue-rotate(-50deg) saturate(300%);">
+        <span>Scissor Lift</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Forklift" style="filter: grayscale(100%) contrast(1.2);">
+        <span>Forklift</span>
+      </a>
+      <a href="#" class="card">
+        <div class="badge-new">New</div>
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Truck" style="filter: grayscale(100%) contrast(1.2);">
+        <span>Truck</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Dozer" style="filter: sepia(100%) hue-rotate(10deg) saturate(300%);">
+        <span>Dozer</span>
+      </a>
+    </div>
+    <a href="#" class="see-all">
+      See all
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+    </a>
+  </div>
+</div>

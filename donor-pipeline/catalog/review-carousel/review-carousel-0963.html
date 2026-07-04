@@ -1,0 +1,83 @@
+<!--
+  Asset ID: review-carousel-0963
+  Name: Testimonial Section
+  Category: Review Carousel
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: social-proof
+  Tags: testimonial-card, shadow
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-testimonial">
+  <style>
+    .comp-testimonial {
+      --bg-color: #f7f7f7;
+      --card-bg: #ffffff;
+      --text-main: #000000;
+      --text-body: #383733;
+      --radius-md: 6px;
+      --shadow-lg: rgba(0, 0, 0, 0.08) 0px -4px 14px 0px, rgba(0, 0, 0, 0.1) 0px 3px 15px 0px;
+      
+      background-color: var(--bg-color);
+      padding: 60px 20px;
+      font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      text-align: center;
+    }
+    .comp-testimonial__title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 32px 0;
+      line-height: 1.3;
+    }
+    .comp-testimonial__card-container {
+      /* Simulating a carousel/slider view where next card is partially visible */
+      display: flex;
+      overflow-x: hidden;
+      padding-bottom: 20px;
+    }
+    .comp-testimonial__card {
+      background-color: var(--card-bg);
+      border-radius: var(--radius-md);
+      padding: 32px 24px;
+      box-shadow: var(--shadow-lg);
+      text-align: left;
+      min-width: 90%;
+      margin-right: 16px;
+    }
+    .comp-testimonial__author {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 16px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .comp-testimonial__quote {
+      font-size: 16px;
+      color: var(--text-body);
+      line-height: 1.6;
+      margin: 0;
+    }
+  </style>
+  
+  <h2 class="comp-testimonial__title">What contractors are saying about DOZR</h2>
+  
+  <div class="comp-testimonial__card-container">
+    <div class="comp-testimonial__card">
+      <p class="comp-testimonial__author">Silverfern Landscaping Group</p>
+      <p class="comp-testimonial__quote">"DOZR shopped the market for me, giving us a broad choice of equipment. This is what differentiates them from a rental house. They are there to help with everything ... fixing things, insurance, all the details. DOZR allowed me to scale up and down without overhead challenges."</p>
+    </div>
+    <!-- Partial second card to match screenshot -->
+    <div class="comp-testimonial__card" style="min-width: 20%; opacity: 0.5;">
+    </div>
+  </div>
+</div>

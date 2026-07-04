@@ -1,0 +1,143 @@
+<!--
+  Asset ID: review-carousel-0954
+  Name: Testimonials
+  Category: Review Carousel
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: social-proof
+  Tags: review-cards, horizontal-scroll
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-testimonials">
+  <style>
+    .comp-testimonials {
+      --bg-section: #f7f7f7;
+      --bg-card: #ffffff;
+      --text-dark: #262522;
+      --text-gray: #4f4e4a;
+      --accent: #9a7d32;
+      --font-sans: 'Roboto', sans-serif;
+      
+      background-color: var(--bg-section);
+      padding: 80px 20px;
+      font-family: var(--font-sans);
+      text-align: center;
+    }
+
+    .comp-testimonials .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-testimonials h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 40px 0;
+    }
+
+    .comp-testimonials .carousel {
+      display: flex;
+      gap: 24px;
+      overflow-x: auto;
+      padding-bottom: 20px;
+      scroll-snap-type: x mandatory;
+      text-align: left;
+    }
+
+    .comp-testimonials .carousel::-webkit-scrollbar {
+      display: none;
+    }
+
+    .comp-testimonials .card {
+      background: var(--bg-card);
+      padding: 40px;
+      border-radius: 6px;
+      min-width: 300px;
+      flex: 1;
+      scroll-snap-align: start;
+      box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 8px 0px;
+    }
+
+    .comp-testimonials .card h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-testimonials .card p {
+      font-size: 16px;
+      color: var(--text-gray);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .comp-testimonials .controls {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .comp-testimonials .control-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #ffffff;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .comp-testimonials .control-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    @media (min-width: 768px) {
+      .comp-testimonials .carousel {
+        justify-content: center;
+      }
+      .comp-testimonials .card {
+        max-width: 45%;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <h2>What contractors are saying about DOZR</h2>
+    
+    <div class="carousel">
+      <div class="card">
+        <h4>Silverfern Landscaping Group</h4>
+        <p>"DOZR shopped the market for me, giving us a broad choice of equipment. This is what differentiates them from a rental house. They are there to help with everything ... fixing things, insurance, all the details. DOZR allowed me to scale up and down without overhead challenges."</p>
+      </div>
+      <div class="card">
+        <h4>UFC Contracting Inc</h4>
+        <p>"The way that the DOZR platform is set-up - it's risk-free. They take care of the whole process and have an established team behind them. The folks at DOZR are a bunch of friendly, professional people that genuinely want to help you and your business succeed."</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="control-btn" aria-label="Previous">
+        <svg viewBox="0 0 24 24"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z"/></svg>
+      </button>
+      <button class="control-btn" aria-label="Next">
+        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,235 @@
+<!--
+  Asset ID: service-grid-0946
+  Name: Popular Rental Equipment Grid
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: navigation, education
+  Tags: product-grid, floating-widget
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-equipment-grid">
+  <style>
+    .comp-equipment-grid {
+      --bg-section: #ffffff;
+      --bg-card: #f7f7f7;
+      --text-dark: #383733;
+      --accent-color: #9a7d32;
+      --font-sans: 'Roboto', system-ui, sans-serif;
+      
+      background-color: var(--bg-section);
+      padding: 60px 40px;
+      font-family: var(--font-sans);
+      position: relative;
+    }
+
+    .comp-equipment-grid .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-equipment-grid h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-equipment-grid .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .comp-equipment-grid .card {
+      background: var(--bg-card);
+      border-radius: 6px;
+      padding: 24px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      text-decoration: none;
+      color: var(--text-dark);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .comp-equipment-grid .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .comp-equipment-grid .card img {
+      width: 100px;
+      height: 80px;
+      object-fit: contain;
+      margin-bottom: 16px;
+    }
+
+    .comp-equipment-grid .card span {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .comp-equipment-grid .badge-new {
+      position: absolute;
+      top: 0;
+      left: 0;
+      background: var(--accent-color);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 24px;
+      transform: rotate(-45deg) translate(-22px, -12px);
+      text-transform: uppercase;
+    }
+
+    .comp-equipment-grid .see-all {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .comp-equipment-grid .see-all svg {
+      width: 16px;
+      height: 16px;
+      background: #e8e8e8;
+      border-radius: 50%;
+      padding: 2px;
+    }
+
+    /* Chat Widget Styles */
+    .comp-equipment-grid .chat-widget {
+      position: absolute;
+      bottom: -20px;
+      right: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 12px;
+      z-index: 10;
+    }
+
+    .comp-equipment-grid .chat-bubble {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      font-size: 12px;
+      color: var(--text-dark);
+      position: relative;
+      max-width: 220px;
+      line-height: 1.5;
+    }
+
+    .comp-equipment-grid .chat-close {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      cursor: pointer;
+      color: #94928f;
+      width: 12px;
+      height: 12px;
+    }
+
+    .comp-equipment-grid .chat-btn {
+      width: 56px;
+      height: 56px;
+      background: #346fd5; /* Using secondary blue for chat */
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(52, 111, 213, 0.3);
+      cursor: pointer;
+      border: none;
+    }
+
+    .comp-equipment-grid .chat-btn svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    @media (max-width: 768px) {
+      .comp-equipment-grid {
+        padding: 40px 20px;
+      }
+      .comp-equipment-grid .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .comp-equipment-grid .chat-widget {
+        right: 20px;
+        bottom: 20px;
+        position: fixed;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <h2>Popular Rental Equipment</h2>
+    
+    <div class="grid">
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&w=200&q=80" alt="Compact Track Loader">
+        <span>Compact Track<br>Loader</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1578507065211-1c4e99a5fd24?auto=format&fit=crop&w=200&q=80" alt="Excavator">
+        <span>Excavator</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=200&q=80" alt="Articulating Boom Lift">
+        <span>Articulating<br>Boom Lift</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=200&q=80" alt="Scissor Lift">
+        <span>Scissor Lift</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=200&q=80" alt="Forklift">
+        <span>Forklift</span>
+      </a>
+      <a href="#" class="card">
+        <div class="badge-new">NEW</div>
+        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=200&q=80" alt="Truck">
+        <span>Truck</span>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=200&q=80" alt="Dozer">
+        <span>Dozer</span>
+      </a>
+    </div>
+
+    <a href="#" class="see-all">
+      See all
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </a>
+
+    <div class="chat-widget">
+      <div class="chat-bubble">
+        <svg class="chat-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        Equipment questions? Help on rentals, let us know!
+      </div>
+      <button class="chat-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+      </button>
+    </div>
+  </div>
+</div>
