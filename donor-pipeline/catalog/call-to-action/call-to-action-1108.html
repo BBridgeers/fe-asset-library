@@ -1,0 +1,78 @@
+<!--
+  Asset ID: call-to-action-1108
+  Name: Primary CTA Button
+  Category: Call to Action
+  Vertical: Fencing Contractors
+  Position: Any
+  Conversion: direct-response, lead-gen
+  Tags: button, cta, primary, pill-shape
+  Reusability: high
+  Source Donor: fenceworks-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #b10b1c`, `--color-text-white: #ffffff`, `--color-hover: #000000`
+  - Spacing: `padding: 24px 64px`
+  - Typography: `--font-size-30: 30px`, `font-weight: 400`, `--font-body: 'Figtree'`
+  - Borders: `--radius-full: 100px`
+  - Shadows: `box-shadow: rgba(0, 0, 0, 0.08) 0px 0px 4px 0px`
+  ---
+  ## Page: Contact
+-->
+
+<div class="comp-primary-cta-button">
+  <style>
+    .comp-primary-cta-button {
+      /* Design Tokens */
+      --color-primary: #b10b1c;
+      --color-text-white: #ffffff;
+      --color-hover: #000000; /* Derived from fl-accent-hover token */
+      --font-body: 'Figtree', system-ui, -apple-system, sans-serif;
+      --radius-full: 100px; /* Ensures perfect pill shape */
+      --font-size-30: 30px;
+      
+      display: inline-block;
+    }
+
+    .comp-primary-cta-button .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: var(--color-text-white);
+      font-family: var(--font-body);
+      font-size: var(--font-size-30);
+      font-weight: 400;
+      text-decoration: none;
+      padding: 24px 64px; /* Generous padding to match the screenshot's proportions */
+      border-radius: var(--radius-full);
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out;
+      line-height: 1;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      box-shadow: rgba(0, 0, 0, 0.08) 0px 0px 4px 0px; /* Subtle shadow from tokens */
+    }
+
+    .comp-primary-cta-button .cta-btn:hover {
+      background-color: var(--color-hover);
+    }
+
+    .comp-primary-cta-button .cta-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Responsive adjustments for smaller screens */
+    @media (max-width: 768px) {
+      .comp-primary-cta-button .cta-btn {
+        font-size: 24px;
+        padding: 18px 48px;
+      }
+    }
+  </style>
+  
+  <a href="/contact" class="cta-btn">Contact Us</a>
+</div>

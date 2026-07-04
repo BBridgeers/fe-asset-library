@@ -1,0 +1,75 @@
+<!--
+  Asset ID: button-1107
+  Name: Primary CTA Button
+  Category: Button
+  Vertical: Fencing Contractors
+  Position: anywhere
+  Conversion: direct-response
+  Tags: button, cta, primary, pill-shape
+  Reusability: high
+  Source Donor: fenceworks-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #b10b1c`, `--color-text: #ffffff`
+  - Spacing: `padding: 18px 48px`
+  - Typography: `font-size: 24px`, `font-weight: 400`, `font-family: 'Figtree'`
+  - Borders: `border-radius: 100px`
+  ---
+  ## Page: Button-Default-2.Png
+-->
+
+<div class="comp-primary-cta-button">
+  <style>
+    .comp-primary-cta-button {
+      /* Design Tokens */
+      --color-primary: #b10b1c;
+      --color-text: #ffffff;
+      --font-body: 'Figtree', system-ui, -apple-system, sans-serif;
+      --radius-full: 100px; /* Ensures perfect pill shape */
+      --font-size: 24px;
+      
+      display: inline-block;
+    }
+    
+    .comp-primary-cta-button .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: var(--font-size);
+      font-weight: 400;
+      padding: 18px 48px;
+      border-radius: var(--radius-full);
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      line-height: 1.2;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    
+    .comp-primary-cta-button .btn:hover {
+      opacity: 0.9;
+    }
+    
+    .comp-primary-cta-button .btn:active {
+      transform: scale(0.98);
+    }
+
+    @media (max-width: 768px) {
+      .comp-primary-cta-button .btn {
+        font-size: 20px;
+        padding: 16px 40px;
+      }
+    }
+  </style>
+  <a href="#contact" class="btn">Contact Us</a>
+</div>

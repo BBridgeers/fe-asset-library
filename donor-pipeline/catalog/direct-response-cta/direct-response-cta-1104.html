@@ -1,0 +1,106 @@
+<!--
+  Asset ID: direct-response-cta-1104
+  Name: CTA Project Section
+  Category: Direct-Response CTA
+  Vertical: Fencing Contractors
+  Position: mid page
+  Conversion: lead-gen
+  Tags: mobile-responsive, split-layout
+  Reusability: high
+  Source Donor: fenceworks-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cta-project">
+  <style>
+    .comp-cta-project {
+      --bg-white: #ffffff;
+      --text-dark: #000000;
+      --text-main: #585858;
+      --primary: #b10b1c;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-white);
+      padding: 80px 5%;
+    }
+    .comp-cta-project__container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 80px;
+    }
+    .comp-cta-project__image-wrapper {
+      flex: 1;
+    }
+    .comp-cta-project__image {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      border-radius: 150px 0 150px 0;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    }
+    .comp-cta-project__content {
+      flex: 1;
+      max-width: 500px;
+    }
+    .comp-cta-project__title {
+      font-size: 40px;
+      font-weight: 300;
+      line-height: 1.2;
+      color: var(--text-dark);
+      margin: 0 0 20px 0;
+    }
+    .comp-cta-project__text {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-main);
+      margin: 0 0 30px 0;
+    }
+    .comp-cta-project__btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: var(--bg-white);
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-cta-project__btn:hover {
+      background-color: #8a0815;
+    }
+    @media (max-width: 992px) {
+      .comp-cta-project__container {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 40px;
+      }
+      .comp-cta-project__content {
+        max-width: 100%;
+      }
+      .comp-cta-project__image {
+        border-radius: 100px 0 100px 0;
+        max-width: 600px;
+      }
+    }
+  </style>
+
+  <div class="comp-cta-project__container">
+    <div class="comp-cta-project__image-wrapper">
+      <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=800" alt="Completed residential project with gate" class="comp-cta-project__image">
+    </div>
+    
+    <div class="comp-cta-project__content">
+      <h2 class="comp-cta-project__title">Start Your Project</h2>
+      <p class="comp-cta-project__text">We offer personalized service and top-quality materials can make for your property. Begin your project with our trusted team today and discover how we can bring your vision to life.</p>
+      <a href="#" class="comp-cta-project__btn">Schedule a Consultation</a>
+    </div>
+  </div>
+</div>

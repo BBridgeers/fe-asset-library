@@ -1,0 +1,259 @@
+<!--
+  Asset ID: before-after-gallery-1123
+  Name: Portfolio Grid Section
+  Category: Before/After Gallery
+  Vertical: Fencing Contractors
+  Position: mid page
+  Conversion: social-proof, credibility
+  Tags: project-gallery, filterable-grid, image-cards
+  Reusability: high
+  Source Donor: fenceworks-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-portfolio-grid-section">
+  <style>
+    .comp-portfolio-grid-section {
+      --primary: #b10b1c;
+      --accent: #094d74;
+      --text-main: #585858;
+      --text-dark: #000000;
+      --bg-light: #f2f2f2;
+      --bg-white: #ffffff;
+      --font-body: 'Figtree', system-ui, -apple-system, sans-serif;
+      --font-heading: 'Montserrat', system-ui, -apple-system, sans-serif;
+      
+      padding: 60px 20px;
+      background-color: var(--bg-white);
+      font-family: var(--font-body);
+    }
+
+    .comp-portfolio-grid-section .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .comp-portfolio-grid-section .section-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .comp-portfolio-grid-section .section-title {
+      font-family: var(--font-heading);
+      font-size: 40px;
+      font-weight: 300;
+      color: var(--text-dark);
+      line-height: 1.2;
+      margin: 0 0 30px 0;
+    }
+
+    .comp-portfolio-grid-section .filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+
+    .comp-portfolio-grid-section .filter-btn {
+      background-color: var(--bg-light);
+      color: var(--text-main);
+      border: none;
+      padding: 10px 20px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-family: var(--font-body);
+    }
+
+    .comp-portfolio-grid-section .filter-btn.active {
+      background-color: var(--accent);
+      color: var(--bg-white);
+    }
+
+    .comp-portfolio-grid-section .filter-btn:hover:not(.active) {
+      background-color: #e6e6e6;
+    }
+
+    .comp-portfolio-grid-section .project-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .comp-portfolio-grid-section .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .comp-portfolio-grid-section .project-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .comp-portfolio-grid-section .project-card {
+      position: relative;
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+      color: var(--bg-white);
+      text-decoration: none;
+      background-color: #333; /* Fallback */
+    }
+
+    .comp-portfolio-grid-section .project-card img.bg-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+      transition: transform 0.5s ease;
+    }
+
+    .comp-portfolio-grid-section .project-card:hover img.bg-img {
+      transform: scale(1.05);
+    }
+
+    .comp-portfolio-grid-section .project-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 2;
+    }
+
+    .comp-portfolio-grid-section .card-content {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      justify-content: space-between;
+    }
+
+    .comp-portfolio-grid-section .card-title {
+      font-family: var(--font-heading);
+      font-size: 22px;
+      font-weight: 300;
+      margin: 0 0 15px 0;
+      line-height: 1.3;
+    }
+
+    .comp-portfolio-grid-section .card-desc {
+      font-size: 15px;
+      line-height: 1.6;
+      margin: 0 0 20px 0;
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-portfolio-grid-section .read-more {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: auto;
+    }
+
+    .comp-portfolio-grid-section .read-more::after {
+      content: '→';
+      font-size: 18px;
+    }
+  </style>
+
+  <section class="container">
+    <div class="section-header">
+      <h1 class="section-title">Explore Finished Projects<br>of All Kinds</h1>
+      
+      <div class="filters">
+        <button class="filter-btn active">All Projects</button>
+        <button class="filter-btn">Metal Fences</button>
+        <button class="filter-btn">Mixed Material Fences</button>
+        <button class="filter-btn">Vinyl Fences</button>
+        <button class="filter-btn">Wood Fences</button>
+      </div>
+    </div>
+
+    <div class="project-grid">
+      <!-- Card 1 -->
+      <a href="#" class="project-card">
+        <img src="/images/project-vinyl-1.jpg" alt="White vinyl privacy fence" class="bg-img" style="background-color: #5a6b5d;">
+        <div class="card-content">
+          <h3 class="card-title">6' tall white vinyl privacy fence in Local</h3>
+          <p class="card-desc">Beautiful 6' tall Tuscaloosa white vinyl privacy fence we just finished up in the Sawgrass ...</p>
+          <span class="read-more">Read More</span>
+        </div>
+      </a>
+
+      <!-- Card 2 -->
+      <a href="#" class="project-card">
+        <img src="/images/project-wood-gate.jpg" alt="Wood driveway gate" class="bg-img" style="background-color: #7a7a7a;">
+        <div class="card-content">
+          <h3 class="card-title">Wood driveway gate in Local</h3>
+          <p class="card-desc">Here's one of our latest driveway gates! We built this double gate in the Stacy ...</p>
+          <span class="read-more">Read More</span>
+        </div>
+      </a>
+
+      <!-- Card 3 -->
+      <a href="#" class="project-card">
+        <img src="/images/project-vinyl-2.jpg" alt="White vinyl privacy fence" class="bg-img" style="background-color: #6b7a6b;">
+        <div class="card-content">
+          <h3 class="card-title">6' tall white vinyl privacy fence</h3>
+          <p class="card-desc">These customers in Local are now the envy of the neighborhood with their beautiful new ...</p>
+          <span class="read-more">Read More</span>
+        </div>
+      </a>
+
+      <!-- Card 4 -->
+      <a href="#" class="project-card">
+        <img src="/images/project-custom.jpg" alt="Custom horizontal deck board fence" class="bg-img" style="background-color: #5c5c5c;">
+        <div class="card-content">
+          <h3 class="card-title">Custom project spotlight!</h3>
+          <p class="card-desc">We're not sure who is more excited about this gorgeous horizontal deck board fence that ...</p>
+          <span class="read-more">Read More</span>
+        </div>
+      </a>
+
+      <!-- Card 5 -->
+      <a href="#" class="project-card">
+        <img src="/images/project-metal-frame.jpg" alt="Metal gate frame" class="bg-img" style="background-color: #8a8a8a;">
+        <div class="card-content">
+          <h3 class="card-title">What are 'metal frames', exactly?</h3>
+          <p class="card-desc">We offer metal gate frames as an add-on for all of our wooden gates. Today ...</p>
+          <span class="read-more">Read More</span>
+        </div>
+      </a>
+
+      <!-- Card 6 -->
+      <a href="#" class="project-card">
+        <img src="/images/project-patio.jpg" alt="Black metal fence enclosing patio" class="bg-img" style="background-color: #4a4a4a;">
+        <div class="card-content">
+          <h3 class="card-title">Close in your back porch or patio!</h3>
+          <p class="card-desc">We did this small job in Local to help a customer enclose her outdoor patio. ...</p>
+          <span class="read-more">Read More</span>
+        </div>
+      </a>
+    </div>
+  </section>
+</div>

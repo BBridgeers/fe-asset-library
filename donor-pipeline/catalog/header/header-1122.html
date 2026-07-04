@@ -1,0 +1,180 @@
+<!--
+  Asset ID: header-1122
+  Name: Header Navigation
+  Category: Header
+  Vertical: Fencing Contractors
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: mobile-responsive, sticky-bar, tap-to-call
+  Reusability: high
+  Source Donor: fenceworks-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --primary: #b10b1c;
+      --secondary: #002a5c;
+      --accent: #094d74;
+      --text-main: #585858;
+      --text-dark: #000000;
+      --bg-white: #ffffff;
+      --font-body: 'Figtree', system-ui, -apple-system, sans-serif;
+      --font-heading: 'Montserrat', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-white);
+      font-family: var(--font-body);
+      border-bottom: 1px solid #e6e6e6;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .comp-header-nav .header-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .comp-header-nav .logo-area {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .comp-header-nav .logo-image {
+      height: 40px;
+      width: auto;
+    }
+
+    .comp-header-nav .nav-links {
+      display: none;
+    }
+
+    .comp-header-nav .contact-area {
+      display: none;
+    }
+
+    .comp-header-nav .mobile-menu-btn {
+      display: block;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .comp-header-nav .mobile-menu-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--text-dark);
+    }
+
+    @media (min-width: 1024px) {
+      .comp-header-nav .mobile-menu-btn {
+        display: none;
+      }
+
+      .comp-header-nav .nav-links {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+      }
+
+      .comp-header-nav .nav-link {
+        text-decoration: none;
+        color: var(--text-main);
+        font-size: 16px;
+        font-weight: 400;
+        transition: color 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .comp-header-nav .nav-link:hover,
+      .comp-header-nav .nav-link.active {
+        color: var(--accent);
+      }
+
+      .comp-header-nav .nav-link svg {
+        width: 12px;
+        height: 12px;
+        fill: currentColor;
+      }
+
+      .comp-header-nav .contact-area {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .comp-header-nav .phone-link {
+        text-decoration: none;
+        color: var(--text-main);
+        font-size: 16px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .comp-header-nav .phone-link svg {
+        width: 16px;
+        height: 16px;
+        fill: var(--accent);
+      }
+
+      .comp-header-nav .btn-primary {
+        background-color: var(--primary);
+        color: var(--bg-white);
+        text-decoration: none;
+        padding: 12px 24px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 15px;
+        transition: background-color 0.3s ease;
+      }
+
+      .comp-header-nav .btn-primary:hover {
+        background-color: #8c0815;
+      }
+    }
+  </style>
+
+  <header class="header-container">
+    <a href="#" class="logo-area">
+      <img src="https://picsum.photos/200/80" alt="Fence Works Logo" class="logo-image" style="background-color: #f2f2f2; padding: 5px; border-radius: 4px;">
+    </a>
+
+    <nav class="nav-links">
+      <a href="#" class="nav-link">About Us</a>
+      <a href="#" class="nav-link">
+        Fence Styles
+        <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+      </a>
+      <a href="#" class="nav-link">Staining Services</a>
+      <a href="#" class="nav-link active">Projects</a>
+    </nav>
+
+    <div class="contact-area">
+      <a href="tel:(555) 000-0000" class="phone-link">
+        <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+        (555) 000-0000
+      </a>
+      <a href="#" class="btn-primary">Contact Us</a>
+    </div>
+
+    <button class="mobile-menu-btn" aria-label="Toggle Menu">
+      <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+    </button>
+  </header>
+</div>

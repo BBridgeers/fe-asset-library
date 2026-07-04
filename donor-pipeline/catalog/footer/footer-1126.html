@@ -1,0 +1,255 @@
+<!--
+  Asset ID: footer-1126
+  Name: Footer Section
+  Category: Footer
+  Vertical: Fencing Contractors
+  Position: bottom
+  Conversion: navigation, direct-response
+  Tags: dark-theme, multi-column
+  Reusability: high
+  Source Donor: fenceworks-com
+  Sanitization Passed: True
+  Text Substitutions: 3
+  Image Replacements: 2
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-footer-section">
+  <style>
+    .comp-footer-section {
+      --primary: #b10b1c;
+      --secondary: #002a5c;
+      --text-light: #ffffff;
+      --bg-subfooter: #f2f2f2;
+      --text-subfooter: #585858;
+      --font-body: 'Figtree', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-body);
+    }
+
+    .comp-footer-section .main-footer {
+      background-color: var(--secondary);
+      color: var(--text-light);
+      padding: 60px 20px;
+    }
+
+    .comp-footer-section .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .comp-footer-section .container {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 60px;
+      }
+    }
+
+    .comp-footer-section .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .comp-footer-section .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 10px;
+    }
+
+    .comp-footer-section .social-icons a {
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-footer-section .social-icons svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .comp-footer-section .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .comp-footer-section .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .comp-footer-section .info-item svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--accent); /* Using a darker blue/accent for icons if needed, but screenshot shows them as a muted color, let's use a slightly transparent white or accent */
+      fill: #094d74;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .comp-footer-section .btn-primary {
+      display: inline-block;
+      background-color: var(--primary);
+      color: var(--text-light);
+      text-decoration: none;
+      padding: 12px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 15px;
+      text-align: center;
+      width: fit-content;
+      margin-top: 10px;
+      transition: background-color 0.3s ease;
+    }
+
+    .comp-footer-section .btn-primary:hover {
+      background-color: #8c0815;
+    }
+
+    .comp-footer-section .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .comp-footer-section .footer-links a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 15px;
+      transition: opacity 0.3s ease;
+    }
+    
+    .comp-footer-section .footer-links a.highlight {
+      color: var(--primary);
+    }
+
+    .comp-footer-section .footer-links a:hover {
+      opacity: 0.8;
+    }
+
+    .comp-footer-section .sub-footer {
+      background-color: var(--bg-subfooter);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .comp-footer-section .sub-footer-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .comp-footer-section .sub-footer-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .comp-footer-section .footer-logo {
+      height: 30px;
+      width: auto;
+    }
+
+    .comp-footer-section .copyright {
+      color: var(--text-subfooter);
+      font-size: 14px;
+    }
+
+    .comp-footer-section .designer-logo {
+      height: 25px;
+      width: auto;
+      opacity: 0.7;
+    }
+  </style>
+
+  <footer class="main-footer">
+    <div class="container">
+      <!-- Column 1 -->
+      <div class="footer-col">
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+        
+        <div class="contact-info">
+          <div class="info-item">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              3412 Cobble St.<br>
+              Local, TN 37211
+            </div>
+          </div>
+          <div class="info-item">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            <div>(555) 000-0000</div>
+          </div>
+          <div class="info-item">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div>
+              <strong>Mon - Fri:</strong> 8:30 AM - 4:30 PM<br>
+              <strong>Sat & Sun:</strong> Closed
+            </div>
+          </div>
+        </div>
+
+        <a href="#" class="btn-primary">Contact Us</a>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="footer-col">
+        <ul class="footer-links">
+          <li><a href="#">Wood Privacy</a></li>
+          <li><a href="#">Wood Picket & Farm Rail Fences</a></li>
+          <li><a href="#">Vinyl Fence</a></li>
+          <li><a href="#">Aluminum Ornamental Fences</a></li>
+          <li><a href="#">Chainlink Fence</a></li>
+          <li><a href="#">Custom Fencing</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="footer-col">
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Staining Services</a></li>
+          <li><a href="#" class="highlight">Projects</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sub-footer">
+    <div class="sub-footer-container">
+      <div class="copyright">
+        © 2026, Fence Works of Middle TN. All Rights Reserved.
+      </div>
+      <img src="https://picsum.photos/200/80" alt="Fence Works Logo" class="footer-logo" style="background-color: #fff; padding: 2px; border-radius: 2px;">
+      <img src="https://picsum.photos/200/80" alt="Website Design Services" class="designer-logo" style="background-color: #333; padding: 5px;">
+    </div>
+  </div>
+</div>
