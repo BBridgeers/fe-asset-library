@@ -1,0 +1,168 @@
+<!--
+  Asset ID: content-grid,-filtering-2256
+  Name: Blog Grid & Filters
+  Category: Content Grid, Filtering
+  Vertical: Deck & Patio Builders
+  Position: mid page
+  Conversion: education, inspiration, content-discovery
+  Tags: filter-bar, masonry-grid, article-cards, load-more
+  Reusability: high
+  Source Donor: trex-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<section class="max-w-7xl mx-auto px-6 py-16 font-sans">
+  <!-- Filter Bar -->
+  <div class="flex items-center gap-4 mb-16">
+    <span class="text-[#555555] text-sm font-semibold uppercase tracking-wider">Filter By</span>
+    <div class="relative">
+      <select class="appearance-none border border-gray-300 bg-[#f7f5f2] text-[#333333] py-3 px-6 pr-12 rounded-sm focus:outline-none focus:border-[#00493d] cursor-pointer">
+        <option>All Ideas</option>
+      </select>
+      <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-500">
+        <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+      </div>
+    </div>
+    <div class="relative">
+      <select class="appearance-none border border-gray-300 bg-[#f7f5f2] text-[#333333] py-3 px-6 pr-12 rounded-sm focus:outline-none focus:border-[#00493d] cursor-pointer">
+        <option>All Colors</option>
+      </select>
+      <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-500">
+        <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+      </div>
+    </div>
+    <div class="relative">
+      <select class="appearance-none border border-gray-300 bg-[#f7f5f2] text-[#333333] py-3 px-6 pr-12 rounded-sm focus:outline-none focus:border-[#00493d] cursor-pointer">
+        <option>All Designs</option>
+      </select>
+      <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-500">
+        <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured Top Row (2 Columns) -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12 mb-12">
+    <!-- Card 1 -->
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern home exterior" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">COLLABS</p>
+        <h3 class="text-2xl text-[#333333] mb-3 group-hover:text-[#00493d] transition-colors">Brand at the HGTV® Dream Home 2026</h3>
+        <p class="text-[#555555] text-sm leading-relaxed">Love the outdoor spaces at this year's HGTV® Dream Home? Learn how to bring the look to your own home.</p>
+      </div>
+    </a>
+    <!-- Card 2 -->
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1584622781564-1d987f7333c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Backyard transformation" class="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">COLLABS</p>
+        <h3 class="text-2xl text-[#333333] mb-3 group-hover:text-[#00493d] transition-colors">Celebrity's Backyard Transformation</h3>
+      </div>
+    </a>
+  </div>
+
+  <!-- Standard Grid (3 Columns) -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-12 mb-16">
+    <!-- Row 1 -->
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Decking styles" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">EXPERT ADVICE, STYLE INSPIRATION</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">Top 5 Most Popular Decking Styles in 2026</h3>
+      </div>
+    </a>
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1599690925058-90e1a0b4af1c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Composite decking" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">STYLE INSPIRATION</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">Composite Decking Options That Look Like Wood</h3>
+      </div>
+    </a>
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Quiet luxury deck" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">STYLE INSPIRATION</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">Make an Understatement: Mastering Quiet Luxury With 2026 Color of the Year</h3>
+      </div>
+    </a>
+
+    <!-- Row 2 -->
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wildlife center" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">MY STORIES</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">Wildlife Center Creates Long-lasting Healing Spaces for Injured Animals</h3>
+      </div>
+    </a>
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Luxury deck features" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">EXPERT ADVICE, STYLE INSPIRATION</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">Luxury Deck Features That Will Wow Your Guests</h3>
+      </div>
+    </a>
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1584622781867-2bf931296538?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Outdoor living spaces" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">EXPERT ADVICE, STYLE INSPIRATION</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">Outdoor living spaces: Top 2026 trends for decks & backyards</h3>
+      </div>
+    </a>
+
+    <!-- Row 3 -->
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Smart home deck" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">COLLABS</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">Brand at the HGTV® Smart Home 2026</h3>
+      </div>
+    </a>
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Boat dock" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">EXPERT ADVICE</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">The Best Decking Materials for Boat Docks</h3>
+      </div>
+    </a>
+    <a href="#" class="group flex flex-col gap-4">
+      <div class="overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1519643381401-22c77e60520e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Fire pit" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-105">
+      </div>
+      <div>
+        <p class="text-xs text-[#666666] uppercase tracking-widest mb-2 font-semibold">EXPERT ADVICE</p>
+        <h3 class="text-lg text-[#333333] group-hover:text-[#00493d] transition-colors">Deck Fire Pit Ideas: Are Fire Pit Tables Worth It?</h3>
+      </div>
+    </a>
+  </div>
+
+  <!-- Load More Button -->
+  <div class="flex justify-center">
+    <button class="bg-[#00493d] text-white px-10 py-4 font-semibold hover:bg-[#02463a] transition-colors tracking-wide">Load More</button>
+  </div>
+</section>
