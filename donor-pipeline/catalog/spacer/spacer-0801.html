@@ -1,0 +1,938 @@
+<!--
+  Asset ID: spacer-0801
+  Name: Empty Spacer
+  Category: Spacer
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: layout
+  Tags: empty, spacer, white-space
+  Reusability: high
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-bg: #ffffff`
+  - Spacing: `min-height: 64px`
+  ---
+  ## Page: Mobile-Dark.Png
+  ```html
+  <div class="comp-header">
+    <style>
+      .comp-header {
+        --text-main: #3b3a3a;
+        --text-light: #808080;
+        --border-color: #e7e7e7;
+        font-family: 'Open Sans', sans-serif;
+        padding: 20px;
+        background: #ffffff;
+      }
+      .comp-header .logo {
+        font-size: 42px;
+        font-weight: 800;
+        color: var(--text-main);
+        margin-bottom: 5px;
+        letter-spacing: -1px;
+        line-height: 1;
+      }
+      .comp-header .tagline {
+        font-size: 14px;
+        font-style: italic;
+        color: var(--text-light);
+        margin-bottom: 20px;
+      }
+      .comp-header .search-label {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--text-main);
+        margin-bottom: 5px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .comp-header .search-label svg {
+        width: 14px;
+        height: 14px;
+        fill: var(--text-main);
+      }
+      .comp-header .search-input {
+        width: 100%;
+        border: 1px solid var(--border-color);
+        padding: 12px 10px;
+        margin-bottom: 15px;
+        box-sizing: border-box;
+        border-radius: 2px;
+      }
+      .comp-header .login-link {
+        font-size: 14px;
+        color: var(--text-main);
+        text-decoration: none;
+        display: block;
+        margin-bottom: 15px;
+        padding-bottom: 15px;
+        border-bottom: 1px solid var(--border-color);
+      }
+      .comp-header .menu-toggle {
+        display: flex;
+        justify-content: flex-end;
+      }
+      .comp-header .hamburger {
+        border: 1px solid var(--border-color);
+        background: #ffffff;
+        padding: 8px 10px;
+        border-radius: 4px;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .comp-header .hamburger span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background-color: var(--text-main);
+      }
+    </style>
+    <div class="logo">[Company Name]</div>
+    <div class="tagline">Realize the possibilities</div>
+    <div class="search-label">
+      Search 
+      <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+    </div>
+    <input type="text" class="search-input" placeholder="">
+    <a href="#" class="login-link">Login</a>
+    <div class="menu-toggle">
+      <button class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-hero-image">
+    <style>
+      .comp-hero-image {
+        width: 100%;
+        display: block;
+        background: #ffffff;
+      }
+      .comp-hero-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+      }
+    </style>
+    <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=800&q=80" alt="Architectural concrete pattern with decorative elements">
+  </div>
+  ```
+  ```html
+  <div class="comp-systems-overview">
+    <style>
+      .comp-systems-overview {
+        --text-main: #000000;
+        font-family: 'Open Sans', sans-serif;
+        padding: 40px 20px;
+        text-align: center;
+        background: #ffffff;
+      }
+      .comp-systems-overview h2 {
+        font-size: 22px;
+        font-weight: 800;
+        color: var(--text-main);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        line-height: 1.4;
+        margin-bottom: 30px;
+      }
+      .comp-systems-overview .hex-grid {
+        display: flex;
+        justify-content: center;
+        gap: 2px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+      }
+      .comp-systems-overview .hex-item {
+        width: 75px;
+        height: 85px;
+        background-color: #eeeeee;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .comp-systems-overview .hex-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .comp-systems-overview .logo-grid {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .comp-systems-overview .logo-item {
+        font-size: 10px;
+        font-weight: 800;
+        text-transform: uppercase;
+        color: var(--text-main);
+        text-align: center;
+        width: 65px;
+        line-height: 1.2;
+      }
+      .comp-systems-overview .logo-item span {
+        display: block;
+        font-size: 16px;
+        margin-bottom: 2px;
+        letter-spacing: -0.5px;
+      }
+    </style>
+    <h2>[Company Name] Architectural<br>Concrete Systems</h2>
+    <div class="hex-grid">
+      <div class="hex-item"><img src="https://images.unsplash.com/photo-1517646287270-a5a9ca602e5c?auto=format&fit=crop&w=150&q=80" alt="System 1"></div>
+      <div class="hex-item"><img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=150&q=80" alt="System 2"></div>
+      <div class="hex-item"><img src="https://images.unsplash.com/photo-1517646287270-a5a9ca602e5c?auto=format&fit=crop&w=150&q=80" alt="System 3"></div>
+      <div class="hex-item"><img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=150&q=80" alt="System 4"></div>
+      <div class="hex-item"><img src="https://images.unsplash.com/photo-1517646287270-a5a9ca602e5c?auto=format&fit=crop&w=150&q=80" alt="System 5"></div>
+    </div>
+    <div class="logo-grid">
+      <div class="logo-item"><span>[Brand]</span>IMPRINT<br>SYSTEMS</div>
+      <div class="logo-item"><span>[Brand]</span>EXPOSED<br>AGGREGATE<br>SYSTEMS</div>
+      <div class="logo-item"><span>[Brand]</span>TOPPINGS<br>SYSTEMS</div>
+      <div class="logo-item"><span>[Brand]</span>CUSTOM<br>POLISHING<br>SYSTEMS</div>
+      <div class="logo-item"><span>[Brand]</span>GRASSCRETE<br>SYSTEMS</div>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-about-section">
+    <style>
+      .comp-about-section {
+        --primary: #6e2405;
+        --text-main: #3b3a3a;
+        --text-light: #555555;
+        font-family: 'Open Sans', sans-serif;
+        padding: 30px 20px;
+        background: #ffffff;
+      }
+      .comp-about-section h3 {
+        font-size: 19px;
+        font-weight: 600;
+        color: var(--text-main);
+        line-height: 1.3;
+        margin-bottom: 15px;
+      }
+      .comp-about-section p {
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--text-light);
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+      .comp-about-section .btn {
+        display: inline-block;
+        background-color: var(--primary);
+        color: #ffffff;
+        padding: 12px 24px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+        border: none;
+        cursor: pointer;
+      }
+    </style>
+    <h3>Since the mid 1950's, [Company Name] remained the most recognized decorative concrete systems brand.</h3>
+    <p>Learn more about the ongoing legacy, the history, and the brand that started it all. With our network of thousands of licensed professionals, [Company Name] is the only brand in the United States and Canada with the products, systems, technology, training and tools to get the job done...</p>
+    <a href="#" class="btn">Learn More</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-feature-article">
+    <style>
+      .comp-feature-article {
+        --primary: #6e2405;
+        --text-main: #000000;
+        --text-light: #555555;
+        font-family: 'Open Sans', sans-serif;
+        padding: 20px;
+        background: #ffffff;
+      }
+      .comp-feature-article img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+        display: block;
+      }
+      .comp-feature-article h3 {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--text-main);
+        line-height: 1.3;
+        margin-bottom: 15px;
+      }
+      .comp-feature-article p {
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--text-light);
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+      .comp-feature-article .btn {
+        display: inline-block;
+        background-color: var(--primary);
+        color: #ffffff;
+        padding: 12px 24px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+        border: none;
+        cursor: pointer;
+      }
+    </style>
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Professionals reviewing construction plans">
+    <h3>The Pros Know to Never Compromise on Quality</h3>
+    <p>When it comes to concrete, from commercial, residential or municipal projects, [Company Name] has got you covered, and only [Company Name] licensed professionals can offer..</p>
+    <a href="#" class="btn">Find Contractors</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-blog-feed">
+    <style>
+      .comp-blog-feed {
+        --text-main: #000000;
+        --text-light: #555555;
+        --text-meta: #808080;
+        --border-color: #cbcbcb;
+        font-family: 'Open Sans', sans-serif;
+        padding: 20px;
+        background: #ffffff;
+      }
+      .comp-blog-feed .post {
+        margin-bottom: 40px;
+      }
+      .comp-blog-feed .post:last-child {
+        margin-bottom: 0;
+      }
+      .comp-blog-feed h3 {
+        font-size: 19px;
+        font-weight: 600;
+        color: var(--text-main);
+        line-height: 1.3;
+        margin-bottom: 10px;
+      }
+      .comp-blog-feed .meta {
+        font-size: 14px;
+        color: var(--text-meta);
+        margin-bottom: 15px;
+        font-weight: 300;
+      }
+      .comp-blog-feed p {
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--text-light);
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+      .comp-blog-feed .btn-outline {
+        display: inline-block;
+        background-color: #ffffff;
+        color: var(--text-light);
+        padding: 10px 24px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 300;
+        border: 1px solid var(--border-color);
+        cursor: pointer;
+      }
+    </style>
+    <div class="post">
+      <h3>The Art of Zen: [Company Name] Sandscape® at Enso Zen Apartments</h3>
+      <div class="meta">February 27, 2026</div>
+      <p>Architectural Excellence in Denver: The Enso Zen Project Overview Project Scope: [Company Name] Licensee: [Partner Name] Project Name: Enso Zen Apartments [Company Name] System: [Company Name] Exposed Aggregate Systems [Company Name] Exposed Aggregate System: [Company Name] Sandscape® Texture and [Company Name] Sandscape Refined Project Owner: Weins Development Group Architect: N/A General Contractor: Bristlecone Construction Square Footage: 3,769 SF Type: Architectural decorative [...]</p>
+      <a href="#" class="btn-outline">Read Blog</a>
+    </div>
+    <div class="post">
+      <h3>Monolithic Reality at the Crow Museum</h3>
+      <div class="meta">February 4, 2026</div>
+      <p>Masterpiece in the Making at the Crow Museum of Asian Art Project Scope: [Company Name] Licensee: Texas [Company Name] Project Name: Crow Museu</p>
+      <a href="#" class="btn-outline">Read Blog</a>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-footer">
+    <style>
+      .comp-footer {
+        --bg-color: #dad8c6;
+        --primary: #6e2405;
+        --text-main: #000000;
+        --text-light: #555555;
+        font-family: 'Open Sans', sans-serif;
+        background-color: var(--bg-color);
+        padding: 40px 20px;
+        font-size: 14px;
+        color: var(--text-main);
+      }
+      .comp-footer a {
+        color: var(--text-main);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .comp-footer .links {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-bottom: 25px;
+      }
+      .comp-footer .contact-info {
+        margin-bottom: 25px;
+        line-height: 1.5;
+        font-weight: 600;
+      }
+      .comp-footer .contact-info span {
+        font-weight: 400;
+      }
+      .comp-footer .social-icons {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 25px;
+      }
+      .comp-footer .social-icon {
+        width: 32px;
+        height: 32px;
+        background-color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .comp-footer .social-icon svg {
+        width: 18px;
+        height: 18px;
+        fill: var(--bg-color);
+      }
+      .comp-footer .newsletter-btn {
+        display: block;
+        width: 100%;
+        background-color: var(--primary);
+        color: #ffffff;
+        text-align: left;
+        padding: 15px 20px;
+        font-weight: 400;
+        font-size: 14px;
+        margin-bottom: 25px;
+        border: none;
+        cursor: pointer;
+      }
+      .comp-footer .admin-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 25px;
+      }
+      .comp-footer .admin-links a {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+      }
+      .comp-footer .admin-links svg {
+        width: 16px;
+        height: 16px;
+        fill: var(--text-main);
+      }
+      .comp-footer .copyright {
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+      .comp-footer .credits {
+        color: var(--text-light);
+        font-weight: 400;
+      }
+    </style>
+    <div class="links">
+      <a href="#">Home</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms and Conditions</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <div class="contact-info">
+      Corporate Headquarters:<br>
+      <span>34501 East Quincy Ave. Building 28<br>
+      Watkins, CO 80137<br>
+      303-369-1115 imagine@[company].com</span>
+    </div>
+    <div style="font-weight: 600; margin-bottom: 10px;">Follow Us</div>
+    <div class="social-icons">
+      <a href="#" class="social-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+      </a>
+      <a href="#" class="social-icon">
+        <svg viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1
+  ---
+  ## Page: Mobile-Light.Png
+  ```html
+  <div class="comp-header-mobile">
+    <style>
+      .comp-header-mobile {
+        --text-main: #3b3a3a;
+        --text-light: #808080;
+        --border-color: #e7e7e7;
+        font-family: 'Open Sans', sans-serif;
+        padding: 15px 20px;
+        background: #ffffff;
+      }
+      .comp-header-mobile .logo-area {
+        margin-bottom: 10px;
+      }
+      .comp-header-mobile .logo {
+        font-size: 36px;
+        font-weight: 800;
+        color: #222222;
+        letter-spacing: -1px;
+        margin: 0;
+        line-height: 1;
+      }
+      .comp-header-mobile .tagline {
+        font-size: 14px;
+        font-style: italic;
+        color: var(--text-light);
+        margin: 5px 0 15px 0;
+      }
+      .comp-header-mobile .search-bar {
+        display: flex;
+        align-items: center;
+        border: 1px solid var(--border-color);
+        padding: 8px 12px;
+        margin-bottom: 15px;
+      }
+      .comp-header-mobile .search-bar span {
+        font-weight: 600;
+        font-size: 14px;
+        margin-right: 5px;
+        color: var(--text-main);
+      }
+      .comp-header-mobile .search-bar input {
+        border: none;
+        outline: none;
+        flex-grow: 1;
+        font-size: 14px;
+        color: var(--text-main);
+        width: 100%;
+      }
+      .comp-header-mobile .search-bar svg {
+        width: 16px;
+        height: 16px;
+        fill: var(--text-main);
+        margin-left: 8px;
+        flex-shrink: 0;
+      }
+      .comp-header-mobile .nav-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid var(--border-color);
+        padding-top: 15px;
+      }
+      .comp-header-mobile .login-link {
+        font-size: 14px;
+        color: var(--text-main);
+        text-decoration: none;
+        font-weight: 300;
+      }
+      .comp-header-mobile .hamburger {
+        background: none;
+        border: 1px solid #cbcbcb;
+        border-radius: 4px;
+        padding: 8px 10px;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .comp-header-mobile .hamburger span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background-color: #888888;
+      }
+    </style>
+    <div class="logo-area">
+      <h1 class="logo">[Company Name]</h1>
+      <p class="tagline">[Slogan - Realize the possibilities]</p>
+    </div>
+    <div class="search-bar">
+      <span>Search</span>
+      <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      <input type="text" placeholder="">
+    </div>
+    <div class="nav-actions">
+      <a href="#" class="login-link">Login</a>
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-hero-image">
+    <style>
+      .comp-hero-image {
+        width: 100%;
+        display: block;
+        background: #ffffff;
+      }
+      .comp-hero-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+      }
+    </style>
+    <img src="/images/hero-concrete-pattern.jpg" alt="Decorative concrete floor pattern with modern seating">
+  </div>
+  ```
+  ```html
+  <div class="comp-systems-overview">
+    <style>
+      .comp-systems-overview {
+        font-family: 'Open Sans', sans-serif;
+        padding: 30px 15px;
+        text-align: center;
+        background: #ffffff;
+      }
+      .comp-systems-overview h2 {
+        font-size: 22px;
+        font-weight: 800;
+        color: #000000;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        line-height: 1.3;
+        margin: 0 0 25px 0;
+        padding: 0 10px;
+      }
+      .comp-systems-overview .hex-grid {
+        display: flex;
+        justify-content: center;
+        gap: 2px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+      }
+      .comp-systems-overview .hex-item {
+        width: 65px;
+        height: 75px;
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+        background-color: #eeeeee;
+      }
+      .comp-systems-overview .hex-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .comp-systems-overview .logos-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+      }
+      .comp-systems-overview .logo-item {
+        width: 18%;
+        min-width: 60px;
+      }
+      .comp-systems-overview .logo-item img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+    </style>
+    <h2>[Company Name] Architectural<br>Concrete Systems</h2>
+    <div class="hex-grid">
+      <div class="hex-item"><img src="/images/hex-system-1.jpg" alt="Concrete System 1"></div>
+      <div class="hex-item"><img src="/images/hex-system-2.jpg" alt="Concrete System 2"></div>
+      <div class="hex-item"><img src="/images/hex-system-3.jpg" alt="Concrete System 3"></div>
+      <div class="hex-item"><img src="/images/hex-system-4.jpg" alt="Concrete System 4"></div>
+      <div class="hex-item"><img src="/images/hex-system-5.jpg" alt="Concrete System 5"></div>
+    </div>
+    <div class="logos-grid">
+      <div class="logo-item"><img src="/images/logo-imprint.png" alt="Imprint Systems"></div>
+      <div class="logo-item"><img src="/images/logo-exposed.png" alt="Exposed Aggregate Systems"></div>
+      <div class="logo-item"><img src="/images/logo-toppings.png" alt="Toppings Systems"></div>
+      <div class="logo-item"><img src="/images/logo-custom.png" alt="Custom Polishing Systems"></div>
+      <div class="logo-item"><img src="/images/logo-grasscrete.png" alt="Grasscrete Systems"></div>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-about-section">
+    <style>
+      .comp-about-section {
+        --primary: #6e2405;
+        --text-dark: #3b3a3a;
+        --text-light: #555555;
+        font-family: 'Open Sans', sans-serif;
+        padding: 30px 20px;
+        background: #ffffff;
+        position: relative;
+      }
+      .comp-about-section h3 {
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--text-dark);
+        line-height: 1.4;
+        margin: 0 0 15px 0;
+        padding-right: 40px; /* Space for floating widget */
+      }
+      .comp-about-section p {
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--text-light);
+        line-height: 1.6;
+        margin: 0 0 20px 0;
+      }
+      .comp-about-section .btn-primary {
+        display: inline-block;
+        background-color: var(--primary);
+        color: #ffffff;
+        padding: 10px 20px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+        border: none;
+        cursor: pointer;
+      }
+      .comp-about-section .floating-widget {
+        position: absolute;
+        top: 20px;
+        right: 0;
+        background: #ffffff;
+        border: 1px solid #cbcbcb;
+        border-right: none;
+        padding: 5px;
+        display: flex;
+        align-items: center;
+        box-shadow: -2px 2px 5px rgba(0,0,0,0.05);
+      }
+      .comp-about-section .floating-widget .icon-box {
+        width: 30px;
+        height: 30px;
+        background: #e7e7e7;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 2px;
+      }
+      .comp-about-section .floating-widget .blue-tab {
+        width: 20px;
+        height: 40px;
+        background: #23527c;
+        margin-left: 5px;
+      }
+    </style>
+    <div class="floating-widget" aria-hidden="true">
+      <div class="icon-box">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.59-9.21l5.67-5.67"/></svg>
+      </div>
+      <div class="blue-tab"></div>
+    </div>
+    <h3>Since the mid 1950's, [Company Name] remained the most recognized decorative concrete systems brand.</h3>
+    <p>Learn more about the ongoing legacy, the history, and the brand that started it all. With our network of thousands of licensed professionals, [Company Name] is the only brand in the United States and Canada with the products, systems, technology, training and tools to get the job done...</p>
+    <a href="#" class="btn-primary">Learn More</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-quality-section">
+    <style>
+      .comp-quality-section {
+        --primary: #6e2405;
+        --text-dark: #000000;
+        --text-light: #555555;
+        font-family: 'Open Sans', sans-serif;
+        padding: 20px;
+        background: #ffffff;
+      }
+      .comp-quality-section img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin-bottom: 20px;
+      }
+      .comp-quality-section h3 {
+        font-size: 22px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.3;
+        margin: 0 0 15px 0;
+      }
+      .comp-quality-section p {
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--text-light);
+        line-height: 1.6;
+        margin: 0 0 20px 0;
+      }
+      .comp-quality-section .btn-primary {
+        display: inline-block;
+        background-color: var(--primary);
+        color: #ffffff;
+        padding: 10px 20px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+        border: none;
+        cursor: pointer;
+      }
+    </style>
+    <img src="/images/pros-quality-plans.jpg" alt="Construction professionals reviewing architectural plans">
+    <h3>The Pros Know to Never Compromise on Quality</h3>
+    <p>When it comes to concrete, from commercial, residential or municipal projects, [Company Name] has got you covered, and only [Company Name] licensed professionals can offer..</p>
+    <a href="#" class="btn-primary">Find Contractors</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-blog-post-text">
+    <style>
+      .comp-blog-post-text {
+        --text-dark: #000000;
+        --text-gray: #808080;
+        --text-body: #555555;
+        --border-color: #cbcbcb;
+        font-family: 'Open Sans', sans-serif;
+        padding: 30px 20px;
+        background: #ffffff;
+        border-top: 1px solid #eeeeee;
+      }
+      .comp-blog-post-text h3 {
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--text-dark);
+        line-height: 1.3;
+        margin: 0 0 10px 0;
+      }
+      .comp-blog-post-text .date {
+        font-size: 14px;
+        color: var(--text-gray);
+        margin: 0 0 15px 0;
+        display: block;
+        font-weight: 300;
+      }
+      .comp-blog-post-text p {
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--text-body);
+        line-height: 1.6;
+        margin: 0 0 20px 0;
+      }
+      .comp-blog-post-text .btn-outline {
+        display: inline-block;
+        background-color: transparent;
+        color: var(--text-gray);
+        padding: 8px 20px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+        border: 1px solid var(--border-color);
+        cursor: pointer;
+      }
+    </style>
+    <h3>The Art of Zen: [Company Name] Sandscape® at Enso Zen Apartments</h3>
+    <span class="date">February 27, 2026</span>
+    <p>Architectural Excellence in Denver: The Enso Zen Project Overview Project Scope: [Company Name] Licensee: [Licensee Name] Project Name: Enso Zen Apartments [Company Name] System: [Company Name] Exposed Aggregate Systems [Company Name] Exposed Aggregate System: [Company Name] Sandscape® Texture and [Company Name] Sandscape Refined Project Owner: [Owner Name] Architect: N/A General Contractor: [Contractor Name] Square Footage: 3,769 SF Type: Architectural decorative [...]</p>
+    <a href="#" class="btn-outline">Read Blog</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-blog-post-image">
+    <style>
+      .comp-blog-post-image {
+        --text-dark: #000000;
+        --text-gray: #808080;
+        --text-body: #555555;
+        --border-color: #cbcbcb;
+        font-family: 'Open Sans', sans-serif;
+        padding: 20px;
+        background: #ffffff;
+      }
+      .comp-blog-post-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin-bottom: 20px;
+      }
+      .comp-blog-post-image h3 {
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--text-dark);
+        line-height: 1.3;
+        margin: 0 0 10px 0;
+      }
+      .comp-blog-post-image .date {
+        font-size: 14px;
+        color: var(--text-gray);
+        margin: 0 0 15px 0;
+        display: block;
+        font-weight: 300;
+      }
+      .comp-blog-post-image p {
+        font-size: 14px;
+        font-weight: 300;
+        color: var(--text-body);
+        line-height: 1.6;
+        margin: 0 0 20px 0;
+      }
+      .comp-blog-post-image .btn-outline {
+        display: inline-block;
+        background-color: transparent;
+        color: var(--text-gray);
+        padding: 8px 20px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+        border: 1px solid var(--border-color);
+        cursor: pointer;
+      }
+    </style>
+    <img src="/images/museum-exhibit-concrete.jpg" alt="Monolithic Reality at the Crow Museum exhibit featuring decorative concrete">
+    <h3>Monolithic Reality at the Crow Museum</h3>
+    <span class="date">February 4, 2026</span>
+    <p>Masterpiece in the Making at the Crow Museum of Asian Art Project Scope: [Company Name] Licensee: [Licensee Name] Project Name: Crow Museu</p>
+    <a href="#" class="btn-outline">Read Blog</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-footer-mobile">
+    <style>
+      .comp-footer-mobile {
+        --bg-color: #dad8c6;
+        --text-main: #000000;
+        --primary: #6e2405;
+        --text-muted: #767769;
+        font-family: 'Open Sans', sans-serif;
+        background-color: var(--bg-color);
+        padding: 30px 20px;
+        color: var(--text-main);
+      }
+      .comp-footer-mobile
+  ---
+  ## Page: Nav.Png
+-->
+
+<div class="comp-empty-spacer">
+  <style>
+    .comp-empty-spacer {
+      /* Colors — Backgrounds */
+      --color-bg: #ffffff;
+      
+      width: 100%;
+      min-height: 64px; /* Approximate height based on input image aspect ratio */
+      background-color: var(--color-bg);
+      display: block;
+    }
+  </style>
+  <!-- The provided screenshot is completely blank white. This component represents that empty space. -->
+</div>

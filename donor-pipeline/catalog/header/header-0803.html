@@ -1,0 +1,153 @@
+<!--
+  Asset ID: header-0803
+  Name: Header Navigation
+  Category: Header
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: navigation, search
+  Tags: logo, search-bar, main-nav, dropdown
+  Reusability: high
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header">
+  <style>
+    .comp-header {
+      --primary: #6e2405;
+      --text-main: #3b3a3a;
+      --text-light: #808080;
+      --border-color: #e7e7e7;
+      --font-sans: 'Open Sans', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      background: #ffffff;
+      padding: 20px 40px 0;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+    .comp-header-logo {
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-header-logo img {
+      height: 40px;
+      width: auto;
+    }
+    .comp-header-tagline {
+      font-style: italic;
+      color: #b3b3b3;
+      font-size: 14px;
+      margin-left: 10px;
+      margin-top: -5px;
+    }
+    .comp-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .comp-header-search {
+      display: flex;
+      align-items: center;
+      border: 1px solid var(--border-color);
+      padding: 5px 10px;
+      border-radius: 2px;
+    }
+    .comp-header-search input {
+      border: none;
+      outline: none;
+      font-size: 13px;
+      color: var(--text-main);
+      width: 150px;
+    }
+    .comp-header-search svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--text-main);
+      cursor: pointer;
+    }
+    .comp-header-login {
+      font-size: 13px;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+    .comp-header-nav {
+      border-top: 1px solid var(--border-color);
+      padding: 15px 0;
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+    .comp-header-nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .comp-header-nav a:hover {
+      color: var(--primary);
+    }
+    .comp-header-nav svg {
+      width: 10px;
+      height: 10px;
+      fill: currentColor;
+    }
+    @media (max-width: 768px) {
+      .comp-header {
+        padding: 15px;
+      }
+      .comp-header-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+      }
+      .comp-header-tagline {
+        margin-left: 0;
+        margin-top: 5px;
+      }
+      .comp-header-nav {
+        justify-content: center;
+      }
+    }
+  </style>
+  
+  <div class="comp-header-top">
+    <div class="comp-header-logo">
+      <!-- Placeholder for Logo -->
+      <svg viewBox="0 0 200 40" style="height: 40px; width: 200px;">
+        <text x="0" y="30" font-family="Arial Black, sans-serif" font-size="32" font-weight="900" fill="#3b3a3a" letter-spacing="-2">Bomanite</text>
+        <path d="M0,5 L30,5 L30,15 L10,15 L10,25 L30,25 L30,35 L0,35 Z" fill="#3b3a3a" transform="translate(0, -2) scale(0.8)"/>
+      </svg>
+    </div>
+    <div class="comp-header-tagline">Realize the possibilities</div>
+    <div class="comp-header-actions">
+      <div class="comp-header-search">
+        <input type="text" placeholder="Search">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </div>
+      <a href="#" class="comp-header-login">Login</a>
+    </div>
+  </div>
+  
+  <div class="comp-header-nav">
+    <a href="#">Colors</a>
+    <a href="#">Showroom</a>
+    <a href="#">Systems <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+    <a href="#">Resources <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+    <a href="#">Find Licensed Contractors</a>
+    <a href="#">About Us</a>
+    <a href="#">Licensing Opportunities <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+  </div>
+</div>

@@ -43,7 +43,7 @@ ashi-org,https://www.ashi.org,ashi.org,Home Inspection Services,ASHI,complete,,,
 asid-org,https://www.asid.org,asid.org,Interior Designers,ASID,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aspenarboriculture-com,https://www.aspenarboriculture.com,aspenarboriculture.com,Emergency Tree Removal,Aspen Arboriculture,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 aspendental-com,https://www.aspendental.com,aspendental.com,Dental Practices,Aspen Dental,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-aspengrove-com,https://www.aspengrove.com,aspengrove.com,Emergency Tree Removal,Aspen Grove Tree Care,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,39954,gemini_quota_exhausted,2,2026-07-04T08:36:49.928499+00:00,complete_with_warning,,11,3,2026-07-04T08:46:23.345757+00:00,phase3_complete; phase3_complete
+aspengrove-com,https://www.aspengrove.com,aspengrove.com,Emergency Tree Removal,Aspen Grove Tree Care,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,39954,gemini_quota_exhausted,2,2026-07-04T08:36:49.928499+00:00,complete_with_warning,,11,3,2026-07-04T08:46:23.345757+00:00,archived to GitHub:dfw-donor-pipeline/aspengrove-com
 aspenmtnplumbing-com,https://aspenmtnplumbing.com/,aspenmtnplumbing.com,Plumbing,Aspenmtnplumbing Com,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 ataonline-com,https://www.ataonline.com,ataonline.com,Martial Arts Studios,ATA Martial Arts,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 atersmartsystems-com,https://watersmartsystems.com/,watersmartsystems.com,Plumbing,Atersmartsystems Com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -71,7 +71,7 @@ bloomnation-com,https://www.bloomnation.com,bloomnation.com,Florists,BloomNation
 bluefrogplumbing-com,https://www.bluefrogplumbing.com,bluefrogplumbing.com,Plumbing,bluefrog Plumbing + Drain,complete,/root/workspace/dfw-web-design-now/staging/asset-library/bluefrogplumbing-com/phase1_playwright/bluefrogplumbing-com_home_mobile_390x5000.png,1190662,390,11386,/root/workspace/dfw-web-design-now/staging/asset-library/bluefrogplumbing-com/phase1_playwright/bluefrogplumbing-com_home_desktop_1440x900.png,2181401,1440,7067,,25.0,1,2026-06-14T16:47:52.039223+00:00,complete_with_warning,71,True,True,True,,227.9,1,2026-06-22T08:40:41.470754+00:00,pending,,,0,,,,,,,complete_with_warning
 bluepearlvet-com,https://www.bluepearlvet.com,bluepearlvet.com,Veterinary Clinics,BluePearl Specialty + Emergency,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 boatus-com,https://www.boatus.com,boatus.com,Boat Repair & Marine Services,BoatUS,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-bomanite-com,https://www.bomanite.com,bomanite.com,Concrete Contractors,Bomanite,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,8740,gemini_quota_exhausted,1,2026-07-04T07:57:48.923428+00:00,pending,,,,,phase3_complete
+bomanite-com,https://www.bomanite.com,bomanite.com,Concrete Contractors,Bomanite,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,141065,gemini_quota_exhausted,2,2026-07-04T09:08:47.899034+00:00,complete_with_warning,,17,1,2026-07-04T09:09:23.694954+00:00,phase3_complete; phase3_complete
 booksy-com,https://www.booksy.com,booksy.com,Massage Therapy & Wellness,Booksy,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 bosley-com,https://www.bosley.com,bosley.com,Hair Restoration Clinics,Bosley,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 bostonivf-com,https://www.bostonivf.com,bostonivf.com,Fertility Clinics,Boston IVF,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,

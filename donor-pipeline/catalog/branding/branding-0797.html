@@ -1,0 +1,49 @@
+<!--
+  Asset ID: branding-0797
+  Name: Brand Logo
+  Category: Branding
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: credibility
+  Tags: logo, brand-mark, header-asset
+  Reusability: high
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary-text: #000000`
+  - Spacing: `padding: 10px`
+  - Typography: N/A (Graphic element)
+  ---
+  ## Page: Button-Default-0.Png
+-->
+
+<div class="comp-brand-logo">
+  <style>
+    .comp-brand-logo {
+      /* Design Tokens */
+      --color-primary-text: #000000; /* From --color-neutral-100 */
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      /* Adding a subtle padding to ensure it doesn't clip if placed in a tight container */
+      padding: 10px; 
+    }
+    
+    .comp-brand-logo img {
+      display: block;
+      width: 100%;
+      max-width: 400px; /* Approximate width to maintain a good aspect ratio display */
+      height: auto;
+      object-fit: contain;
+      /* Applying a filter to ensure it matches the dark token color if the source image is slightly off */
+      filter: brightness(0); 
+    }
+  </style>
+  
+  <!-- Placeholder for the complex stylized logo graphic -->
+  <img src="/images/BOMANITE-logo-dark.png" alt="Bomanite Official Logo" />
+</div>

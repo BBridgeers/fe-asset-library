@@ -1,0 +1,116 @@
+<!--
+  Asset ID: content-feed-0808
+  Name: Blog / Project List
+  Category: Content Feed
+  Vertical: Concrete Contractors
+  Position: lower page
+  Conversion: education, social-proof
+  Tags: blog-list, project-showcase
+  Reusability: high
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-blog-list">
+  <style>
+    .comp-blog-list {
+      --text-main: #000000;
+      --text-light: #808080;
+      --border-color: #e7e7e7;
+      --font-sans: 'Open Sans', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      border-top: 1px solid var(--border-color);
+    }
+    .comp-blog-item {
+      margin-bottom: 50px;
+    }
+    .comp-blog-item-flex {
+      display: flex;
+      gap: 30px;
+      align-items: flex-start;
+    }
+    .comp-blog-title {
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 5px;
+    }
+    .comp-blog-date {
+      font-size: 13px;
+      color: var(--text-light);
+      margin-bottom: 15px;
+    }
+    .comp-blog-excerpt {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--text-light);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .comp-blog-btn {
+      display: inline-block;
+      background-color: transparent;
+      color: #3b3a3a;
+      border: 1px solid #cbcbcb;
+      padding: 8px 20px;
+      text-decoration: none;
+      font-size: 13px;
+      transition: all 0.3s;
+    }
+    .comp-blog-btn:hover {
+      background-color: #f5f5f5;
+      border-color: #3b3a3a;
+    }
+    .comp-blog-image {
+      flex: 0 0 35%;
+      max-width: 350px;
+    }
+    .comp-blog-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-blog-content {
+      flex: 1;
+    }
+    @media (max-width: 768px) {
+      .comp-blog-item-flex {
+        flex-direction: column;
+      }
+      .comp-blog-image {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+      }
+    }
+  </style>
+  
+  <!-- Article 1 -->
+  <div class="comp-blog-item">
+    <h3 class="comp-blog-title">The Art of Zen: Bomanite Sandscape® at Enso Zen Apartments</h3>
+    <div class="comp-blog-date">February 27, 2026</div>
+    <p class="comp-blog-excerpt">Architectural Excellence in Denver: The Enso Zen Project Overview Project Scope: Bomanite Licensee: Colorado Hardscapes Project Name: Enso Zen Apartments Bomanite System: Bomanite Exposed Aggregate Systems Bomanite Exposed Aggregate System: Bomanite Sandscape® Texture and Bomanite Sandscape Refined Project Owner: Weins Development Group Architect: N/A General Contractor: Bristlecone Construction Square Footage: 3,769 SF Type: Architectural decorative [...]</p>
+    <a href="#" class="comp-blog-btn">Read Blog</a>
+  </div>
+
+  <!-- Article 2 -->
+  <div class="comp-blog-item comp-blog-item-flex">
+    <div class="comp-blog-image">
+      <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Museum interior with statues">
+    </div>
+    <div class="comp-blog-content">
+      <h3 class="comp-blog-title">Monolithic Reality at the Crow Museum</h3>
+      <div class="comp-blog-date">February 4, 2026</div>
+      <p class="comp-blog-excerpt">Masterpiece in the Making at the Crow Museum of Asian Art Project Scope: Bomanite Licensee: Texas Bomanite Project Name: Crow Museu</p>
+      <a href="#" class="comp-blog-btn">Read Blog</a>
+    </div>
+  </div>
+</div>

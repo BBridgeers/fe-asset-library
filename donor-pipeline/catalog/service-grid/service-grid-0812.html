@@ -1,0 +1,119 @@
+<!--
+  Asset ID: service-grid-0812
+  Name: Systems Grid
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education, navigation
+  Tags: hexagonal-grid, service-categories
+  Reusability: medium
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-systems">
+  <style>
+    .comp-systems {
+      max-width: 1200px;
+      margin: 60px auto;
+      text-align: center;
+      font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+      padding: 0 20px;
+    }
+    .comp-systems h2 {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 50px;
+      color: #000000;
+    }
+    .comp-systems-grid {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .comp-systems-item {
+      width: 180px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .comp-systems-hex {
+      width: 180px;
+      height: 208px; /* approx width * 1.154 for perfect hex */
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+      overflow: hidden;
+      margin-bottom: 20px;
+      background-color: #f5f5f5;
+    }
+    .comp-systems-hex img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .comp-systems-brand {
+      font-size: 16px;
+      font-weight: 800;
+      color: #000;
+      margin-bottom: 2px;
+      letter-spacing: -0.5px;
+    }
+    .comp-systems-title {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      line-height: 1.2;
+      color: #000;
+    }
+    @media (max-width: 900px) {
+      .comp-systems-grid {
+        gap: 20px;
+      }
+    }
+  </style>
+  <h2>Bomanite Architectural Concrete Systems</h2>
+  <div class="comp-systems-grid">
+    <div class="comp-systems-item">
+      <div class="comp-systems-hex">
+        <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=300&q=80" alt="Imprint Systems">
+      </div>
+      <div class="comp-systems-brand">Bomanite</div>
+      <div class="comp-systems-title">IMPRINT<br>SYSTEMS</div>
+    </div>
+    <div class="comp-systems-item">
+      <div class="comp-systems-hex">
+        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=300&q=80" alt="Exposed Aggregate Systems">
+      </div>
+      <div class="comp-systems-brand">Bomanite</div>
+      <div class="comp-systems-title">EXPOSED<br>AGGREGATE<br>SYSTEMS</div>
+    </div>
+    <div class="comp-systems-item">
+      <div class="comp-systems-hex">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=300&q=80" alt="Toppings Systems">
+      </div>
+      <div class="comp-systems-brand">Bomanite</div>
+      <div class="comp-systems-title">TOPPINGS<br>SYSTEMS</div>
+    </div>
+    <div class="comp-systems-item">
+      <div class="comp-systems-hex">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=300&q=80" alt="Custom Polishing Systems">
+      </div>
+      <div class="comp-systems-brand">Bomanite</div>
+      <div class="comp-systems-title">CUSTOM<br>POLISHING<br>SYSTEMS</div>
+    </div>
+    <div class="comp-systems-item">
+      <div class="comp-systems-hex">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=300&q=80" alt="Grasscrete Systems">
+      </div>
+      <div class="comp-systems-brand">Bomanite</div>
+      <div class="comp-systems-title">GRASSCRETE®<br>SYSTEMS</div>
+    </div>
+  </div>
+</div>
