@@ -1,0 +1,347 @@
+<!--
+  Asset ID: product-grid-1221
+  Name: Product Carousel / Grid
+  Category: Product Grid
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: direct-response, e-commerce
+  Tags: product-cards, shopping-grid, add-to-cart
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-product-carousel">
+  <style>
+    .comp-product-carousel {
+      --color-text: #111111;
+      --color-text-light: #484848;
+      --color-accent: #0058a3;
+      --color-success: #0a8a00;
+      --color-badge: #cc0008;
+      --font-sans: system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 48px 5%;
+    }
+
+    .comp-product-carousel .header {
+      margin-bottom: 32px;
+    }
+
+    .comp-product-carousel h2 {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      line-height: 1.2;
+    }
+
+    .comp-product-carousel p.subtitle {
+      font-size: 14px;
+      color: var(--color-text-light);
+      margin: 0;
+    }
+
+    .comp-product-carousel .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .comp-product-carousel .product-card {
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .comp-product-carousel .image-wrapper {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background-color: #f5f5f5;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .comp-product-carousel .image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 24px;
+    }
+
+    .comp-product-carousel .badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background-color: var(--color-badge);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 8px;
+    }
+
+    .comp-product-carousel .title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 0 4px 0;
+    }
+
+    .comp-product-carousel .desc {
+      font-size: 14px;
+      color: var(--color-text-light);
+      margin: 0 0 12px 0;
+      line-height: 1.4;
+    }
+
+    .comp-product-carousel .price-row {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+
+    .comp-product-carousel .price-symbol {
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .comp-product-carousel .price-whole {
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .comp-product-carousel .price-cents {
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .comp-product-carousel .rating {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+
+    .comp-product-carousel .star {
+      width: 12px;
+      height: 12px;
+      fill: #111;
+    }
+
+    .comp-product-carousel .rating-count {
+      font-size: 12px;
+      color: var(--color-text-light);
+      margin-left: 4px;
+    }
+
+    .comp-product-carousel .availability {
+      font-size: 12px;
+      color: var(--color-text-light);
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .comp-product-carousel .status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .comp-product-carousel .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--color-success);
+    }
+
+    .comp-product-carousel .actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+    }
+
+    .comp-product-carousel .swatches {
+      display: flex;
+      gap: 4px;
+    }
+
+    .comp-product-carousel .swatch {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid #dfdfdf;
+      background-size: cover;
+    }
+
+    .comp-product-carousel .btn-cart {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--color-accent);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      cursor: pointer;
+    }
+
+    .comp-product-carousel .btn-cart svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+  </style>
+
+  <div class="header">
+    <h2>A perfect match for any dining space,<br>from cozy to grand</h2>
+    <p class="subtitle">These dining favorites bring people together, whether it's pancakes at</p>
+  </div>
+
+  <div class="grid">
+    <!-- Product 1 -->
+    <div class="product-card">
+      <div class="image-wrapper">
+        <img src="/images/prod-table-chairs-1.jpg" alt="HÄGERNÄS Table and 4 chairs" />
+      </div>
+      <h3 class="title">HÄGERNÄS</h3>
+      <p class="desc">Table and 4 chairs, pine</p>
+      <div class="price-row">
+        <span class="price-symbol">$</span>
+        <span class="price-whole">259</span>
+        <span class="price-cents">99</span>
+      </div>
+      <div class="rating">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <span class="rating-count">(449)</span>
+      </div>
+      <div class="availability">
+        <div class="status"><span class="dot"></span> Available for delivery</div>
+        <div class="status"><span class="dot"></span> In stock in Stoughton, MA</div>
+      </div>
+      <div class="actions">
+        <div class="swatches">
+          <div class="swatch" style="background-color: #d2b48c;"></div>
+          <div class="swatch" style="background-color: #8b4513;"></div>
+        </div>
+        <button class="btn-cart">
+          <svg viewBox="0 0 24 24"><path d="M16 18a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2zm-9 0a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2zm10-14l-1.5 7h-11L3 4H1V2h3.25l.75 3h14z"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <div class="image-wrapper">
+        <img src="/images/prod-table-chairs-2.jpg" alt="NORDEN / HÖGVED Table and 2 chairs" />
+      </div>
+      <h3 class="title">NORDEN / HÖGVED</h3>
+      <p class="desc">Table and 2 chairs, birch/birch veneer, 10 1/4/35/59 7/8 "</p>
+      <div class="price-row">
+        <span class="price-symbol">$</span>
+        <span class="price-whole">549</span>
+        <span class="price-cents">99</span>
+      </div>
+      <div class="availability" style="margin-top: 24px;">
+        <div class="status"><span class="dot"></span> Available for delivery</div>
+        <div class="status"><span class="dot"></span> In stock in Stoughton, MA</div>
+      </div>
+      <div class="actions">
+        <div class="swatches">
+          <div class="swatch" style="background-color: #f5deb3;"></div>
+          <div class="swatch" style="background-color: #fff;"></div>
+        </div>
+        <button class="btn-cart">
+          <svg viewBox="0 0 24 24"><path d="M16 18a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2zm-9 0a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2zm10-14l-1.5 7h-11L3 4H1V2h3.25l.75 3h14z"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <div class="image-wrapper">
+        <img src="/images/prod-table-chairs-3.jpg" alt="SANDSBERG Table and 4 chairs" />
+      </div>
+      <h3 class="title">SANDSBERG</h3>
+      <p class="desc">Table and 4 chairs, black/black, 43 1/4x26 3/8 "</p>
+      <div class="price-row">
+        <span class="price-symbol">$</span>
+        <span class="price-whole">129</span>
+        <span class="price-cents">99</span>
+      </div>
+      <div class="rating">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <span class="rating-count">(28)</span>
+      </div>
+      <div class="availability">
+        <div class="status"><span class="dot"></span> Available for delivery</div>
+        <div class="status"><span class="dot"></span> In stock in Stoughton, MA</div>
+      </div>
+      <div class="actions">
+        <div class="swatches">
+          <div class="swatch" style="background-color: #111;"></div>
+          <div class="swatch" style="background-color: #8b4513;"></div>
+        </div>
+        <button class="btn-cart">
+          <svg viewBox="0 0 24 24"><path d="M16 18a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2zm-9 0a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2zm10-14l-1.5 7h-11L3 4H1V2h3.25l.75 3h14z"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <div class="image-wrapper">
+        <img src="/images/prod-table-chairs-4.jpg" alt="LISABO / LISABO Table and 4 chairs" />
+      </div>
+      <h3 class="title">LISABO / LISABO</h3>
+      <p class="desc">Table and 4 chairs, ash veneer/ash, 55 1/8x30 3/4 "</p>
+      <div class="price-row">
+        <span class="price-symbol">$</span>
+        <span class="price-whole">619</span>
+        <span class="price-cents">99</span>
+      </div>
+      <div class="rating">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+        <span class="rating-count">(69)</span>
+      </div>
+      <div class="availability">
+        <div class="status"><span class="dot"></span> Available for delivery</div>
+        <div class="status"><span class="dot"></span> In stock in Stoughton, MA</div>
+      </div>
+      <div class="actions">
+        <div class="swatches">
+          <div class="swatch" style="background-color: #f5deb3;"></div>
+          <div class="swatch" style="background-color: #111;"></div>
+          <div class="swatch" style="background-color: #fff;"></div>
+        </div>
+        <button class="btn-cart">
+          <svg viewBox="0 0 24 24"><path d="M16 18a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2zm-9 0a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2zm10-14l-1.5 7h-11L3 4H1V2h3.25l.75 3h14z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,112 @@
+<!--
+  Asset ID: hero-section-1227
+  Name: 3. Hero Feature & Design CTA
+  Category: Hero Section
+  Vertical: Kitchen & Bath Remodeling
+  Position: Upper mid page
+  Conversion: Inspiration, Direct Response
+  Tags: hero-image, price-overlay, cta-button
+  Reusability: High
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --bg-main: #ffffff;
+      --text-main: #111111;
+      --text-muted: #484848;
+      --btn-bg: #111111;
+      --btn-text: #ffffff;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 16px 40px;
+      background-color: var(--bg-main);
+    }
+    .comp-hero-section .hero-image-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4/3;
+      margin-bottom: 24px;
+    }
+    .comp-hero-section .hero-image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .comp-hero-section .price-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 40px 16px 16px;
+      background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+      color: #ffffff;
+    }
+    .comp-hero-section .price-overlay .title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .comp-hero-section .price-overlay .price {
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .comp-hero-section .intro-text {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+    }
+    .comp-hero-section h2 {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      color: var(--text-main);
+    }
+    .comp-hero-section .cta-text {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+    .comp-hero-section .btn {
+      display: inline-block;
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      padding: 12px 24px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+    }
+    @media (max-width: 768px) {
+      .comp-hero-section .btn {
+        display: block;
+        width: 100%;
+      }
+    }
+  </style>
+
+  <div class="hero-image-container">
+    <img src="/images/kitchen-hero-dark.jpg" alt="Modern kitchen with dark green cabinets and dining area">
+    <div class="price-overlay">
+      <div class="title">SEKTION/TISTORP</div>
+      <div class="price">$9,575.98</div>
+    </div>
+  </div>
+
+  <p class="intro-text">Price includes total kitchen including kitchen furniture and fittings, countertops and wall panels, lighting, home appliances. Excludes accessories and other room furniture. Book an appointment for a personalized quote.</p>
+
+  <h2>Design your dream kitchen</h2>
+  <p class="cta-text">Transform your dream kitchen into reality with IKEA! Explore our wide selection of materials, colors, finishes and styles to create a space that's uniquely yours.</p>
+  
+  <a href="#" class="btn">Book a free kitchen appointment</a>
+</div>

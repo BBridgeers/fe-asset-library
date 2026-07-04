@@ -1,0 +1,130 @@
+<!--
+  Asset ID: hero-1215
+  Name: Hero Banner with Hotspots
+  Category: Hero
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: inspiration, direct-response
+  Tags: hero-image, shoppable-image, price-tag
+  Reusability: medium
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-banner">
+  <style>
+    .comp-hero-banner {
+      --font-sans: system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 5%;
+      position: relative;
+    }
+
+    .comp-hero-banner .image-container {
+      position: relative;
+      width: 100%;
+      height: 600px;
+      background-color: #e5e5e5;
+      overflow: hidden;
+    }
+
+    .comp-hero-banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .comp-hero-banner .hotspot-pill {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      background-color: #fff;
+      padding: 8px 16px;
+      border-radius: 64px;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .comp-hero-banner .hotspot-pill span:first-child {
+      padding-right: 8px;
+      border-right: 1px solid #dfdfdf;
+    }
+
+    .comp-hero-banner .price-overlay {
+      position: absolute;
+      bottom: 40px;
+      left: 40px;
+      color: #fff;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .comp-hero-banner .price-overlay h2 {
+      font-size: 16px;
+      margin: 0 0 4px 0;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .comp-hero-banner .price-overlay .price {
+      font-size: 40px;
+      font-weight: 700;
+      margin: 0;
+      letter-spacing: -1px;
+    }
+
+    .comp-hero-banner .disclaimer {
+      font-size: 12px;
+      color: #484848;
+      margin-top: 12px;
+      line-height: 1.5;
+    }
+
+    .comp-hero-banner .pause-btn {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      width: 40px;
+      height: 40px;
+      background-color: rgba(0,0,0,0.5);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      cursor: pointer;
+    }
+  </style>
+
+  <div class="image-container">
+    <img src="/images/hero-kitchen-dark-wood.jpg" alt="Modern dark wood kitchen with island" />
+    
+    <div class="hotspot-pill">
+      <span>I-shape</span>
+      <span>107 ft²</span>
+    </div>
+
+    <div class="pause-btn">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"></path></svg>
+    </div>
+
+    <div class="price-overlay">
+      <h2>SEKTION/TISTORP</h2>
+      <div class="price">$9,575.98</div>
+    </div>
+  </div>
+  
+  <div class="disclaimer">
+    Price includes total kitchen including kitchen furniture and fittings, countertops and wall panels, lighting, home appliances. Excludes accessories and other room furniture. Book an appointment for a personalized quote.
+  </div>
+</div>

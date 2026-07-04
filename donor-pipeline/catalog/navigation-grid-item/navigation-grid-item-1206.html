@@ -1,0 +1,111 @@
+<!--
+  Asset ID: navigation-grid-item-1206
+  Name: Category Card
+  Category: Navigation Grid Item
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation
+  Tags: category-card, image-card, subtle-background, hover-effect
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--card-bg: #f5f5f5`, `--card-bg-hover: #dfdfdf`, `--text-color: #111111`
+  - Spacing: `48px` vertical padding, `40px` horizontal image padding, `32px` gap
+  - Typography: `28px` font-size, `400` font-weight, `1.2` line-height
+  - Border Radius: `4px`
+  ---
+  ## Page: Card-Subtle-2.Png
+-->
+
+<div class="comp-category-card">
+  <style>
+    .comp-category-card {
+      --card-bg: #f5f5f5;
+      --card-bg-hover: #dfdfdf;
+      --text-color: #111111;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --border-radius: 4px;
+      --spacing-base: 8px;
+      
+      /* Container sizing for demonstration purposes */
+      width: 100%;
+      max-width: 340px;
+      display: block;
+    }
+    
+    .comp-category-card .category-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background-color: var(--card-bg);
+      border-radius: var(--border-radius);
+      text-decoration: none;
+      color: var(--text-color);
+      font-family: var(--font-family);
+      width: 100%;
+      box-sizing: border-box;
+      transition: background-color 0.2s ease-in-out;
+      padding: calc(var(--spacing-base) * 6) 0; /* 48px top/bottom padding */
+      cursor: pointer;
+    }
+
+    .comp-category-card .category-link:hover,
+    .comp-category-card .category-link:focus {
+      background-color: var(--card-bg-hover);
+      outline: none;
+    }
+
+    .comp-category-card .image-wrapper {
+      width: 100%;
+      padding: 0 calc(var(--spacing-base) * 5); /* 40px side padding */
+      box-sizing: border-box;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: calc(var(--spacing-base) * 4); /* 32px gap below image */
+    }
+
+    .comp-category-card .category-image {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+      /* Assuming a transparent or matching background image */
+    }
+
+    .comp-category-card .category-title {
+      font-size: 28px;
+      font-weight: 400;
+      line-height: 1.2;
+      margin: 0;
+      text-align: center;
+      padding: 0 calc(var(--spacing-base) * 3); /* 24px side padding for text */
+      letter-spacing: normal;
+    }
+
+    @media (max-width: 768px) {
+      .comp-category-card .category-link {
+        padding: calc(var(--spacing-base) * 4) 0; /* 32px top/bottom padding on mobile */
+      }
+      .comp-category-card .image-wrapper {
+        padding: 0 calc(var(--spacing-base) * 3); /* 24px side padding on mobile */
+        margin-bottom: calc(var(--spacing-base) * 3); /* 24px gap on mobile */
+      }
+      .comp-category-card .category-title {
+        font-size: 24px;
+      }
+    }
+  </style>
+  
+  <a href="#" class="category-link" aria-label="Explore Kitchen systems">
+    <div class="image-wrapper">
+      <!-- Placeholder image representing the light wood kitchen system -->
+      <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Light wood kitchen cabinets with white countertops and stainless steel appliances" class="category-image" style="mix-blend-mode: multiply; border-radius: 2px;">
+    </div>
+    <h3 class="category-title">Kitchen systems</h3>
+  </a>
+</div>

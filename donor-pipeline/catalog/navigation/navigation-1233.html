@@ -1,0 +1,114 @@
+<!--
+  Asset ID: navigation-1233
+  Name: Category Navigation
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: navigation
+  Tags: horizontal-scroll, category-pills
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-category-nav">
+  <style>
+    .comp-category-nav {
+      --bg-color: #f5f5f5;
+      --text-color: #111111;
+      --hover-bg: #dfdfdf;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 24px;
+      overflow-x: auto;
+      scrollbar-width: none; /* Firefox */
+    }
+    .comp-category-nav::-webkit-scrollbar {
+      display: none; /* Chrome/Safari */
+    }
+    .comp-category-nav .nav-list {
+      display: flex;
+      gap: 12px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      width: max-content;
+    }
+    .comp-category-nav .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--bg-color);
+      padding: 12px 24px;
+      border-radius: 64px;
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background-color 0.2s ease;
+      white-space: nowrap;
+    }
+    .comp-category-nav .nav-item:hover {
+      background-color: var(--hover-bg);
+    }
+    .comp-category-nav .nav-icon {
+      width: 40px;
+      height: 40px;
+      background-color: #e5e5e5; /* Placeholder for actual image */
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .comp-category-nav .nav-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    @media (max-width: 768px) {
+      .comp-category-nav {
+        padding: 16px;
+      }
+    }
+  </style>
+  
+  <div class="nav-list">
+    <a href="#" class="nav-item">
+      <div class="nav-icon"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.41l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.41zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg></div>
+      Deals
+    </a>
+    <a href="#" class="nav-item">
+      <div class="nav-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e5e5e5'/%3E%3C/svg%3E" alt="Storage"></div>
+      Storage & organization
+    </a>
+    <a href="#" class="nav-item">
+      <div class="nav-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e5e5e5'/%3E%3C/svg%3E" alt="Beds"></div>
+      Beds & mattresses
+    </a>
+    <a href="#" class="nav-item">
+      <div class="nav-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e5e5e5'/%3E%3C/svg%3E" alt="Sofas"></div>
+      Sofas & armchairs
+    </a>
+    <a href="#" class="nav-item">
+      <div class="nav-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e5e5e5'/%3E%3C/svg%3E" alt="Rugs"></div>
+      Rugs & home textiles
+    </a>
+    <a href="#" class="nav-item">
+      <div class="nav-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e5e5e5'/%3E%3C/svg%3E" alt="Desks"></div>
+      Desks & desk chairs
+    </a>
+    <a href="#" class="nav-item">
+      <div class="nav-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e5e5e5'/%3E%3C/svg%3E" alt="Kitchen"></div>
+      Kitchen, appliances & supplies
+    </a>
+    <a href="#" class="nav-item">
+      <div class="nav-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23e5e5e5'/%3E%3C/svg%3E" alt="Baby"></div>
+      Baby & kids
+    </a>
+  </div>
+</div>

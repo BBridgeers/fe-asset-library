@@ -1,0 +1,100 @@
+<!--
+  Asset ID: gallery-1242
+  Name: Quick Links Grid
+  Category: Gallery
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: navigation
+  Tags: image-grid, pill-buttons
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-quick-links">
+  <style>
+    .comp-quick-links {
+      --bg-pill: #ffffff;
+      --text-pill: #111111;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 5% 48px;
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .comp-quick-links .card {
+      position: relative;
+      aspect-ratio: 3/4;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .comp-quick-links .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .comp-quick-links .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .comp-quick-links .pill {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: var(--bg-pill);
+      color: var(--text-pill);
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      white-space: nowrap;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: background-color 0.2s;
+    }
+
+    .comp-quick-links .card:hover .pill {
+      background-color: #f5f5f5;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-quick-links {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .comp-quick-links {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?auto=format&fit=crop&w=600&q=80" alt="Explore kitchen styles">
+    <div class="pill">Explore kitchen<br>styles</div>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=600&q=80" alt="Explore kitchens by color">
+    <div class="pill">Explore kitchens<br>by color</div>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Explore all kitchen inspiration">
+    <div class="pill">Explore all<br>kitchen<br>inspiration</div>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Book a kitchen planning appointment">
+    <div class="pill">Book a kitchen<br>planning<br>appointment</div>
+  </div>
+</div>

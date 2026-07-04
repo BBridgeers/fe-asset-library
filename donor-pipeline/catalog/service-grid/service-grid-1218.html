@@ -1,0 +1,118 @@
+<!--
+  Asset ID: service-grid-1218
+  Name: Promo Cards (3 Columns)
+  Category: Service Grid
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: direct-response
+  Tags: promo-cards, image-grid
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-promo-cards-3">
+  <style>
+    .comp-promo-cards-3 {
+      --color-text: #111111;
+      --font-sans: system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 48px 5%;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .comp-promo-cards-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .comp-promo-cards-3 .card {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: var(--color-text);
+      group: hover;
+    }
+
+    .comp-promo-cards-3 .image-wrapper {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background-color: #f5f5f5;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .comp-promo-cards-3 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .comp-promo-cards-3 .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .comp-promo-cards-3 .card-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .comp-promo-cards-3 h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .comp-promo-cards-3 .icon-arrow {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+  </style>
+
+  <a href="#" class="card">
+    <div class="image-wrapper">
+      <img src="/images/promo-kitchen-fronts.jpg" alt="Kitchen fronts" />
+    </div>
+    <div class="card-content">
+      <h3>Save on select kitchen fronts, countertops & faucets*</h3>
+      <svg class="icon-arrow" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"></path></svg>
+    </div>
+  </a>
+
+  <a href="#" class="card">
+    <div class="image-wrapper">
+      <img src="/images/promo-countertops.jpg" alt="Custom countertops" />
+    </div>
+    <div class="card-content">
+      <h3>15% off select custom countertops*</h3>
+      <svg class="icon-arrow" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"></path></svg>
+    </div>
+  </a>
+
+  <a href="#" class="card">
+    <div class="image-wrapper">
+      <img src="/images/promo-dinnerware.jpg" alt="Dinnerware" />
+    </div>
+    <div class="card-content">
+      <h3>20% off select dinnerware*</h3>
+      <svg class="icon-arrow" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"></path></svg>
+    </div>
+  </a>
+</div>

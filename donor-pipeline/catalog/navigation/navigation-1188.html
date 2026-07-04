@@ -1,0 +1,78 @@
+<!--
+  Asset ID: navigation-1188
+  Name: Button Secondary Small Icon
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: anywhere
+  Conversion: navigation
+  Tags: button, icon-only, circular, secondary
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-bg-3: #f5f5f5`, `--color-neutral-100: #111111`, `--color-bg-2: #dfdfdf`
+  - Spacing: `width: 40px`, `height: 40px`
+  - Typography: N/A (Icon only)
+  ---
+  ## Page: Button-Subtle-0.Png
+-->
+
+<div class="comp-button-secondary-small-icon">
+  <style>
+    .comp-button-secondary-small-icon {
+      /* Design Tokens */
+      --color-bg-3: #f5f5f5;
+      --color-neutral-100: #111111;
+      --color-bg-2: #dfdfdf;
+      --color-focus: #0058a3;
+      
+      display: inline-block;
+    }
+
+    .comp-button-secondary-small-icon .btn-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--color-bg-3);
+      border: 1px solid var(--color-neutral-100);
+      color: var(--color-neutral-100);
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+      padding: 0;
+      box-sizing: border-box;
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .comp-button-secondary-small-icon .btn-icon:hover {
+      background-color: var(--color-bg-2);
+    }
+    
+    .comp-button-secondary-small-icon .btn-icon:focus-visible {
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--color-focus);
+    }
+
+    .comp-button-secondary-small-icon .btn-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+  
+  <button class="btn-icon" aria-label="Next">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <line x1="4" y1="12" x2="20" y2="12"></line>
+      <polyline points="14 6 20 12 14 18"></polyline>
+    </svg>
+  </button>
+</div>

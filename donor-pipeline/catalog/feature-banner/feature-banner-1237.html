@@ -1,0 +1,123 @@
+<!--
+  Asset ID: feature-banner-1237
+  Name: Feature Split (Soccer)
+  Category: Feature Banner
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: direct-response
+  Tags: split-layout, image-text
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-split">
+  <style>
+    .comp-feature-split {
+      --bg-muted: #f5f5f5;
+      --text-main: #111111;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 24px 48px 24px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+    .comp-feature-split h2.section-title {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 24px 0;
+      color: var(--text-main);
+    }
+    .comp-feature-split .split-container {
+      display: flex;
+      background-color: var(--bg-muted);
+      min-height: 400px;
+    }
+    .comp-feature-split .image-col {
+      flex: 1;
+      position: relative;
+    }
+    .comp-feature-split .image-col img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .comp-feature-split .text-col {
+      flex: 1;
+      padding: 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    .comp-feature-split h3 {
+      font-size: 40px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      line-height: 1.2;
+      color: var(--text-main);
+    }
+    .comp-feature-split p {
+      font-size: 16px;
+      margin: 0 0 32px 0;
+      line-height: 1.5;
+      color: var(--text-main);
+      max-width: 400px;
+    }
+    .comp-feature-split .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--text-main);
+      border-radius: 50%;
+      color: var(--text-main);
+      text-decoration: none;
+      transition: background-color 0.2s;
+    }
+    .comp-feature-split .icon-btn:hover {
+      background-color: rgba(0,0,0,0.05);
+    }
+    .comp-feature-split .icon-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+    @media (max-width: 992px) {
+      .comp-feature-split .split-container {
+        flex-direction: column;
+      }
+      .comp-feature-split .image-col {
+        min-height: 300px;
+      }
+      .comp-feature-split .text-col {
+        padding: 32px 24px;
+      }
+      .comp-feature-split h3 {
+        font-size: 32px;
+      }
+    }
+  </style>
+  
+  <h2 class="section-title">Save big before kickoff!</h2>
+  <div class="split-container">
+    <div class="image-col">
+      <img src="https://images.unsplash.com/photo-1558365849-6ebd8b0454b2?auto=format&fit=crop&q=80&w=800" alt="Living room with soccer ball">
+    </div>
+    <div class="text-col">
+      <h3>Soccer watch party goal? Refresh for the win!</h3>
+      <p>Get your living room ready quick and under budget before the soccer tournament.</p>
+      <a href="#" class="icon-btn" aria-label="Shop now">
+        <svg viewBox="0 0 24 24"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59c.39-.39.39-1.02 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41l4.88 4.88H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

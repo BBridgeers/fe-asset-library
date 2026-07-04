@@ -1,0 +1,80 @@
+<!--
+  Asset ID: media-control-1180
+  Name: [Pause Button Small]
+  Category: Media Control
+  Vertical: Kitchen & Bath Remodeling
+  Position: Any
+  Conversion: navigation
+  Tags: button, icon-only, circular, pause, media-control, dark-theme
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-bg-default: #111111`, `--color-bg-hover: #333333`, `--color-bg-pressed: #000000`, `--color-icon: #ffffff`
+  - Shape: `border-radius: 50%` (circular)
+  ---
+  ## Page: Button-Default-Small-1.Png
+-->
+
+<div class="comp-button-pause-small">
+  <style>
+    .comp-button-pause-small {
+      /* Design Tokens */
+      --color-bg-default: #111111; /* from --colour-interactive-primary-bg-default */
+      --color-bg-hover: #333333;   /* from --colour-interactive-primary-bg-hover */
+      --color-bg-pressed: #000000; /* from --colour-interactive-primary-bg-pressed */
+      --color-icon: #ffffff;       /* from neutral.n300 */
+      
+      /* Component Variables */
+      --btn-size: 40px;
+      --icon-size: 16px;
+      
+      display: inline-flex;
+    }
+    
+    .comp-button-pause-small .btn-pause {
+      width: var(--btn-size);
+      height: var(--btn-size);
+      border-radius: 50%;
+      background-color: var(--color-bg-default);
+      color: var(--color-icon);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      transition: background-color 0.2s ease-in-out;
+      outline-offset: 2px;
+    }
+    
+    .comp-button-pause-small .btn-pause:hover {
+      background-color: var(--color-bg-hover);
+    }
+    
+    .comp-button-pause-small .btn-pause:active {
+      background-color: var(--color-bg-pressed);
+    }
+    
+    .comp-button-pause-small .btn-pause:focus-visible {
+      outline: 2px solid var(--color-bg-default);
+    }
+    
+    .comp-button-pause-small .btn-pause svg {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      fill: currentColor;
+      display: block;
+    }
+  </style>
+  
+  <button class="btn-pause" aria-label="Pause" type="button">
+    <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <rect x="4" y="3" width="3" height="10" />
+      <rect x="9" y="3" width="3" height="10" />
+    </svg>
+  </button>
+</div>

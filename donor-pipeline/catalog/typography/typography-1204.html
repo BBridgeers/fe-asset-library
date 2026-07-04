@@ -1,0 +1,68 @@
+<!--
+  Asset ID: typography-1204
+  Name: Section Heading
+  Category: Typography
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation
+  Tags: heading, title, section-header
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-bg: #f5f5f5`, `--color-text: #111111`
+  - Spacing: `padding: 16px 24px`
+  - Typography: `font-size: 40px`, `font-weight: 700`, `line-height: 60px`, `letter-spacing: -1.39286px`
+  ---
+  ## Page: Card-Subtle-0.Png
+-->
+
+<div class="comp-section-heading">
+  <style>
+    .comp-section-heading {
+      /* Design Tokens */
+      --color-bg: #f5f5f5;
+      --color-text: #111111;
+      --font-sans: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size-desktop: 40px;
+      --line-height-desktop: 60px;
+      --letter-spacing-desktop: -1.39286px;
+      --font-size-mobile: 28px;
+      --line-height-mobile: 36px;
+      
+      background-color: var(--color-bg);
+      /* Padding added to match the visual framing of the screenshot */
+      padding: 16px 24px; 
+      display: flex;
+      align-items: center;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .comp-section-heading h2 {
+      font-family: var(--font-sans);
+      font-size: var(--font-size-desktop);
+      font-weight: 700;
+      line-height: var(--line-height-desktop);
+      letter-spacing: var(--letter-spacing-desktop);
+      color: var(--color-text);
+      margin: 0;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .comp-section-heading {
+        padding: 12px 16px;
+      }
+      .comp-section-heading h2 {
+        font-size: var(--font-size-mobile);
+        line-height: var(--line-height-mobile);
+        letter-spacing: normal;
+      }
+    }
+  </style>
+  <h2>Kitchenettes</h2>
+</div>

@@ -1,0 +1,100 @@
+<!--
+  Asset ID: faq-accordion-1179
+  Name: Accordion Header
+  Category: FAQ Accordion
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation
+  Tags: accordion, collapsible, interactive, mobile-responsive
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-accordion-header">
+  <style>
+    .comp-accordion-header {
+      --color-text: #111111;
+      --color-border: #dfdfdf;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      
+      width: 100%;
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+      background-color: #ffffff;
+      box-sizing: border-box;
+    }
+
+    .comp-accordion-header .accordion-trigger {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      padding: 32px 0;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      color: var(--color-text);
+      font-family: var(--font-family);
+      box-sizing: border-box;
+      transition: opacity 0.2s ease;
+    }
+
+    .comp-accordion-header .accordion-trigger:hover {
+      opacity: 0.8;
+    }
+
+    .comp-accordion-header .accordion-title {
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.5;
+      margin: 0;
+      padding-right: 24px;
+    }
+
+    .comp-accordion-header .accordion-icon-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      color: var(--color-text);
+    }
+
+    .comp-accordion-header .accordion-icon {
+      width: 100%;
+      height: 100%;
+      fill: currentColor;
+      transition: transform 0.3s ease;
+    }
+
+    .comp-accordion-header .accordion-trigger[aria-expanded="true"] .accordion-icon {
+      transform: rotate(180deg);
+    }
+
+    @media (max-width: 768px) {
+      .comp-accordion-header .accordion-trigger {
+        padding: 24px 0;
+      }
+      .comp-accordion-header .accordion-title {
+        font-size: 18px;
+      }
+    }
+  </style>
+  
+  <button class="accordion-trigger" aria-expanded="false">
+    <span class="accordion-title">Find a kitchen color that feels like you</span>
+    <span class="accordion-icon-wrapper">
+      <svg class="accordion-icon" focusable="false" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M12.0003 15.5996L5.2002 8.79956L6.61441 7.38535L12.0003 12.7712L17.3862 7.38535L18.8004 8.79956L12.0003 15.5996Z"></path>
+      </svg>
+    </span>
+  </button>
+</div>

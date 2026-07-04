@@ -1,0 +1,133 @@
+<!--
+  Asset ID: hero-1241
+  Name: Page Header & Promo
+  Category: Hero
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: education, direct-response
+  Tags: breadcrumbs, promo-banner, page-title
+  Reusability: medium
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-page-header">
+  <style>
+    .comp-page-header {
+      --text-main: #111111;
+      --text-muted: #484848;
+      --border-color: #dfdfdf;
+      --link-color: #484848;
+      --accent-blue: #0058a3;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 24px 5%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .comp-page-header .breadcrumbs {
+      display: flex;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+
+    .comp-page-header .breadcrumbs a {
+      color: var(--link-color);
+      text-decoration: none;
+    }
+
+    .comp-page-header .breadcrumbs a:hover {
+      text-decoration: underline;
+    }
+
+    .comp-page-header .promo-box {
+      border: 1px solid var(--border-color);
+      padding: 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 48px;
+    }
+
+    .comp-page-header .promo-icon {
+      width: 24px;
+      height: 24px;
+      fill: var(--accent-blue);
+      flex-shrink: 0;
+    }
+
+    .comp-page-header .promo-content {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-main);
+    }
+
+    .comp-page-header .promo-content a {
+      color: var(--text-main);
+      text-decoration: underline;
+      font-weight: 700;
+    }
+
+    .comp-page-header .promo-subtext {
+      display: block;
+      margin-top: 4px;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+
+    .comp-page-header h1 {
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 16px 0;
+      letter-spacing: -1px;
+    }
+
+    .comp-page-header .intro-text {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      max-width: 800px;
+      margin: 0;
+    }
+
+    .comp-page-header .intro-text strong {
+      color: var(--text-main);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .comp-page-header h1 {
+        font-size: 28px;
+      }
+      .comp-page-header .promo-box {
+        padding: 16px;
+      }
+    }
+  </style>
+
+  <div class="breadcrumbs">
+    <a href="#">Rooms</a> > <a href="#">Kitchen</a> > <span>Gallery</span>
+  </div>
+
+  <div class="promo-box">
+    <svg class="promo-icon" viewBox="0 0 24 24"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>
+    <div class="promo-content">
+      <a href="#">Save up to 50% at the IKEA Kitchen Summer Sale</a><br>
+      Shop online and in-store thru 7/2/26
+      <span class="promo-subtext"><a href="#" style="font-weight:400;">See full Terms and Conditions.</a></span>
+    </div>
+  </div>
+
+  <h1>Kitchen inspiration</h1>
+  <p class="intro-text">
+    Design your dream kitchen with styles that last—<strong>25-year limited warranty included</strong>. Whether you have a taste for the traditional, love a minimalistic modern style or land somewhere in between, you'll be sure to find something that suits you.
+  </p>
+</div>

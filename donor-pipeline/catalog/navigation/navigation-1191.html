@@ -1,0 +1,82 @@
+<!--
+  Asset ID: navigation-1191
+  Name: Subtle Button
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: Header/Nav
+  Conversion: navigation
+  Tags: button, subtle, text-link, navigation-item
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #111111`, `--color-bg-hover: #f5f5f5`, `--color-bg-pressed: #dfdfdf`
+  - Spacing: `--padding-y: 8px`, `--padding-x: 16px`
+  - Typography: `--font-size: 14px`, `--font-weight: 700`
+  - Border Radius: `--border-radius: 64px`
+  ---
+  ## Page: Button-Tertiary-0.Png
+-->
+
+<div class="comp-subtle-button">
+  <style>
+    .comp-subtle-button {
+      /* Design Tokens */
+      --color-text: #111111; /* Neutral 200 */
+      --color-bg-hover: #f5f5f5; /* Neutral 600 / Interactive Subtle Hover */
+      --color-bg-pressed: #dfdfdf; /* Neutral 400 / Interactive Subtle Pressed */
+      --color-focus-ring: #0058a3; /* Accent */
+      
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size: 14px; /* Standard body size */
+      --font-weight: 700; /* Bold for navigation items */
+      --line-height: 1.5;
+      
+      --border-radius: 64px; /* Radius Full */
+      --padding-y: 8px;
+      --padding-x: 16px;
+    }
+
+    .comp-subtle-button .btn-subtle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--padding-y) var(--padding-x);
+      background-color: transparent;
+      color: var(--color-text);
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      line-height: var(--line-height);
+      border: none;
+      border-radius: var(--border-radius);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      white-space: nowrap;
+    }
+
+    .comp-subtle-button .btn-subtle:hover {
+      background-color: var(--color-bg-hover);
+    }
+
+    .comp-subtle-button .btn-subtle:active {
+      background-color: var(--color-bg-pressed);
+    }
+    
+    .comp-subtle-button .btn-subtle:focus-visible {
+      outline: 2px solid var(--color-focus-ring);
+      outline-offset: 2px;
+    }
+  </style>
+  
+  <button class="btn-subtle" type="button">
+    Deals
+  </button>
+</div>

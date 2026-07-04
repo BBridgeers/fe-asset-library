@@ -1,0 +1,119 @@
+<!--
+  Asset ID: service-grid-1212
+  Name: Kitchen Systems Cards
+  Category: Service Grid
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: education, navigation
+  Tags: 3-col-grid, cards
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-kitchen-systems">
+  <style>
+    .comp-kitchen-systems {
+      --color-text-main: #111111;
+      --color-text-muted: #484848;
+      --color-bg-muted: #f5f5f5;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 24px 40px;
+    }
+    .comp-kitchen-systems h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--color-text-main);
+      margin-bottom: 24px;
+    }
+    .comp-kitchen-systems .systems-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .comp-kitchen-systems .system-card {
+      background-color: var(--color-bg-muted);
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: var(--color-text-main);
+    }
+    .comp-kitchen-systems .system-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      background-color: #e0e0e0;
+    }
+    .comp-kitchen-systems .system-content {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .comp-kitchen-systems .system-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .comp-kitchen-systems .system-desc {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      margin-bottom: 24px;
+      line-height: 1.5;
+      flex: 1;
+    }
+    .comp-kitchen-systems .icon-btn-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--color-text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      align-self: flex-start;
+    }
+    @media (max-width: 768px) {
+      .comp-kitchen-systems .systems-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <h2>Explore our different kitchen systems</h2>
+  <div class="systems-grid">
+    <a href="#" class="system-card">
+      <div class="system-img"></div>
+      <div class="system-content">
+        <div class="system-title">SEKTION kitchens</div>
+        <div class="system-desc">Our most flexible kitchen ever—endless choices, built to last, designed to be 100% you.</div>
+        <div class="icon-btn-circle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </div>
+    </a>
+    <a href="#" class="system-card">
+      <div class="system-img"></div>
+      <div class="system-content">
+        <div class="system-title">KNOXHULT kitchens</div>
+        <div class="system-desc">A straightforward kitchen with everything included. Simple, affordable, ready to go.</div>
+        <div class="icon-btn-circle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </div>
+    </a>
+    <a href="#" class="system-card">
+      <div class="system-img"></div>
+      <div class="system-content">
+        <div class="system-title">Kitchenettes</div>
+        <div class="system-desc">Smart modular systems that fit your space, and everyday life.</div>
+        <div class="icon-btn-circle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </div>
+    </a>
+  </div>
+</div>

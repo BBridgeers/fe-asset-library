@@ -1,0 +1,86 @@
+<!--
+  Asset ID: cta-1184
+  Name: Button Primary Small
+  Category: CTA
+  Vertical: Kitchen & Bath Remodeling
+  Position: Anywhere
+  Conversion: direct-response
+  Tags: button, primary, small, dark-theme
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--colour-interactive-primary-bg-default: 17, 17, 17`, `--colour-interactive-primary-bg-hover: 51, 51, 51`, `--colour-interactive-primary-bg-pressed: 0, 0, 0`, `--color-neutral-300: #ffffff`
+  - Spacing: `--space-50: .5rem`, `--space-100: 1rem`
+  - Typography: `--font-size-75: .875rem`, `font-weight: 700`
+  - Border Radius: `--radius-full: 64px`
+  ---
+  ## Page: Button-Primary-Small-2.Png
+-->
+
+<div class="comp-button-primary-small">
+  <style>
+    .comp-button-primary-small {
+      /* Colors */
+      --btn-bg-default: rgb(17, 17, 17); /* #111111 */
+      --btn-bg-hover: rgb(51, 51, 51);   /* #333333 */
+      --btn-bg-pressed: rgb(0, 0, 0);    /* #000000 */
+      --btn-text-color: #ffffff;
+      
+      /* Typography */
+      --btn-font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --btn-font-size: 0.875rem; /* 14px */
+      --btn-font-weight: 700;
+      --btn-line-height: 1.5;
+      
+      /* Spacing & Shape */
+      --btn-padding-y: 0.5rem;  /* 8px */
+      --btn-padding-x: 1rem;    /* 16px */
+      --btn-min-height: 2rem;   /* 32px */
+      --btn-border-radius: 64px; /* Pill shape */
+      
+      display: inline-flex;
+    }
+
+    .comp-button-primary-small .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--btn-bg-default);
+      color: var(--btn-text-color);
+      border-radius: var(--btn-border-radius);
+      font-family: var(--btn-font-family);
+      font-size: var(--btn-font-size);
+      font-weight: var(--btn-font-weight);
+      line-height: var(--btn-line-height);
+      padding: var(--btn-padding-y) var(--btn-padding-x);
+      min-height: var(--btn-min-height);
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: background-color 0.2s ease-in-out;
+      box-sizing: border-box;
+    }
+
+    .comp-button-primary-small .btn-primary:hover {
+      background-color: var(--btn-bg-hover);
+    }
+
+    .comp-button-primary-small .btn-primary:active {
+      background-color: var(--btn-bg-pressed);
+    }
+
+    .comp-button-primary-small .btn-primary:focus-visible {
+      outline: 2px solid var(--btn-bg-default);
+      outline-offset: 2px;
+    }
+  </style>
+  
+  <button type="button" class="btn-primary">
+    Button text
+  </button>
+</div>

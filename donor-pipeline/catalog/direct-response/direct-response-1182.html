@@ -1,0 +1,87 @@
+<!--
+  Asset ID: direct-response-1182
+  Name: Add to Bag Button
+  Category: Direct-Response
+  Vertical: Kitchen & Bath Remodeling
+  Position: inline
+  Conversion: direct-response
+  Tags: button, icon-only, add-to-cart, primary-action, circular
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-icon-button-add">
+  <style>
+    .comp-icon-button-add {
+      /* Design Tokens */
+      --btn-bg: #0058a3; /* Primary Interactive Emphasised */
+      --btn-bg-hover: #004f93;
+      --btn-bg-pressed: #003e72;
+      --btn-color: #ffffff;
+      --btn-size: 40px;
+      --icon-size: 24px;
+      --transition-speed: 0.2s;
+      
+      display: inline-block;
+    }
+
+    .comp-icon-button-add .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--btn-size);
+      height: var(--btn-size);
+      border-radius: 50%;
+      background-color: var(--btn-bg);
+      color: var(--btn-color);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: background-color var(--transition-speed) ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .comp-icon-button-add .btn:hover {
+      background-color: var(--btn-bg-hover);
+    }
+
+    .comp-icon-button-add .btn:active {
+      background-color: var(--btn-bg-pressed);
+    }
+
+    .comp-icon-button-add .btn:focus-visible {
+      outline: 2px solid #111111;
+      outline-offset: 2px;
+    }
+
+    .comp-icon-button-add .icon {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      fill: currentColor;
+      display: block;
+    }
+  </style>
+  
+  <button class="btn" aria-label="Add to shopping bag" title="Add to shopping bag">
+    <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <!-- Handle Top -->
+      <path d="M8 7c0-2.21 1.79-4 4-4s4 1.79 4 4v3H8V7zm2 0c0-1.1.9-2 2-2s2 .9 2 2v3h-4V7z"/>
+      <!-- Handle Bottom -->
+      <path d="M8 12v1c0 2.21 1.79 4 4 4s4-1.79 4-4v-1h-2v1c0 1.1-.9 2-2 2s-2-.9-2-2v-1H8z"/>
+      <!-- Rim -->
+      <rect x="3" y="10" width="18" height="2"/>
+      <!-- Basket Left & Bottom -->
+      <path d="M4.5 12L7 19h6v-2H8.6l-1.8-5H4.5z"/>
+      <!-- Basket Right Stub -->
+      <path d="M19.5 12l-1 2.8h-2.1l.8-2.8h2.3z"/>
+      <!-- Plus Sign -->
+      <path d="M15 15h2v-2h2v2h2v2h-2v2h-2v-2h-2v-2z"/>
+    </svg>
+  </button>
+</div>

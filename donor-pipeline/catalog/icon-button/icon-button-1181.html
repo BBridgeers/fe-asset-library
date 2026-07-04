@@ -1,0 +1,82 @@
+<!--
+  Asset ID: icon-button-1181
+  Name: Button - Add to Bag
+  Category: Icon Button
+  Vertical: Kitchen & Bath Remodeling
+  Position: isolated component
+  Conversion: direct-response
+  Tags: button, icon, add-to-cart, primary-action, circular
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-button-add-to-bag">
+  <style>
+    .comp-button-add-to-bag {
+      /* Design Tokens */
+      --color-primary: #0058a3; /* Interactive Emphasised BG Default */
+      --color-primary-hover: rgb(0, 79, 147); /* Interactive Emphasised BG Hover */
+      --color-primary-pressed: rgb(0, 62, 114); /* Interactive Emphasised BG Pressed */
+      --color-icon: #ffffff;
+      --btn-size: 40px;
+      --btn-radius: 50%;
+      
+      display: inline-flex;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+    }
+
+    .comp-button-add-to-bag .action-btn {
+      width: var(--btn-size);
+      height: var(--btn-size);
+      border-radius: var(--btn-radius);
+      background-color: var(--color-primary);
+      color: var(--color-icon);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+      /* Removing default button styles */
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .comp-button-add-to-bag .action-btn:hover {
+      background-color: var(--color-primary-hover);
+    }
+
+    .comp-button-add-to-bag .action-btn:active {
+      background-color: var(--color-primary-pressed);
+      transform: scale(0.95);
+    }
+
+    .comp-button-add-to-bag .action-btn:focus-visible {
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--color-primary);
+    }
+
+    .comp-button-add-to-bag .action-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+      /* Ensure SVG is centered perfectly */
+      display: block;
+    }
+  </style>
+  
+  <button class="action-btn" aria-label="Add to shopping bag" type="button">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <!-- Basket Body and Handle -->
+      <path d="M12 4C10.3431 4 9 5.34315 9 7V10H4L6.5 19H14V16H8.1L6.6 10H17.4L17.9 12H20.5L19 7H15V7C15 5.34315 13.6569 4 12 4ZM11 7C11 6.44772 11.4477 6 12 6C12.5523 6 13 6.44772 13 7V10H11V7Z" />
+      <!-- Plus Sign -->
+      <path d="M18 13V16H15V18H18V21H20V18H23V16H20V13H18Z" />
+    </svg>
+  </button>
+</div>

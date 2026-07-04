@@ -1,0 +1,87 @@
+<!--
+  Asset ID: promo-banner-1235
+  Name: Promo Banner Solid
+  Category: Promo Banner
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: direct-response
+  Tags: solid-color, full-width
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-promo-banner-solid">
+  <style>
+    .comp-promo-banner-solid {
+      --brand-red: #cc0008;
+      --text-light: #ffffff;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 24px 48px 24px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+    .comp-promo-banner-solid .banner-content {
+      background-color: var(--brand-red);
+      color: var(--text-light);
+      padding: 48px;
+      position: relative;
+    }
+    .comp-promo-banner-solid h2 {
+      font-size: 40px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      line-height: 1.2;
+    }
+    .comp-promo-banner-solid p {
+      font-size: 18px;
+      margin: 0 0 32px 0;
+      max-width: 600px;
+      line-height: 1.5;
+    }
+    .comp-promo-banner-solid .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border: 2px solid var(--text-light);
+      border-radius: 50%;
+      color: var(--text-light);
+      text-decoration: none;
+      transition: background-color 0.2s;
+    }
+    .comp-promo-banner-solid .icon-btn:hover {
+      background-color: rgba(255,255,255,0.1);
+    }
+    .comp-promo-banner-solid .icon-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+    @media (max-width: 768px) {
+      .comp-promo-banner-solid {
+        padding: 0 16px 32px 16px;
+      }
+      .comp-promo-banner-solid .banner-content {
+        padding: 32px 24px;
+      }
+      .comp-promo-banner-solid h2 {
+        font-size: 32px;
+      }
+    }
+  </style>
+  
+  <div class="banner-content">
+    <h2>Save 10% more<br>in-store only</h2>
+    <p>IKEA Family and Business Network members save an additional 10% on Summer Sale items now thru 7/2/26.</p>
+    <a href="#" class="icon-btn" aria-label="Learn more">
+      <svg viewBox="0 0 24 24"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59c.39-.39.39-1.02 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41l4.88 4.88H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></svg>
+    </a>
+  </div>
+</div>

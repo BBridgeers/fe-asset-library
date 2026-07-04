@@ -1,0 +1,74 @@
+<!--
+  Asset ID: navigation-1187
+  Name: Circular Icon Button
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: inline
+  Conversion: navigation
+  Tags: button, icon-only, circular, secondary, arrow
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--btn-bg: #f5f5f5`, `--btn-border: #111111`, `--btn-icon: #111111`, `--btn-hover-bg: #dfdfdf`
+  - Spacing: `width: 40px`, `height: 40px`
+  - Border Radius: `50%` (circular)
+  ---
+  ## Page: Button-Secondary-Small-2.Png
+-->
+
+<div class="comp-circular-icon-button">
+  <style>
+    .comp-circular-icon-button {
+      /* Design Tokens */
+      --btn-bg: #f5f5f5; /* --colour-interactive-secondary-bg-default */
+      --btn-border: #111111; /* --colour-interactive-primary-bg-default */
+      --btn-icon: #111111;
+      --btn-size: 40px;
+      --btn-hover-bg: #dfdfdf; /* --colour-interactive-secondary-bg-hover */
+      --btn-focus-ring: #0058a3; /* --colour-interactive-emphasised-bg-default */
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--btn-size);
+      height: var(--btn-size);
+      border-radius: 50%;
+      background-color: var(--btn-bg);
+      border: 1px solid var(--btn-border);
+      color: var(--btn-icon);
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+      padding: 0;
+      box-sizing: border-box;
+      appearance: none;
+      outline: none;
+    }
+
+    .comp-circular-icon-button:hover {
+      background-color: var(--btn-hover-bg);
+    }
+
+    .comp-circular-icon-button:focus-visible {
+      outline: 2px solid var(--btn-focus-ring);
+      outline-offset: 2px;
+    }
+
+    .comp-circular-icon-button svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+      /* Ensure the icon is perfectly centered */
+      display: block; 
+    }
+  </style>
+  
+  <button class="comp-circular-icon-button" aria-label="Next step">
+    <svg focusable="false" viewBox="0 0 24 24" aria-hidden="true">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M14.2929 5.29289L21 12L14.2929 18.7071L12.8787 17.2929L17.1716 13H3V11H17.1716L12.8787 6.70711L14.2929 5.29289Z"></path>
+    </svg>
+  </button>
+</div>

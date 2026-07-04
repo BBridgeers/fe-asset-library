@@ -1,0 +1,66 @@
+<!--
+  Asset ID: header-1203
+  Name: Category Heading
+  Category: Header
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation
+  Tags: category-title, section-header, typography
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f5f5f5`, `--text-color: #111111`
+  - Spacing: `padding: 16px 24px`
+  - Typography: `font-size: 40px`, `font-weight: 700`, `font-family: 'Noto IKEA', system-ui, sans-serif`
+  ---
+  ## Page: Card-Default-Xl-2.Png
+-->
+
+<div class="comp-category-heading">
+  <style>
+    .comp-category-heading {
+      /* Design Tokens */
+      --bg-color: #f5f5f5;
+      --text-color: #111111;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size: 40px;
+      --font-weight: 700;
+      --line-height: 1.2;
+      --letter-spacing: -0.02em;
+      
+      /* Layout */
+      background-color: var(--bg-color);
+      padding: 16px 24px; /* Estimated from crop */
+      width: 100%;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-category-heading__title {
+      margin: 0;
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      color: var(--text-color);
+      line-height: var(--line-height);
+      letter-spacing: var(--letter-spacing);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .comp-category-heading {
+        padding: 16px 20px;
+      }
+      .comp-category-heading__title {
+        font-size: 28px; /* Scale down for mobile */
+      }
+    }
+  </style>
+  
+  <h1 class="comp-category-heading__title">KNOXHULT kitchens</h1>
+</div>

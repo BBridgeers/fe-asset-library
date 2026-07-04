@@ -1,0 +1,149 @@
+<!--
+  Asset ID: service-grid-1211
+  Name: Promotions & Accordions
+  Category: Service Grid
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: direct-response, education
+  Tags: accordion, promo-cards, grid
+  Reusability: medium
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-promotions-accordions">
+  <style>
+    .comp-promotions-accordions {
+      --color-text-main: #111111;
+      --color-text-muted: #484848;
+      --color-border: #dfdfdf;
+      --color-bg-muted: #f5f5f5;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 24px 40px;
+    }
+    .comp-promotions-accordions .accordion-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--color-text-main);
+    }
+    .comp-promotions-accordions .accordion-content {
+      padding: 24px 0;
+    }
+    .comp-promotions-accordions .promo-text {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      margin-bottom: 24px;
+    }
+    .comp-promotions-accordions .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .comp-promotions-accordions .promo-card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      text-decoration: none;
+      color: var(--color-text-main);
+    }
+    .comp-promotions-accordions .promo-img {
+      width: 100%;
+      aspect-ratio: 1;
+      background-color: var(--color-bg-muted);
+    }
+    .comp-promotions-accordions .promo-title {
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .comp-promotions-accordions .accordion-list {
+      border-top: 1px solid var(--color-border);
+    }
+    .comp-promotions-accordions .accordion-list-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--color-border);
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--color-text-main);
+    }
+    @media (max-width: 768px) {
+      .comp-promotions-accordions .promo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="accordion-header">
+    <span>Kitchen deals and offers</span>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </div>
+  
+  <div class="accordion-content">
+    <div class="promo-text">IKEA Summer Sale savings, plus offers on custom countertops and dinnerware thru 7/2.</div>
+    <div class="promo-grid">
+      <a href="#" class="promo-card">
+        <div class="promo-img"></div>
+        <div class="promo-title">
+          <span>Save on select kitchen fronts, countertops & faucets*</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </a>
+      <a href="#" class="promo-card">
+        <div class="promo-img"></div>
+        <div class="promo-title">
+          <span>15% off select custom countertops*</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </a>
+      <a href="#" class="promo-card">
+        <div class="promo-img"></div>
+        <div class="promo-title">
+          <span>20% off select dinnerware*</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <div class="accordion-list">
+    <div class="accordion-list-item">
+      <span>Discover your kitchen style</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+    <div class="accordion-list-item">
+      <span>Find a kitchen color that feels like you</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+    <div class="accordion-list-item">
+      <span>Kitchen planning services - your vision, our expertise</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+    <div class="accordion-list-item">
+      <span>Choose financing that fits you</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+    <div class="accordion-list-item">
+      <span>Order today and install with ease</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </div>
+</div>

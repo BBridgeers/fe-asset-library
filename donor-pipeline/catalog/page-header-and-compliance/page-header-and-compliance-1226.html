@@ -1,0 +1,110 @@
+<!--
+  Asset ID: page-header-and-compliance-1226
+  Name: 2. Page Intro & Cookie Banner
+  Category: Page Header & Compliance
+  Vertical: Kitchen & Bath Remodeling
+  Position: Top of page content
+  Conversion: Information, Compliance
+  Tags: notification-banner, cookie-consent, page-title
+  Reusability: Medium
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-page-intro">
+  <style>
+    .comp-page-intro {
+      --bg-main: #ffffff;
+      --bg-notify: #f0f7fa;
+      --text-main: #111111;
+      --text-muted: #484848;
+      --border-color: #dfdfdf;
+      --btn-bg: #111111;
+      --btn-text: #ffffff;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 16px 24px;
+      background-color: var(--bg-main);
+    }
+    .comp-page-intro .notification {
+      background-color: var(--bg-notify);
+      padding: 16px;
+      display: flex;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .comp-page-intro .notification svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--text-main);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .comp-page-intro .notification p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-main);
+    }
+    .comp-page-intro .notification a {
+      color: var(--text-main);
+      text-decoration: underline;
+    }
+    .comp-page-intro h1 {
+      font-size: 40px;
+      font-weight: 700;
+      margin: 0 0 24px 0;
+      color: var(--text-main);
+    }
+    .comp-page-intro .cookie-banner {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-main);
+      margin-bottom: 24px;
+    }
+    .comp-page-intro .cookie-banner a {
+      color: var(--text-main);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .comp-page-intro .btn {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+      margin-bottom: 12px;
+      border: none;
+    }
+    .comp-page-intro .btn-outline {
+      background-color: transparent;
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
+    }
+    .comp-page-intro .btn-solid {
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+    }
+  </style>
+
+  <div class="notification">
+    <svg viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+    <p>Thinking about your dream kitchen? <a href="#">Book an appointment with a kitchen expert or call us at 1-888-888-4532 to get started.</a></p>
+  </div>
+
+  <h1>Kitchen</h1>
+
+  <div class="cookie-banner">
+    <p>IKEA US and our digital partners use cookies on this site. Some are strictly necessary to run the site and others are used for measuring site usage, enabling personalization and for advertising, marketing, and social media. View our <a href="#">Privacy Policy</a>, <a href="#">California Notice at Collection</a>, and <a href="#">Cookie Policy</a> for more information.</p>
+  </div>
+
+  <button class="btn btn-outline">Your privacy choices</button>
+  <button class="btn btn-solid">Ok</button>
+</div>

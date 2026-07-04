@@ -1,0 +1,132 @@
+<!--
+  Asset ID: promotional-card-1196
+  Name: Promotional Card
+  Category: Promotional Card
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: direct-response
+  Tags: promo, card, image-with-text, clickable, responsive
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #111111`, `--color-bg: #ffffff`
+  - Spacing: `padding-top: 24px`, `gap: 24px`
+  - Typography: `font-size: 28px`, `font-weight: 700`, `line-height: 1.2`, `font-family: 'Noto IKEA', Arial, sans-serif`
+  ---
+  ## Page: Card-Default-1.Png
+-->
+
+<div class="comp-promo-card-wrapper">
+  <style>
+    .comp-promo-card-wrapper {
+      /* Design Tokens */
+      --color-text: #111111;
+      --color-bg: #ffffff;
+      --font-family: 'Noto IKEA', Arial, sans-serif;
+      --font-size-title: 28px;
+      --font-weight-title: 700;
+      --line-height-title: 1.2;
+      --spacing-top: 24px;
+      --icon-size: 32px;
+      
+      /* Container styling for presentation */
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: var(--color-bg);
+      font-family: var(--font-family);
+    }
+
+    .comp-promo-card {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: var(--color-text);
+      width: 100%;
+      cursor: pointer;
+      group: promo-card; /* For hover state targeting if needed in complex setups */
+    }
+
+    .comp-promo-card:hover .comp-promo-card__title {
+      text-decoration: underline;
+    }
+
+    .comp-promo-card__image-wrapper {
+      width: 100%;
+      display: block;
+      overflow: hidden;
+    }
+
+    .comp-promo-card__image {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      aspect-ratio: 4 / 5; /* Approximate aspect ratio from the image */
+      background-color: #f5f5f5; /* Placeholder background */
+    }
+
+    .comp-promo-card__content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: var(--spacing-top);
+      gap: 24px;
+    }
+
+    .comp-promo-card__title {
+      font-size: var(--font-size-title);
+      font-weight: var(--font-weight-title);
+      line-height: var(--line-height-title);
+      margin: 0;
+      flex: 1;
+      letter-spacing: -0.5px;
+    }
+
+    .comp-promo-card__icon {
+      flex-shrink: 0;
+      width: var(--icon-size);
+      height: var(--icon-size);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-text);
+    }
+
+    .comp-promo-card__icon svg {
+      width: 100%;
+      height: 100%;
+      stroke: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-promo-card-wrapper {
+        --font-size-title: 24px;
+        --spacing-top: 16px;
+        --icon-size: 28px;
+      }
+      
+      .comp-promo-card__image {
+        aspect-ratio: 1 / 1; /* Adjust aspect ratio for mobile if needed */
+      }
+    }
+  </style>
+  
+  <a href="#" class="comp-promo-card">
+    <div class="comp-promo-card__image-wrapper">
+      <img src="/images/kitchen-promo-dark-grey.jpg" alt="Modern dark grey kitchen cabinets with white countertops and three pendant lights" class="comp-promo-card__image">
+    </div>
+    <div class="comp-promo-card__content">
+      <h3 class="comp-promo-card__title">Save on select kitchen fronts, countertops & faucets*</h3>
+      <div class="comp-promo-card__icon">
+        <svg focusable="false" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </div>
+    </div>
+  </a>
+</div>

@@ -1,0 +1,74 @@
+<!--
+  Asset ID: cta-1185
+  Name: CTA Button Pill
+  Category: CTA
+  Vertical: Kitchen & Bath Remodeling
+  Position: any
+  Conversion: direct-response
+  Tags: button, pill, primary, dark, cta
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--btn-bg: #111111`, `--btn-text: #ffffff`, `--btn-bg-hover: #333333`
+  - Spacing: `padding: 12px 24px`
+  - Typography: `font-family: 'Noto IKEA', Arial, sans-serif`, `font-size: 14px`, `font-weight: 700`
+  - Border Radius: `border-radius: 64px`
+  ---
+  ## Page: Button-Secondary-Small-0.Png
+-->
+
+<div class="comp-cta-button-pill">
+  <style>
+    .comp-cta-button-pill {
+      /* Design Tokens */
+      --btn-bg: #111111; /* primitive.color.neutral.n200 */
+      --btn-bg-hover: #333333; /* colour-interactive-primary-bg-hover */
+      --btn-text: #ffffff; /* primitive.color.neutral.n300 */
+      --btn-font-family: 'Noto IKEA', Arial, sans-serif;
+      --btn-font-size: 14px;
+      --btn-font-weight: 700;
+      --btn-radius: 64px; /* primitive.radius.r4 */
+      --btn-padding-y: 12px;
+      --btn-padding-x: 24px;
+      
+      display: inline-block;
+    }
+
+    .comp-cta-button-pill .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      font-family: var(--btn-font-family);
+      font-size: var(--btn-font-size);
+      font-weight: var(--btn-font-weight);
+      text-decoration: none;
+      padding: var(--btn-padding-y) var(--btn-padding-x);
+      border-radius: var(--btn-radius);
+      border: none;
+      cursor: pointer;
+      line-height: 1.4;
+      white-space: nowrap;
+      transition: background-color 0.2s ease-in-out;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .comp-cta-button-pill .btn:hover,
+    .comp-cta-button-pill .btn:focus {
+      background-color: var(--btn-bg-hover);
+      outline: none;
+    }
+    
+    .comp-cta-button-pill .btn:active {
+      background-color: #000000; /* colour-interactive-primary-bg-pressed */
+    }
+  </style>
+  
+  <a href="#" class="btn">Book a free kitchen appointment</a>
+</div>
