@@ -1,0 +1,84 @@
+<!--
+  Asset ID: direct-response-1139
+  Name: Button Outline (No)
+  Category: Direct-Response
+  Vertical: Garage Door Repair
+  Position: mid page
+  Conversion: direct-response, navigation
+  Tags: button, outline-button, interactive, micro-copy
+  Reusability: high
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--primary: #0051c3`, `--accent: #0045a6`, `--bg: #ffffff`
+  - Spacing: `padding: 8px 16px`
+  - Typography: `font-size: 13px`, `font-weight: 400`, `font-family: Arial`
+  - Border: `border-radius: 4px`, `border: 1px solid #0045a6`
+  ---
+  ## Page: Button.Png
+-->
+
+<div class="comp-button-outline-no">
+  <style>
+    .comp-button-outline-no {
+      /* Design Tokens */
+      --color-primary: #0051c3;
+      --color-accent: #0045a6;
+      --color-neutral-200: #ffffff;
+      
+      --font-family: 'Arial', sans-serif;
+      --font-size: 13px;
+      --font-weight: 400;
+      
+      --padding-y: 8px;
+      --padding-x: 16px;
+      --border-radius: 4px;
+      
+      /* Interaction Colors */
+      --hover-bg: rgb(50, 94, 154);
+      --hover-text: rgb(205, 221, 243);
+      --focus-bg: rgb(0, 54, 129);
+      --focus-text: rgb(255, 255, 255);
+      --focus-outline: rgb(16, 16, 16);
+      
+      display: inline-block;
+    }
+
+    .comp-button-outline-no .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-neutral-200);
+      color: var(--color-primary);
+      border: 1px solid var(--color-accent);
+      border-radius: var(--border-radius);
+      padding: var(--padding-y) var(--padding-x);
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+      line-height: normal;
+    }
+
+    .comp-button-outline-no .btn:hover {
+      background-color: var(--hover-bg);
+      color: var(--hover-text);
+      border-color: var(--hover-bg);
+    }
+
+    .comp-button-outline-no .btn:focus {
+      background-color: var(--focus-bg);
+      color: var(--focus-text);
+      border-color: var(--focus-bg);
+      outline: 1px auto var(--focus-outline);
+      outline-offset: 2px;
+    }
+  </style>
+  
+  <button class="btn" type="button">No</button>
+</div>

@@ -1,0 +1,264 @@
+<!--
+  Asset ID: error-page-1155
+  Name: Error Page
+  Category: Error Page
+  Vertical: Garage Door Repair
+  Position: full page
+  Conversion: navigation, education
+  Tags: error-1001, cloudflare, responsive, standalone
+  Reusability: high
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cloudflare-error-page">
+  <style>
+    .comp-cloudflare-error-page {
+      --color-primary: #0051c3;
+      --color-accent: #0045a6;
+      --color-text-main: #404040;
+      --color-text-light: #999999;
+      --color-link: #2f7bbf;
+      --color-border: #ebebeb;
+      --color-bg: #ffffff;
+      
+      --font-main: 'Arial', sans-serif;
+      --font-mono: 'monaco', monospace;
+
+      font-family: var(--font-main);
+      color: var(--color-text-main);
+      background-color: var(--color-bg);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .comp-cloudflare-error-page .cf-container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .comp-cloudflare-error-page .cf-header {
+      margin-bottom: 60px;
+    }
+
+    .comp-cloudflare-error-page .cf-title-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 8px;
+    }
+
+    .comp-cloudflare-error-page .cf-h1 {
+      font-size: 60px;
+      font-weight: 300;
+      line-height: 75px;
+      margin: 0;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error-page .cf-ray-id-top {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error-page .cf-date-time {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--color-text-main);
+      margin-bottom: 4px;
+    }
+
+    .comp-cloudflare-error-page .cf-subtitle {
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 39px;
+      color: var(--color-text-light);
+      margin: 0;
+    }
+
+    .comp-cloudflare-error-page .cf-main {
+      max-width: 650px;
+    }
+
+    .comp-cloudflare-error-page .cf-h2 {
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 39px;
+      color: var(--color-text-main);
+      margin: 0 0 20px 0;
+    }
+
+    .comp-cloudflare-error-page .cf-p {
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--color-text-main);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-cloudflare-error-page .cf-p-break {
+      word-break: break-all;
+    }
+
+    .comp-cloudflare-error-page .cf-link {
+      color: var(--color-link);
+      text-decoration: none;
+      transition: color 0.15s cubic-bezier(0, 0, 0.2, 1);
+    }
+
+    .comp-cloudflare-error-page .cf-link:hover {
+      color: rgb(233, 138, 42);
+    }
+
+    .comp-cloudflare-error-page .cf-list {
+      margin: 0 0 16px 0;
+      padding-left: 40px;
+    }
+
+    .comp-cloudflare-error-page .cf-list-item {
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--color-text-main);
+      margin-bottom: 12px;
+    }
+
+    .comp-cloudflare-error-page .cf-strong {
+      font-weight: 600;
+    }
+
+    .comp-cloudflare-error-page .cf-feedback {
+      margin-top: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .comp-cloudflare-error-page .cf-feedback-text {
+      font-size: 15px;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error-page .cf-btn {
+      background-color: var(--color-bg);
+      color: var(--color-primary);
+      border: 1px solid var(--color-accent);
+      border-radius: 4px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .comp-cloudflare-error-page .cf-btn:hover {
+      background-color: rgb(50, 94, 154);
+      color: rgb(205, 221, 243);
+      border-color: rgb(50, 94, 154);
+    }
+
+    .comp-cloudflare-error-page .cf-btn:focus {
+      background-color: rgb(0, 54, 129);
+      color: rgb(255, 255, 255);
+      outline: 1px solid rgb(16, 16, 16);
+    }
+
+    .comp-cloudflare-error-page .cf-footer {
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid var(--color-border);
+      text-align: center;
+      font-size: 13px;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error-page .cf-btn-text {
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--color-link);
+      font-size: 13px;
+      font-family: inherit;
+      cursor: pointer;
+      transition: color 0.15s cubic-bezier(0, 0, 0.2, 1);
+    }
+
+    .comp-cloudflare-error-page .cf-btn-text:hover {
+      color: rgb(220, 112, 24);
+    }
+
+    .comp-cloudflare-error-page .cf-btn-text:focus {
+      color: rgb(238, 115, 10);
+      outline: 1px solid rgb(16, 16, 16);
+    }
+
+    @media (max-width: 768px) {
+      .comp-cloudflare-error-page .cf-h1 {
+        font-size: 30px;
+        line-height: 39px;
+      }
+      .comp-cloudflare-error-page .cf-title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      .comp-cloudflare-error-page .cf-subtitle {
+        font-size: 24px;
+        line-height: 32px;
+      }
+      .comp-cloudflare-error-page .cf-feedback {
+        margin-top: 60px;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .comp-cloudflare-error-page .cf-footer {
+        margin-top: 40px;
+        line-height: 1.8;
+      }
+    }
+  </style>
+  <div class="cf-container">
+    <header class="cf-header">
+      <div class="cf-title-row">
+        <h1 class="cf-h1">Error 1001</h1>
+        <span class="cf-ray-id-top">Ray ID: a0fa575e0cf51a68 &bull;</span>
+      </div>
+      <div class="cf-date-time">2026-06-22 09:49:08 UTC</div>
+      <div class="cf-subtitle">DNS resolution error</div>
+    </header>
+
+    <main class="cf-main">
+      <h2 class="cf-h2">What happened?</h2>
+      <p class="cf-p">You've requested a page on a website (www.example-website.com) that is on the <a href="#" class="cf-link">Cloudflare</a> network. Cloudflare is currently unable to resolve your requested domain (www.example-website.com). There are two potential causes of this:</p>
+      
+      <ul class="cf-list">
+        <li class="cf-list-item"><strong class="cf-strong">Most likely:</strong> if the owner just signed up for Cloudflare it can take a few minutes for the website's information to be distributed to our global network.</li>
+        <li class="cf-list-item"><strong class="cf-strong">Less likely:</strong> something is wrong with this site's configuration. Usually this happens when accounts have been signed up with a partner organization (e.g., a hosting provider) and the provider's DNS fails.</li>
+      </ul>
+      
+      <p class="cf-p cf-p-break">Please see <a href="#" class="cf-link">https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1001/</a> for more details.</p>
+    </main>
+
+    <div class="cf-feedback">
+      <span class="cf-feedback-text">Was this page helpful?</span>
+      <button class="cf-btn">Yes</button>
+      <button class="cf-btn">No</button>
+    </div>
+
+    <footer class="cf-footer">
+      Cloudflare Ray ID: <strong class="cf-strong">a0fa575e0cf51a68</strong> &bull; Your IP: <button class="cf-btn-text">Click to reveal</button> &bull; Performance &amp; security by <a href="#" class="cf-link">Cloudflare</a>
+    </footer>
+  </div>
+</div>

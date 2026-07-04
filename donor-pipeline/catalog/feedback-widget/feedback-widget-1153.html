@@ -1,0 +1,64 @@
+<!--
+  Asset ID: feedback-widget-1153
+  Name: Feedback Widget
+  Category: Feedback Widget
+  Vertical: Garage Door Repair
+  Position: mid page
+  Conversion: user-feedback
+  Tags: helpful-prompt, buttons, interactive, centered
+  Reusability: high
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cf-feedback">
+  <style>
+    .comp-cf-feedback {
+      --text-main: #404040;
+      --btn-text: #0051c3;
+      --btn-border: #0045a6;
+      --btn-bg: #ffffff;
+      --btn-hover-bg: #325e9a;
+      --btn-hover-text: #cdddf3;
+      --font-sans: "Arial", sans-serif;
+      font-family: var(--font-sans);
+      color: var(--text-main);
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      font-size: 15px;
+    }
+    .comp-cf-feedback__btn {
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      border: 1px solid var(--btn-border);
+      border-radius: 4px;
+      padding: 8px 16px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+    }
+    .comp-cf-feedback__btn:hover {
+      background-color: var(--btn-hover-bg);
+      color: var(--btn-hover-text);
+      border-color: var(--btn-hover-bg);
+    }
+    .comp-cf-feedback__btn:focus {
+      background-color: #003681;
+      color: #ffffff;
+      outline: 1px solid #101010;
+    }
+  </style>
+  <span>Was this page helpful?</span>
+  <button class="comp-cf-feedback__btn">Yes</button>
+  <button class="comp-cf-feedback__btn">No</button>
+</div>

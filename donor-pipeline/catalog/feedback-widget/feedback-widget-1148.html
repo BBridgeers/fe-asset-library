@@ -1,0 +1,79 @@
+<!--
+  Asset ID: feedback-widget-1148
+  Name: Cloudflare Feedback Widget
+  Category: Feedback Widget
+  Vertical: Garage Door Repair
+  Position: mid page
+  Conversion: direct-response
+  Tags: feedback, buttons, interactive, user-engagement
+  Reusability: high
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cf-error-feedback">
+  <style>
+    .comp-cf-error-feedback {
+      --text-main: #404040;
+      --btn-text: #0051c3;
+      --btn-border: #0045a6;
+      --btn-bg: #ffffff;
+      --btn-hover-bg: #325e9a;
+      --btn-hover-text: #cdddf3;
+      --bg: #ffffff;
+      --font-sans: 'Arial', sans-serif;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      padding: 20px;
+      max-width: 960px;
+      margin: 0 auto;
+      box-sizing: border-box;
+    }
+    .comp-cf-error-feedback span {
+      font-size: 15px;
+      color: var(--text-main);
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: 15px;
+      margin-bottom: 10px;
+    }
+    .comp-cf-error-feedback button {
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      border: 1px solid var(--btn-border);
+      border-radius: 4px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      transition: all 0.15s cubic-bezier(0, 0, 0.2, 1);
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: 10px;
+      margin-bottom: 10px;
+    }
+    .comp-cf-error-feedback button:hover {
+      background-color: var(--btn-hover-bg);
+      color: var(--btn-hover-text);
+      border-color: var(--btn-hover-text);
+    }
+    @media (min-width: 768px) {
+      .comp-cf-error-feedback {
+        padding: 20px 40px;
+        margin-top: 20px;
+      }
+      .comp-cf-error-feedback span,
+      .comp-cf-error-feedback button {
+        margin-bottom: 0;
+      }
+    }
+  </style>
+  <span>Was this page helpful?</span>
+  <button type="button">Yes</button>
+  <button type="button">No</button>
+</div>

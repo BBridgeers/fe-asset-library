@@ -1,0 +1,130 @@
+<!--
+  Asset ID: error-page-content-1144
+  Name: Error Details Content
+  Category: Error Page Content
+  Vertical: Garage Door Repair
+  Position: mid page
+  Conversion: education, troubleshooting
+  Tags: error-page, text-content, troubleshooting-steps, cloudflare-error
+  Reusability: low
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text-main: #404040`, `--color-brand-orange: #f68b1f`, `--color-link-blue: #2f7bbf`
+  - Typography: `--font-size-h2: 30px`, `--font-weight-light: 300`, `--font-size-body: 15px`
+  - Spacing: Standardized `16px` margins for paragraph and list spacing to match visual rhythm.
+  ---
+  ## Page: Home
+-->
+
+<div class="comp-error-details">
+  <style>
+    .comp-error-details {
+      /* Design Tokens */
+      --color-text-main: #404040;
+      --color-brand-orange: #f68b1f;
+      --color-link-blue: #2f7bbf;
+      --color-link-hover: #e98a2a; /* rgb(233, 138, 42) from hover states */
+      
+      --font-family-base: 'Arial', system-ui, -apple-system, sans-serif;
+      
+      --font-size-h2: 30px;
+      --font-size-body: 15px;
+      
+      --font-weight-light: 300;
+      --font-weight-regular: 400;
+      --font-weight-bold: 600;
+      
+      --line-height-h2: 39px;
+      --line-height-body: 1.5;
+      
+      --spacing-base: 16px;
+
+      /* Component Styles */
+      font-family: var(--font-family-base);
+      color: var(--color-text-main);
+      max-width: 800px;
+      padding: 20px;
+      box-sizing: border-box;
+      background-color: #ffffff;
+    }
+
+    .comp-error-details h2 {
+      font-size: var(--font-size-h2);
+      font-weight: var(--font-weight-light);
+      line-height: var(--line-height-h2);
+      margin-top: 0;
+      margin-bottom: var(--spacing-base);
+      color: var(--color-text-main);
+    }
+
+    .comp-error-details p {
+      font-size: var(--font-size-body);
+      font-weight: var(--font-weight-regular);
+      line-height: var(--line-height-body);
+      margin-top: 0;
+      margin-bottom: var(--spacing-base);
+    }
+
+    .comp-error-details .text-highlight {
+      color: var(--color-brand-orange);
+    }
+
+    .comp-error-details ul {
+      margin-top: 0;
+      margin-bottom: var(--spacing-base);
+      padding-left: 40px;
+    }
+
+    .comp-error-details li {
+      font-size: var(--font-size-body);
+      font-weight: var(--font-weight-regular);
+      line-height: var(--line-height-body);
+      margin-bottom: var(--spacing-base);
+    }
+
+    .comp-error-details li:last-child {
+      margin-bottom: 0;
+    }
+
+    .comp-error-details strong {
+      font-weight: var(--font-weight-bold);
+    }
+
+    .comp-error-details a {
+      color: var(--color-link-blue);
+      text-decoration: none;
+      word-break: break-all;
+      transition: color 0.15s cubic-bezier(0, 0, 0.2, 1);
+    }
+
+    .comp-error-details a:hover,
+    .comp-error-details a:focus {
+      color: var(--color-link-hover);
+      outline: none;
+    }
+
+    @media (max-width: 768px) {
+      .comp-error-details {
+        padding: 15px;
+      }
+      .comp-error-details ul {
+        padding-left: 20px;
+      }
+    }
+  </style>
+
+  <h2>What happened?</h2>
+  
+  <p>You've requested a page on a website (www.example.com) that is on the <span class="text-highlight">Cloudflare</span> network. Cloudflare is currently unable to resolve your requested domain (www.example.com). There are two potential causes of this:</p>
+  
+  <ul>
+    <li><strong>Most likely:</strong> if the owner just signed up for Cloudflare it can take a few minutes for the website's information to be distributed to our global network.</li>
+    <li><strong>Less likely:</strong> something is wrong with this site's configuration. Usually this happens when accounts have been signed up with a partner organization (e.g., a hosting provider) and the provider's DNS fails.</li>
+  </ul>
+  
+  <p>Please see <a href="#">https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1001/</a> for more details.</p>
+</div>
