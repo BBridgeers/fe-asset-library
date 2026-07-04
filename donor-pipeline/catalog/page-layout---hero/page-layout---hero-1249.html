@@ -1,0 +1,202 @@
+<!--
+  Asset ID: page-layout---hero-1249
+  Name: 3. Top Layout (Hero Section & Trending Sidebar)
+  Category: Page Layout / Hero
+  Vertical: Locksmith Services
+  Position: Top of main content area
+  Conversion: Content Discovery
+  Tags: hero, grid, sidebar, trending, layout
+  Reusability: Low (Specific page structure)
+  Source Donor: locksmithledger-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 4
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-top-layout">
+  <style>
+    .comp-top-layout {
+      --primary: #c3161c;
+      --text-main: #000000;
+      --text-muted: #696969;
+      --font-sans: 'Inter', system-ui, sans-serif;
+      
+      font-family: var(--font-sans);
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-top-layout .layout-grid {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 40px;
+    }
+
+    /* Hero Section Styles */
+    .comp-top-layout .hero-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .comp-top-layout .category-label {
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .comp-top-layout .hero-title {
+      font-size: 44px;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.2;
+      margin: 0 0 15px 0;
+    }
+
+    .comp-top-layout .hero-subtitle {
+      font-size: 18px;
+      color: var(--text-muted);
+      font-weight: 400;
+      margin: 0;
+    }
+
+    .comp-top-layout .hero-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .comp-top-layout .card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .comp-top-layout .card-img {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      background: #f5f5f5;
+    }
+
+    .comp-top-layout .card-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    /* Sidebar Styles */
+    .comp-top-layout .sidebar-ad {
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    
+    .comp-top-layout .sidebar-ad img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .comp-top-layout .widget-title {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin: 0 0 20px 0;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #e9e9e9;
+    }
+
+    .comp-top-layout .trending-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .comp-top-layout .trending-list li a {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+      text-decoration: none;
+      line-height: 1.4;
+      display: block;
+    }
+
+    .comp-top-layout .trending-list li a:hover {
+      color: var(--primary);
+    }
+
+    @media (max-width: 992px) {
+      .comp-top-layout .layout-grid {
+        grid-template-columns: 1fr;
+      }
+      .comp-top-layout .hero-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .comp-top-layout .hero-title {
+        font-size: 32px;
+      }
+      .comp-top-layout .hero-cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="layout-grid">
+    <!-- Main Content Column -->
+    <div class="main-col">
+      <div class="hero-header">
+        <span class="category-label">ELECTRONICS & ACCESS CONTROL</span>
+        <h1 class="hero-title">Indicator Locks and Accessibility</h1>
+        <p class="hero-subtitle">How Schools and Universities Can Go Beyond ADA for Accessibility and Safety</p>
+      </div>
+      
+      <div class="hero-cards-grid">
+        <div class="card">
+          <img src="https://picsum.photos/1440/600" alt="Securing Schools" class="card-img">
+          <span class="category-label">ELECTRONICS & ACCESS CONTROL</span>
+          <h3 class="card-title">Securing Schools</h3>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/400/300" alt="Software Ecosystem" class="card-img">
+          <span class="category-label">ELECTRONICS & ACCESS CONTROL</span>
+          <h3 class="card-title">Locksmith Ledger Expands MVP Access Ecosystem with New BadgePass Integration</h3>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/400/300" alt="Padlocks" class="card-img">
+          <span class="category-label">PADLOCKS, COMBINATION</span>
+          <h3 class="card-title">Locksmith Ledger Vulcan Combination Padlocks Give Locksmiths a Stronger Option for Critical...</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sidebar Column -->
+    <div class="sidebar-col">
+      <div class="sidebar-ad">
+        <img src="https://picsum.photos/800/600" alt="Advertisement">
+      </div>
+      
+      <div class="trending-widget">
+        <h2 class="widget-title">Trending</h2>
+        <ul class="trending-list">
+          <li><a href="#">Indicator Locks and Accessibility</a></li>
+          <li><a href="#">2026 Locksmith Van Contest: Interiors</a></li>
+          <li><a href="#">Forging Our Future Together: 70 Years of HPC</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

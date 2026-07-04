@@ -231,7 +231,7 @@ hpba-org,https://www.hpba.org,hpba.org,Chimney & Fireplace Services,HPBA,complet
 httpster-net,https://httpster.net,httpster.net,Design Inspiration,Httpster,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 iicrc-org,https://www.iicrc.org,iicrc.org,Water Damage Restoration,IICRC,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 iii-org,https://www.iii.org,iii.org,Insurance Agencies,Insurance Information Institute,complete,,,,,,,,,,,,,complete,,,,,,,,,pending,,,,,,,,,,
-ikea-com,https://www.ikea.com/us/en/rooms/kitchen,ikea.com/us/en/rooms/kitchen,Kitchen & Bath Remodeling,IKEA Kitchen,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,375183,gemini_quota_exhausted,2,2026-07-04T13:16:28.926742+00:00,complete_with_warning,,69,3,2026-07-04T13:16:29.129083+00:00,phase3_complete; phase3_complete
+ikea-com,https://www.ikea.com/us/en/rooms/kitchen,ikea.com/us/en/rooms/kitchen,Kitchen & Bath Remodeling,IKEA Kitchen,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,375183,gemini_quota_exhausted,2,2026-07-04T13:16:28.926742+00:00,complete_with_warning,,69,3,2026-07-04T13:16:29.129083+00:00,archived to GitHub:dfw-donor-pipeline/ikea-com
 iko-com,https://www.iko.com,iko.com,Roofing,IKO Roofing,complete,/tmp/asset-library-staging/iko-com/phase1/iko-com_mobile_390x5000.png,1505373,390,10074,/tmp/asset-library-staging/iko-com/phase1/iko-com_desktop_1440.png,4433521,1440,6872,,42.2,1,2026-06-14T10:59:29.950408+00:00,complete_with_warning,76,True,True,True,,914.8,1,2026-06-22T09:46:08.202144+00:00,pending,,,0,,,,,,,complete_with_warning
 impetusplumbingheating-com,https://impetusplumbingheating.com/,impetusplumbingheating.com,Plumbing,Impetusplumbingheating Com,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 inceptiononlinemarketing-com,https://www.inceptiononlinemarketing.com,inceptiononlinemarketing.com,Chiropractors,Inception Online Marketing,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -282,7 +282,7 @@ lipsum-com,,,,,complete,,,,,,,,,,,,,complete,,,,,,,,,pending,,,,,,,,,,
 ll-com,https://www.ll.com,ll.com,Flooring Contractors,LL Flooring,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 llumar-com,https://www.llumar.com,llumar.com,Window Tinting,LLumar,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 loadup-com,https://www.loadup.com,loadup.com,Junk Removal Services,LoadUp,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-locksmithledger-com,https://www.locksmithledger.com,locksmithledger.com,Locksmith Services,Locksmith Ledger,complete,,,,,,,,,,,,,complete,,,,,,,,,in_progress,10550,gemini_quota_exhausted,1,2026-07-04T08:03:01.120055+00:00,pending,,,,,phase3_complete
+locksmithledger-com,https://www.locksmithledger.com,locksmithledger.com,Locksmith Services,Locksmith Ledger,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,77848,gemini_quota_exhausted,2,2026-07-04T13:22:49.078329+00:00,complete_with_warning,,6,1,2026-07-04T13:22:49.196677+00:00,phase3_complete; phase3_complete
 logicalis-com,https://www.logicalis.com,logicalis.com,IT Support / MSP,Logicalis,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 london-plumber-co-uk,https://london-plumber.co.uk/,london-plumber.co.uk,Plumbing,London Plumber Co Uk,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 loves-com,https://www.loves.com/truck-care,loves.com/truck-care,Diesel Repair,Love's Truck Care,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -312,7 +312,7 @@ mobbin-com,https://www.mobbin.com,mobbin.com,Design Inspiration,Mobbin,complete,
 modsy-com,https://www.modsy.com,modsy.com,Interior Designers,Modsy,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 mohawkflooring-com,https://www.mohawkflooring.com,mohawkflooring.com,Flooring Contractors,Mohawk Flooring,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 mojo-agency-com,https://mojo-agency.com/auto-detailing-website-designs,mojo-agency.com/auto-detailing-website-designs,Car Wash & Detailing,Mojo Media Detailing Showcase,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-moldman-com,https://www.moldman.com,moldman.com,Mold Remediation,Mold Man,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,10442,gemini_quota_exhausted,1,2026-07-04T08:03:29.552669+00:00,pending,,,,,phase3_complete
+moldman-com,https://www.moldman.com,moldman.com,Mold Remediation,Mold Man,complete,,,,,,,,,,,,,complete,,,,,,,,,in_progress,10442,gemini_quota_exhausted,1,2026-07-04T08:03:29.552669+00:00,pending,,,,,phase3_complete
 moldremediation-com,https://www.moldremediation.com,moldremediation.com,Mold Remediation,MoldRemediation.com,complete,,,,,,,,,,,,,complete,,,,,,,,,pending,,,,,,,,,,
 mollymaids-com,https://www.mollymaids.com,mollymaids.com,Cleaning Services,Molly Maid,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 morganlewis-com,https://www.morganlewis.com,morganlewis.com,Law Firms / Legal Services,Morgan Lewis,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
