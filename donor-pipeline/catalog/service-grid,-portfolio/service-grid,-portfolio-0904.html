@@ -1,0 +1,170 @@
+<!--
+  Asset ID: service-grid,-portfolio-0904
+  Name: Case Studies Section
+  Category: Service Grid, Portfolio
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: social-proof, direct-response
+  Tags: case-studies, grid-cards, amounts
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-case-studies">
+  <style>
+    .comp-case-studies {
+      --bg-light: #f4f4f5;
+      --card-bg: #ffffff;
+      --text-dark: #000000;
+      --text-gray: #666666;
+      --accent-red: #c22c24;
+      --font-serif: 'Cinzel', serif;
+      --font-sans: 'Montserrat', sans-serif;
+      background-color: var(--bg-light);
+      padding: 80px 40px;
+      font-family: var(--font-sans);
+    }
+    .comp-case-studies .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto 40px auto;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 20px;
+    }
+    .comp-case-studies h2 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 400;
+      margin: 0;
+      color: var(--text-dark);
+    }
+    .comp-case-studies select {
+      padding: 10px;
+      border: none;
+      background: transparent;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      color: var(--text-gray);
+      outline: none;
+      cursor: pointer;
+    }
+    .comp-case-studies .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-case-studies .card {
+      background-color: var(--card-bg);
+      padding: 40px 30px;
+      position: relative;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .comp-case-studies .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 0 40px 40px 0;
+      border-color: transparent var(--accent-red) transparent transparent;
+    }
+    .comp-case-studies .card-category {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+    .comp-case-studies .card-amount {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      color: var(--accent-red);
+      margin-bottom: 15px;
+    }
+    .comp-case-studies .card-desc {
+      font-size: 14px;
+      color: var(--text-gray);
+      line-height: 1.6;
+    }
+    .comp-case-studies .disclaimer {
+      max-width: 1200px;
+      margin: 40px auto 20px auto;
+      font-size: 12px;
+      color: var(--text-gray);
+      text-align: center;
+    }
+    .comp-case-studies .view-more {
+      display: block;
+      text-align: center;
+      color: var(--accent-red);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-top: 20px;
+    }
+    @media (max-width: 768px) {
+      .comp-case-studies { padding: 40px 20px; }
+      .comp-case-studies .header-row { flex-direction: column; align-items: flex-start; gap: 15px; }
+      .comp-case-studies .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  
+  <div class="header-row">
+    <h2>RESULTS WE GET – CASE STUDIES</h2>
+    <select>
+      <option>SELECT TITLE</option>
+    </select>
+  </div>
+  
+  <div class="grid">
+    <div class="card">
+      <div class="card-category">BURN INJURIES</div>
+      <div class="card-amount">$5,000,000</div>
+      <div class="card-desc">Car Accident Resulting in Burn Injuries</div>
+    </div>
+    <div class="card">
+      <div class="card-category">TRAUMATIC BRAIN INJURY</div>
+      <div class="card-amount">$2,250,000</div>
+      <div class="card-desc">Physical assault due to negligent security at an apartment complex resulting in a traumatic brain injury</div>
+    </div>
+    <div class="card">
+      <div class="card-category">CAR ACCIDENT</div>
+      <div class="card-amount">$1,875,000</div>
+      <div class="card-desc">Car accident with disputed liability. Client underwent a one-level cervical fusion and suffered a mild traumatic brain injury.</div>
+    </div>
+    <div class="card">
+      <div class="card-category">TRUCK ACCIDENT</div>
+      <div class="card-amount">$1,750,000.00</div>
+      <div class="card-desc">Shoulder Surgery With Mild TBI</div>
+    </div>
+    <div class="card">
+      <div class="card-category">MOTORCYCLE ACCIDENT</div>
+      <div class="card-amount">$1,150,000</div>
+      <div class="card-desc">Motorcycle accident caused by at-fault driver making an illegal left turn. Our client sustained a fractured elbow and multiple fractures to his left hand resulting in two surgeries and road rash.</div>
+    </div>
+    <div class="card">
+      <div class="card-category">MOTORCYCLE ACCIDENT</div>
+      <div class="card-amount">$1,000,000.00</div>
+      <div class="card-desc">Motorcycle Accident Caused a TBI</div>
+    </div>
+  </div>
+  
+  <div class="disclaimer">
+    DISCLAIMER: These case results do not constitute a guarantee, warranty, or prediction regarding the outcome of your legal matter.
+  </div>
+  
+  <a href="#" class="view-more">VIEW MORE CASE STUDIES &rarr;</a>
+</div>

@@ -1,0 +1,958 @@
+<!--
+  Asset ID: graphic-element---divider-0845
+  Name: Double Line Graphic Divider
+  Category: Graphic Element / Divider
+  Vertical: Law Firms / Legal Services
+  Position: Any
+  Conversion: visual-separation, branding
+  Tags: divider, graphic, brand-element, responsive
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary-red: #c22c24`, `--color-bg-white: #ffffff`
+  - Spacing/Sizing: `height: 120px`, `border-width: 4px`
+  ---
+  ## Page: Full-Page.Png
+  ```html
+  <div class="comp-hero-section">
+    <style>
+      .comp-hero-section {
+        --primary: #0048ff;
+        --accent: #b99476;
+        --text-light: #ffffff;
+        --font-heading: 'Cinzel', serif;
+        --font-body: 'Montserrat', sans-serif;
+        position: relative;
+        width: 100%;
+        height: 700px;
+        background-color: #1a1a1a;
+        background-image: url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=2000');
+        background-size: cover;
+        background-position: center 20%;
+        display: flex;
+        align-items: center;
+        padding: 0 5%;
+        box-sizing: border-box;
+      }
+      .comp-hero-section::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: linear-gradient(90deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%);
+        z-index: 1;
+      }
+      .comp-hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+        padding-top: 100px;
+      }
+      .comp-hero-arrow {
+        margin-bottom: 20px;
+      }
+      .comp-hero-arrow svg {
+        width: 24px;
+        height: 24px;
+        stroke: var(--accent);
+        stroke-width: 2;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .comp-hero-title {
+        font-family: var(--font-heading);
+        font-size: 64px;
+        line-height: 1.1;
+        font-weight: 400;
+        margin: 0 0 30px 0;
+        letter-spacing: 1px;
+      }
+      .comp-hero-title .line-accent {
+        color: var(--accent);
+        display: block;
+      }
+      .comp-hero-title .line-light {
+        color: var(--text-light);
+        display: block;
+      }
+      .comp-hero-cta {
+        display: inline-flex;
+        align-items: center;
+        color: var(--text-light);
+        font-family: var(--font-body);
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-decoration: none;
+        text-transform: uppercase;
+        transition: opacity 0.3s ease;
+      }
+      .comp-hero-cta:hover {
+        opacity: 0.8;
+      }
+      .comp-hero-cta svg {
+        margin-left: 12px;
+        width: 18px;
+        height: 18px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      @media (max-width: 768px) {
+        .comp-hero-section { height: 500px; background-position: center; }
+        .comp-hero-section::before { background: rgba(0,0,0,0.6); }
+        .comp-hero-title { font-size: 42px; }
+        .comp-hero-content { padding-top: 0; }
+      }
+    </style>
+    <div class="comp-hero-content">
+      <div class="comp-hero-arrow">
+        <svg viewBox="0 0 24 24"><path d="M12 4v16m0 0l-6-6m6 6l6-6"/></svg>
+      </div>
+      <h1 class="comp-hero-title">
+        <span class="line-accent">OUR FIGHT.</span>
+        <span class="line-light">YOUR VICTORY.</span>
+      </h1>
+      <a href="#" class="comp-hero-cta">
+        CONTACT US
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-stats-grid">
+    <style>
+      .comp-stats-grid {
+        --bg-color: #c22c24;
+        --text-color: #ffffff;
+        --font-sans: 'Montserrat', sans-serif;
+        --font-serif: 'Cinzel', serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        padding: 80px 5%;
+        font-family: var(--font-sans);
+        box-sizing: border-box;
+      }
+      .comp-stats-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 60px;
+        align-items: center;
+      }
+      .comp-stats-items {
+        flex: 2;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0;
+        text-align: center;
+      }
+      .comp-stat-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 30px 15px;
+        border-right: 1px solid rgba(255,255,255,0.15);
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+      }
+      .comp-stat-item:nth-child(4n) { border-right: none; }
+      .comp-stat-item:nth-last-child(-n+4) { border-bottom: none; }
+      .comp-stat-number {
+        font-size: 45px;
+        font-weight: 300;
+        margin-bottom: 8px;
+        line-height: 1;
+      }
+      .comp-stat-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        opacity: 0.9;
+        line-height: 1.4;
+        max-width: 150px;
+      }
+      .comp-stats-quote {
+        flex: 1;
+        font-size: 30px;
+        font-weight: 300;
+        line-height: 1.4;
+        text-align: right;
+        min-width: 300px;
+      }
+      .comp-stats-footer {
+        width: 100%;
+        text-align: center;
+        margin-top: 60px;
+      }
+      .comp-stats-cta {
+        color: var(--text-color);
+        text-decoration: none;
+        font-family: var(--font-serif);
+        font-size: 24px;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        transition: opacity 0.3s ease;
+      }
+      .comp-stats-cta:hover {
+        opacity: 0.8;
+      }
+      .comp-stats-cta svg {
+        width: 24px;
+        height: 24px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      @media (max-width: 1024px) {
+        .comp-stats-items { grid-template-columns: repeat(2, 1fr); }
+        .comp-stat-item:nth-child(2n) { border-right: none; }
+        .comp-stat-item:nth-child(4n) { border-right: none; }
+        .comp-stat-item:nth-last-child(-n+2) { border-bottom: none; }
+        .comp-stat-item:nth-last-child(-n+4) { border-bottom: 1px solid rgba(255,255,255,0.15); }
+        .comp-stat-item:nth-last-child(-n+2) { border-bottom: none; }
+        .comp-stats-quote { text-align: center; margin-top: 20px; }
+      }
+      @media (max-width: 600px) {
+        .comp-stats-items { grid-template-columns: 1fr; }
+        .comp-stat-item { border-right: none !important; border-bottom: 1px solid rgba(255,255,255,0.15) !important; }
+        .comp-stat-item:last-child { border-bottom: none !important; }
+        .comp-stats-quote { font-size: 24px; min-width: 100%; }
+        .comp-stats-cta { font-size: 18px; }
+      }
+    </style>
+    <div class="comp-stats-container">
+      <div class="comp-stats-items">
+        <div class="comp-stat-item">
+          <div class="comp-stat-number">$6.7M</div>
+          <div class="comp-stat-label">WRONGFUL DEATH</div>
+        </div>
+        <div class="comp-stat-item">
+          <div class="comp-stat-number">$5M</div>
+          <div class="comp-stat-label">CAR ACCIDENT</div>
+        </div>
+        <div class="comp-stat-item">
+          <div class="comp-stat-number">$3.2M</div>
+          <div class="comp-stat-label">BRAIN INJURY</div>
+        </div>
+        <div class="comp-stat-item">
+          <div class="comp-stat-number">$3.85M</div>
+          <div class="comp-stat-label">TRUCK ACCIDENT</div>
+        </div>
+        <div class="comp-stat-item">
+          <div class="comp-stat-number">400+</div>
+          <div class="comp-stat-label">SETTLEMENTS THAT BEAT PRE-TRIAL OFFER</div>
+        </div>
+        <div class="comp-stat-item">
+          <div class="comp-stat-number">$400+</div>
+          <div class="comp-stat-label">MILLION IN SETTLEMENTS</div>
+        </div>
+        <div class="comp-stat-item">
+          <div class="comp-stat-number">40K</div>
+          <div class="comp-stat-label">THOUSANDS OF CLIENTS HELPED</div>
+        </div>
+        <div class="comp-stat-item">
+          <div class="comp-stat-number">120+</div>
+          <div class="comp-stat-label">COMBINED YEARS EXPERIENCE</div>
+        </div>
+      </div>
+      <div class="comp-stats-quote">
+        skillfully,<br>relentlessly,<br>and<br>compassionately<br>devoted to its<br>clients to<br>achieve true<br>justice.
+      </div>
+    </div>
+    <div class="comp-stats-footer">
+      <a href="#" class="comp-stats-cta">
+        BOOK YOUR FREE CONSULTATION
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-content-hub">
+    <style>
+      .comp-content-hub {
+        --font-sans: 'Montserrat', sans-serif;
+        --font-serif: 'Cinzel', serif;
+        --color-text: #666666;
+        --color-heading: #152738;
+        --color-red: #c22c24;
+        --color-gold: #b99476;
+        --bg-color: #ffffff;
+        background-color: var(--bg-color);
+        padding: 100px 5%;
+        font-family: var(--font-sans);
+        color: var(--color-text);
+        box-sizing: border-box;
+      }
+      .comp-ch-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        gap: 80px;
+      }
+      .comp-ch-left {
+        flex: 1.2;
+      }
+      .comp-ch-right {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .comp-ch-title {
+        font-family: var(--font-serif);
+        font-size: 32px;
+        color: var(--color-heading);
+        margin: 0 0 30px 0;
+        line-height: 1.3;
+        font-weight: 400;
+      }
+      .comp-ch-paragraph {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 25px;
+      }
+      .comp-ch-list {
+        list-style: none;
+        padding: 0;
+        margin: 20px 0 30px 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+      }
+      .comp-ch-list li {
+        font-size: 13px;
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .comp-ch-list li svg {
+        width: 16px;
+        height: 16px;
+        fill: none;
+        stroke: var(--color-gold);
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      /* Timeline */
+      .comp-ch-timeline {
+        position: relative;
+        width: 100%;
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+      }
+      .comp-ch-timeline::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 1px;
+        background-color: #e5e7eb;
+        transform: translateX(-50%);
+      }
+      .comp-ch-timeline-item {
+        display: flex;
+        width: 100%;
+        margin-bottom: 40px;
+        position: relative;
+      }
+      .comp-ch-timeline-item:last-child {
+        margin-bottom: 0;
+      }
+      .comp-ch-timeline-content {
+        width: 50%;
+        padding-right: 40px;
+        text-align: right;
+        box-sizing: border-box;
+      }
+      .comp-ch-timeline-item:nth-child(even) .comp-ch-timeline-content {
+        margin-left: 50%;
+        padding-right: 0;
+        padding-left: 40px;
+        text-align: left;
+      }
+      .comp-ch-timeline-dot {
+        position: absolute;
+        left: 50%;
+        top: 5px;
+        width: 8px;
+        height: 8px;
+        background-color: var(--color-red);
+        border-radius: 50%;
+        transform: translateX(-50%);
+        z-index: 2;
+      }
+      .comp-ch-award-title {
+        font-family: var(--font-serif);
+        font-size: 18px;
+        color: var(--color-heading);
+        margin: 0 0 8px 0;
+        line-height: 1.3;
+      }
+      .comp-ch-award-desc {
+        font-size: 12px;
+        margin: 0;
+        color: var(--color-text);
+      }
+      .comp-ch-cta-wrapper {
+        text-align: center;
+        margin-top: 60px;
+      }
+      .comp-ch-cta {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--color-red);
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .comp-ch-cta svg {
+        width: 16px;
+        height: 16px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      @media (max-width: 992px) {
+        .comp-ch-container { flex-direction: column; gap: 60px; }
+        .comp-ch-list { grid-template-columns: repeat(2, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .comp-ch-list { grid-template-columns: 1fr; }
+        .comp-ch-timeline::before { left: 10px; }
+        .comp-ch-timeline-content { width: 100%; padding-left: 40px !important; padding-right: 
+  ---
+  ## Page: Hero.Png
+  ```html
+  <!-- Component Name: comp-hero-law-firm -->
+  <!-- Category: Hero -->
+  <!-- Position: above fold -->
+  <!-- Conversion Function: trust-building, direct-response -->
+  <!-- Tags: hero, dark-theme, sticky-chat, accessibility-widget, serif-headings -->
+  <!-- Reusability: high -->
+  <div class="comp-hero-law-firm">
+    <style>
+      .comp-hero-law-firm {
+        --color-primary: #0048ff;
+        --color-accent: #c49a6c; /* Adjusted gold/tan for visual match */
+        --color-white: #ffffff;
+        --color-black: #000000;
+        --color-red: #c22c24;
+        --color-chat-bg: #85a3c6; /* Muted blue for chat widget */
+        --font-serif: 'Cinzel', 'Times New Roman', Times, serif;
+        --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        min-height: 700px;
+        background-color: var(--color-black);
+        font-family: var(--font-sans);
+        overflow: hidden;
+      }
+      /* Background Image & Overlays */
+      .comp-hero-law-firm::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        /* Placeholder image representing a law firm team */
+        background-image: url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=2000');
+        background-size: cover;
+        background-position: center 20%;
+        filter: grayscale(100%);
+        z-index: 0;
+      }
+      .comp-hero-law-firm::after {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: linear-gradient(to right, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.5) 40%, rgba(0,0,0,0.1) 100%);
+        z-index: 1;
+      }
+      /* Navigation */
+      .comp-hero-law-firm .hero-nav {
+        position: relative;
+        z-index: 10;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 50px;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+      }
+      .comp-hero-law-firm .nav-logo {
+        display: flex;
+        align-items: center;
+        color: var(--color-white);
+        text-decoration: none;
+      }
+      .comp-hero-law-firm .logo-mark {
+        font-family: var(--font-serif);
+        font-size: 42px;
+        line-height: 1;
+        margin-right: 12px;
+      }
+      .comp-hero-law-firm .logo-text {
+        display: flex;
+        flex-direction: column;
+      }
+      .comp-hero-law-firm .logo-text .line1 {
+        font-family: var(--font-serif);
+        font-size: 18px;
+        letter-spacing: 1px;
+        line-height: 1.1;
+      }
+      .comp-hero-law-firm .logo-text .line2 {
+        font-size: 10px;
+        color: rgba(255,255,255,0.7);
+        letter-spacing: 0.5px;
+      }
+      .comp-hero-law-firm .nav-links {
+        display: flex;
+        gap: 35px;
+        align-items: center;
+      }
+      .comp-hero-law-firm .nav-item {
+        display: flex;
+        flex-direction: column;
+        color: var(--color-white);
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        transition: opacity 0.2s;
+      }
+      .comp-hero-law-firm .nav-item:hover {
+        opacity: 0.7;
+      }
+      .comp-hero-law-firm .nav-line-1,
+      .comp-hero-law-firm .nav-line-2 {
+        line-height: 1.3;
+      }
+      .comp-hero-law-firm .nav-actions {
+        display: flex;
+        gap: 15px;
+      }
+      .comp-hero-law-firm .icon-btn {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        border: 1px solid var(--color-white);
+        background: transparent;
+        color: var(--color-white);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .comp-hero-law-firm .icon-btn:hover {
+        background: rgba(255,255,255,0.1);
+      }
+      .comp-hero-law-firm .phone-btn {
+        background-color: var(--color-white);
+        color: var(--color-black);
+      }
+      .comp-hero-law-firm .phone-btn:hover {
+        background-color: #f0f0f0;
+      }
+      /* Main Content */
+      .comp-hero-law-firm .content-wrapper {
+        position: relative;
+        z-index: 10;
+        display: flex;
+        height: calc(100% - 100px);
+        padding: 0 50px;
+        align-items: center;
+      }
+      .comp-hero-law-firm .decorative-line {
+        width: 4px;
+        height: 450px;
+        background-color: var(--color-white);
+        margin-right: 50px;
+      }
+      .comp-hero-law-firm .text-container {
+        position: relative;
+        padding-left: 20px;
+      }
+      .comp-hero-law-firm .abstract-shape {
+        position: absolute;
+        top: -60px;
+        left: -40px;
+        width: 320px;
+        height: 420px;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 0 210px 210px 0;
+        z-index: -1;
+      }
+      .comp-hero-law-firm .curved-arrow {
+        position: absolute;
+        top: -90px;
+        left: 120px;
+        width: 120px;
+        height: 120px;
+        z-index: 0;
+      }
+      .comp-hero-law-firm .heading-gold {
+        font-family: var(--font-serif);
+        color: var(--color-accent);
+        font-size: 110px;
+        font-weight: 400;
+        line-height: 1.05;
+        margin: 0;
+        letter-spacing: -2px;
+      }
+      .comp-hero-law-firm .heading-white {
+        font-family: var(--font-serif);
+        color: var(--color-white);
+        font-size: 110px;
+        font-weight: 400;
+        line-height: 1.05;
+        margin: 0 0 40px 0;
+        letter-spacing: -2px;
+      }
+      .comp-hero-law-firm .cta-link {
+        color: var(--color-white);
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: 3px;
+        display: inline-flex;
+        align-items: center;
+        text-transform: uppercase;
+        transition: opacity 0.2s;
+      }
+      .comp-hero-law-firm .cta-link:hover {
+        opacity: 0.8;
+      }
+      .comp-hero-law-firm .cta-link .arrow {
+        margin-left: 15px;
+        font-size: 24px;
+        font-weight: 300;
+      }
+      /* Floating Widgets */
+      .comp-hero-law-firm .widget-accessibility {
+        position: fixed;
+        bottom: 40px;
+        left: 40px;
+        width: 50px;
+        height: 50px;
+        background-color: var(--color-primary);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 100;
+        cursor: pointer;
+        border: 2px solid var(--color-white);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      }
+      .comp-hero-law-firm .widget-accessibility svg {
+        width: 26px;
+        height: 26px;
+        fill: var(--color-white);
+      }
+      .comp-hero-law-firm .widget-chat-container {
+        position: fixed;
+        bottom: 40px;
+        right: 40px;
+        z-index: 100;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+      }
+      .comp-hero-law-firm .chat-popup {
+        background-color: var(--color-white);
+        border-radius: 8px;
+        width: 340px;
+        margin-bottom: 25px;
+        position: relative;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+        overflow: visible;
+      }
+      .comp-hero-law-firm .chat-popup::after {
+        content: '';
+        position: absolute;
+        bottom: -12px;
+        right: 25px;
+        border-width: 12px 12px 0;
+        border-style: solid;
+        border-color: var(--color-white) transparent transparent transparent;
+      }
+      .comp-hero-law-firm .chat-popup-top {
+        background-color: var(--color-chat-bg);
+        padding: 25px 20px;
+        border-radius: 8px 8px 0 0;
+        position: relative;
+      }
+      .comp-hero-law-firm .chat-close {
+        position: absolute;
+        top: 12px;
+        right: 15px;
+        background: none;
+        border: none;
+        color: var(--color-white);
+        font-size: 24px;
+        cursor: pointer;
+        line-height: 1;
+        opacity: 0.8;
+      }
+      .comp-hero-law-firm .chat-close:hover {
+        opacity: 1;
+      }
+      .comp-hero-law-firm .chat-header {
+        display: flex;
+        align-items: center;
+      }
+      .comp-hero-law-firm .chat-avatar {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        border: 3px solid var(--color-white);
+        margin-right: 15px;
+        object-fit: cover;
+      }
+      .comp-hero-law-firm .chat-text {
+        color: var(--color-white);
+      }
+      .comp-hero-law-firm .chat-text strong {
+        display: block;
+        font-size: 18px;
+        margin-bottom: 6px;
+        font-weight: 700;
+      }
+      .comp-hero-law-firm .chat-text p {
+        font-size: 14px;
+        margin: 0;
+        line-height: 1.4;
+        opacity: 0.9;
+      }
+      .comp-hero-law-firm .chat-popup-bottom {
+        padding: 20px;
+        background-color: var(--color-white);
+        border-radius: 0 0 8px 8px;
+      }
+      .comp-hero-law-firm .chat-btn {
+        width: 100%;
+        background-color: var(--color-red);
+        color: var(--color-white);
+        border: none;
+        padding: 15px;
+        border-radius: 4px;
+        font-weight: 700;
+        font-size: 15px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+      .comp-hero-law-firm .chat-btn:hover {
+        background-color: #a8251e;
+      }
+      .comp-hero-law-firm .chat-trigger {
+        width: 65px;
+        height: 65px;
+        background-color: var(--color-chat-bg);
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        position: relative;
+        box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+      }
+      .comp-hero-law-firm .chat-trigger svg {
+        width: 34px;
+        height: 34px;
+        fill: var(--color-white);
+      }
+      .comp-hero-law-firm .chat-badge {
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        background-color: var(--color-red);
+        color: var(--color-white);
+        font-size: 13px;
+        font-weight: 700;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid var(--color-white);
+      }
+      /* Responsive */
+      @media (max-width: 1200px) {
+        .comp-hero-law-firm .nav-links {
+          display: none; /* Simplify nav for smaller screens */
+        }
+        .comp-hero-law-firm .heading-gold,
+        .comp-hero-law-firm .heading-white {
+          font-size: 80px;
+        }
+      }
+      @media (max-width: 768px) {
+        .comp-hero-law-firm .hero-nav {
+          padding: 20px;
+        }
+        .comp-hero-law-firm .content-wrapper {
+          padding: 0 20px;
+        }
+        .comp-hero-law-firm .decorative-line {
+          height: 300px;
+          margin-right: 20px;
+        }
+        .comp-hero-law-firm .heading-gold,
+        .comp-hero-law-firm .heading-white {
+          font-size: 55px;
+        }
+        .comp-hero-law-firm .abstract-shape {
+          width: 220px;
+          height: 320px;
+          top: -40px;
+        }
+        .comp-hero-law-firm .curved-arrow {
+          width: 80px;
+          height: 80px;
+          top: -60px;
+          left: 80px;
+        }
+        .comp-hero-law-firm .widget-chat-container {
+          bottom: 20px;
+          right: 20px;
+        }
+        .comp-hero-law-firm .widget-accessibility {
+          bottom: 20px;
+          left: 20px;
+        }
+        .comp-hero-law-firm .chat-popup {
+          width: 300px;
+        }
+      }
+    </style>
+    <!-- Navigation -->
+    <header class="hero-nav">
+      <a href="#" class="nav-logo">
+        <div class="logo-mark">D</div>
+        <div class="logo-text">
+          <span class="line1">COMPANY NAME</span>
+          <span class="line2">Accident Injury Lawyers, PA</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#" class="nav-item">
+          <span class="nav-line-1">DANGEROUS</span>
+          <span class="nav-line-2">DRUGS</span>
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-line-1">CHEMICAL</span>
+          <span class="nav-line-2">EXPOSURE</span>
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-line-1">DEFECTIVE</span>
+          <span class="nav-line-2">PRODUCTS</span>
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-line-1">OTHER</span>
+          <span class="nav-line-2">LAWSUITS</span>
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-line-1">PERSONAL</span>
+          <span class="nav-line-2">INJURY</span>
+        </a>
+        <a href="#" class="nav-item" style="justify-content: center;">
+          <span class="nav-line-1">ABOUT</span>
+          <span class="nav-line-2">US</span>
+        </a>
+        <a href="#" class="nav-item" style="justify-content: center;">
+          <span class="nav-line-1">CONTACT</span>
+        </a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 18px; height: 18px;">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button class="icon-btn phone-btn" aria-label="Call Us">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 18px; height: 18px;">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <!-- Main Content -->
+    <main class="content-wrapper">
+      <div class="decorative-line"></div>
+      <div class="text-container">
+        <div class="abstract-shape"></div>
+        <svg class="curved-arrow" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 20 C 40 20, 60 40, 70 80" stroke="var(--color-accent)" stroke-width="2" fill="none" />
+          <polyline points="55,70 70,80 75,60" stroke="var(--color-accent)" stroke-width="2" fill="none" />
+        </svg>
+        <h1 class="heading-gold">OUR FIGHT.</h1>
+        <h2 class="heading-white">YOUR VICTORY.</h2>
+        <a href="#" class="cta-link">
+          CONTACT US <span class="arrow">→</span>
+        </a>
+  ---
+  ## Page: Home
+-->
+
+<div class="comp-double-line-divider">
+  <style>
+    .comp-double-line-divider {
+      /* Design Tokens */
+      --color-primary-red: #c22c24; /* Mapped from --color-bg-3 / primary brand color */
+      --color-bg-white: #ffffff;
+      
+      /* Component Variables */
+      --line-thickness: 4px;
+      --divider-height: 120px; /* Estimated based on image aspect ratio */
+      
+      width: 100%;
+      background-color: var(--color-bg-white);
+      display: block;
+      box-sizing: border-box;
+    }
+
+    .comp-double-line-divider .divider-box {
+      width: 100%;
+      height: var(--divider-height);
+      border-top: var(--line-thickness) solid var(--color-primary-red);
+      border-bottom: var(--line-thickness) solid var(--color-primary-red);
+      box-sizing: border-box;
+    }
+
+    /* Responsive adjustments if needed, though this scales naturally */
+    @media (max-width: 768px) {
+      .comp-double-line-divider .divider-box {
+        height: 80px; /* Slightly smaller gap on mobile */
+        border-top-width: 3px;
+        border-bottom-width: 3px;
+      }
+    }
+  </style>
+  
+  <div class="divider-box" aria-hidden="true"></div>
+</div>

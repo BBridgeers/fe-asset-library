@@ -1,0 +1,189 @@
+<!--
+  Asset ID: trust-building-0850
+  Name: Awards Timeline
+  Category: Trust-Building
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: credibility, social-proof
+  Tags: awards, timeline, list
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-awards-timeline">
+  <style>
+    .comp-awards-timeline {
+      --primary: #c22c24;
+      --secondary: #081421;
+      --text-dark: #000000;
+      --text-muted: #666666;
+      --font-sans: 'Montserrat', system-ui, sans-serif;
+      --font-serif: 'Cinzel', 'Times New Roman', serif;
+      
+      padding: 60px 24px;
+      background-color: #ffffff;
+      font-family: var(--font-sans);
+    }
+    .comp-awards-timeline * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    .comp-awards-timeline .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .comp-awards-timeline .timeline-line {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background-color: #e0e0e0;
+      transform: translateX(-50%);
+      display: none;
+    }
+    @media (min-width: 768px) {
+      .comp-awards-timeline .timeline-line {
+        display: block;
+      }
+    }
+    .comp-awards-timeline .award-item {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    @media (min-width: 768px) {
+      .comp-awards-timeline .award-item {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .comp-awards-timeline .award-item:nth-child(odd) .award-content {
+        text-align: right;
+        padding-right: 40px;
+        margin-left: 0;
+        margin-right: 50%;
+      }
+      .comp-awards-timeline .award-item:nth-child(even) .award-content {
+        text-align: left;
+        padding-left: 40px;
+        margin-left: 50%;
+        margin-right: 0;
+      }
+    }
+    .comp-awards-timeline .award-content {
+      width: 100%;
+      padding: 20px 0;
+    }
+    .comp-awards-timeline .award-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      color: var(--secondary);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    .comp-awards-timeline .award-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    .comp-awards-timeline .timeline-dot {
+      display: none;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 8px;
+      height: 8px;
+      background-color: var(--primary);
+      border-radius: 50%;
+    }
+    @media (min-width: 768px) {
+      .comp-awards-timeline .timeline-dot {
+        display: block;
+      }
+    }
+    .comp-awards-timeline .view-all {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .comp-awards-timeline .view-all a {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+    }
+    .comp-awards-timeline .view-all a svg {
+      margin-left: 8px;
+      width: 16px;
+      height: 16px;
+    }
+  </style>
+  <div class="container">
+    <div class="timeline-line"></div>
+    
+    <div class="award-item">
+      <div class="award-content">
+        <div class="award-title">CA TRENDS LEGAL ELITE 2014, 2019, 2020, & 2022</div>
+        <div class="award-desc">Selected By Fellow CA Bar Members</div>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="award-item">
+      <div class="award-content">
+        <div class="award-title">BEST LAWYERS OF 2022</div>
+        <div class="award-desc">Best Lawyers</div>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="award-item">
+      <div class="award-content">
+        <div class="award-title">TOP 100 LAWYERS</div>
+        <div class="award-desc">National Trial Lawyers</div>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="award-item">
+      <div class="award-content">
+        <div class="award-title">CA SUPER LAWYER '13, '14, '15, '16, '17, '18 & '19</div>
+        <div class="award-desc">"Up and Comer" CA Trend's Magazine</div>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="award-item">
+      <div class="award-content">
+        <div class="award-title">CLIENTS CHOICE FOR PERSONAL INJURY</div>
+        <div class="award-desc">Avvo.com</div>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="award-item">
+      <div class="award-content">
+        <div class="award-title">MULTI-MILLION DOLLAR ADVOCATES FORUM</div>
+        <div class="award-desc">Lifetime Member</div>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="view-all">
+      <a href="#">VIEW OUR FULL HISTORY <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</div>

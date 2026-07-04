@@ -1,0 +1,198 @@
+<!--
+  Asset ID: trust-badge-bar-0867
+  Name: Awards Timeline Section
+  Category: Trust Badge Bar
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: credibility, social-proof
+  Tags: mobile-responsive, timeline-layout
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-awards-timeline">
+  <style>
+    .comp-awards-timeline {
+      --bg-color: #ffffff;
+      --text-color: #404040;
+      --heading-color: #152738;
+      --accent-color: #c22c24;
+      --line-color: #e0e0e0;
+      background-color: var(--bg-color);
+      padding: 40px 20px 80px;
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+    }
+
+    .comp-awards-timeline .container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .comp-awards-timeline .timeline-row {
+      display: grid;
+      grid-template-columns: 1fr 30px 1fr;
+      gap: 15px;
+      margin-bottom: 30px;
+      align-items: center;
+    }
+
+    .comp-awards-timeline .timeline-center {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      height: 100%;
+      min-height: 80px;
+    }
+
+    .comp-awards-timeline .timeline-center::before {
+      content: '';
+      position: absolute;
+      top: -30px;
+      bottom: -30px;
+      width: 1px;
+      background-color: var(--line-color);
+      z-index: 1;
+    }
+
+    .comp-awards-timeline .timeline-row:first-child .timeline-center::before {
+      top: 0;
+    }
+
+    .comp-awards-timeline .timeline-row:last-child .timeline-center::before {
+      bottom: 0;
+    }
+
+    .comp-awards-timeline .dot {
+      width: 12px;
+      height: 12px;
+      background-color: var(--accent-color);
+      border-radius: 50%;
+      z-index: 2;
+      position: relative;
+      margin-top: 10px;
+    }
+
+    .comp-awards-timeline .timeline-content {
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .comp-awards-timeline .timeline-left {
+      text-align: right;
+    }
+
+    .comp-awards-timeline .timeline-right {
+      text-align: left;
+    }
+
+    .comp-awards-timeline h4 {
+      font-family: 'Cinzel', 'Times New Roman', serif;
+      color: var(--heading-color);
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0 0 5px 0;
+      text-transform: uppercase;
+    }
+
+    .comp-awards-timeline p {
+      margin: 0;
+      color: var(--text-color);
+      font-weight: 300;
+    }
+
+    .comp-awards-timeline .cta-container {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .comp-awards-timeline .cta-link {
+      color: var(--accent-color);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .comp-awards-timeline .cta-link:hover {
+      text-decoration: underline;
+    }
+
+    @media (min-width: 768px) {
+      .comp-awards-timeline h4 {
+        font-size: 18px;
+      }
+      .comp-awards-timeline .timeline-content {
+        font-size: 16px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="timeline-row">
+      <div class="timeline-content timeline-left">
+        <h4>Florida<br>Trends Legal<br>Elite 2014, 2019,<br>2020, & 2022</h4>
+        <p>Selected By Fellow<br>Florida Bar<br>Members</p>
+      </div>
+      <div class="timeline-center"><div class="dot"></div></div>
+      <div class="timeline-content timeline-right"></div>
+    </div>
+
+    <div class="timeline-row">
+      <div class="timeline-content timeline-left"></div>
+      <div class="timeline-center"><div class="dot"></div></div>
+      <div class="timeline-content timeline-right">
+        <h4>Best Lawyers<br>Of 2022</h4>
+        <p>Best Lawyers</p>
+      </div>
+    </div>
+
+    <div class="timeline-row">
+      <div class="timeline-content timeline-left">
+        <h4>Top 100<br>Lawyers</h4>
+        <p>National Trial<br>Lawyers</p>
+      </div>
+      <div class="timeline-center"><div class="dot"></div></div>
+      <div class="timeline-content timeline-right"></div>
+    </div>
+
+    <div class="timeline-row">
+      <div class="timeline-content timeline-left"></div>
+      <div class="timeline-center"><div class="dot"></div></div>
+      <div class="timeline-content timeline-right">
+        <h4>Florida Super<br>Lawyer '13, '14,<br>'15, '16, '17, '18 &<br>'19</h4>
+        <p>"Up and Comer"<br>Florida Trend's<br>Magazine</p>
+      </div>
+    </div>
+
+    <div class="timeline-row">
+      <div class="timeline-content timeline-left">
+        <h4>Clients<br>Choice For<br>Personal<br>Injury</h4>
+        <p>Avvo.com</p>
+      </div>
+      <div class="timeline-center"><div class="dot"></div></div>
+      <div class="timeline-content timeline-right"></div>
+    </div>
+
+    <div class="timeline-row">
+      <div class="timeline-content timeline-left"></div>
+      <div class="timeline-center"><div class="dot"></div></div>
+      <div class="timeline-content timeline-right">
+        <h4>Multi-<br>Million<br>Dollar<br>Advocates<br>Forum</h4>
+        <p>Lifetime Member</p>
+      </div>
+    </div>
+
+    <div class="cta-container">
+      <a href="#history" class="cta-link">View Our Full History →</a>
+    </div>
+  </div>
+</div>

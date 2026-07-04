@@ -1,0 +1,90 @@
+<!--
+  Asset ID: direct-response-0832
+  Name: Call to Action Button
+  Category: Direct Response
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: lead-gen
+  Tags: button, cta, contact
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cta-button-wrapper">
+  <style>
+    /* Scoped CSS for this component only */
+    .comp-cta-button-wrapper {
+      /* Design Tokens */
+      --color-bg: #ffffff;
+      --color-primary: #c22c24; /* From wp--preset--color--primary */
+      --color-text-light: #ffffff;
+      --font-sans: 'Montserrat', sans-serif;
+      --font-size-btn: 24px;
+      --line-height-btn: 28.8px;
+      --radius-sm: 5px;
+      --shadow-sm: rgba(0, 0, 0, 0.2) 0px 3px 3px 0px;
+      
+      /* Layout matching the 1000x200 blank canvas provided */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 1000px;
+      height: 200px;
+      background-color: var(--color-bg);
+      margin: 0 auto;
+      box-sizing: border-box;
+    }
+
+    .comp-cta-button-wrapper .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: var(--color-text-light);
+      font-family: var(--font-sans);
+      font-size: var(--font-size-btn);
+      font-weight: 600;
+      line-height: var(--line-height-btn);
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 18px 45px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .comp-cta-button-wrapper .btn-primary:hover {
+      background-color: #a3251e; /* Darkened primary for hover state */
+      transform: translateY(-2px);
+    }
+
+    .comp-cta-button-wrapper .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .comp-cta-button-wrapper {
+        height: auto;
+        padding: 40px 20px;
+      }
+      .comp-cta-button-wrapper .btn-primary {
+        width: 100%;
+        font-size: 20px;
+        padding: 15px 20px;
+      }
+    }
+  </style>
+  
+  <!-- HTML structure -->
+  <a href="#contact" class="btn-primary">Contact Us</a>
+</div>

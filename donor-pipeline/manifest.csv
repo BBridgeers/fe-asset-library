@@ -71,7 +71,7 @@ bloomnation-com,https://www.bloomnation.com,bloomnation.com,Florists,BloomNation
 bluefrogplumbing-com,https://www.bluefrogplumbing.com,bluefrogplumbing.com,Plumbing,bluefrog Plumbing + Drain,complete,/root/workspace/dfw-web-design-now/staging/asset-library/bluefrogplumbing-com/phase1_playwright/bluefrogplumbing-com_home_mobile_390x5000.png,1190662,390,11386,/root/workspace/dfw-web-design-now/staging/asset-library/bluefrogplumbing-com/phase1_playwright/bluefrogplumbing-com_home_desktop_1440x900.png,2181401,1440,7067,,25.0,1,2026-06-14T16:47:52.039223+00:00,complete_with_warning,71,True,True,True,,227.9,1,2026-06-22T08:40:41.470754+00:00,pending,,,0,,,,,,,complete_with_warning
 bluepearlvet-com,https://www.bluepearlvet.com,bluepearlvet.com,Veterinary Clinics,BluePearl Specialty + Emergency,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 boatus-com,https://www.boatus.com,boatus.com,Boat Repair & Marine Services,BoatUS,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-bomanite-com,https://www.bomanite.com,bomanite.com,Concrete Contractors,Bomanite,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,141065,gemini_quota_exhausted,2,2026-07-04T09:08:47.899034+00:00,complete_with_warning,,17,1,2026-07-04T09:09:23.694954+00:00,phase3_complete; phase3_complete
+bomanite-com,https://www.bomanite.com,bomanite.com,Concrete Contractors,Bomanite,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,141065,gemini_quota_exhausted,2,2026-07-04T09:08:47.899034+00:00,complete_with_warning,,17,1,2026-07-04T09:09:23.694954+00:00,archived to GitHub:dfw-donor-pipeline/bomanite-com
 booksy-com,https://www.booksy.com,booksy.com,Massage Therapy & Wellness,Booksy,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 bosley-com,https://www.bosley.com,bosley.com,Hair Restoration Clinics,Bosley,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 bostonivf-com,https://www.bostonivf.com,bostonivf.com,Fertility Clinics,Boston IVF,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
@@ -149,9 +149,9 @@ designtrends2024-ronasit-com,https://designtrends2024.ronasit.com,designtrends20
 detailxperts-net,https://www.detailxperts.net,detailxperts.net,Car Wash & Detailing,DetailXPerts,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 dichfashion-com,https://www.dichfashion.com,dichfashion.com,Design Inspiration,DICH Fashion,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 distinctplumbing-com-au,https://distinctplumbing.com.au/,distinctplumbing.com.au,Plumbing,Distinctplumbing Com Au,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
-dolmanlaw-com,https://www.dolmanlaw.com,dolmanlaw.com,Law Firms / Legal Services,Dolman Law Group,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,9304,gemini_quota_exhausted,1,2026-07-04T07:58:37.086922+00:00,pending,,,,,phase3_complete
+dolmanlaw-com,https://www.dolmanlaw.com,dolmanlaw.com,Law Firms / Legal Services,Dolman Law Group,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,424475,gemini_quota_exhausted,2,2026-07-04T09:52:51.103010+00:00,complete_with_warning,,65,29,2026-07-04T09:52:53.571684+00:00,phase3_complete; phase3_complete
 doordash-com,https://www.doordash.com,doordash.com,Restaurants & Hospitality,DoorDash,pending,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-dozr-com,https://www.dozr.com,dozr.com,Concrete Contractors,DOZR,complete,,,,,,,,,,,,,complete,,,,,,,,,failed,11232,gemini_quota_exhausted,1,2026-07-04T07:58:48.594887+00:00,pending,,,,,phase3_complete
+dozr-com,https://www.dozr.com,dozr.com,Concrete Contractors,DOZR,complete,,,,,,,,,,,,,complete,,,,,,,,,in_progress,11232,gemini_quota_exhausted,1,2026-07-04T07:58:48.594887+00:00,pending,,,,,phase3_complete
 dreammaker-remodel-com,https://www.dreammaker-remodel.com,dreammaker-remodel.com,Kitchen & Bath Remodeling,DreamMaker Bath & Kitchen,complete,,,,,,,,,,,,,complete,,,,,,,,,complete,,,,,pending,,,,,
 dumpsters-com,https://www.dumpsters.com,dumpsters.com,Dumpster Rental,Dumpsters.com,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,
 dwell-com,https://www.dwell.com,dwell.com,Interior Designers,Dwell,complete,,,,,,,,,,,,,pending,,,,,,,,,,,,,,,,,,,

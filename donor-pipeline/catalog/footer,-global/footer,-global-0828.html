@@ -1,0 +1,119 @@
+<!--
+  Asset ID: footer,-global-0828
+  Name: Site Footer
+  Category: Footer, Global
+  Vertical: Law Firms / Legal Services
+  Position: bottom of page
+  Conversion: navigation, trust-building
+  Tags: dark-theme, logo, contact-info, social-links
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-site-footer">
+  <style>
+    .comp-site-footer {
+      --bg-black: #000000;
+      --text-light: #ffffff;
+      --text-muted: #a1a5aa;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Arial', sans-serif;
+      
+      background-color: var(--bg-black);
+      color: var(--text-light);
+      padding: 60px 20px;
+      font-family: var(--font-body);
+      text-align: center;
+    }
+
+    .comp-site-footer__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .comp-site-footer__logo-text {
+      font-family: var(--font-heading);
+      font-size: 24px;
+      font-weight: 300;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .comp-site-footer__phone {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 18px;
+      font-family: var(--font-heading);
+    }
+
+    .comp-site-footer__phone svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .comp-site-footer__socials {
+      display: flex;
+      gap: 20px;
+    }
+
+    .comp-site-footer__social-link {
+      color: var(--text-light);
+      text-decoration: none;
+      opacity: 0.7;
+      transition: opacity 0.3s;
+    }
+
+    .comp-site-footer__social-link:hover {
+      opacity: 1;
+    }
+
+    .comp-site-footer__social-link svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .comp-site-footer__copyright {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 20px;
+    }
+  </style>
+
+  <div class="comp-site-footer__container">
+    <h2 class="comp-site-footer__logo-text">LAW GROUP<br>ACCIDENT INJURY<br>LAWYERS, PA</h2>
+    
+    <a href="tel:555-019-8430" class="comp-site-footer__phone">
+      <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+      (555) 019-8430
+    </a>
+
+    <div class="comp-site-footer__socials">
+      <!-- Placeholder SVG icons for social media -->
+      <a href="#" class="comp-site-footer__social-link" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+      <a href="#" class="comp-site-footer__social-link" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+      <a href="#" class="comp-site-footer__social-link" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      <a href="#" class="comp-site-footer__social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+    </div>
+
+    <div class="comp-site-footer__copyright">
+      © 2026 Law Group Accident Injury Lawyers, PA. All Rights Reserved.
+    </div>
+  </div>
+</div>

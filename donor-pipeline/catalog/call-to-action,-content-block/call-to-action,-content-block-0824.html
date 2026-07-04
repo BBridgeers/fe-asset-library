@@ -1,0 +1,85 @@
+<!--
+  Asset ID: call-to-action,-content-block-0824
+  Name: Inline Content CTA
+  Category: Call to Action, Content Block
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: lead-gen, direct-response
+  Tags: inline-cta, image-right, contact-us
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-inline-cta">
+  <style>
+    .comp-inline-cta {
+      --text-main: #000000;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Times New Roman', serif;
+      
+      margin: 50px 0;
+      font-family: var(--font-body);
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    @media (min-width: 768px) {
+      .comp-inline-cta {
+        flex-direction: row;
+        align-items: flex-start;
+      }
+    }
+
+    .comp-inline-cta__content {
+      flex: 1;
+    }
+
+    .comp-inline-cta__title {
+      font-family: var(--font-heading);
+      font-size: 30px;
+      font-weight: 300;
+      text-transform: uppercase;
+      color: var(--text-main);
+      margin: 0 0 20px 0;
+      line-height: 1.2;
+    }
+
+    .comp-inline-cta__text {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .comp-inline-cta__image-wrapper {
+      flex: 0 0 300px;
+    }
+
+    .comp-inline-cta__image {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+
+  <div class="comp-inline-cta__content">
+    <h2 class="comp-inline-cta__title">Contact Our Law Group For Help With Your Claim</h2>
+    <p class="comp-inline-cta__text">
+      If you or a loved one has been affected, you may be entitled to significant compensation. The legal process can be complex and overwhelming, but you don't have to face it alone. Our experienced attorneys are here to guide you every step of the way, ensuring your rights are protected and fighting for the maximum settlement you deserve.
+    </p>
+    <p class="comp-inline-cta__text">
+      We handle these cases on a contingency fee basis, meaning you pay nothing upfront and we only get paid if we win your case. Don't wait to seek justice.
+    </p>
+  </div>
+  <div class="comp-inline-cta__image-wrapper">
+    <img src="/images/hands-holding-phone.jpg" alt="Hands holding a smartphone" class="comp-inline-cta__image" />
+  </div>
+</div>

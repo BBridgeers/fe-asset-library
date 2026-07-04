@@ -1,0 +1,125 @@
+<!--
+  Asset ID: emergency-callout-0857
+  Name: Emergency Callout
+  Category: Emergency Callout
+  Vertical: Law Firms / Legal Services
+  Position: below fold
+  Conversion: direct-response, urgency
+  Tags: mobile-responsive, cta-banner, tap-to-call
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cta-banner">
+  <style>
+    .comp-cta-banner {
+      --bg-red: #c22c24;
+      --text-white: #ffffff;
+      --text-dark: #000000;
+      --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+      --font-serif: 'Cinzel', 'Times New Roman', serif;
+      
+      background-color: var(--bg-red);
+      padding: 60px 20px;
+      position: relative;
+      overflow: hidden;
+      font-family: var(--font-sans);
+    }
+
+    .comp-cta-banner__bg-graphic {
+      position: absolute;
+      right: -5%;
+      bottom: -10%;
+      height: 120%;
+      opacity: 0.15;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .comp-cta-banner__container {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 25px;
+    }
+
+    .comp-cta-banner__title {
+      font-family: var(--font-serif);
+      color: var(--text-white);
+      font-size: 32px;
+      font-weight: 400;
+      margin: 0;
+      line-height: 1.2;
+      text-transform: uppercase;
+      max-width: 800px;
+    }
+
+    .comp-cta-banner__button {
+      background-color: var(--text-white);
+      color: var(--text-dark);
+      text-decoration: none;
+      padding: 15px 30px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: inline-block;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .comp-cta-banner__button:hover {
+      background-color: #f0f0f0;
+    }
+
+    .comp-cta-banner__phone {
+      color: var(--text-white);
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 0;
+    }
+
+    .comp-cta-banner__phone a {
+      color: var(--text-white);
+      text-decoration: none;
+    }
+
+    @media (min-width: 768px) {
+      .comp-cta-banner {
+        padding: 80px 20px;
+      }
+      .comp-cta-banner__title {
+        font-size: 45px;
+      }
+      .comp-cta-banner__bg-graphic {
+        right: 5%;
+        height: 150%;
+        bottom: -20%;
+      }
+    }
+  </style>
+
+  <!-- Placeholder for the scales of justice silhouette -->
+  <svg class="comp-cta-banner__bg-graphic" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M100 20L100 180M100 40L40 80M100 40L160 80M40 80L40 120M160 80L160 120M20 120L60 120M140 120L180 120M30 120C30 140 50 140 50 120M150 120C150 140 170 140 170 120M70 180L130 180" stroke="#000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+
+  <div class="comp-cta-banner__container">
+    <h2 class="comp-cta-banner__title">BOOK YOUR FREECONSULTATION OR CALL TODAY!</h2>
+    <a href="#" class="comp-cta-banner__button">BOOK YOUR FREE CONSULTATION</a>
+    <p class="comp-cta-banner__phone">OR CALL US ON <a href="tel:833-552-7274">833-552-7274</a></p>
+  </div>
+</div>

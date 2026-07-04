@@ -1,0 +1,169 @@
+<!--
+  Asset ID: trust-badge-bar-0882
+  Name: Stats & Trust Bar
+  Category: Trust Badge Bar
+  Vertical: Law Firms / Legal Services
+  Position: below fold
+  Conversion: trust-building, social-proof
+  Tags: statistics, grid-layout, red-theme
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-stats-bar">
+  <style>
+    .comp-stats-bar {
+      --bg-color: #c22c24;
+      --text-color: #ffffff;
+      --border-color: rgba(255,255,255,0.2);
+      --font-heading: 'Cinzel', serif;
+      --font-body: 'Montserrat', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-body);
+      padding: 60px 24px;
+    }
+    .comp-stats-bar .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+    .comp-stats-bar .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      text-align: center;
+    }
+    .comp-stats-bar .stat-item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 16px;
+      border-right: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+    .comp-stats-bar .stat-item:nth-child(4n) { border-right: none; }
+    .comp-stats-bar .stat-item:nth-last-child(-n+4) { border-bottom: none; }
+    
+    .comp-stats-bar .stat-value {
+      font-size: clamp(32px, 4vw, 45px);
+      font-weight: 300;
+      margin: 0;
+    }
+    .comp-stats-bar .stat-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 0;
+      opacity: 0.9;
+    }
+    .comp-stats-bar .cta-container {
+      text-align: center;
+      padding-top: 24px;
+    }
+    .comp-stats-bar .cta-link {
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .comp-stats-bar .cta-link:hover {
+      text-decoration: underline;
+    }
+    .comp-stats-bar .mission-text {
+      font-family: var(--font-heading);
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 300;
+      line-height: 1.4;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+      padding-top: 48px;
+      border-top: 1px solid var(--border-color);
+    }
+    
+    @media (min-width: 1024px) {
+      .comp-stats-bar .container {
+        flex-direction: row;
+        align-items: center;
+      }
+      .comp-stats-bar .left-col {
+        flex: 2;
+        border-right: 1px solid var(--border-color);
+        padding-right: 48px;
+      }
+      .comp-stats-bar .right-col {
+        flex: 1;
+        padding-left: 48px;
+      }
+      .comp-stats-bar .mission-text {
+        padding-top: 0;
+        border-top: none;
+        text-align: left;
+      }
+    }
+    @media (max-width: 767px) {
+      .comp-stats-bar .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .comp-stats-bar .stat-item:nth-child(2n) { border-right: none; }
+      .comp-stats-bar .stat-item:nth-child(4n) { border-right: none; }
+      .comp-stats-bar .stat-item:nth-last-child(-n+4) { border-bottom: 1px solid var(--border-color); }
+      .comp-stats-bar .stat-item:nth-last-child(-n+2) { border-bottom: none; }
+    }
+  </style>
+  <div class="container">
+    <div class="left-col">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <p class="stat-value">$6.7M</p>
+          <p class="stat-label">WRONGFUL DEATH</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-value">$5M</p>
+          <p class="stat-label">CAR ACCIDENT</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-value">$3.2M</p>
+          <p class="stat-label">BRAIN INJURY</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-value">$3.85M</p>
+          <p class="stat-label">TRUCK ACCIDENT</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-value">400+</p>
+          <p class="stat-label">SETTLEMENTS THAT BEAT PRE-TRIAL OFFER</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-value">$400+</p>
+          <p class="stat-label">MILLION IN SETTLEMENTS</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-value">40K</p>
+          <p class="stat-label">THOUSANDS OF CLIENTS HELPED</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-value">120+</p>
+          <p class="stat-label">COMBINED YEARS EXPERIENCE</p>
+        </div>
+      </div>
+      <div class="cta-container">
+        <a href="#" class="cta-link">BOOK YOUR FREE CONSULTATION &rarr;</a>
+      </div>
+    </div>
+    <div class="right-col">
+      <p class="mission-text">skillfully, relentlessly, and compassionately devoted to its clients to achieve true justice.</p>
+    </div>
+  </div>
+</div>

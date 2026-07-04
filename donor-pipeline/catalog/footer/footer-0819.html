@@ -1,0 +1,164 @@
+<!--
+  Asset ID: footer-0819
+  Name: Dark Footer
+  Category: Footer
+  Vertical: Law Firms / Legal Services
+  Position: bottom
+  Conversion: navigation, credibility
+  Tags: dark-theme, social-icons, legal-links
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-footer-dark">
+  <style>
+    .comp-footer-dark {
+      --bg-dark: #081421;
+      --text-light: #ffffff;
+      --text-muted: #a1a5aa;
+      --font-heading: 'Cinzel', 'Times New Roman', serif;
+      --font-body: 'Montserrat', system-ui, sans-serif;
+      
+      background-color: var(--bg-dark);
+      padding: 100px 24px 60px 24px;
+      font-family: var(--font-body);
+      color: var(--text-light);
+    }
+
+    .comp-footer-dark .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .comp-footer-dark .brand-title {
+      font-family: var(--font-heading);
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 300;
+      line-height: 1.2;
+      margin: 0 0 80px 0;
+      max-width: 600px;
+      letter-spacing: 1px;
+    }
+
+    .comp-footer-dark .contact-info {
+      font-size: 16px;
+      font-weight: 300;
+      margin-bottom: 40px;
+    }
+
+    .comp-footer-dark .contact-info strong {
+      font-weight: 600;
+    }
+
+    .comp-footer-dark .social-links {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .comp-footer-dark .social-links a {
+      color: var(--text-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.3s ease;
+    }
+
+    .comp-footer-dark .social-links a:hover {
+      opacity: 0.7;
+    }
+
+    .comp-footer-dark .social-links svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .comp-footer-dark .legal-bottom {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    .comp-footer-dark .legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .comp-footer-dark .legal-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .comp-footer-dark .legal-links a:hover {
+      color: var(--text-light);
+    }
+
+    .comp-footer-dark .separator {
+      width: 1px;
+      height: 12px;
+      background-color: var(--text-muted);
+      opacity: 0.5;
+    }
+
+    @media (max-width: 768px) {
+      .comp-footer-dark {
+        padding: 60px 24px 40px 24px;
+      }
+      .comp-footer-dark .brand-title {
+        margin-bottom: 40px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="brand-title">
+      Dolman Law Group GROUP<br>
+      ACCIDENT INJURY<br>
+      LAWYERS, PA
+    </div>
+    
+    <div class="contact-info">
+      <strong>P:</strong> 833-552-7274
+    </div>
+    
+    <div class="social-links">
+      <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></a>
+      <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+      <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.63 7.9 6.44 9.34-.09-.79-.17-2 .04-2.87.19-.8 1.22-5.18 1.22-5.18s-.31-.62-.31-1.54c0-1.44.84-2.52 1.88-2.52.88 0 1.31.66 1.31 1.45 0 .89-.57 2.22-.86 3.45-.24 1.03.52 1.87 1.53 1.87 1.84 0 3.25-1.94 3.25-4.74 0-2.48-1.78-4.22-4.33-4.22-2.96 0-4.7 2.22-4.7 4.51 0 .89.34 1.85.77 2.37.08.1.09.19.07.28-.07.28-.22.9-.25 1.02-.04.14-.14.17-.29.1-1.08-.5-1.76-2.07-1.76-3.34 0-2.72 1.98-5.22 5.7-5.22 2.99 0 5.31 2.13 5.31 4.98 0 2.97-1.87 5.36-4.47 5.36-.87 0-1.69-.45-1.97-.99l-.54 2.05c-.19.74-.71 1.66-1.06 2.22A9.95 9.95 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg></a>
+    </div>
+    
+    <div class="legal-bottom">
+      <div>© 2026 Dolman Law Group Group Accident Injury Lawyers, PA. © All Rights Reserved.</div>
+      <div class="legal-links">
+        <a href="#">Disclaimer</a>
+        <div class="separator"></div>
+        <a href="#">Privacy Policy</a>
+        <div class="separator"></div>
+        <a href="#">Your Privacy Choices</a>
+        <div class="separator"></div>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</div>

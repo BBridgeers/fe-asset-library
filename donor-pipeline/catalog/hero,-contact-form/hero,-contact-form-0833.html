@@ -1,0 +1,353 @@
+<!--
+  Asset ID: hero,-contact-form-0833
+  Name: Contact Hero Form
+  Category: Hero, Contact Form
+  Vertical: Law Firms / Legal Services
+  Position: above fold
+  Conversion: lead-gen
+  Tags: mobile-responsive, dark-theme, form
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-contact-hero">
+  <style>
+    .comp-contact-hero {
+      --font-heading: 'Cinzel', serif;
+      --font-body: 'Montserrat', sans-serif;
+      --color-white: #ffffff;
+      --color-red: #c22c24;
+      --color-dark: #081421;
+      position: relative;
+      background-image: url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=2000');
+      background-size: cover;
+      background-position: center;
+      color: var(--color-white);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-contact-hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(150, 20, 20, 0.85) 100%);
+      z-index: 1;
+    }
+    
+    /* Mobile Header */
+    .comp-contact-hero-mobile-header {
+      display: none;
+      position: relative;
+      z-index: 10;
+      padding: 20px;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.5);
+    }
+    .comp-contact-hero-mobile-header .logo {
+      display: flex;
+      flex-direction: column;
+      font-family: var(--font-heading);
+    }
+    .comp-contact-hero-mobile-header .logo-main {
+      font-size: 20px;
+      line-height: 1;
+    }
+    .comp-contact-hero-mobile-header .logo-sub {
+      font-size: 8px;
+      font-family: var(--font-body);
+      letter-spacing: 0.5px;
+    }
+    .comp-contact-hero-mobile-header .actions {
+      display: flex;
+      gap: 10px;
+    }
+    .comp-contact-hero-mobile-header .icon-btn {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--color-white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+      background: transparent;
+    }
+    .comp-contact-hero-mobile-header .icon-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .comp-contact-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      margin: auto;
+      padding: 80px 20px;
+      text-align: center;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .comp-contact-hero h1 {
+      font-family: var(--font-heading);
+      font-size: 45px;
+      font-weight: 400;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+    .comp-contact-hero form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      text-align: left;
+    }
+    .comp-contact-hero .form-row {
+      display: flex;
+      gap: 20px;
+    }
+    .comp-contact-hero .form-group {
+      flex: 1;
+    }
+    .comp-contact-hero input,
+    .comp-contact-hero textarea {
+      width: 100%;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.6);
+      color: var(--color-white);
+      padding: 15px 20px;
+      font-family: var(--font-body);
+      font-size: 16px;
+      box-sizing: border-box;
+      outline: none;
+    }
+    .comp-contact-hero input:focus,
+    .comp-contact-hero textarea:focus {
+      border-color: var(--color-white);
+    }
+    .comp-contact-hero input::placeholder,
+    .comp-contact-hero textarea::placeholder {
+      color: rgba(255,255,255,0.8);
+    }
+    .comp-contact-hero textarea {
+      height: 150px;
+      resize: vertical;
+    }
+    .comp-contact-hero .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.5;
+      margin-top: 10px;
+    }
+    .comp-contact-hero .checkbox-group input {
+      width: 16px;
+      height: 16px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .comp-contact-hero .checkbox-group a {
+      color: var(--color-white);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .comp-contact-hero button {
+      background: var(--color-white);
+      color: var(--color-red);
+      border: none;
+      padding: 20px;
+      font-size: 16px;
+      font-weight: 600;
+      font-family: var(--font-body);
+      letter-spacing: 2px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: background 0.3s;
+      margin-top: 10px;
+    }
+    .comp-contact-hero button:hover {
+      background: #f0f0f0;
+    }
+    
+    /* Desktop Nav Bar */
+    .comp-contact-hero-nav {
+      position: relative;
+      z-index: 2;
+      background: rgba(0,0,0,0.6);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+    }
+    .comp-contact-hero-nav .logo {
+      display: flex;
+      flex-direction: column;
+      font-family: var(--font-heading);
+    }
+    .comp-contact-hero-nav .logo-main {
+      font-size: 24px;
+      line-height: 1;
+    }
+    .comp-contact-hero-nav .logo-main span {
+      font-size: 32px;
+    }
+    .comp-contact-hero-nav .logo-sub {
+      font-size: 9px;
+      font-family: var(--font-body);
+      letter-spacing: 0.5px;
+    }
+    .comp-contact-hero-nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 30px;
+    }
+    .comp-contact-hero-nav a {
+      color: var(--color-white);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .comp-contact-hero-nav .actions {
+      display: flex;
+      gap: 15px;
+    }
+    .comp-contact-hero-nav .icon-btn {
+      width: 40px;
+      height: 40px;
+      border: 1px solid rgba(255,255,255,0.5);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+      text-decoration: none;
+      transition: border-color 0.3s;
+    }
+    .comp-contact-hero-nav .icon-btn:hover {
+      border-color: var(--color-white);
+    }
+    .comp-contact-hero-nav .icon-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-contact-hero-mobile-header {
+        display: flex;
+      }
+      .comp-contact-hero-nav {
+        display: none;
+      }
+      .comp-contact-hero .form-row {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .comp-contact-hero h1 {
+        font-size: 32px;
+        margin-bottom: 30px;
+      }
+      .comp-contact-hero-content {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+  
+  <div class="comp-contact-hero-mobile-header">
+    <div class="logo">
+      <div class="logo-main"><span>D</span>OLMAN</div>
+      <div class="logo-sub">LAW GROUP</div>
+    </div>
+    <div class="actions">
+      <button class="icon-btn">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+      <button class="icon-btn">
+        <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+      </button>
+      <button class="icon-btn">
+        <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="comp-contact-hero-content">
+    <h1>SCHEDULE A FREE CONSULTATION</h1>
+    <form>
+      <div class="form-row">
+        <div class="form-group">
+          <input type="text" placeholder="First Name*" required>
+        </div>
+        <div class="form-group">
+          <input type="text" placeholder="Last Name*" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <input type="email" placeholder="Email*" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <input type="tel" placeholder="Phone Number*" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <input type="text" placeholder="Location">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <textarea placeholder="How Can We Help you?"></textarea>
+        </div>
+      </div>
+      <label class="checkbox-group">
+        <input type="checkbox" required>
+        <span>By checking this box, you agree to receive SMS text messages from Dolman Law Group regarding your case inquiry, as well as reminders and updates. Message frequency varies. Message and data rates may apply. Reply HELP for help or STOP to unsubscribe at any time. See our <a href="#">Privacy Policy</a> and <a href="#">SMS Terms</a> for details.</span>
+      </label>
+      <button type="submit">BOOK A FREE CONSULTATION</button>
+    </form>
+  </div>
+
+  <div class="comp-contact-hero-nav">
+    <div class="logo">
+      <div class="logo-main"><span>D</span>OLMAN</div>
+      <div class="logo-sub">LAW GROUP</div>
+    </div>
+    <ul>
+      <li><a href="#">DANGEROUS DRUGS</a></li>
+      <li><a href="#">CHEMICAL EXPOSURE</a></li>
+      <li><a href="#">DEFECTIVE PRODUCTS</a></li>
+      <li><a href="#">OTHER LAWSUITS</a></li>
+      <li><a href="#">PERSONAL INJURY</a></li>
+      <li><a href="#">ABOUT US</a></li>
+      <li><a href="#">CONTACT</a></li>
+    </ul>
+    <div class="actions">
+      <a href="#" class="icon-btn">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </a>
+      <a href="#" class="icon-btn">
+        <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

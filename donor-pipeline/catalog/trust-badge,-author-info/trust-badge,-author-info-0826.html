@@ -1,0 +1,96 @@
+<!--
+  Asset ID: trust-badge,-author-info-0826
+  Name: Author Bio Box
+  Category: Trust Badge, Author Info
+  Vertical: Law Firms / Legal Services
+  Position: bottom of article
+  Conversion: credibility, trust-building
+  Tags: author-bio, dark-theme, avatar
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-author-bio">
+  <style>
+    .comp-author-bio {
+      --bg-darker: #152738;
+      --text-light: #ffffff;
+      --text-muted: #a1a5aa;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Arial', sans-serif;
+      
+      background-color: var(--bg-darker);
+      color: var(--text-light);
+      padding: 40px;
+      font-family: var(--font-body);
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin: 40px 0;
+    }
+
+    @media (min-width: 768px) {
+      .comp-author-bio {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .comp-author-bio__image-wrapper {
+      flex: 0 0 150px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .comp-author-bio__image {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255,255,255,0.1);
+    }
+
+    .comp-author-bio__content {
+      flex: 1;
+    }
+
+    .comp-author-bio__name {
+      font-family: var(--font-heading);
+      font-size: 24px;
+      font-weight: 500;
+      margin: 0 0 5px 0;
+      text-transform: uppercase;
+    }
+
+    .comp-author-bio__title {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0 0 15px 0;
+      font-style: italic;
+    }
+
+    .comp-author-bio__text {
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 0;
+      color: #d1d5db;
+    }
+  </style>
+
+  <div class="comp-author-bio__image-wrapper">
+    <img src="/images/author-large.jpg" alt="Matthew Doe, Esq." class="comp-author-bio__image" />
+  </div>
+  <div class="comp-author-bio__content">
+    <h3 class="comp-author-bio__name">Matthew Doe, Esq.</h3>
+    <p class="comp-author-bio__title">Founding Partner - Law Group Accident Injury Lawyers, PA<br>National Civil Trial Attorney</p>
+    <p class="comp-author-bio__text">
+      Matthew Doe is a Florida civil trial attorney with more than two decades of experience representing individuals in serious injury and wrongful death matters. Known for his aggressive representation, strategic litigation, and a deep understanding of complex claims, he has recovered millions for his clients. He is recognized by Super Lawyers, Multi-Million Dollar Advocates Forum, and is a lifetime member of both the Million Dollar and Multi-Million Dollar Advocates Forums.
+    </p>
+  </div>
+</div>

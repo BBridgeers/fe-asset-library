@@ -1,0 +1,92 @@
+<!--
+  Asset ID: trust-badge-bar-0848
+  Name: Featured In Bar
+  Category: Trust Badge Bar
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: social-proof, credibility
+  Tags: logos, featured-in, red-background
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-featured-bar">
+  <style>
+    .comp-featured-bar {
+      --primary: #c22c24;
+      --text-light: #ffffff;
+      --font-sans: 'Montserrat', system-ui, sans-serif;
+      
+      background-color: var(--primary);
+      padding: 24px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      font-family: var(--font-sans);
+    }
+    .comp-featured-bar * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    .comp-featured-bar .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    @media (min-width: 768px) {
+      .comp-featured-bar .container {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+    }
+    .comp-featured-bar .label {
+      color: var(--text-light);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-right: 16px;
+    }
+    .comp-featured-bar .logos {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+    }
+    .comp-featured-bar .logo-placeholder {
+      color: var(--text-light);
+      font-family: 'Times New Roman', serif;
+      font-size: 20px;
+      font-weight: bold;
+      opacity: 0.9;
+    }
+    .comp-featured-bar .logo-placeholder.sans {
+      font-family: var(--font-sans);
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+  </style>
+  <div class="container">
+    <span class="label">FEATURED IN</span>
+    <div class="logos">
+      <span class="logo-placeholder sans">Inc.</span>
+      <span class="logo-placeholder">Forbes</span>
+      <span class="logo-placeholder sans">Entrepreneur</span>
+      <span class="logo-placeholder">People</span>
+      <span class="logo-placeholder sans" style="font-style: italic;">HUFFPOST</span>
+      <span class="logo-placeholder sans" style="letter-spacing: 2px;">WIRED</span>
+      <span class="logo-placeholder sans">Bloomberg</span>
+      <span class="logo-placeholder" style="font-family: 'Old English Text MT', serif;">The Washington Post</span>
+    </div>
+  </div>
+</div>
