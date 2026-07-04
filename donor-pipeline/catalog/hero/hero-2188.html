@@ -1,0 +1,153 @@
+<!--
+  Asset ID: hero-2188
+  Name: Hero Section & Cookie Banner
+  Category: Hero
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: lead-gen, direct-response
+  Tags: hero-image, price-overlay, cookie-banner, cta-button
+  Reusability: medium
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --color-text-main: #111111;
+      --color-text-muted: #484848;
+      --color-bg-main: #ffffff;
+      --color-bg-dark: #111111;
+      --color-border: #dfdfdf;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 24px 40px;
+    }
+    .comp-hero-section .cookie-banner {
+      background-color: var(--color-bg-main);
+      border: 1px solid var(--color-border);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      font-size: 12px;
+      color: var(--color-text-main);
+      gap: 24px;
+    }
+    .comp-hero-section .cookie-banner a {
+      color: var(--color-text-main);
+      text-decoration: underline;
+    }
+    .comp-hero-section .cookie-btns {
+      display: flex;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .comp-hero-section .btn-dark {
+      background-color: var(--color-bg-dark);
+      color: var(--color-bg-main);
+      border: none;
+      border-radius: 50px;
+      padding: 12px 24px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .comp-hero-section .hero-container {
+      position: relative;
+      width: 100%;
+      height: 600px;
+      background-color: #e0e0e0;
+      margin-bottom: 16px;
+    }
+    .comp-hero-section .price-tag {
+      position: absolute;
+      bottom: 40px;
+      left: 40px;
+      background-color: rgba(17, 17, 17, 0.8);
+      color: var(--color-bg-main);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .comp-hero-section .price-tag-title {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .comp-hero-section .price-tag-price {
+      font-size: 40px;
+      font-weight: 700;
+    }
+    .comp-hero-section .hero-caption {
+      font-size: 12px;
+      color: var(--color-text-muted);
+      margin-bottom: 48px;
+    }
+    .comp-hero-section .design-cta {
+      max-width: 600px;
+    }
+    .comp-hero-section .design-cta h2 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--color-text-main);
+    }
+    .comp-hero-section .design-cta p {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+    @media (max-width: 768px) {
+      .comp-hero-section .cookie-banner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .comp-hero-section .hero-container {
+        height: 400px;
+      }
+      .comp-hero-section .price-tag {
+        bottom: 20px;
+        left: 20px;
+        padding: 16px;
+      }
+      .comp-hero-section .price-tag-price {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <div class="cookie-banner">
+    <div>
+      IKEA US and our digital partners use cookies on this site. Some are strictly necessary to run the site and others are used for measuring site usage, enabling personalization and for advertising, marketing, and social media. View our <a href="#">Privacy Policy</a>, <a href="#">California Notice at Collection</a>, and <a href="#">Cookie Policy</a> for more information.
+    </div>
+    <div class="cookie-btns">
+      <button class="btn-dark">Your privacy choices</button>
+      <button class="btn-dark">OK</button>
+    </div>
+  </div>
+
+  <div class="hero-container">
+    <div class="price-tag">
+      <span class="price-tag-title">SEKTION/TISTORP</span>
+      <span class="price-tag-price">$9,575.98</span>
+    </div>
+  </div>
+  
+  <div class="hero-caption">
+    Price includes total kitchen including kitchen furniture and fittings, countertops and wall panels, lighting, home appliances. Excludes accessories and other room furniture. Book an appointment for a personalized quote.
+  </div>
+
+  <div class="design-cta">
+    <h2>Design your dream kitchen</h2>
+    <p>Transform your dream kitchen into reality with IKEA! Explore our wide selection of materials, colors, finishes and styles to create a space that's uniquely yours.</p>
+    <button class="btn-dark">Book a free kitchen appointment</button>
+  </div>
+</div>

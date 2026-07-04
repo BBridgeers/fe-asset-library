@@ -1,0 +1,261 @@
+<!--
+  Asset ID: product-grid-2208
+  Name: 6. Product Carousel (Dining Sets)
+  Category: Product Grid
+  Vertical: Kitchen & Bath Remodeling
+  Position: Mid page
+  Conversion: Direct Response, Shopping
+  Tags: horizontal-scroll, product-cards, add-to-cart
+  Reusability: High
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-product-carousel">
+  <style>
+    .comp-product-carousel {
+      --bg-main: #ffffff;
+      --text-main: #111111;
+      --text-muted: #484848;
+      --accent-blue: #0058a3;
+      --status-green: #0a8a00;
+      --border-color: #dfdfdf;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 16px 40px;
+      background-color: var(--bg-main);
+    }
+    .comp-product-carousel h2 {
+      font-size: 21px;
+      font-weight: 700;
+      margin: 0 0 12px 0;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+    .comp-product-carousel .intro-text {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin: 0 0 24px 0;
+    }
+    .comp-product-carousel .carousel {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 16px;
+      margin: 0 -16px;
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+    .comp-product-carousel .carousel::-webkit-scrollbar {
+      display: none;
+    }
+    .comp-product-carousel .product-card {
+      flex: 0 0 240px;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-product-carousel .product-image {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: contain;
+      margin-bottom: 12px;
+    }
+    .comp-product-carousel .product-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 4px 0;
+    }
+    .comp-product-carousel .product-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0 0 8px 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .comp-product-carousel .product-price {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 8px 0;
+      display: flex;
+      align-items: flex-start;
+    }
+    .comp-product-carousel .product-price span {
+      font-size: 12px;
+      margin-top: 4px;
+    }
+    .comp-product-carousel .product-rating {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    .comp-product-carousel .product-rating svg {
+      width: 12px;
+      height: 12px;
+      fill: var(--text-main);
+    }
+    .comp-product-carousel .product-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .comp-product-carousel .btn-add {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--accent-blue);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .comp-product-carousel .btn-add svg {
+      width: 20px;
+      height: 20px;
+      fill: #ffffff;
+    }
+    .comp-product-carousel .btn-fav {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+    }
+    .comp-product-carousel .btn-fav svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: var(--text-main);
+      stroke-width: 2;
+    }
+    .comp-product-carousel .availability {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    .comp-product-carousel .status-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .comp-product-carousel .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--status-green);
+    }
+    .comp-product-carousel .variants {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .comp-product-carousel .variant-thumbs {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .comp-product-carousel .variant-thumbs img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+      border: 1px solid transparent;
+    }
+    .comp-product-carousel .variant-thumbs img.active {
+      border-color: var(--text-main);
+    }
+    .comp-product-carousel .shop-all-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      margin-top: 24px;
+    }
+    .comp-product-carousel .shop-all-link svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--text-main);
+    }
+  </style>
+
+  <h2>A perfect match for any dining space, from cozy to grand</h2>
+  <p class="intro-text">These dining favorites bring people together, whether it's pancakes at sunrise or pasta at midnight.</p>
+
+  <div class="carousel">
+    <!-- Product 1 -->
+    <div class="product-card">
+      <img src="/images/hagernas-dining-set.jpg" alt="Pine dining table and 4 chairs" class="product-image">
+      <h3 class="product-title">HÄGERNÄS</h3>
+      <p class="product-desc">Table and 4 chairs, pine</p>
+      <div class="product-price"><span>$</span>259<span>.99</span></div>
+      <div class="product-rating">
+        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        (449)
+      </div>
+      <div class="product-actions">
+        <button class="btn-add"><svg viewBox="0 0 24 24"><path d="M19 6h-2c0-2.76-2.24-5-5-5S7 3.24 7 6H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-7-3c1.66 0 3 1.34 3 3H9c0-1.66 1.34-3 3-3zm7 17H5V8h14v12z"/><path d="M11 14H9v2h2v-2zm4 0h-2v2h2v-2z"/></svg></button>
+        <button class="btn-fav"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+      </div>
+      <div class="availability">
+        <div class="status-item"><span class="dot"></span> Available for delivery</div>
+        <div class="status-item"><span class="dot"></span> In stock in Stoughton, MA</div>
+      </div>
+      <div class="variants">
+        More options
+        <div class="variant-thumbs">
+          <img src="/images/hagernas-thumb-1.jpg" alt="Pine" class="active">
+          <img src="/images/hagernas-thumb-2.jpg" alt="Dark wood">
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <img src="/images/norden-dining-set.jpg" alt="Birch dining table and chairs" class="product-image">
+      <h3 class="product-title">NORDEN / RÖNNINGE</h3>
+      <p class="product-desc">Table and 2 chairs, birch/birch veneer, 10 1/4...</p>
+      <div class="product-price"><span>$</span>549<span>.99</span></div>
+      <div class="product-actions" style="margin-top: 32px;">
+        <button class="btn-add"><svg viewBox="0 0 24 24"><path d="M19 6h-2c0-2.76-2.24-5-5-5S7 3.24 7 6H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-7-3c1.66 0 3 1.34 3 3H9c0-1.66 1.34-3 3-3zm7 17H5V8h14v12z"/><path d="M11 14H9v2h2v-2zm4 0h-2v2h2v-2z"/></svg></button>
+        <button class="btn-fav"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+      </div>
+      <div class="availability">
+        <div class="status-item"><span class="dot"></span> Available for delivery</div>
+      </div>
+      <div class="variants">
+        More options
+        <div class="variant-thumbs">
+          <img src="/images/norden-thumb-1.jpg" alt="Birch" class="active">
+          <img src="/images/norden-thumb-2.jpg" alt="Green">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="shop-all-link">
+    Shop all dining room sets
+    <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+  </a>
+</div>

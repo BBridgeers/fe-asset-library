@@ -1,0 +1,93 @@
+<!--
+  Asset ID: navigation-2155
+  Name: Accordion Toggle
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: interaction
+  Tags: accordion, toggle, collapsible, interactive
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #111111`, `--color-border: #dfdfdf`
+  - Spacing: `--padding-y: 24px`
+  - Typography: `--font-size: 18px`, `--font-weight: 700`, `--line-height: 22.5px`, `--letter-spacing: -0.214286px`
+  ---
+  ## Page: Button-Default-Medium-1.Png
+-->
+
+<div class="comp-accordion-toggle">
+  <style>
+    .comp-accordion-toggle {
+      /* Design Tokens */
+      --color-text: #111111;
+      --color-border: #dfdfdf;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size: 18px;
+      --font-weight: 700;
+      --line-height: 22.5px;
+      --letter-spacing: -0.214286px;
+      --padding-y: 24px;
+      
+      width: 100%;
+      font-family: var(--font-family);
+      box-sizing: border-box;
+    }
+    
+    .comp-accordion-toggle *, .comp-accordion-toggle *::before, .comp-accordion-toggle *::after {
+      box-sizing: inherit;
+    }
+    
+    .comp-accordion-toggle .toggle-button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: var(--padding-y) 0;
+      background: transparent;
+      border: none;
+      border-top: 1px solid var(--color-border);
+      cursor: pointer;
+      color: var(--color-text);
+      text-align: left;
+      outline: none;
+      transition: color 0.2s ease;
+    }
+    
+    .comp-accordion-toggle .toggle-button:hover .toggle-text {
+      text-decoration: underline;
+    }
+    
+    .comp-accordion-toggle .toggle-button:focus-visible {
+      outline: 2px solid var(--color-text);
+      outline-offset: 2px;
+    }
+    
+    .comp-accordion-toggle .toggle-text {
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      line-height: var(--line-height);
+      letter-spacing: var(--letter-spacing);
+      margin: 0;
+    }
+    
+    .comp-accordion-toggle .toggle-icon {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+      flex-shrink: 0;
+      margin-left: 16px;
+    }
+  </style>
+  
+  <button class="toggle-button" aria-expanded="true">
+    <span class="toggle-text">Kitchen deals and offers</span>
+    <svg class="toggle-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M12 8.00001L20.0001 16L18.5859 17.4142L12 10.8284L5.41426 17.4142L4.00005 16L12 8.00001Z"></path>
+    </svg>
+  </button>
+</div>

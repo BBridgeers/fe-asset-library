@@ -1,0 +1,89 @@
+<!--
+  Asset ID: navigation-2202
+  Name: Search Input
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: navigation
+  Tags: search-bar, input-field, rounded, icon
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f5f5f5`, `--text-color: #484848`, `--bg-hover: #dfdfdf`
+  - Spacing: `--height: 48px`, `--padding-x: 16px`, `--gap: 12px`
+  - Typography: `--font-size: 16px`, `--font-family: 'Noto IKEA', Arial, sans-serif`
+  - Border: `--border-radius: 50px`
+  ---
+  ## Page: Mobile-Dark.Png
+  Here are the reconstructed HTML components for the provided webpage screenshot. Each component is self-contained with scoped CSS, responsive design, and uses the specified design tokens.
+-->
+
+<div class="comp-search-input">
+  <style>
+    .comp-search-input {
+      /* Design Tokens */
+      --bg-color: #f5f5f5;
+      --bg-hover: #dfdfdf;
+      --text-color: #484848;
+      --font-family: 'Noto IKEA', Arial, sans-serif;
+      --font-size: 16px;
+      --border-radius: 50px;
+      --height: 48px;
+      --padding-x: 16px;
+      --icon-size: 20px;
+      --gap: 12px;
+
+      display: flex;
+      align-items: center;
+      background-color: var(--bg-color);
+      border-radius: var(--border-radius);
+      height: var(--height);
+      padding: 0 var(--padding-x);
+      font-family: var(--font-family);
+      color: var(--text-color);
+      width: 100%;
+      box-sizing: border-box;
+      transition: background-color 0.2s ease;
+      cursor: text;
+    }
+
+    .comp-search-input:hover {
+      background-color: var(--bg-hover);
+    }
+
+    .comp-search-input svg {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      flex-shrink: 0;
+      margin-right: var(--gap);
+      color: var(--text-color);
+    }
+
+    .comp-search-input input {
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: var(--font-size);
+      color: inherit;
+      width: 100%;
+      outline: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .comp-search-input input::placeholder {
+      color: var(--text-color);
+      opacity: 1;
+    }
+  </style>
+  
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle>
+    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+  </svg>
+  <input type="text" placeholder="What are you looking for?" aria-label="Search">
+</div>

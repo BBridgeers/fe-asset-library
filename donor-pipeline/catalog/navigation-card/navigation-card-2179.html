@@ -1,0 +1,115 @@
+<!--
+  Asset ID: navigation-card-2179
+  Name: Category Promo Card
+  Category: Navigation Card
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation
+  Tags: category-link, modular-systems, card, light-theme
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f5f5f5`, `--text-primary: #111111`, `--text-secondary: #484848`
+  - Spacing: `padding: 48px 40px`, `margin-bottom: 20px`, `margin-bottom: 40px`
+  - Typography: `font-size: 40px`, `font-weight: 700`, `font-size: 18px`, `font-weight: 400`
+  ---
+  ## Page: Card-Default-Xl-0.Png
+-->
+
+<div class="comp-category-promo-card">
+  <style>
+    .comp-category-promo-card {
+      --bg-color: #f5f5f5;
+      --text-primary: #111111;
+      --text-secondary: #484848;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 48px 40px;
+      font-family: var(--font-family);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      box-sizing: border-box;
+      width: 100%;
+    }
+
+    .comp-category-promo-card .content-wrapper {
+      max-width: 520px;
+    }
+
+    .comp-category-promo-card .title {
+      color: var(--text-primary);
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 20px 0;
+      letter-spacing: -1.39px;
+    }
+
+    .comp-category-promo-card .description {
+      color: var(--text-secondary);
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 1.5;
+      margin: 0 0 40px 0;
+    }
+
+    .comp-category-promo-card .action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: 1px solid var(--text-primary);
+      background-color: transparent;
+      cursor: pointer;
+      padding: 0;
+      transition: background-color 0.2s ease;
+      color: var(--text-primary);
+    }
+
+    .comp-category-promo-card .action-btn:hover {
+      background-color: rgba(17, 17, 17, 0.05);
+    }
+
+    .comp-category-promo-card .action-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-category-promo-card {
+        padding: 32px 24px;
+      }
+      .comp-category-promo-card .title {
+        font-size: 32px;
+        margin-bottom: 16px;
+        letter-spacing: -0.5px;
+      }
+      .comp-category-promo-card .description {
+        font-size: 16px;
+        margin-bottom: 32px;
+      }
+      .comp-category-promo-card .action-btn {
+        width: 48px;
+        height: 48px;
+      }
+    }
+  </style>
+  <div class="content-wrapper">
+    <h2 class="title">Kitchenettes</h2>
+    <p class="description">Smart modular systems that fit your space, style, and everyday life.</p>
+    <button class="action-btn" aria-label="Explore Kitchenettes">
+      <svg focusable="false" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M20.0001 11.9998L14.0001 5.99976L12.5859 7.41397L16.1717 10.9998H4V12.9998H16.1717L12.5859 16.5855L14.0001 17.9998L20.0001 11.9998Z"></path>
+      </svg>
+    </button>
+  </div>
+</div>

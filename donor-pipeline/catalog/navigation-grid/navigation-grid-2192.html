@@ -1,0 +1,135 @@
+<!--
+  Asset ID: navigation-grid-2192
+  Name: Category Header & Grid
+  Category: Navigation Grid
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: navigation
+  Tags: category-grid, visual-navigation
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-category-header">
+  <style>
+    .comp-category-header {
+      --color-text: #111111;
+      --color-bg-card: #f5f5f5;
+      --color-bg-card-hover: #dfdfdf;
+      --font-sans: system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 24px 5%;
+    }
+
+    .comp-category-header h1 {
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--color-text);
+      margin: 0 0 32px 0;
+      letter-spacing: -1px;
+    }
+
+    .comp-category-header .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 16px;
+    }
+
+    @media (min-width: 1024px) {
+      .comp-category-header .category-grid {
+        grid-template-columns: repeat(8, 1fr);
+      }
+    }
+
+    .comp-category-header .category-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-bg-card);
+      padding: 16px 8px;
+      text-decoration: none;
+      color: var(--color-text);
+      text-align: center;
+      transition: background-color 0.2s ease;
+      min-height: 120px;
+    }
+
+    .comp-category-header .category-card:hover {
+      background-color: var(--color-bg-card-hover);
+    }
+
+    .comp-category-header .category-card img {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      margin-bottom: 12px;
+    }
+
+    .comp-category-header .category-card span {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .comp-category-header .icon-circle {
+      width: 48px;
+      height: 48px;
+      background-color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+  </style>
+
+  <h1>Kitchen</h1>
+
+  <div class="category-grid">
+    <a href="#" class="category-card">
+      <div class="icon-circle">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"></path></svg>
+      </div>
+      <span>Rooms</span>
+    </a>
+    <a href="#" class="category-card">
+      <img src="/images/cat-kitchen-systems.jpg" alt="Kitchen systems" />
+      <span>Kitchen systems</span>
+    </a>
+    <a href="#" class="category-card">
+      <img src="/images/cat-kitchen-cabinets.jpg" alt="Kitchen cabinets" />
+      <span>Kitchen cabinets</span>
+    </a>
+    <a href="#" class="category-card">
+      <img src="/images/cat-kitchen-countertops.jpg" alt="Kitchen countertops" />
+      <span>Kitchen countertops</span>
+    </a>
+    <a href="#" class="category-card">
+      <img src="/images/cat-kitchen-appliances.jpg" alt="Kitchen appliances" />
+      <span>Kitchen appliances</span>
+    </a>
+    <a href="#" class="category-card">
+      <img src="/images/cat-kitchen-organization.jpg" alt="Kitchen cabinet & drawer organization" />
+      <span>Kitchen cabinet &<br>drawer organization</span>
+    </a>
+    <a href="#" class="category-card">
+      <img src="/images/cat-kitchen-wall.jpg" alt="Kitchen organization & wall storage" />
+      <span>Kitchen organization<br>& wall storage</span>
+    </a>
+    <a href="#" class="category-card">
+      <img src="/images/cat-kitchen-islands.jpg" alt="Kitchen islands & carts" />
+      <span>Kitchen islands<br>& carts</span>
+    </a>
+  </div>
+</div>

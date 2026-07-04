@@ -1,0 +1,77 @@
+<!--
+  Asset ID: navigation-2167
+  Name: Navigation Subtle Button
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: Header / Navigation Bar
+  Conversion: navigation
+  Tags: button, subtle, navigation, link, interactive
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #111111`, `--color-bg-hover: #f5f5f5`, `--color-bg-pressed: #dfdfdf`
+  - Spacing: `padding: 10px 16px`
+  - Typography: `font-size: 14px`, `font-weight: 700`, `font-family: 'Noto IKEA', sans-serif`
+  - Border Radius: `--radius: 64px`
+  ---
+  ## Page: Button-Subtle-1.Png
+-->
+
+<div class="comp-navigation-subtle-button">
+  <style>
+    .comp-navigation-subtle-button {
+      /* Design Tokens */
+      --color-text: #111111;
+      --color-bg-hover: #f5f5f5;
+      --color-bg-pressed: #dfdfdf;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size: 14px;
+      --font-weight: 700;
+      --line-height: 1.5;
+      --radius: 64px;
+      --spacing-x: 16px;
+      --spacing-y: 10px;
+      --transition-speed: 0.2s;
+      
+      display: inline-flex;
+    }
+
+    .comp-navigation-subtle-button .subtle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--spacing-y) var(--spacing-x);
+      background-color: transparent;
+      color: var(--color-text);
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      line-height: var(--line-height);
+      text-decoration: none;
+      border: none;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background-color var(--transition-speed) ease;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .comp-navigation-subtle-button .subtle-btn:hover,
+    .comp-navigation-subtle-button .subtle-btn:focus {
+      background-color: var(--color-bg-hover);
+      outline: none;
+    }
+
+    .comp-navigation-subtle-button .subtle-btn:active {
+      background-color: var(--color-bg-pressed);
+    }
+  </style>
+  
+  <button class="subtle-btn" type="button">
+    Products
+  </button>
+</div>

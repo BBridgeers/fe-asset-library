@@ -1,0 +1,97 @@
+<!--
+  Asset ID: navigation,-promotional-banner-2191
+  Name: Breadcrumbs & Promo Banner
+  Category: Navigation, Promotional Banner
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: navigation, awareness
+  Tags: breadcrumbs, promo-banner, info-alert
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-breadcrumbs-promo">
+  <style>
+    .comp-breadcrumbs-promo {
+      --color-text: #111111;
+      --color-text-light: #484848;
+      --color-bg-banner: #f5f5f5;
+      --color-accent: #0058a3;
+      --font-sans: system-ui, -apple-system, sans-serif;
+      --spacing-md: 16px;
+      --spacing-lg: 24px;
+      
+      font-family: var(--font-sans);
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: var(--spacing-lg) 5%;
+    }
+
+    .comp-breadcrumbs-promo .breadcrumbs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--color-text-light);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .comp-breadcrumbs-promo .breadcrumbs a {
+      color: var(--color-text-light);
+      text-decoration: none;
+    }
+
+    .comp-breadcrumbs-promo .breadcrumbs a:hover {
+      text-decoration: underline;
+    }
+
+    .comp-breadcrumbs-promo .breadcrumbs span {
+      color: var(--color-text);
+    }
+
+    .comp-breadcrumbs-promo .promo-banner {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background-color: var(--color-bg-banner);
+      padding: var(--spacing-md);
+      border-left: 4px solid var(--color-accent);
+      font-size: 14px;
+      color: var(--color-text);
+      line-height: 1.5;
+    }
+
+    .comp-breadcrumbs-promo .promo-banner a {
+      color: var(--color-text);
+      text-decoration: underline;
+      font-weight: 700;
+    }
+
+    .comp-breadcrumbs-promo .icon {
+      width: 20px;
+      height: 20px;
+      fill: var(--color-accent);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+  </style>
+
+  <div class="breadcrumbs">
+    <a href="#">Rooms</a>
+    <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="M9.29 15.88L13.17 12 9.29 8.12c-.39-.39-.39-1.02 0-1.41.39-.39 1.02-.39 1.41 0l4.59 4.59c.39.39.39 1.02 0 1.41L10.7 17.29c-.39.39-1.02.39-1.41 0-.38-.39-.39-1.03 0-1.41z"></path></svg>
+    <span>Kitchen</span>
+  </div>
+
+  <div class="promo-banner">
+    <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"></path></svg>
+    <div>
+      Thinking about your dream kitchen? <a href="#">Book an appointment with a kitchen expert or call us at 1-888-888-4532 to get started.</a>
+    </div>
+  </div>
+</div>
