@@ -1,0 +1,75 @@
+<!--
+  Asset ID: button-0580
+  Name: Button - Log In
+  Category: Button
+  Vertical: Accounting & CPA Firms
+  Position: Isolated Component
+  Conversion: navigation, direct-response
+  Tags: button, login, primary-action, interactive
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--btn-bg-default: rgb(114, 36, 108)`, `--btn-bg-hover: rgb(137, 34, 101)`, `--btn-text-color: #ffffff`
+  - Spacing: `height: 40px`, `min-width: 140px`, `padding: 0 24px`
+  - Typography: `font-size: 16px`, `font-family: 'Roboto', sans-serif`
+  - Borders: `border-radius: 4px`
+  ---
+  ## Page: Button-Default-Medium-1.Png
+-->
+
+<div class="comp-button-login">
+  <style>
+    .comp-button-login {
+      --btn-bg-default: rgb(114, 36, 108);
+      --btn-bg-hover: rgb(137, 34, 101);
+      --btn-bg-focus: rgb(152, 32, 96);
+      --btn-text-color: #ffffff;
+      --btn-font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      --btn-border-radius: 4px;
+      --btn-height: 40px;
+      --btn-min-width: 140px;
+      
+      display: inline-block;
+    }
+
+    .comp-button-login .login-btn {
+      background-color: var(--btn-bg-default);
+      color: var(--btn-text-color);
+      font-family: var(--btn-font-family);
+      font-size: 16px;
+      font-weight: 400;
+      border: 1px solid var(--btn-bg-default);
+      border-radius: var(--btn-border-radius);
+      min-width: var(--btn-min-width);
+      height: var(--btn-height);
+      padding: 0 24px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-sizing: border-box;
+    }
+
+    .comp-button-login .login-btn:hover {
+      background-color: var(--btn-bg-hover);
+      border-color: var(--btn-bg-hover);
+    }
+
+    .comp-button-login .login-btn:focus {
+      background-color: var(--btn-bg-focus);
+      border-color: var(--btn-bg-focus);
+      outline: 2px solid var(--btn-bg-focus);
+      outline-offset: 2px;
+    }
+  </style>
+  
+  <button class="login-btn" type="button">
+    Log in
+  </button>
+</div>

@@ -1,0 +1,115 @@
+<!--
+  Asset ID: header-0751
+  Name: Main Navigation Header
+  Category: Header
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation
+  Tags: mobile-responsive, logo, search
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header">
+  <style>
+    .comp-header {
+      --bg: #ffffff;
+      --text: #000000;
+      --primary: #f26924;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg);
+      font-family: var(--font-sans);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .comp-header .left-group {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .comp-header .icon-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+    }
+    .comp-header .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .comp-header .logo-mark {
+      width: 0;
+      height: 0;
+      border-left: 12px solid transparent;
+      border-right: 12px solid transparent;
+      border-bottom: 20px solid var(--primary);
+      position: relative;
+    }
+    .comp-header .logo-mark::after {
+      content: '';
+      position: absolute;
+      top: 4px;
+      left: -6px;
+      width: 0;
+      height: 0;
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-bottom: 10px solid var(--text);
+    }
+    .comp-header .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .comp-header .logo-sub {
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 2px;
+    }
+  </style>
+  
+  <div class="left-group">
+    <button class="icon-btn" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+    <a href="#" class="logo">
+      <div class="logo-mark"></div>
+      <div class="logo-text">
+        <span>ANDERSEN WINDOWS</span>
+        <span class="logo-sub">WINDOWS & DOORS</span>
+      </div>
+    </a>
+  </div>
+  
+  <button class="icon-btn" aria-label="Search">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="8"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+  </button>
+</div>

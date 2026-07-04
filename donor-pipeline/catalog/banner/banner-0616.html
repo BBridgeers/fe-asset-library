@@ -1,0 +1,88 @@
+<!--
+  Asset ID: banner-0616
+  Name: Login Prompt Banner
+  Category: Banner
+  Vertical: Accounting & CPA Firms
+  Position: mid page
+  Conversion: lead-gen
+  Tags: login-prompt, thin-banner
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-login-banner">
+  <style>
+    .comp-login-banner {
+      --bg-color: #fcfcfc;
+      --border-color: #eaeaea;
+      --text-color: #333333;
+      --primary: #72246c;
+      --primary-hover: #892265;
+      --bg-white: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 16px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .comp-login-banner .message {
+      font-size: 14px;
+      color: var(--text-color);
+      margin: 0;
+    }
+
+    .comp-login-banner .actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .comp-login-banner .btn {
+      padding: 8px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: all 0.2s;
+    }
+
+    .comp-login-banner .btn-primary {
+      background-color: var(--primary);
+      color: var(--bg-white);
+      border: 1px solid var(--primary);
+    }
+
+    .comp-login-banner .btn-primary:hover {
+      background-color: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .comp-login-banner .btn-outline {
+      background-color: var(--bg-white);
+      color: var(--primary);
+      border: 1px solid var(--border-color);
+    }
+
+    .comp-login-banner .btn-outline:hover {
+      border-color: var(--primary);
+    }
+  </style>
+
+  <p class="message">There's more to see when you sign in to Organization.com</p>
+  <div class="actions">
+    <a href="#" class="btn btn-primary">Log in</a>
+    <a href="#" class="btn btn-outline">Register</a>
+  </div>
+</div>

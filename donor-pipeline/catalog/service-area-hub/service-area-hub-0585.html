@@ -1,0 +1,163 @@
+<!--
+  Asset ID: service-area-hub-0585
+  Name: Service Grid (How we help)
+  Category: Service Area Hub
+  Vertical: Accounting & CPA Firms
+  Position: Mid page
+  Conversion: education, navigation
+  Tags: grid-layout, service-cards, icon-cards
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-service-grid">
+  <style>
+    .comp-service-grid {
+      --text-dark: #333333;
+      --text-light: #666666;
+      --bg-card: #ffffff;
+      --border-color: #eaeaea;
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 80px 24px;
+      background-color: #ffffff;
+      text-align: center;
+    }
+
+    .comp-service-grid .section-header {
+      max-width: 800px;
+      margin: 0 auto 48px;
+    }
+    .comp-service-grid .section-title {
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+    }
+    .comp-service-grid .section-desc {
+      font-size: 16px;
+      color: var(--text-light);
+      line-height: 1.5;
+    }
+
+    .comp-service-grid .grid-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .comp-service-grid .service-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      text-align: left;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+    }
+    .comp-service-grid .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .comp-service-grid .card-image {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    .comp-service-grid .card-content {
+      flex: 1;
+    }
+    .comp-service-grid .card-title {
+      font-size: 18px;
+      font-weight: bold;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+    .comp-service-grid .card-desc {
+      font-size: 14px;
+      color: var(--text-light);
+      line-height: 1.4;
+    }
+
+    @media (max-width: 768px) {
+      .comp-service-grid .grid-container {
+        grid-template-columns: 1fr;
+      }
+      .comp-service-grid .service-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .comp-service-grid .card-image {
+        width: 100%;
+        height: 160px;
+        max-width: 200px;
+      }
+    }
+  </style>
+
+  <div class="section-header">
+    <h2 class="section-title">How we help you and the profession evolve</h2>
+    <p class="section-desc">We empower accounting and finance professionals to adapt, grow, and lead through our lineup of conferences, courses and guides.</p>
+  </div>
+
+  <div class="grid-container">
+    <div class="service-card">
+      <img src="/images/service-audit.jpg" alt="Audit files" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Audit & Assurance</h3>
+        <p class="card-desc">Maintain trust in audit and attestation practices</p>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="/images/service-tax.jpg" alt="Calculator and tax forms" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Tax</h3>
+        <p class="card-desc">Access guidance and insights on tax developments</p>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="/images/service-management.jpg" alt="Professionals in a meeting" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Management Accounting & Finance</h3>
+        <p class="card-desc">Enhance corporate finance strategy</p>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="/images/service-leadership.jpg" alt="Business leader" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">People, Leadership, & Advancement</h3>
+        <p class="card-desc">Build leadership, management and coaching skills</p>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="/images/service-tech.jpg" alt="Abstract technology graphic" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Technology</h3>
+        <p class="card-desc">Get AI, data analysis, and cybersecurity learning</p>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="/images/service-practice.jpg" alt="Network graphic" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Firm Practice Management</h3>
+        <p class="card-desc">Manage talent, grow services and adapt today</p>
+      </div>
+    </div>
+  </div>
+</div>

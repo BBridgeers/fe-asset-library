@@ -1,0 +1,136 @@
+<!--
+  Asset ID: feature-callout-0595
+  Name: Reconnect Section
+  Category: Feature Callout
+  Vertical: Accounting & CPA Firms
+  Position: mid page
+  Conversion: lead-gen, retention
+  Tags: split-background, overlay-card
+  Reusability: low
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-reconnect-section">
+  <style>
+    .comp-reconnect-section {
+      --primary-purple: #72246c;
+      --text-dark: #282937;
+      --text-light: #555555;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: relative;
+      display: flex;
+      min-height: 500px;
+    }
+
+    .comp-reconnect-section * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .comp-reconnect-section .bg-left {
+      flex: 1;
+      background: linear-gradient(135deg, #1e88e5 0%, #0288d1 100%);
+    }
+
+    .comp-reconnect-section .bg-right {
+      flex: 1;
+      background-image: url('https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&q=80&w=1000&h=600'); /* Placeholder for geometric pattern */
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    
+    /* Simulating the geometric pattern overlay */
+    .comp-reconnect-section .bg-right::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.8);
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .comp-reconnect-section .container {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      padding: 0 40px;
+    }
+
+    .comp-reconnect-section .card {
+      background: white;
+      padding: 60px 50px;
+      max-width: 450px;
+      border-radius: 4px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      z-index: 2;
+    }
+
+    .comp-reconnect-section h2 {
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .comp-reconnect-section p {
+      font-size: 16px;
+      color: var(--text-light);
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .comp-reconnect-section .btn {
+      display: inline-block;
+      background-color: var(--primary-purple);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background-color 0.2s;
+    }
+
+    .comp-reconnect-section .btn:hover {
+      background-color: #892265;
+    }
+
+    @media (max-width: 768px) {
+      .comp-reconnect-section {
+        flex-direction: column;
+      }
+      .comp-reconnect-section .bg-left, .comp-reconnect-section .bg-right {
+        min-height: 300px;
+      }
+      .comp-reconnect-section .container {
+        position: relative;
+        padding: 40px 20px;
+        justify-content: center;
+      }
+      .comp-reconnect-section .card {
+        margin-top: -150px; /* Pull up over the background */
+      }
+    }
+  </style>
+
+  <div class="bg-left"></div>
+  <div class="bg-right"></div>
+
+  <div class="container">
+    <div class="card">
+      <h2>Let's get you reconnected. Rejoin today; support is available.</h2>
+      <p>If you've missed the AICPA renewal deadline for 2026, your membership or subscription is now lapsed. We're here to help you reconnect to the community; personalised support options are also available if circumstances make rejoining difficult.</p>
+      <a href="#" class="btn">Contact us today</a>
+    </div>
+  </div>
+</div>

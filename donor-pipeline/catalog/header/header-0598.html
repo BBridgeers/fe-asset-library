@@ -1,0 +1,285 @@
+<!--
+  Asset ID: header-0598
+  Name: Global Header
+  Category: Header
+  Vertical: Accounting & CPA Firms
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: mobile-responsive, sticky-bar, search-bar
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-global-header">
+  <style>
+    .comp-global-header {
+      --primary: #72246c;
+      --primary-hover: #892265;
+      --bg-top: #72246c;
+      --bg-main: #ffffff;
+      --bg-nav: #f8f8f8;
+      --text-dark: #333333;
+      --text-light: #ffffff;
+      --border-color: #e0e0e0;
+      font-family: Roboto, system-ui, -apple-system, sans-serif;
+      width: 100%;
+    }
+
+    /* Top Utility Bar (Desktop Only) */
+    .comp-global-header .top-bar {
+      background-color: var(--bg-top);
+      color: var(--text-light);
+      font-size: 12px;
+      padding: 8px 24px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 24px;
+    }
+    .comp-global-header .top-bar-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .comp-global-header .top-bar-item svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    /* Main Header Area */
+    .comp-global-header .main-header {
+      background-color: var(--bg-main);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .comp-global-header .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .comp-global-header .hamburger {
+      display: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .comp-global-header .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--primary);
+    }
+    .comp-global-header .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .comp-global-header .logo svg {
+      width: 32px;
+      height: 32px;
+      fill: var(--primary);
+    }
+
+    /* Search Bar */
+    .comp-global-header .search-container {
+      flex: 1;
+      max-width: 500px;
+      margin: 0 24px;
+      position: relative;
+    }
+    .comp-global-header .search-input {
+      width: 100%;
+      padding: 10px 16px 10px 40px;
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      font-size: 14px;
+      outline: none;
+    }
+    .comp-global-header .search-input:focus {
+      border-color: var(--primary);
+    }
+    .comp-global-header .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      fill: #666;
+    }
+
+    /* Action Buttons */
+    .comp-global-header .actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .comp-global-header .btn {
+      padding: 8px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: all 0.2s;
+    }
+    .comp-global-header .btn-primary {
+      background-color: var(--primary);
+      color: var(--text-light);
+      border: 1px solid var(--primary);
+    }
+    .comp-global-header .btn-primary:hover {
+      background-color: var(--primary-hover);
+    }
+    .comp-global-header .btn-secondary {
+      background-color: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+    .comp-global-header .btn-secondary:hover {
+      background-color: #f9f0f8;
+    }
+    .comp-global-header .mobile-icons {
+      display: none;
+      gap: 16px;
+      align-items: center;
+    }
+    .comp-global-header .mobile-icons svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--primary);
+    }
+
+    /* Navigation Bar */
+    .comp-global-header .nav-bar {
+      background-color: var(--bg-main);
+      border-bottom: 1px solid var(--border-color);
+      padding: 0 24px;
+    }
+    .comp-global-header .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+    }
+    .comp-global-header .nav-item {
+      position: relative;
+    }
+    .comp-global-header .nav-link {
+      display: block;
+      padding: 16px 0;
+      color: var(--text-dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 400;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .comp-global-header .nav-link:hover {
+      color: var(--primary);
+    }
+    .comp-global-header .nav-link svg {
+      width: 10px;
+      height: 10px;
+      fill: currentColor;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .comp-global-header .top-bar,
+      .comp-global-header .search-container,
+      .comp-global-header .actions,
+      .comp-global-header .nav-bar {
+        display: none;
+      }
+      .comp-global-header .hamburger {
+        display: flex;
+      }
+      .comp-global-header .mobile-icons {
+        display: flex;
+      }
+      .comp-global-header .main-header {
+        padding: 16px;
+      }
+    }
+  </style>
+
+  <div class="top-bar">
+    <div class="top-bar-item">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.31-8.86c-1.77-.45-2.34-.94-2.34-1.67 0-.84.79-1.43 2.1-1.43 1.38 0 1.9.66 1.94 1.64h1.71c-.05-1.34-.87-2.57-2.49-2.97V5H10.9v1.69c-1.51.32-2.72 1.3-2.72 2.81 0 1.79 1.49 2.69 3.66 3.21 1.95.46 2.34 1.15 2.34 1.87 0 .53-.39 1.64-2.25 1.64-1.74 0-2.33-.89-2.41-1.76H7.73c.14 1.86 1.49 2.96 3.17 3.3V19h2.32v-1.67c1.67-.35 2.87-1.41 2.87-3.02 0-2.14-1.78-2.78-3.78-3.17z"/></svg>
+      Currency: US dollars ($)
+      <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="top-bar-item">
+      <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+      Cart
+    </div>
+    <div class="top-bar-item">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>
+      Help
+    </div>
+  </div>
+
+  <div class="main-header">
+    <div class="logo-area">
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <a href="#" class="logo">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 5.5l5.5 11h-11l5.5-11z"/></svg>
+        AICPA & AICPA
+      </a>
+    </div>
+
+    <div class="search-container">
+      <svg class="search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      <input type="text" class="search-input" placeholder="Search AICPA.com">
+    </div>
+
+    <div class="actions">
+      <a href="#" class="btn btn-primary">Log in</a>
+      <a href="#" class="btn btn-secondary">Register</a>
+    </div>
+
+    <div class="mobile-icons">
+      <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+    </div>
+  </div>
+
+  <div class="nav-bar">
+    <ul class="nav-list">
+      <li class="nav-item"><a href="#" class="nav-link">Membership <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Candidates <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Resources <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Learning <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Credentials <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Careers <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">News <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Engage365 <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">Local sites <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+      <li class="nav-item"><a href="#" class="nav-link">About <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a></li>
+    </ul>
+  </div>
+</div>

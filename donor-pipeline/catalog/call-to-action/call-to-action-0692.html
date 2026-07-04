@@ -1,0 +1,77 @@
+<!--
+  Asset ID: call-to-action-0692
+  Name: Request Quote Button
+  Category: Call to Action
+  Vertical: Window & Door Replacement
+  Position: Any
+  Conversion: lead-gen
+  Tags: button, cta, outline, pill-shape
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #f26924`, `--color-text: #000000`, `--color-bg: #ffffff`
+  - Spacing: `--padding-y: 8px`, `--padding-x: 24px`, `--border-width: 3px`
+  - Typography: `--font-size: 16px`, `--font-weight: 700`, `--font-sans: 'futura-pt', system-ui, -apple-system, sans-serif`
+  - Radius: `--radius-full: 50px`
+  ---
+  ## Page: Desktop-Dark.Png
+-->
+
+<div class="comp-request-quote-btn">
+  <style>
+    .comp-request-quote-btn {
+      /* Design Tokens */
+      --color-primary: #f26924;
+      --color-text: #000000;
+      --color-bg: #ffffff;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      --radius-full: 50px;
+      --border-width: 3px;
+      --padding-y: 8px;
+      --padding-x: 24px;
+      --font-size: 16px;
+      --font-weight: 700;
+      --transition-speed: 0.2s;
+    }
+
+    .comp-request-quote-btn .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--padding-y) var(--padding-x);
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      text-decoration: none;
+      border: var(--border-width) solid var(--color-primary);
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+      text-align: center;
+      white-space: nowrap;
+      line-height: 1.5;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-request-quote-btn .btn-outline:hover,
+    .comp-request-quote-btn .btn-outline:focus {
+      background-color: var(--color-primary);
+      color: var(--color-bg);
+      outline: none;
+    }
+    
+    .comp-request-quote-btn .btn-outline:active {
+      transform: translateY(1px);
+    }
+  </style>
+  
+  <a href="#request-quote" class="btn-outline" aria-label="Request a quote for services">
+    Request A Quote
+  </a>
+</div>

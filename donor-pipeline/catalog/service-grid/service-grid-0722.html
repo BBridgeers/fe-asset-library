@@ -1,0 +1,148 @@
+<!--
+  Asset ID: service-grid-0722
+  Name: [Core Values Grid]
+  Category: Service Grid
+  Vertical: Window & Door Replacement
+  Position: Mid page
+  Conversion: Trust-building
+  Tags: image-grid, core-values, pill-buttons
+  Reusability: Medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-core-values">
+  <style>
+    .comp-core-values {
+      --primary: #f26924;
+      --text-main: #000000;
+      --bg-light: #ffffff;
+      --font-heading: 'Futura PT', 'Futura', system-ui, sans-serif;
+      --font-body: 'Open Sans', system-ui, sans-serif;
+      font-family: var(--font-body);
+      padding: 0 5% 66px;
+      background-color: var(--bg-light);
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-core-values .section-title {
+      font-family: var(--font-heading);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 40px;
+    }
+    .comp-core-values .grid-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 48px 32px;
+    }
+    .comp-core-values .grid-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .comp-core-values .image-wrapper {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+    .comp-core-values .image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .comp-core-values h3 {
+      font-family: var(--font-heading);
+      font-size: 24px;
+      font-weight: 600;
+      margin: 0 0 16px 0;
+      color: var(--text-main);
+    }
+    .comp-core-values .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 24px;
+      border-radius: 65px;
+      border: 2px solid var(--primary);
+      background-color: transparent;
+      color: var(--text-main);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+    .comp-core-values .btn-pill:hover {
+      background-color: var(--text-main);
+      color: var(--bg-light);
+      border-color: var(--text-main);
+    }
+    .comp-core-values .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    @media (max-width: 768px) {
+      .comp-core-values .grid-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .comp-core-values .section-title {
+        font-size: 28px;
+      }
+    }
+  </style>
+  <h2 class="section-title">Turning possibility into reality</h2>
+  <div class="grid-container">
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80" alt="Worker installing window">
+      </div>
+      <h3>Quality</h3>
+      <a href="#" class="btn-pill">
+        We do what's right
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Worker inspecting material">
+      </div>
+      <h3>Innovation</h3>
+      <a href="#" class="btn-pill">
+        We imagine what's possible
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=800&q=80" alt="Diverse team of employees">
+      </div>
+      <h3>ANDERSEN WINDOWS Culture</h3>
+      <a href="#" class="btn-pill">
+        We're stronger together
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Employee volunteering">
+      </div>
+      <h3>Community</h3>
+      <a href="#" class="btn-pill">
+        We support our communities
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

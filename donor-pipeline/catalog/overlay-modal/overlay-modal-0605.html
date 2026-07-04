@@ -1,0 +1,77 @@
+<!--
+  Asset ID: overlay-modal-0605
+  Name: Assist Modal
+  Category: Overlay Modal
+  Vertical: Accounting & CPA Firms
+  Position: Top
+  Conversion: direct-response, navigation
+  Tags: modal, chat-prompt, sticky-top
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-assist-modal">
+  <style>
+    .comp-assist-modal {
+      --primary: #72246c;
+      --text-dark: #000000;
+      --bg-white: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-white);
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+      border-bottom: 1px solid #eaeaea;
+    }
+    .comp-assist-modal .close-btn {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: none;
+      border: none;
+      font-size: 24px;
+      color: #999;
+      cursor: pointer;
+      padding: 5px;
+      line-height: 1;
+    }
+    .comp-assist-modal h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--text-dark);
+    }
+    .comp-assist-modal p {
+      margin: 0 0 24px;
+      font-size: 15px;
+      color: #555;
+      line-height: 1.5;
+    }
+    .comp-assist-modal .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 12px 32px;
+      font-size: 15px;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: 500;
+      transition: background-color 0.2s ease;
+    }
+    .comp-assist-modal .btn-primary:hover {
+      background-color: #892265;
+    }
+  </style>
+  <button class="close-btn" aria-label="Close">&times;</button>
+  <h2>Let us assist you</h2>
+  <p>Browse our quick answers, or chat with an<br>Advisor</p>
+  <a href="#" class="btn-primary">Start chat</a>
+</div>

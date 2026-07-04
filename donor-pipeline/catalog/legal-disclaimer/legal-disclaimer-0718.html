@@ -1,0 +1,88 @@
+<!--
+  Asset ID: legal-disclaimer-0718
+  Name: Footnote Disclaimer
+  Category: Legal Disclaimer
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: credibility
+  Tags: footnote, legal, small-print, survey-source
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text-muted: #686869`, `--color-bg: #ffffff`
+  - Typography: `font-family: "futura-pt"`, `font-size: 12px`, `line-height: 15.6px`, `font-size (sup): 10.5px`
+  - Spacing: `padding: 24px 20px` (inferred container spacing for typical layout)
+  ---
+  ## Page: Home
+-->
+
+<div class="comp-footnote-disclaimer">
+  <style>
+    .comp-footnote-disclaimer {
+      /* Colors */
+      --color-text-muted: #686869;
+      --color-bg: #ffffff;
+      
+      /* Typography */
+      --font-sans: "futura-pt", system-ui, -apple-system, sans-serif;
+      --font-size-base: 12px;
+      --line-height-base: 15.6px;
+      --font-size-sup: 10.5px;
+      --font-weight-regular: 400;
+      
+      /* Spacing */
+      --spacing-container-padding-y: 24px;
+      --spacing-container-padding-x: 20px;
+      
+      background-color: var(--color-bg);
+      padding: var(--spacing-container-padding-y) var(--spacing-container-padding-x);
+      display: flex;
+      justify-content: flex-start;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .comp-footnote-disclaimer .inner-container {
+      max-width: 1280px; /* Desktop breakpoint */
+      margin: 0 auto;
+      width: 100%;
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+
+    .comp-footnote-disclaimer p {
+      font-family: var(--font-sans);
+      font-size: var(--font-size-base);
+      font-weight: var(--font-weight-regular);
+      color: var(--color-text-muted);
+      line-height: var(--line-height-base);
+      margin: 0;
+      letter-spacing: normal;
+    }
+
+    .comp-footnote-disclaimer sup {
+      font-size: var(--font-size-sup);
+      line-height: 0;
+      vertical-align: super;
+      position: relative;
+      top: -0.2em;
+    }
+
+    @media (max-width: 768px) {
+      .comp-footnote-disclaimer {
+        padding: 16px 15px;
+      }
+      .comp-footnote-disclaimer .inner-container {
+        padding: 0;
+      }
+    }
+  </style>
+  
+  <div class="inner-container">
+    <p><sup>1</sup>2022 Andersen Windows Brand Surveys of U.S. realtors, contractors, builders & homeowners</p>
+  </div>
+</div>

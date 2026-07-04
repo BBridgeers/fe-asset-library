@@ -1,0 +1,161 @@
+<!--
+  Asset ID: hero-0614
+  Name: Hero Section
+  Category: Hero
+  Vertical: Accounting & CPA Firms
+  Position: above fold
+  Conversion: direct-response, urgency
+  Tags: gradient-background, cta-button, deadline
+  Reusability: medium
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --bg-gradient-start: #d96b1e;
+      --bg-gradient-end: #b85514;
+      --text-light: #ffffff;
+      --text-dark: #72246c;
+      --bg-white: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      width: 100%;
+      background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+      padding: 80px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .comp-hero-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .comp-hero-section .content {
+      flex: 1;
+      max-width: 600px;
+      color: var(--text-light);
+    }
+
+    .comp-hero-section .eyebrow {
+      font-size: 14px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .comp-hero-section .headline {
+      font-size: 42px;
+      line-height: 1.2;
+      font-weight: 400;
+      margin: 0 0 16px 0;
+    }
+
+    .comp-hero-section .subheadline {
+      font-size: 24px;
+      font-weight: 400;
+      margin: 0 0 24px 0;
+    }
+
+    .comp-hero-section .description {
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0 0 32px 0;
+    }
+
+    .comp-hero-section .description strong {
+      font-weight: bold;
+    }
+
+    .comp-hero-section .btn {
+      display: inline-block;
+      background-color: var(--bg-white);
+      color: var(--text-dark);
+      padding: 12px 32px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+
+    .comp-hero-section .btn:hover {
+      background-color: #f0f0f0;
+    }
+
+    .comp-hero-section .image-container {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+      max-width: 500px;
+    }
+
+    .comp-hero-section .hero-image {
+      width: 100%;
+      height: auto;
+      border-radius: 50%;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    /* Pagination Dot */
+    .comp-hero-section .pagination {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+    }
+    .comp-hero-section .dot {
+      width: 10px;
+      height: 10px;
+      background-color: var(--bg-white);
+      border-radius: 50%;
+      opacity: 1;
+    }
+
+    @media (max-width: 900px) {
+      .comp-hero-section .container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .comp-hero-section .image-container {
+        justify-content: center;
+        margin-top: 40px;
+      }
+      .comp-hero-section .headline {
+        font-size: 32px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="content">
+      <span class="eyebrow">Welcome to Organization Name</span>
+      <h1 class="headline">Is Your June 30 CPE Deadline Approaching?</h1>
+      <h2 class="subheadline">Save 20% Before Time Runs Out</h2>
+      <p class="description">
+        Earn the credits you need with flexible online learning from Organization.
+        <br><strong>Save 20%</strong> on eligible CPE products with code <strong>JUNE26</strong>.
+      </p>
+      <a href="#" class="btn">Secure Your CPE</a>
+    </div>
+    <div class="image-container">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Coffee cup with clock hands" class="hero-image">
+    </div>
+  </div>
+  <div class="pagination">
+    <div class="dot"></div>
+  </div>
+</div>

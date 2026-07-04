@@ -1,0 +1,69 @@
+<!--
+  Asset ID: floating-action-button-0606
+  Name: Floating Action Buttons
+  Category: Floating Action Button
+  Vertical: Accounting & CPA Firms
+  Position: Fixed Bottom
+  Conversion: navigation, accessibility
+  Tags: fab, fixed-position, icon-button
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-floating-actions">
+  <style>
+    .comp-floating-actions {
+      --primary: #72246c;
+      /* Positioned relative here for document flow visibility, 
+         but typically these would be position: fixed; bottom: 20px; */
+      position: relative; 
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      pointer-events: none;
+      background: #f4f5f6; /* Added for contrast in standalone view */
+    }
+    .comp-floating-actions .fab {
+      width: 56px;
+      height: 56px;
+      background-color: var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      pointer-events: auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .comp-floating-actions .fab:hover {
+      transform: scale(1.05);
+    }
+    .comp-floating-actions .fab svg {
+      width: 28px;
+      height: 28px;
+      fill: currentColor;
+    }
+  </style>
+  
+  <!-- Left FAB (Accessibility/Settings) -->
+  <div class="fab" aria-label="Accessibility Settings">
+    <svg viewBox="0 0 24 24">
+      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v2h-2zm0 4h2v6h-2z"/>
+    </svg>
+  </div>
+  
+  <!-- Right FAB (Chat) -->
+  <div class="fab" aria-label="Open Chat">
+    <svg viewBox="0 0 24 24">
+      <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"/>
+    </svg>
+  </div>
+</div>

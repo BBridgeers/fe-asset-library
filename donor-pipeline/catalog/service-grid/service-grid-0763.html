@@ -1,0 +1,157 @@
+<!--
+  Asset ID: service-grid-0763
+  Name: Feature Grid (Possibility into Reality)
+  Category: Service Grid
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: education, navigation
+  Tags: image-grid, core-values
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-grid">
+  <style>
+    .comp-feature-grid {
+      --primary: #f26924;
+      --text-dark: #000000;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      padding: 0 5% 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-feature-grid .section-title {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 40px;
+    }
+
+    .comp-feature-grid .grid-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+    }
+
+    .comp-feature-grid .grid-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .comp-feature-grid .image-wrapper {
+      width: 100%;
+      aspect-ratio: 16/9;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .comp-feature-grid .image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .comp-feature-grid h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      color: var(--text-dark);
+    }
+
+    .comp-feature-grid .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 24px;
+      border: 2px solid var(--primary);
+      border-radius: 50px;
+      background: transparent;
+      color: var(--text-dark);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .comp-feature-grid .btn-pill:hover {
+      background: #f9f9f9;
+    }
+
+    .comp-feature-grid .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--primary);
+    }
+
+    @media (max-width: 768px) {
+      .comp-feature-grid .grid-container {
+        grid-template-columns: 1fr;
+      }
+      .comp-feature-grid .section-title {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <h2 class="section-title">Turning possibility into reality</h2>
+  
+  <div class="grid-container">
+    <!-- Item 1 -->
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356f58?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Worker installing a window">
+      </div>
+      <h3>Quality</h3>
+      <a href="#" class="btn-pill">
+        We do what's right
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Worker inspecting materials">
+      </div>
+      <h3>Innovation</h3>
+      <a href="#" class="btn-pill">
+        We imagine what's possible
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Three female employees smiling">
+      </div>
+      <h3>ANDERSEN WINDOWS Culture</h3>
+      <a href="#" class="btn-pill">
+        We're stronger together
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- Item 4 -->
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Employees volunteering">
+      </div>
+      <h3>Community</h3>
+      <a href="#" class="btn-pill">
+        We support our communities
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

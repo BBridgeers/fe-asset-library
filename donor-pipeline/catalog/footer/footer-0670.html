@@ -1,0 +1,211 @@
+<!--
+  Asset ID: footer-0670
+  Name: Footer
+  Category: Footer
+  Vertical: Locksmith Services
+  Position: below fold
+  Conversion: navigation, credibility, local-seo
+  Tags: dark-theme, multi-column, social-links
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-footer">
+  <style>
+    .comp-footer {
+      --bg-dark: #231f20;
+      --text-light: #ffffff;
+      --text-red: #a82f28;
+      --text-muted: #aaaaaa;
+      --font-sans: 'aktiv-grotesk', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      font-family: var(--font-sans);
+      padding: 60px 20px 20px;
+    }
+
+    .comp-footer * {
+      box-sizing: border-box;
+    }
+
+    .comp-footer .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-footer .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .comp-footer .logo-col {
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+    }
+
+    .comp-footer .logo-col svg {
+      width: 180px;
+      height: auto;
+    }
+
+    .comp-footer h3 {
+      color: var(--text-red);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-footer p {
+      font-size: 14px;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .comp-footer a {
+      color: var(--text-light);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .comp-footer a:hover {
+      color: var(--text-red);
+    }
+
+    .comp-footer .social-icons {
+      display: flex;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .comp-footer .social-icons a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background-color: var(--text-red);
+      border-radius: 50%;
+      color: var(--bg-dark);
+    }
+    
+    .comp-footer .social-icons a:hover {
+      background-color: #ffffff;
+    }
+
+    .comp-footer .social-icons svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .comp-footer .links-col nav {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .comp-footer .links-col a {
+      font-size: 14px;
+    }
+
+    .comp-footer .footer-bottom {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .comp-footer .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+      }
+
+      .comp-footer .logo-col {
+        justify-content: center;
+      }
+
+      .comp-footer .social-icons {
+        justify-content: center;
+      }
+    }
+  </style>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="logo-col">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="95" fill="white" stroke="#da2b15" stroke-width="5"/>
+            <circle cx="100" cy="100" r="85" fill="none" stroke="#242828" stroke-width="2"/>
+            <path d="M100 30 C 60 30, 40 60, 40 100 C 40 140, 60 170, 100 170 C 140 170, 160 140, 160 100 C 160 60, 140 30, 100 30 Z" fill="#da2b15"/>
+            <circle cx="100" cy="80" r="15" fill="white"/>
+            <rect x="95" y="95" width="10" height="40" fill="white"/>
+            <path d="M40 140 L 160 60 M 40 60 L 160 140" stroke="#242828" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="50" cy="150" r="10" fill="white" stroke="#242828" stroke-width="3"/>
+            <circle cx="150" cy="150" r="10" fill="white" stroke="#242828" stroke-width="3"/>
+            <text x="100" y="20" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#242828">SECURITY PROFESSIONALS</text>
+            <text x="100" y="190" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#242828">ASSOCIATION, INC.</text>
+          </svg>
+        </div>
+
+        <div class="contact-col">
+          <h3>Security Professionals Association, Inc.</h3>
+          <p>
+            Mailing Address:<br>
+            1234 Main Street Blvd.<br>
+            Suite 100<br>
+            Cityville, ST 12345
+          </p>
+          
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+            </a>
+          </div>
+
+          <p>
+            (555) 123-4567<br>
+            (800) 555-0199<br>
+            membership@association.org<br>
+            State License# X1234567<br>
+            <a href="#">Privacy Policy</a>
+          </p>
+        </div>
+
+        <div class="links-col">
+          <h3>QUICK LINKS</h3>
+          <nav>
+            <a href="#">Member Login</a>
+            <a href="#">Register for Classes/Events</a>
+            <a href="#">Annual Convention</a>
+          </nav>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Security Professionals Association, Inc.<br>Powered by Digital Agency</p>
+      </div>
+    </div>
+  </footer>
+</div>

@@ -1,0 +1,186 @@
+<!--
+  Asset ID: review-carousel-0646
+  Name: Testimonials Section
+  Category: Review Carousel
+  Vertical: Locksmith Services
+  Position: below fold
+  Conversion: social-proof, trust-building
+  Tags: testimonials, carousel, dark-theme
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-testimonials">
+  <style>
+    .comp-testimonials {
+      --bg-dark-red: #a82f28;
+      --text-white: #ffffff;
+      --text-dark: #242828;
+      --font-sans: system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      background-color: var(--bg-dark-red);
+      padding: 60px 20px 80px;
+    }
+    .testimonials-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 80px; /* Extra space for overlapping avatars */
+    }
+    .section-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-white);
+      margin: 0;
+      white-space: nowrap;
+    }
+    .section-line {
+      flex-grow: 1;
+      height: 2px;
+      background-color: var(--text-white);
+      margin-left: 20px;
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+    .testimonial-card {
+      background-color: var(--text-white);
+      border-radius: 10px;
+      padding: 60px 30px 30px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    .testimonial-avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      position: absolute;
+      top: -50px;
+      left: 50%;
+      transform: translateX(-50%);
+      border: 4px solid var(--text-white);
+      background-color: #e0e0e0;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .testimonial-avatar svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .testimonial-text {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.6;
+      flex-grow: 1;
+      margin-bottom: 20px;
+    }
+    .testimonial-author {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text-dark);
+      margin: 0;
+    }
+    .testimonial-ALOA {
+      font-size: 14px;
+      color: var(--text-dark);
+      margin: 0;
+      font-weight: 700;
+    }
+    .carousel-controls {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 40px;
+    }
+    .carousel-arrow {
+      background: none;
+      border: none;
+      color: var(--text-white);
+      cursor: pointer;
+      padding: 10px;
+      transition: transform 0.2s;
+    }
+    .carousel-arrow:hover {
+      transform: scale(1.1);
+    }
+    .carousel-arrow svg {
+      width: 30px;
+      height: 30px;
+      fill: currentColor;
+    }
+    @media (max-width: 991px) {
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 80px; /* Space for avatars between stacked cards */
+      }
+    }
+  </style>
+  
+  <div class="testimonials-container">
+    <div class="section-header">
+      <h2 class="section-title">What Our Members Say</h2>
+      <div class="section-line"></div>
+    </div>
+    
+    <div class="testimonials-grid">
+      <!-- Card 1 -->
+      <div class="testimonial-card">
+        <div class="testimonial-avatar">
+          <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ccc"/><circle cx="50" cy="40" r="20" fill="#999"/><path d="M20 100 Q50 60 80 100 Z" fill="#666"/></svg>
+        </div>
+        <p class="testimonial-text">"Membership helps us to stay up to date with all that is happening from the field. From seminars, online webinars and tech support, it is a great addition to any professional who wants to have support along his journey. I, in fact, love the fast response and support from the team. It makes my family and I feel like family to the association. When we travel to conventions and classes, we feel supported and loved like an important part of the wheel. I have been a member since 2013, and as a now-31-year-old, will continue to be as long as the association keeps serving the good stuff. Thanks for the support."</p>
+        <div>
+          <p class="testimonial-author">— Alexander "Zander" Kemp, CAI</p>
+          <p class="testimonial-ALOA">A1 Service, Nassau, Bahamas</p>
+        </div>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="testimonial-card">
+        <div class="testimonial-avatar">
+          <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ddd"/><circle cx="50" cy="40" r="20" fill="#aaa"/><path d="M20 100 Q50 60 80 100 Z" fill="#777"/></svg>
+        </div>
+        <p class="testimonial-text">"Joining will go down as a defining moment in the history of my business. I love it because the people are always kind and encouraging and with their help, I have found new pieces of myself I didn't even know were possible. Simply put, the association is now and will always be a part of my story because of the focus on the membership, and the education, but most of all, because of the people."</p>
+        <div>
+          <p class="testimonial-author">— Brandon Whigham, CMAL</p>
+          <p class="testimonial-ALOA">Anthony's Service</p>
+        </div>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="testimonial-card">
+        <div class="testimonial-avatar">
+          <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#eee"/><circle cx="50" cy="40" r="20" fill="#bbb"/><path d="M20 100 Q50 60 80 100 Z" fill="#888"/></svg>
+        </div>
+        <p class="testimonial-text">"The association enriched my life and my career. We've witnessed firsthand the tremendous opportunities and resources provided to its members. Above all, it's the people that make it exceptional. This is an organization filled with dedicated, driven and truly remarkable individuals. I highly recommend you get involved. It can be one of the most rewarding decisions you'll ever make."</p>
+        <div>
+          <p class="testimonial-author">— Denise Parks</p>
+          <p class="testimonial-ALOA">National Acct. Mgr. PBP – Retired<br>Accurate Security Pros Marketing Director</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="carousel-controls">
+      <button class="carousel-arrow" aria-label="Previous">
+        <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+      </button>
+      <button class="carousel-arrow" aria-label="Next">
+        <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>

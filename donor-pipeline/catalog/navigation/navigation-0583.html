@@ -1,0 +1,233 @@
+<!--
+  Asset ID: navigation-0583
+  Name: Header Navigation
+  Category: Navigation
+  Vertical: Accounting & CPA Firms
+  Position: Top
+  Conversion: navigation, direct-response
+  Tags: sticky-bar, search-bar, auth-buttons, multi-level-nav
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --primary: #72246c;
+      --primary-hover: #892265;
+      --text-dark: #333333;
+      --text-light: #ffffff;
+      --bg-main: #ffffff;
+      --bg-sub: #f8f8f8;
+      --border-color: #e0e0e0;
+      font-family: system-ui, -apple-system, sans-serif;
+      width: 100%;
+    }
+
+    /* Utility Bar */
+    .comp-header-nav .utility-bar {
+      background-color: var(--primary);
+      color: var(--text-light);
+      display: flex;
+      justify-content: flex-end;
+      padding: 8px 24px;
+      font-size: 12px;
+      gap: 24px;
+    }
+    .comp-header-nav .utility-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .comp-header-nav .utility-item svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    /* Main Header */
+    .comp-header-nav .main-header {
+      background-color: var(--bg-main);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .comp-header-nav .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .comp-header-nav .logo-icon {
+      width: 32px;
+      height: 32px;
+      background-color: var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+    
+    .comp-header-nav .search-container {
+      flex: 1;
+      max-width: 500px;
+      margin: 0 48px;
+      position: relative;
+    }
+    .comp-header-nav .search-input {
+      width: 100%;
+      padding: 10px 16px 10px 40px;
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      font-size: 14px;
+      outline: none;
+    }
+    .comp-header-nav .search-input:focus {
+      border-color: #85b7d9;
+      box-shadow: inset 0 0 0 1px rgba(34,36,38,.15);
+    }
+    .comp-header-nav .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      fill: #666;
+    }
+
+    .comp-header-nav .auth-buttons {
+      display: flex;
+      gap: 12px;
+    }
+    .comp-header-nav .btn {
+      padding: 10px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .comp-header-nav .btn-login {
+      background-color: var(--primary);
+      color: white;
+      border: 1px solid var(--primary);
+    }
+    .comp-header-nav .btn-login:hover {
+      background-color: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+    .comp-header-nav .btn-register {
+      background-color: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+    .comp-header-nav .btn-register:hover {
+      background-color: #c57fa3;
+      color: #c3a2c1;
+      border-color: rgba(114, 36, 108, 0.424);
+    }
+
+    /* Navigation Menu */
+    .comp-header-nav .nav-menu {
+      background-color: var(--bg-sub);
+      padding: 0 24px;
+      display: flex;
+      justify-content: center;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .comp-header-nav .nav-list {
+      display: flex;
+      list-style: none;
+      gap: 24px;
+    }
+    .comp-header-nav .nav-item {
+      padding: 16px 0;
+      font-size: 14px;
+      color: var(--text-dark);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .comp-header-nav .nav-item:hover {
+      color: var(--primary);
+    }
+    .comp-header-nav .nav-item svg {
+      width: 10px;
+      height: 10px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-header-nav .search-container {
+        display: none;
+      }
+      .comp-header-nav .nav-menu {
+        display: none;
+      }
+    }
+  </style>
+
+  <div class="utility-bar">
+    <div class="utility-item">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+      Currency: US dollars ($)
+      <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="utility-item">
+      <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+      Cart
+    </div>
+    <div class="utility-item">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>
+      Help
+    </div>
+  </div>
+
+  <div class="main-header">
+    <a href="#" class="logo-area">
+      <div class="logo-icon">A</div>
+      <span>Organization Name</span>
+    </a>
+    
+    <div class="search-container">
+      <svg class="search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      <input type="text" class="search-input" placeholder="Search Organization.com">
+    </div>
+
+    <div class="auth-buttons">
+      <a href="#" class="btn btn-login">Log in</a>
+      <a href="#" class="btn btn-register">Register</a>
+    </div>
+  </div>
+
+  <div class="nav-menu">
+    <ul class="nav-list">
+      <li class="nav-item">Membership <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">Candidates <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">Resources <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">Learning <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">Credentials <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">Careers <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">News <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">Engage365 <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">Local sites <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+      <li class="nav-item">About <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></li>
+    </ul>
+  </div>
+</div>

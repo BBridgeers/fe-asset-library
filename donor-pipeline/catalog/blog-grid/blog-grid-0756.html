@@ -1,0 +1,132 @@
+<!--
+  Asset ID: blog-grid-0756
+  Name: Recent Company News
+  Category: Blog Grid
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: education
+  Tags: news, cards, read-more
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-news">
+  <style>
+    .comp-news {
+      --text-main: #000000;
+      --text-muted: #686869;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      padding: 0 24px 60px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-news h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 40px 0;
+    }
+    .comp-news .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px 24px;
+    }
+    .comp-news .card {
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-news .card img {
+      width: 100%;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      margin-bottom: 16px;
+    }
+    .comp-news .meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+    .comp-news h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 12px 0;
+      line-height: 1.4;
+    }
+    .comp-news p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0 0 24px 0;
+      flex-grow: 1;
+    }
+    .comp-news .read-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+      border-bottom: 1px solid #e0e0e0;
+      padding-bottom: 8px;
+      width: 100%;
+    }
+    .comp-news .read-more:hover {
+      border-bottom-color: var(--text-main);
+    }
+    
+    @media (min-width: 768px) {
+      .comp-news .grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+  
+  <h2>Recent ANDERSEN WINDOWS news and announcements</h2>
+  
+  <div class="grid">
+    <div class="card">
+      <img src="/images/news-foundation.jpg" alt="Group of volunteers" />
+      <div class="meta"></div>
+      <h3>Corporate Foundation Announces $1.2 Million in spring 2026 grants</h3>
+      <p>Our philanthropic foundation donated over $1.2 million dollars in community grants this spring.</p>
+      <a href="#" class="read-more">
+        Read more
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    
+    <div class="card">
+      <img src="/images/news-interns.jpg" alt="Large group of interns outside building" />
+      <div class="meta"></div>
+      <h3>Fueling the Future: Meet 2026 interns</h3>
+      <p>We welcome its 2026 intern class, investing in future leaders through hands-on experience, mentorship and meaningful work across the enterprise.</p>
+      <a href="#" class="read-more">
+        Read more
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    
+    <div class="card">
+      <img src="/images/news-president.jpg" alt="Headshot of Shawn Brown" />
+      <div class="meta">ANDERSEN WINDOWS NEWS</div>
+      <h3>Corporation Names Shawn Brown President of Bright Wood ANDERSEN WINDOWS</h3>
+      <p>We announced the appointment of Shawn Brown as president of Bright Wood ANDERSEN WINDOWS LLC ("Bright Wood").</p>
+      <a href="#" class="read-more">
+        Read more
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

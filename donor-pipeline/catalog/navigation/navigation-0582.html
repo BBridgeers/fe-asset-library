@@ -1,0 +1,87 @@
+<!--
+  Asset ID: navigation-0582
+  Name: Login Button
+  Category: Navigation
+  Vertical: Accounting & CPA Firms
+  Position: Header
+  Conversion: navigation
+  Tags: button, login, primary-action, interactive
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--btn-bg: rgb(114, 36, 108)`, `--btn-bg-hover: rgb(137, 34, 101)`, `--btn-text: #ffffff`
+  - Spacing: `height: 40px`, `min-width: 170px`
+  - Typography: `font-family: 'Roboto'`, `font-size: 18px`, `font-weight: 400`
+  ---
+  ## Page: Desktop-Dark.Png
+-->
+
+<div class="comp-button-login">
+  <style>
+    .comp-button-login {
+      /* Exact colors extracted from interaction states */
+      --btn-bg: rgb(114, 36, 108);
+      --btn-bg-hover: rgb(137, 34, 101);
+      --btn-bg-focus: rgb(152, 32, 96);
+      --btn-text: #ffffff;
+      
+      /* Typography */
+      --btn-font: 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      /* Dimensions based on component screenshot metadata (170x40) */
+      --btn-height: 40px;
+      --btn-min-width: 170px;
+      
+      display: inline-block;
+    }
+
+    .comp-button-login .btn-login {
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      font-family: var(--btn-font);
+      font-size: 18px;
+      font-weight: 400;
+      height: var(--btn-height);
+      min-width: var(--btn-min-width);
+      padding: 0 24px;
+      border: none;
+      
+      /* The screenshot shows a distinct sharp/concave top-left corner 
+         with rounded corners elsewhere. Approximating this shape: */
+      border-radius: 0 4px 4px 4px;
+      
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-sizing: border-box;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-button-login .btn-login:hover {
+      background-color: var(--btn-bg-hover);
+    }
+
+    .comp-button-login .btn-login:focus {
+      background-color: var(--btn-bg-focus);
+      outline: 2px solid var(--btn-bg-focus);
+      outline-offset: 2px;
+    }
+    
+    /* Ensure text remains crisp */
+    .comp-button-login .btn-login span {
+      position: relative;
+      top: -1px; /* Optical alignment adjustment */
+    }
+  </style>
+  
+  <button class="btn-login" type="button">
+    <span>Log in</span>
+  </button>
+</div>

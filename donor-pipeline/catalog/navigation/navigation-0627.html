@@ -1,0 +1,58 @@
+<!--
+  Asset ID: navigation-0627
+  Name: [Nav Item - About]
+  Category: Navigation
+  Vertical: Locksmith Services
+  Position: header
+  Conversion: navigation
+  Tags: nav-link, primary-color, bold-text, uppercase
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--primary: #da2b15`, `--neutral-50: #ffffff`
+  - Typography: `font-family: 'aktiv-grotesk-condensed'`, `font-size: 51.2px`, `font-weight: 700`
+  ---
+  ## Page: Card-Default-0.Png
+-->
+
+<div class="comp-nav-item-about">
+  <style>
+    .comp-nav-item-about {
+      /* Design Tokens */
+      --primary: #da2b15;
+      --neutral-50: #ffffff;
+      --font-condensed: 'aktiv-grotesk-condensed', system-ui, -apple-system, sans-serif;
+      --size-large: 51.2px; /* Using closest token size */
+      
+      background-color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      /* Padding adjusted to approximate the tight crop of the source image */
+      padding: 12px 16px; 
+      box-sizing: border-box;
+    }
+    
+    .comp-nav-item-about .nav-text {
+      color: var(--neutral-50);
+      font-family: var(--font-condensed);
+      font-size: var(--size-large);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1;
+      margin: 0;
+      letter-spacing: -0.5px;
+      
+      /* Simulating the subtle chromatic aberration/edge artifacts visible in the source screenshot */
+      text-shadow: 
+        -1.5px 0px 0px rgba(255, 180, 0, 0.7), 
+        1.5px 0px 0px rgba(180, 0, 255, 0.5);
+    }
+  </style>
+  
+  <span class="nav-text">ABOUT</span>
+</div>

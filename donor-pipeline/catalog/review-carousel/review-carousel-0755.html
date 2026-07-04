@@ -1,0 +1,149 @@
+<!--
+  Asset ID: review-carousel-0755
+  Name: Awards & Recognition Carousel
+  Category: Review Carousel
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: credibility
+  Tags: badges, social-proof
+  Reusability: medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-awards">
+  <style>
+    .comp-awards {
+      --text-main: #000000;
+      --text-muted: #686869;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      padding: 0 0 60px 0;
+      overflow: hidden;
+    }
+    .comp-awards .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .comp-awards h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 40px 0;
+    }
+    .comp-awards .carousel-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      position: relative;
+    }
+    .comp-awards .nav-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid #ccc;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text-main);
+      flex-shrink: 0;
+      z-index: 2;
+    }
+    .comp-awards .nav-btn:hover {
+      background: #f5f5f5;
+    }
+    .comp-awards .awards-track {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      overflow: hidden;
+    }
+    .comp-awards .award-item {
+      flex: 0 0 auto;
+      text-align: center;
+      opacity: 0.5;
+      transform: scale(0.9);
+      transition: all 0.3s ease;
+    }
+    .comp-awards .award-item.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .comp-awards .award-item img {
+      max-width: 250px;
+      height: auto;
+      margin-bottom: 16px;
+    }
+    .comp-awards .award-caption {
+      font-size: 14px;
+      color: var(--text-main);
+      max-width: 250px;
+      margin: 0 auto;
+    }
+    .comp-awards .dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 32px;
+    }
+    .comp-awards .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #e0e0e0;
+    }
+    .comp-awards .dot.active {
+      background: var(--text-main);
+    }
+  </style>
+  
+  <div class="container">
+    <h2>Awards & recognition</h2>
+    
+    <div class="carousel-wrapper">
+      <button class="nav-btn" aria-label="Previous">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      
+      <div class="awards-track">
+        <div class="award-item">
+          <img src="/images/award-newsweek-workplaces.jpg" alt="Newsweek Greatest Workplaces" />
+        </div>
+        
+        <div class="award-item active">
+          <img src="/images/award-forbes-engineers.jpg" alt="Forbes Best Employers for Engineers" />
+          <div class="award-caption">Forbes America's Best Employer for Engineers- 2026</div>
+        </div>
+        
+        <div class="award-item">
+          <img src="/images/award-newsweek-trustworthy.jpg" alt="Newsweek Most Trustworthy Companies" />
+        </div>
+      </div>
+      
+      <button class="nav-btn" aria-label="Next">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+    
+    <div class="dots">
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+</div>

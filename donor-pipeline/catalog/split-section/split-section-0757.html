@@ -1,0 +1,98 @@
+<!--
+  Asset ID: split-section-0757
+  Name: Split Content (Our Story)
+  Category: Split Section
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: trust-building
+  Tags: history, image-right
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-story">
+  <style>
+    .comp-story {
+      --primary: #f26924;
+      --text-main: #000000;
+      --text-muted: #686869;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      padding: 0 24px 60px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    .comp-story .content {
+      flex: 1;
+    }
+    .comp-story .image-wrapper {
+      flex: 1;
+    }
+    .comp-story img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    .comp-story h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 24px 0;
+    }
+    .comp-story p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin: 0 0 32px 0;
+    }
+    .comp-story .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 65px;
+      border: 2px solid var(--primary);
+      background: #ffffff;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+    .comp-story .btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    
+    @media (min-width: 768px) {
+      .comp-story {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+  </style>
+  
+  <div class="content">
+    <h2>Our story</h2>
+    <p>Since 1903, our drive to make windows and doors that are different and better has been at the heart of our ANDERSEN WINDOWS. It has led us to innovate new products, set higher standards for our entire industry and, ultimately, be the #1 trusted and recommended window and door brand².</p>
+    <a href="#" class="btn">
+      Learn more about who we are
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+  
+  <div class="image-wrapper">
+    <img src="/images/history-bw.jpg" alt="Historical black and white photo of workers" />
+  </div>
+</div>

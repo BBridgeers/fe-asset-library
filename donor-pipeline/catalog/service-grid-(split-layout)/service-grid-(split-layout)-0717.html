@@ -1,0 +1,139 @@
+<!--
+  Asset ID: service-grid-(split-layout)-0717
+  Name: Corporate Responsibility
+  Category: Service Grid (Split Layout)
+  Vertical: Window & Door Replacement
+  Position: lower page
+  Conversion: trust-building, education
+  Tags: corporate-responsibility, split-layout, dual-cta
+  Reusability: medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-corporate-responsibility">
+  <style>
+    .comp-corporate-responsibility {
+      --primary: #f26924;
+      --bg-white: #ffffff;
+      --text-main: #000000;
+      --text-muted: #686869;
+      --font-heading: 'futura-pt', system-ui, sans-serif;
+      --font-body: 'open-sans', system-ui, sans-serif;
+      font-family: var(--font-body);
+      background-color: var(--bg-white);
+      padding: 80px 40px;
+      max-width: 1440px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .comp-corporate-responsibility .image-col img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    .comp-corporate-responsibility .content-col {
+      max-width: 600px;
+    }
+    .comp-corporate-responsibility .section-title {
+      font-family: var(--font-heading);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 24px;
+    }
+    .comp-corporate-responsibility .desc-text {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+    .comp-corporate-responsibility .btn-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .comp-corporate-responsibility .btn-outline-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 32px;
+      border: 2px solid var(--primary);
+      border-radius: 50px;
+      background: transparent;
+      color: var(--text-main);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      gap: 8px;
+      transition: all 0.3s ease;
+    }
+    .comp-corporate-responsibility .btn-outline-primary:hover {
+      background: var(--primary);
+      color: var(--bg-white);
+    }
+    .comp-corporate-responsibility .btn-outline-primary svg { stroke: var(--text-main); width: 16px; height: 16px; }
+    .comp-corporate-responsibility .btn-outline-primary:hover svg { stroke: var(--bg-white); }
+    
+    .comp-corporate-responsibility .btn-outline-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 32px;
+      border: 2px solid var(--text-main);
+      border-radius: 50px;
+      background: transparent;
+      color: var(--text-main);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      gap: 8px;
+      transition: all 0.3s ease;
+    }
+    .comp-corporate-responsibility .btn-outline-dark:hover {
+      background: var(--text-main);
+      color: var(--bg-white);
+    }
+    .comp-corporate-responsibility .btn-outline-dark svg { stroke: var(--text-main); width: 16px; height: 16px; }
+    .comp-corporate-responsibility .btn-outline-dark:hover svg { stroke: var(--bg-white); }
+
+    @media (max-width: 992px) {
+      .comp-corporate-responsibility {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 24px;
+      }
+    }
+  </style>
+
+  <div class="image-col">
+    <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Workers in orange shirts">
+  </div>
+  
+  <div class="content-col">
+    <h2 class="section-title">Corporate Responsibility</h2>
+    <p class="desc-text">
+      We understand that our corporate policies have an impact on our people, planet, and communities. That's why we're committed to ethical business practices that reflect our vision to make the world a better place by living up to the promise that everyone benefits from their association with our ANDERSEN WINDOWS.
+    </p>
+    <div class="btn-group">
+      <a href="#" class="btn-outline-primary">
+        Learn more
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#" class="btn-outline-dark">
+        Explore our terms and policies
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

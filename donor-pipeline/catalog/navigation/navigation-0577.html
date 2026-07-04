@@ -1,0 +1,82 @@
+<!--
+  Asset ID: navigation-0577
+  Name: Nav Dropdown Trigger
+  Category: Navigation
+  Vertical: Accounting & CPA Firms
+  Position: Header / Nav bar
+  Conversion: Navigation
+  Tags: dropdown-trigger, navigation, menu-item, header-link
+  Reusability: High
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--nav-text-color: rgb(40, 41, 55)`, `--nav-icon-color: rgb(114, 36, 108)`
+  - Spacing: `gap: 6px`
+  - Typography: `font-family: 'Times New Roman', Times, serif`, `font-size: 24px`
+  ---
+  ## Page: Button-Default-1.Png
+-->
+
+<div class="comp-nav-dropdown-trigger">
+  <style>
+    .comp-nav-dropdown-trigger {
+      /* Extracted from interaction states in design language */
+      --nav-text-color: rgb(40, 41, 55); 
+      --nav-icon-color: rgb(114, 36, 108); 
+      --nav-font-family: 'Times New Roman', Times, serif;
+      --nav-font-size: 24px; /* Scaled to match visual proportion of the crop */
+      --nav-gap: 6px;
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-nav-dropdown-trigger .nav-button {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--nav-gap);
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin: 0;
+      font-family: var(--nav-font-family);
+      font-size: var(--nav-font-size);
+      color: var(--nav-text-color);
+      cursor: pointer;
+      text-decoration: none;
+      line-height: 1;
+      transition: all 0.2s ease;
+    }
+
+    .comp-nav-dropdown-trigger .nav-button:hover {
+      text-decoration: underline;
+    }
+
+    .comp-nav-dropdown-trigger .nav-icon {
+      color: var(--nav-icon-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px; /* Optical baseline adjustment */
+    }
+
+    .comp-nav-dropdown-trigger .nav-icon svg {
+      width: 14px;
+      height: 9px;
+      display: block;
+    }
+  </style>
+
+  <button class="nav-button" aria-haspopup="true" aria-expanded="false">
+    <span class="nav-text">Membership</span>
+    <span class="nav-icon" aria-hidden="true">
+      <svg viewBox="0 0 14 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M2 2L7 7L12 2" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </button>
+</div>

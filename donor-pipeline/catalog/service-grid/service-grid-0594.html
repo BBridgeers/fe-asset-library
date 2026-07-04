@@ -1,0 +1,176 @@
+<!--
+  Asset ID: service-grid-0594
+  Name: Personalized Support Grid
+  Category: Service Grid
+  Vertical: Accounting & CPA Firms
+  Position: mid page
+  Conversion: navigation, lead-gen
+  Tags: card-grid, image-cards, light-background
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-support-grid">
+  <style>
+    .comp-support-grid {
+      --primary-purple: #72246c;
+      --text-dark: #282937;
+      --text-light: #666666;
+      --bg-light: #f4f4f4;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-light);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .comp-support-grid * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .comp-support-grid h2 {
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--text-dark);
+      margin-bottom: 50px;
+    }
+
+    .comp-support-grid .grid-container {
+      max-width: 1200px;
+      margin: 0 auto 40px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .comp-support-grid .card {
+      background: white;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .comp-support-grid .card-img {
+      height: 160px;
+      width: 100%;
+      position: relative;
+    }
+    
+    /* Adding a purple overlay to match the design */
+    .comp-support-grid .card-img::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(114, 36, 108, 0.4);
+    }
+
+    .comp-support-grid .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .comp-support-grid .card-content {
+      padding: 30px 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .comp-support-grid .card h3 {
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+    }
+
+    .comp-support-grid .card p {
+      font-size: 14px;
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    .comp-support-grid .btn-outline {
+      display: inline-block;
+      background-color: transparent;
+      color: var(--primary-purple);
+      border: 1px solid var(--primary-purple);
+      padding: 12px 30px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .comp-support-grid .btn-outline:hover {
+      background-color: rgba(114, 36, 108, 0.05);
+    }
+
+    @media (max-width: 1024px) {
+      .comp-support-grid .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .comp-support-grid .grid-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <h2>Personalized support to fit your specific needs</h2>
+
+  <div class="grid-container">
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=400&h=200" alt="Students studying">
+      </div>
+      <div class="card-content">
+        <h3>Students</h3>
+        <p>Advance your accounting and finance career with AICPA. Gain the tools, insights, and support to thrive in the finance profession.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&q=80&w=400&h=200" alt="Professionals in office">
+      </div>
+      <div class="card-content">
+        <h3>Public Accounting</h3>
+        <p>From guidance to leadership, AICPA equip public accounting professionals with the resources, learning, and insights to thrive in a rapidly evolving profession.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=400&h=200" alt="Management meeting">
+      </div>
+      <div class="card-content">
+        <h3>Management Accounting</h3>
+        <p>Unlock exclusive benefits, professional qualifications, and the globally recognized CGMA qualification — designed to keep finance professionals ahead in a competitive landscape.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=400&h=200" alt="Business solutions team">
+      </div>
+      <div class="card-content">
+        <h3>Business Solutions</h3>
+        <p>Discover in-demand training and upskilling opportunities designed for firms, organizations, and corporations.</p>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="btn-outline">Set up your free account</a>
+</div>

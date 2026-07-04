@@ -1,0 +1,130 @@
+<!--
+  Asset ID: service-grid-0754
+  Name: Feature Grid (Turning Possibility)
+  Category: Service Grid
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: navigation
+  Tags: image-cards, pill-buttons
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-grid">
+  <style>
+    .comp-feature-grid {
+      --primary: #f26924;
+      --text-main: #000000;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      padding: 0 24px 60px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-feature-grid h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 40px 0;
+    }
+    .comp-feature-grid .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px 24px;
+    }
+    .comp-feature-grid .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .comp-feature-grid .card img {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+    .comp-feature-grid .card h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      color: var(--text-main);
+    }
+    .comp-feature-grid .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 65px;
+      border: 2px solid var(--primary);
+      background: #ffffff;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+    .comp-feature-grid .btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .comp-feature-grid .btn svg {
+      width: 16px;
+      height: 16px;
+    }
+    
+    @media (min-width: 768px) {
+      .comp-feature-grid .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+  
+  <h2>Turning possibility into reality</h2>
+  
+  <div class="grid">
+    <div class="card">
+      <img src="/images/feature-quality.jpg" alt="Worker inspecting window" />
+      <h3>Quality</h3>
+      <a href="#" class="btn">
+        We do what's right
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    
+    <div class="card">
+      <img src="/images/feature-innovation.jpg" alt="Worker handling materials" />
+      <h3>Innovation</h3>
+      <a href="#" class="btn">
+        We imagine what's possible
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    
+    <div class="card">
+      <img src="/images/feature-culture.jpg" alt="Three employees smiling" />
+      <h3>ANDERSEN WINDOWS Culture</h3>
+      <a href="#" class="btn">
+        We're stronger together
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    
+    <div class="card">
+      <img src="/images/feature-community.jpg" alt="Employees volunteering" />
+      <h3>Community</h3>
+      <a href="#" class="btn">
+        We support our communities
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

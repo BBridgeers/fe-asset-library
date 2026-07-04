@@ -1,0 +1,125 @@
+<!--
+  Asset ID: split-content-0726
+  Name: [Corporate Responsibility Split Section]
+  Category: Split Content
+  Vertical: Window & Door Replacement
+  Position: Mid page
+  Conversion: Trust-building
+  Tags: responsibility, split-layout, dual-cta
+  Reusability: High
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-responsibility-split">
+  <style>
+    .comp-responsibility-split {
+      --primary: #f26924;
+      --text-main: #000000;
+      --text-muted: #686869;
+      --bg-light: #ffffff;
+      --font-heading: 'Futura PT', 'Futura', system-ui, sans-serif;
+      --font-body: 'Open Sans', system-ui, sans-serif;
+      font-family: var(--font-body);
+      padding: 66px 5%;
+      background-color: var(--bg-light);
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 64px;
+    }
+    .comp-responsibility-split .content-col {
+      flex: 1;
+    }
+    .comp-responsibility-split .image-col {
+      flex: 1;
+    }
+    .comp-responsibility-split .image-col img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-responsibility-split h2 {
+      font-family: var(--font-heading);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 24px 0;
+    }
+    .comp-responsibility-split p {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0 0 32px 0;
+    }
+    .comp-responsibility-split .btn-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .comp-responsibility-split .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 24px;
+      border-radius: 65px;
+      border: 2px solid var(--primary);
+      background-color: transparent;
+      color: var(--text-main);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+    .comp-responsibility-split .btn-pill.btn-dark {
+      border-color: var(--text-main);
+    }
+    .comp-responsibility-split .btn-pill:hover {
+      background-color: var(--text-main);
+      color: var(--bg-light);
+      border-color: var(--text-main);
+    }
+    .comp-responsibility-split .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+    @media (max-width: 768px) {
+      .comp-responsibility-split {
+        flex-direction: column;
+        gap: 32px;
+        padding: 40px 5%;
+      }
+      .comp-responsibility-split h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+  <div class="image-col">
+    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80" alt="Workers in matching t-shirts building a structure">
+  </div>
+  <div class="content-col">
+    <h2>Corporate Responsibility</h2>
+    <p>We understand that our corporate policies have an impact on our people, planet, and communities. That's why we're committed to ethical business practices that reflect our vision to make the world a better place by living up to the promise that everyone benefits from their association with us.</p>
+    <div class="btn-group">
+      <a href="#" class="btn-pill">
+        Learn more
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#" class="btn-pill btn-dark">
+        Explore our terms and policies
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

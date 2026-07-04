@@ -1,0 +1,47 @@
+<!--
+  Asset ID: navigation-0719
+  Name: [Breadcrumb Navigation]
+  Category: Navigation
+  Vertical: Window & Door Replacement
+  Position: Above fold
+  Conversion: Navigation
+  Tags: breadcrumb, internal-links
+  Reusability: High
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-breadcrumb">
+  <style>
+    .comp-breadcrumb {
+      --text-color: #000000;
+      --font-body: 'Open Sans', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-body);
+      padding: 16px 5%;
+      background-color: #ffffff;
+      font-size: 12px;
+    }
+    .comp-breadcrumb a {
+      color: var(--text-color);
+      text-decoration: underline;
+    }
+    .comp-breadcrumb span {
+      margin: 0 4px;
+      color: var(--text-color);
+    }
+    .comp-breadcrumb .current {
+      color: var(--text-color);
+      text-decoration: none;
+    }
+  </style>
+  <nav aria-label="Breadcrumb">
+    <a href="#">Home</a>
+    <span>&gt;</span>
+    <span class="current">About</span>
+  </nav>
+</div>

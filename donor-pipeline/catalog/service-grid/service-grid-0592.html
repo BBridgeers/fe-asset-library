@@ -1,0 +1,190 @@
+<!--
+  Asset ID: service-grid-0592
+  Name: Service Area Grid ("How we help you...")
+  Category: Service Grid
+  Vertical: Accounting & CPA Firms
+  Position: mid page
+  Conversion: education, navigation
+  Tags: grid-layout, service-cards, icon-cards
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-service-grid">
+  <style>
+    .comp-service-grid {
+      --text-dark: #282937;
+      --text-light: #666666;
+      --bg-white: #ffffff;
+      --border-light: #eaeaea;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-white);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .comp-service-grid * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .comp-service-grid .header {
+      max-width: 800px;
+      margin: 0 auto 50px;
+    }
+
+    .comp-service-grid h2 {
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--text-dark);
+      margin-bottom: 15px;
+    }
+
+    .comp-service-grid p.subtitle {
+      font-size: 16px;
+      color: var(--text-light);
+      line-height: 1.5;
+    }
+
+    .comp-service-grid .grid-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .comp-service-grid .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: 4px;
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      text-align: left;
+      transition: box-shadow 0.2s;
+      cursor: pointer;
+    }
+
+    .comp-service-grid .card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .comp-service-grid .card-img {
+      width: 80px;
+      height: 80px;
+      flex-shrink: 0;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .comp-service-grid .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .comp-service-grid .card-content h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .comp-service-grid .card-content p {
+      font-size: 13px;
+      color: var(--text-light);
+      line-height: 1.4;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-service-grid .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .comp-service-grid .grid-container {
+        grid-template-columns: 1fr;
+      }
+      .comp-service-grid h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <div class="header">
+    <h2>How we help you and the profession evolve</h2>
+    <p class="subtitle">We empower accounting and finance professionals to adapt, grow, and lead through our lineup of conferences, courses and guides.</p>
+  </div>
+
+  <div class="grid-container">
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=150&h=150" alt="Audit files">
+      </div>
+      <div class="card-content">
+        <h3>Audit & Assurance</h3>
+        <p>Maintain trust in audit and attestation practices</p>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1554224154-26032ffc0d04?auto=format&fit=crop&q=80&w=150&h=150" alt="Calculator and tax forms">
+      </div>
+      <div class="card-content">
+        <h3>Tax</h3>
+        <p>Access guidance and insights on tax developments</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=150&h=150" alt="Professionals meeting">
+      </div>
+      <div class="card-content">
+        <h3>Management Accounting & Finance</h3>
+        <p>Enhance corporate finance strategy</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=150&h=150" alt="Leadership meeting">
+      </div>
+      <div class="card-content">
+        <h3>People, Leadership, & Advancement</h3>
+        <p>Build leadership, management and coaching skills</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=150&h=150" alt="Abstract technology">
+      </div>
+      <div class="card-content">
+        <h3>Technology</h3>
+        <p>Get AI, data analysis, and cybersecurity learning</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=150&h=150" alt="Team hands together">
+      </div>
+      <div class="card-content">
+        <h3>Firm Practice Management</h3>
+        <p>Manage talent, grow services and adapt today</p>
+      </div>
+    </div>
+  </div>
+</div>

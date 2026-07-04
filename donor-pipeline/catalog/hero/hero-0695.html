@@ -1,0 +1,139 @@
+<!--
+  Asset ID: hero-0695
+  Name: Hero Section with Breadcrumb
+  Category: Hero
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: trust-building, credibility
+  Tags: hero-image, breadcrumb, feedback-tab, large-heading
+  Reusability: medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --primary: #f26924;
+      --text-light: #ffffff;
+      --text-dark: #000000;
+      --text-gray: #686869;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      position: relative;
+    }
+    .comp-hero-section .breadcrumb {
+      padding: 12px 24px;
+      font-size: 12px;
+      color: var(--text-gray);
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+    .comp-hero-section .breadcrumb a {
+      color: var(--text-dark);
+      text-decoration: none;
+    }
+    .comp-hero-section .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+    .comp-hero-section .hero-container {
+      position: relative;
+      width: 100%;
+      height: 500px;
+      background-color: #333;
+      overflow: hidden;
+    }
+    .comp-hero-section .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+    .comp-hero-section .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%);
+      display: flex;
+      align-items: center;
+    }
+    .comp-hero-section .hero-content {
+      max-width: 1440px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .comp-hero-section h1 {
+      color: var(--text-light);
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 1.2;
+      max-width: 600px;
+      margin: 0;
+    }
+    .comp-hero-section h1 sup {
+      font-size: 20px;
+      top: -1em;
+    }
+    .comp-hero-section .feedback-tab {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%) rotate(-90deg);
+      transform-origin: left bottom;
+      background-color: var(--primary);
+      color: var(--text-light);
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      border-radius: 4px 4px 0 0;
+      z-index: 10;
+    }
+    .comp-hero-section .footnote {
+      padding: 12px 24px;
+      font-size: 10px;
+      color: var(--text-gray);
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+    @media (max-width: 768px) {
+      .comp-hero-section .hero-container {
+        height: 400px;
+      }
+      .comp-hero-section h1 {
+        font-size: 36px;
+      }
+      .comp-hero-section .hero-overlay {
+        background: rgba(0,0,0,0.4);
+      }
+    }
+  </style>
+  
+  <div class="breadcrumb">
+    <a href="#">Home</a> > About
+  </div>
+
+  <div class="hero-container">
+    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Worker in manufacturing facility" class="hero-image">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h1>America's most loved brand of windows and doors<sup>1</sup></h1>
+      </div>
+    </div>
+    <div class="feedback-tab">Feedback</div>
+  </div>
+
+  <div class="footnote">
+    ¹2022 ANDERSEN WINDOWS Brand Surveys of U.S. realtors, contractors, builders & homeowners
+  </div>
+</div>

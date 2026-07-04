@@ -1,0 +1,139 @@
+<!--
+  Asset ID: service-grid-0697
+  Name: Turning Possibility Grid
+  Category: Service Grid
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: education, navigation
+  Tags: image-grid, core-values, pill-buttons
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-grid">
+  <style>
+    .comp-feature-grid {
+      --primary: #f26924;
+      --text-dark: #000000;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      padding: 66px 24px;
+      background-color: #ffffff;
+    }
+    .comp-feature-grid .inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-feature-grid h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 48px 0;
+      line-height: 1.2;
+    }
+    .comp-feature-grid .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 48px 40px;
+    }
+    .comp-feature-grid .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .comp-feature-grid .card-image {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      margin-bottom: 24px;
+      background-color: #f0f0f0;
+    }
+    .comp-feature-grid h3 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 20px 0;
+    }
+    .comp-feature-grid .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 2px solid var(--primary);
+      color: var(--text-dark);
+      background: transparent;
+      padding: 10px 32px;
+      border-radius: 50px;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .comp-feature-grid .btn-pill:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+    .comp-feature-grid .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    @media (max-width: 768px) {
+      .comp-feature-grid {
+        padding: 48px 24px;
+      }
+      .comp-feature-grid h2 {
+        font-size: 28px;
+        margin-bottom: 32px;
+      }
+      .comp-feature-grid .grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+  </style>
+  <div class="inner">
+    <h2>Turning possibility into reality</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Worker inspecting window frame" class="card-image">
+        <h3>Quality</h3>
+        <a href="#" class="btn-pill">
+          We do what's right
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </a>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Worker in safety gear" class="card-image">
+        <h3>Innovation</h3>
+        <a href="#" class="btn-pill">
+          We imagine what's possible
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </a>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Diverse group of employees smiling" class="card-image">
+        <h3>ANDERSEN WINDOWS Culture</h3>
+        <a href="#" class="btn-pill">
+          We're stronger together
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </a>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Employee volunteering at construction site" class="card-image">
+        <h3>Community</h3>
+        <a href="#" class="btn-pill">
+          We support our communities
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

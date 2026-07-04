@@ -1,0 +1,85 @@
+<!--
+  Asset ID: navigation-0579
+  Name: Nav Dropdown Trigger
+  Category: Navigation
+  Vertical: Accounting & CPA Firms
+  Position: Header / Above fold
+  Conversion: Navigation
+  Tags: dropdown-trigger, nav-link, icon-right, desktop-nav
+  Reusability: High
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--text-color: rgb(40, 41, 55)`, `--icon-color: rgb(114, 36, 108)`
+  - Spacing: `gap: 6px`
+  - Typography: `font-family: 'Roboto', sans-serif`, `font-size: 18px`, `font-weight: 400`
+  ---
+  ## Page: Button-Default-Medium-0.Png
+-->
+
+<div class="comp-nav-dropdown-trigger">
+  <style>
+    .comp-nav-dropdown-trigger {
+      /* Design Tokens extracted from interaction states and visual inspection */
+      --text-color: rgb(40, 41, 55);
+      --icon-color: rgb(114, 36, 108);
+      --font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      --font-size: 18px; /* Slightly larger than base 16px for nav prominence */
+      --gap: 6px;
+      
+      display: inline-block;
+    }
+
+    .comp-nav-dropdown-trigger .trigger-button {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--gap);
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin: 0;
+      cursor: pointer;
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      color: var(--text-color);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .comp-nav-dropdown-trigger .trigger-button:hover {
+      text-decoration: underline;
+    }
+
+    .comp-nav-dropdown-trigger .label {
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: normal;
+    }
+
+    .comp-nav-dropdown-trigger .chevron-icon {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      /* Slight nudge down to perfectly optically align with text baseline/cap-height */
+      margin-top: 2px; 
+    }
+
+    .comp-nav-dropdown-trigger .chevron-icon path {
+      stroke: var(--icon-color);
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+  </style>
+
+  <button class="trigger-button" aria-haspopup="true" aria-expanded="false">
+    <span class="label">Resources</span>
+    <svg class="chevron-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M5 9l7 6 7-6" />
+    </svg>
+  </button>
+</div>

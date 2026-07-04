@@ -1,0 +1,74 @@
+<!--
+  Asset ID: navigation-0659
+  Name: Search Input
+  Category: Navigation
+  Vertical: Locksmith Services
+  Position: header
+  Conversion: navigation
+  Tags: search, input, form-element
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-search-input">
+  <style>
+    .comp-search-input {
+      /* Design Tokens */
+      --color-primary: #da2b15;
+      --color-neutral-100: #ffffff;
+      --color-neutral-300: #333333;
+      --color-neutral-500: #7b7b7b;
+      --color-neutral-700: #cccccc;
+      --radius-md: 10px;
+      --font-sans: 'aktiv-grotesk', system-ui, -apple-system, sans-serif;
+      
+      /* Contextual background to match the screenshot's red header area */
+      background-color: var(--color-primary);
+      padding: 4px 0 4px 4px; /* Red visible on top, bottom, left */
+      display: flex;
+      width: 100%;
+      max-width: 400px;
+      box-sizing: border-box;
+      overflow: hidden; /* To handle the right edge cut-off if needed, though input will contain itself */
+    }
+
+    .comp-search-input__field {
+      width: 100%;
+      height: 38px;
+      padding: 8px 16px;
+      border: 1px solid var(--color-neutral-700);
+      border-radius: var(--radius-md);
+      background-color: var(--color-neutral-100);
+      color: var(--color-neutral-300);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 20px;
+      box-sizing: border-box;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .comp-search-input__field::placeholder {
+      color: var(--color-neutral-500);
+      opacity: 1; /* Ensure placeholder color is solid */
+    }
+
+    .comp-search-input__field:focus {
+      border-color: #007aff; /* Secondary brand color for focus */
+      box-shadow: 0 0 0 2px rgba(0, 122, 255, 0.2);
+    }
+  </style>
+  
+  <input 
+    type="text" 
+    class="comp-search-input__field" 
+    placeholder="Search..." 
+    aria-label="Search website"
+  >
+</div>

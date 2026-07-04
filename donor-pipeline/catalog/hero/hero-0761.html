@@ -1,0 +1,95 @@
+<!--
+  Asset ID: hero-0761
+  Name: Hero Banner
+  Category: Hero
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: brand-awareness
+  Tags: large-image, text-overlay
+  Reusability: medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-banner">
+  <style>
+    .comp-hero-banner {
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      width: 100%;
+      position: relative;
+    }
+
+    .comp-hero-banner .hero-image-wrapper {
+      position: relative;
+      width: 100%;
+      height: 600px;
+      overflow: hidden;
+    }
+
+    .comp-hero-banner .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .comp-hero-banner .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0) 100%);
+      display: flex;
+      align-items: center;
+      padding: 0 5%;
+    }
+
+    .comp-hero-banner .hero-text {
+      color: #ffffff;
+      max-width: 600px;
+    }
+
+    .comp-hero-banner h1 {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .comp-hero-banner .footnote {
+      padding: 12px 5%;
+      font-size: 10px;
+      color: #686869;
+      background-color: #ffffff;
+    }
+
+    @media (max-width: 768px) {
+      .comp-hero-banner .hero-image-wrapper {
+        height: 400px;
+      }
+      .comp-hero-banner h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+
+  <div class="hero-image-wrapper">
+    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Worker in a manufacturing facility" class="hero-image">
+    <div class="hero-overlay">
+      <div class="hero-text">
+        <h1>America's most loved brand of windows and doors¹</h1>
+      </div>
+    </div>
+  </div>
+  <div class="footnote">
+    ¹2022 ANDERSEN WINDOWS Brand Surveys of U.S. realtors, contractors, builders & homeowners
+  </div>
+</div>

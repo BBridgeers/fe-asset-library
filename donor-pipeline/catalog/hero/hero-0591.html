@@ -1,0 +1,226 @@
+<!--
+  Asset ID: hero-0591
+  Name: Hero Section
+  Category: Hero
+  Vertical: Accounting & CPA Firms
+  Position: above fold
+  Conversion: urgency, lead-gen
+  Tags: gradient-background, cta-button, floating-widget
+  Reusability: medium
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --primary-purple: #72246c;
+      --text-dark: #282937;
+      --bg-white: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: relative;
+      background: linear-gradient(135deg, #d97725 0%, #a64b12 100%);
+      color: white;
+      padding: 80px 40px;
+      overflow: hidden;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-hero-section * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .comp-hero-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      position: relative;
+      z-index: 2;
+    }
+
+    .comp-hero-section .content {
+      max-width: 600px;
+    }
+
+    .comp-hero-section .welcome-text {
+      font-size: 14px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-hero-section h1 {
+      font-size: 42px;
+      font-weight: 300;
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .comp-hero-section h2 {
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    .comp-hero-section p {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    .comp-hero-section .btn-primary {
+      display: inline-block;
+      background-color: var(--bg-white);
+      color: var(--primary-purple);
+      padding: 12px 30px;
+      border-radius: 4px;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-hero-section .btn-primary:hover {
+      background-color: #f0f0f0;
+    }
+
+    .comp-hero-section .image-container {
+      position: absolute;
+      right: -100px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 600px;
+      height: 600px;
+      z-index: 1;
+    }
+    .comp-hero-section .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    /* Floating Chat Widget */
+    .comp-hero-section .chat-widget {
+      position: absolute;
+      right: 40px;
+      bottom: 40px;
+      background: white;
+      border-radius: 8px;
+      padding: 30px;
+      width: 320px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      color: var(--text-dark);
+      z-index: 10;
+      text-align: center;
+    }
+    .comp-hero-section .chat-widget .close-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: none;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+      color: #888;
+    }
+    .comp-hero-section .chat-widget h3 {
+      font-size: 20px;
+      font-weight: 400;
+      margin-bottom: 10px;
+    }
+    .comp-hero-section .chat-widget p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+    .comp-hero-section .chat-widget .btn-chat {
+      display: inline-block;
+      background-color: var(--primary-purple);
+      color: white;
+      padding: 10px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* Side floating icons */
+    .comp-hero-section .side-icons {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 10;
+    }
+    .comp-hero-section .side-icon {
+      background-color: var(--primary-purple);
+      width: 40px;
+      height: 40px;
+      border-radius: 0 20px 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      cursor: pointer;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-hero-section .image-container {
+        opacity: 0.3;
+        right: -200px;
+      }
+      .comp-hero-section .chat-widget {
+        display: none;
+      }
+    }
+    @media (max-width: 768px) {
+      .comp-hero-section h1 { font-size: 32px; }
+      .comp-hero-section h2 { font-size: 24px; }
+    }
+  </style>
+
+  <div class="side-icons">
+    <div class="side-icon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+    </div>
+    <div class="side-icon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="content">
+      <div class="welcome-text">Welcome to AICPA</div>
+      <h1>Is Your June 30 CPE Deadline Approaching?</h1>
+      <h2>Save 20% Before Time Runs Out</h2>
+      <p>Earn the credits you need with flexible online learning from AICPA.<br>
+      <strong>Save 20%</strong> on eligible CPE products with code <strong>JUNE26</strong>.</p>
+      <a href="#" class="btn-primary">Secure Your CPE</a>
+    </div>
+  </div>
+
+  <div class="image-container">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=600&h=600" alt="Coffee cup viewed from above">
+  </div>
+
+  <div class="chat-widget">
+    <button class="close-btn">×</button>
+    <h3>Let us assist you</h3>
+    <p>Browse our quick answers, or chat with an Advisor</p>
+    <a href="#" class="btn-chat">Start chat</a>
+  </div>
+</div>

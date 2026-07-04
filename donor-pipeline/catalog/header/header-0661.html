@@ -1,0 +1,83 @@
+<!--
+  Asset ID: header-0661
+  Name: Header Navigation
+  Category: Header
+  Vertical: Locksmith Services
+  Position: above fold
+  Conversion: navigation, trust-building
+  Tags: mobile-responsive, sticky-bar, logo, hamburger-menu
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header">
+  <style>
+    .comp-header {
+      --bg-color: #ffffff;
+      --border-color: #f4f4f4;
+      
+      background-color: var(--bg-color);
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--border-color);
+    }
+
+    .comp-header .logo-container {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 2px solid #da2b15;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background-color: #fff;
+    }
+
+    .comp-header .logo-placeholder {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .comp-header .menu-toggle {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .comp-header .menu-line {
+      width: 35px;
+      height: 3px;
+      background-color: #211f54;
+      border-radius: 2px;
+    }
+  </style>
+
+  <div class="logo-container">
+    <!-- Placeholder for Association Logo -->
+    <svg class="logo-placeholder" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="48" stroke="#da2b15" stroke-width="4"/>
+      <path d="M50 20 L80 80 L20 80 Z" stroke="#242828" stroke-width="4" fill="none"/>
+      <circle cx="50" cy="60" r="10" fill="#da2b15"/>
+    </svg>
+  </div>
+
+  <button class="menu-toggle" aria-label="Open Menu">
+    <span class="menu-line"></span>
+    <span class="menu-line"></span>
+    <span class="menu-line"></span>
+  </button>
+</div>

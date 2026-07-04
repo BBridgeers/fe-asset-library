@@ -1,0 +1,144 @@
+<!--
+  Asset ID: hero-0599
+  Name: Hero Banner
+  Category: Hero
+  Vertical: Accounting & CPA Firms
+  Position: above fold
+  Conversion: urgency, direct-response
+  Tags: hero-section, cta-button, promotional
+  Reusability: medium
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-banner">
+  <style>
+    .comp-hero-banner {
+      --bg-color: #d36b1d; /* Approximate orange from screenshot */
+      --text-color: #ffffff;
+      --btn-text: #72246c;
+      font-family: Roboto, system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #b85210 0%, #e88a35 100%);
+      color: var(--text-color);
+      padding: 64px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .comp-hero-banner .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      position: relative;
+      z-index: 2;
+    }
+    .comp-hero-banner .content {
+      flex: 1;
+      max-width: 600px;
+    }
+    .comp-hero-banner .eyebrow {
+      font-size: 16px;
+      margin-bottom: 16px;
+      font-weight: 400;
+    }
+    .comp-hero-banner .title {
+      font-size: 48px;
+      line-height: 1.2;
+      margin: 0 0 16px 0;
+      font-weight: 400;
+    }
+    .comp-hero-banner .subtitle {
+      font-size: 28px;
+      margin: 0 0 24px 0;
+      font-weight: 400;
+    }
+    .comp-hero-banner .description {
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0 0 32px 0;
+    }
+    .comp-hero-banner .description strong {
+      font-weight: 700;
+    }
+    .comp-hero-banner .btn {
+      display: inline-block;
+      background-color: #ffffff;
+      color: var(--btn-text);
+      padding: 12px 32px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-hero-banner .btn:hover {
+      background-color: #f0f0f0;
+    }
+    .comp-hero-banner .image-wrapper {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .comp-hero-banner .image-wrapper img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 50%; /* Assuming the coffee cup is round */
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+    .comp-hero-banner .pagination-dot {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 12px;
+      height: 12px;
+      background-color: #ffffff;
+      border-radius: 50%;
+      z-index: 2;
+    }
+
+    @media (max-width: 768px) {
+      .comp-hero-banner {
+        padding: 40px 20px;
+      }
+      .comp-hero-banner .container {
+        flex-direction: column;
+        text-align: left;
+      }
+      .comp-hero-banner .title {
+        font-size: 36px;
+      }
+      .comp-hero-banner .subtitle {
+        font-size: 24px;
+      }
+      .comp-hero-banner .image-wrapper {
+        margin-top: 32px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="content">
+      <div class="eyebrow">Welcome to AICPA & AICPA</div>
+      <h1 class="title">Is Your June 30 CPE Deadline Approaching?</h1>
+      <h2 class="subtitle">Save 20% Before Time Runs Out</h2>
+      <p class="description">
+        Earn the credits you need with flexible online learning from AICPA.<br>
+        <strong>Save 20%</strong> on eligible CPE products with code <strong>JUNE26</strong>.
+      </p>
+      <a href="#" class="btn">Secure Your CPE</a>
+    </div>
+    <div class="image-wrapper">
+      <img src="/images/coffee-cup-clock.jpg" alt="Coffee cup with clock hands indicating time running out" style="width: 400px; height: 400px; object-fit: cover; border-radius: 50%;">
+    </div>
+  </div>
+  <div class="pagination-dot"></div>
+</div>

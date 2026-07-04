@@ -1,0 +1,98 @@
+<!--
+  Asset ID: feature-section-0601
+  Name: Feature Advocacy
+  Category: Feature Section
+  Vertical: Accounting & CPA Firms
+  Position: mid page
+  Conversion: education, trust-building
+  Tags: dark-theme, overlapping-content
+  Reusability: medium
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-advocacy">
+  <style>
+    .comp-feature-advocacy {
+      --primary: #72246c;
+      --primary-hover: #892265;
+      --bg-dark: #1a1a24;
+      --box-bg: #ffffff;
+      --text-main: #333333;
+      font-family: Roboto, system-ui, -apple-system, sans-serif;
+      position: relative;
+      background-color: var(--bg-dark);
+      background-image: url('/images/abstract-waves-dark.jpg'); /* Placeholder for the glowing waves */
+      background-size: cover;
+      background-position: center;
+      padding: 100px 24px;
+      display: flex;
+      align-items: center;
+      min-height: 500px;
+    }
+    .comp-feature-advocacy .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .comp-feature-advocacy .content-box {
+      background-color: var(--box-bg);
+      padding: 48px;
+      max-width: 450px;
+      border-radius: 4px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .comp-feature-advocacy .title {
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--text-main);
+      margin: 0 0 24px 0;
+    }
+    .comp-feature-advocacy .description {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.6;
+      margin: 0 0 32px 0;
+    }
+    .comp-feature-advocacy .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-feature-advocacy .btn:hover {
+      background-color: var(--primary-hover);
+    }
+
+    @media (max-width: 768px) {
+      .comp-feature-advocacy {
+        padding: 40px 20px;
+        align-items: flex-start;
+      }
+      .comp-feature-advocacy .content-box {
+        padding: 32px;
+        max-width: 100%;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="content-box">
+      <h2 class="title">Advocacy</h2>
+      <p class="description">
+        Advocacy is a core element of our purpose and value proposition. It is a strong mechanism for promoting trust and confidence in the CPA as well as AICPA's & AICPA's CGMA and other credentials around the world.
+      </p>
+      <a href="#" class="btn">Learn more</a>
+    </div>
+  </div>
+</div>

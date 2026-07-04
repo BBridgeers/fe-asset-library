@@ -1,0 +1,97 @@
+<!--
+  Asset ID: feature-section-0618
+  Name: Advocacy Feature Section
+  Category: Feature Section
+  Vertical: Accounting & CPA Firms
+  Position: mid page
+  Conversion: education, trust-building
+  Tags: background-image, card-overlay, dark-theme
+  Reusability: medium
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-advocacy-feature">
+  <style>
+    .comp-advocacy-feature {
+      --primary: #72246c;
+      --primary-hover: #892265;
+      --bg-white: #f4f4f6;
+      --text-dark: #222222;
+      --text-muted: #555555;
+      font-family: system-ui, -apple-system, sans-serif;
+      width: 100%;
+      /* Using a placeholder gradient to simulate the abstract dark background */
+      background: linear-gradient(rgba(20,20,30,0.8), rgba(20,20,30,0.8)), url('https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      padding: 100px 40px;
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-advocacy-feature .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .comp-advocacy-feature .card {
+      background-color: var(--bg-white);
+      padding: 48px;
+      max-width: 400px;
+      border-radius: 4px;
+    }
+
+    .comp-advocacy-feature .title {
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-advocacy-feature .desc {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-advocacy-feature .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+      transition: background-color 0.2s;
+    }
+
+    .comp-advocacy-feature .btn:hover {
+      background-color: var(--primary-hover);
+    }
+
+    @media (max-width: 768px) {
+      .comp-advocacy-feature {
+        padding: 60px 20px;
+      }
+      .comp-advocacy-feature .card {
+        max-width: 100%;
+        padding: 32px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="card">
+      <h2 class="title">Advocacy</h2>
+      <p class="desc">Advocacy is a core element of our purpose and value proposition. It is a strong mechanism for promoting trust and confidence in the profession as well as our credentials around the world.</p>
+      <a href="#" class="btn">Learn more</a>
+    </div>
+  </div>
+</div>

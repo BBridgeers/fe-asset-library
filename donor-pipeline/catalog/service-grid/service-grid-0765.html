@@ -1,0 +1,169 @@
+<!--
+  Asset ID: service-grid-0765
+  Name: News & Announcements
+  Category: Service Grid
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: education, engagement
+  Tags: news-cards, blog-preview
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-news-section">
+  <style>
+    .comp-news-section {
+      --text-dark: #000000;
+      --text-muted: #686869;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      padding: 40px 5% 80px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-news-section .section-title {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 40px;
+    }
+
+    .comp-news-section .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      position: relative;
+    }
+
+    .comp-news-section .news-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .comp-news-section .card-image {
+      width: 100%;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .comp-news-section .card-tag {
+      font-size: 10px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-news-section .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 12px 0;
+      line-height: 1.3;
+    }
+
+    .comp-news-section .card-excerpt {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0 0 20px 0;
+      flex-grow: 1;
+    }
+
+    .comp-news-section .read-more {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-dark);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .comp-news-section .read-more:hover {
+      text-decoration: underline;
+    }
+
+    .comp-news-section .nav-arrow-right {
+      position: absolute;
+      right: -20px;
+      top: 30%;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+      border: 1px solid #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    @media (max-width: 900px) {
+      .comp-news-section .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .comp-news-section .news-card:nth-child(3) {
+        display: none; /* Hide 3rd on tablet for clean grid */
+      }
+    }
+
+    @media (max-width: 600px) {
+      .comp-news-section .news-grid {
+        grid-template-columns: 1fr;
+      }
+      .comp-news-section .news-card:nth-child(3) {
+        display: flex;
+      }
+      .comp-news-section .section-title {
+        font-size: 28px;
+      }
+      .comp-news-section .nav-arrow-right {
+        display: none;
+      }
+    }
+  </style>
+
+  <h2 class="section-title">Recent ANDERSEN WINDOWS news and announcements</h2>
+  
+  <div class="news-grid">
+    <!-- Card 1 -->
+    <div class="news-card">
+      <img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Group of people holding a giant check" class="card-image">
+      <h3 class="card-title">ANDERSEN WINDOWS Corporate Foundation Announces $1.2 Million in spring 2026 grants</h3>
+      <p class="card-excerpt">ANDERSEN WINDOWS's philanthropic foundation donated over $1.2 million dollars in community grants this spring.</p>
+      <a href="#" class="read-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="news-card">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Group of interns outside building" class="card-image">
+      <h3 class="card-title">Fueling the Future: Meet ANDERSEN WINDOWS's 2026 interns</h3>
+      <p class="card-excerpt">ANDERSEN WINDOWS welcomes its 2026 intern class, investing in future leaders through hands-on experience, mentorship and meaningful work across the enterprise.</p>
+      <a href="#" class="read-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="news-card">
+      <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Headshot of Shawn Brown" class="card-image">
+      <div class="card-tag">ANDERSEN WINDOWS NEWS</div>
+      <h3 class="card-title">ANDERSEN WINDOWS Corporation Names Shawn Brown President of Bright Wood ANDERSEN WINDOWS</h3>
+      <p class="card-excerpt">ANDERSEN WINDOWS announced the appointment of Shawn Brown as president of Bright Wood ANDERSEN WINDOWS LLC ("Bright Wood").</p>
+      <a href="#" class="read-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+
+    <div class="nav-arrow-right">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </div>
+  </div>
+</div>

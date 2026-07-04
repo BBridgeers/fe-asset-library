@@ -1,0 +1,85 @@
+<!--
+  Asset ID: footer-0612
+  Name: Simple Footer
+  Category: Footer
+  Vertical: Accounting & CPA Firms
+  Position: Bottom
+  Conversion: navigation, legal
+  Tags: dark-theme, inline-links, copyright
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-simple-footer">
+  <style>
+    .comp-simple-footer {
+      --bg-dark: #2d2e38;
+      --text-light: #d1d1d1;
+      --link-color: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-dark);
+      padding: 40px 20px;
+      color: var(--text-light);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .comp-simple-footer .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-simple-footer p {
+      margin: 0 0 24px;
+      max-width: 800px;
+    }
+    .comp-simple-footer .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+      align-items: center;
+    }
+    .comp-simple-footer .footer-links a {
+      color: var(--link-color);
+      text-decoration: none;
+    }
+    .comp-simple-footer .footer-links a:hover {
+      text-decoration: underline;
+    }
+    .comp-simple-footer .footer-links .separator {
+      color: #666;
+      font-size: 12px;
+    }
+    .comp-simple-footer .privacy-link {
+      color: var(--link-color);
+      font-weight: 600;
+      text-decoration: none;
+      display: block;
+      margin-top: 12px;
+    }
+    .comp-simple-footer .privacy-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+  
+  <div class="footer-inner">
+    <p>This site is brought to you by the Association of International Certified Professional Accountants, the global voice of the accounting and finance profession, founded by the American Institute of CPAs and The Chartered Institute of Management Accountants.</p>
+    
+    <div class="footer-links">
+      <a href="#">About</a> <span class="separator">|</span>
+      <a href="#">Terms & Conditions</a> <span class="separator">|</span>
+      <a href="#">Accessibility</a> <span class="separator">|</span>
+      <a href="#">Privacy Policy</a> <span class="separator">|</span>
+      <a href="#">Contact</a> <span class="separator">|</span>
+      <a href="#">Help</a> <span class="separator">|</span>
+      <a href="#">Site Map</a>
+    </div>
+    
+    <a href="#" class="privacy-link">CA Do Not Sell or Share My Personal Information</a>
+  </div>
+</div>

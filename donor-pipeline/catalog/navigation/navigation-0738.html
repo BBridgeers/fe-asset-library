@@ -1,0 +1,167 @@
+<!--
+  Asset ID: navigation-0738
+  Name: Primary Navigation Bar
+  Category: Navigation
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: desktop-nav, sticky-header, primary-cta
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--primary: #f26924`, `--secondary: #001722`, `--bg-icon: #f8f6f4`, `--text-main: #000000`
+  - Typography: `font-family: 'futura-pt'`, `font-size: 15px`, `font-weight: 600`
+  - Radius: `--radius-pill: 65px`
+  ---
+  ## Page: Tablet-Dark.Png
+-->
+
+<div class="comp-primary-nav">
+  <style>
+    .comp-primary-nav {
+      --primary: #f26924;
+      --secondary: #001722;
+      --bg-main: #ffffff;
+      --text-main: #000000;
+      --bg-icon: #f8f6f4;
+      --font-main: 'futura-pt', system-ui, -apple-system, sans-serif;
+      --radius-pill: 65px;
+      
+      background-color: var(--bg-main);
+      font-family: var(--font-main);
+      border-bottom: 1px solid #eaeaea;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    
+    .comp-primary-nav * {
+      box-sizing: border-box;
+    }
+
+    .comp-primary-nav .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 40px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+
+    .comp-primary-nav .nav-logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .comp-primary-nav .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .comp-primary-nav .nav-link {
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      transition: color 0.2s ease;
+    }
+
+    .comp-primary-nav .nav-link:hover {
+      color: var(--primary);
+    }
+
+    .comp-primary-nav .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .comp-primary-nav .btn-quote {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 28px;
+      border: 2px solid var(--primary);
+      border-radius: var(--radius-pill);
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      background-color: transparent;
+      transition: all 0.2s ease;
+    }
+
+    .comp-primary-nav .btn-quote:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .comp-primary-nav .btn-search {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--bg-icon);
+      border: none;
+      cursor: pointer;
+      color: var(--text-main);
+      transition: background-color 0.2s ease;
+    }
+
+    .comp-primary-nav .btn-search:hover {
+      background-color: #e8e6e4;
+    }
+
+    .comp-primary-nav .btn-search svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2.5;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-primary-nav .nav-links {
+        display: none;
+      }
+      .comp-primary-nav .nav-inner {
+        padding: 16px 20px;
+      }
+    }
+  </style>
+  
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" aria-label="Home">
+      <svg width="220" height="36" viewBox="0 0 220 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 36 L18 0 L18 36 Z" fill="var(--secondary)"/>
+        <path d="M18 0 L36 36 L54 0 Z" fill="var(--primary)"/>
+        <text x="64" y="20" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="22" fill="var(--secondary)" letter-spacing="1.5">Andersen Windows</text>
+        <text x="66" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="9" fill="var(--secondary)" letter-spacing="3">Window & Door Replacement</text>
+      </svg>
+    </a>
+    
+    <nav class="nav-links">
+      <a href="#" class="nav-link">Windows & Doors</a>
+      <a href="#" class="nav-link">Inspiration</a>
+      <a href="#" class="nav-link">Parts & Product Support</a>
+      <a href="#" class="nav-link">Technical Documents</a>
+      <a href="#" class="nav-link">For Professionals</a>
+    </nav>
+    
+    <div class="nav-actions">
+      <a href="#" class="btn-quote">Request A Quote</a>
+      <button class="btn-search" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>

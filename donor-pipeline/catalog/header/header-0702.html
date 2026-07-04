@@ -1,0 +1,150 @@
+<!--
+  Asset ID: header-0702
+  Name: Main Header
+  Category: Header
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation, lead-gen
+  Tags: primary-nav, logo, cta-button, search
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-main-header">
+  <style>
+    .comp-main-header {
+      --bg-color: #ffffff;
+      --text-color: #000000;
+      --primary-color: #f26924;
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-family);
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .comp-main-header .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-color);
+    }
+
+    .comp-main-header .logo-mark {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--primary-color) 50%, #001722 50%);
+    }
+
+    .comp-main-header .logo-text {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .comp-main-header nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .comp-main-header nav a {
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .comp-main-header nav a:hover {
+      color: var(--primary-color);
+    }
+
+    .comp-main-header .actions {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .comp-main-header .btn-quote {
+      display: inline-block;
+      padding: 10px 24px;
+      border: 2px solid var(--primary-color);
+      border-radius: 65px;
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .comp-main-header .btn-quote:hover {
+      background-color: var(--primary-color);
+      color: #ffffff;
+    }
+
+    .comp-main-header .btn-search {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-main-header .btn-search svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--text-color);
+    }
+
+    @media (max-width: 1024px) {
+      .comp-main-header nav {
+        display: none; /* Hide on smaller screens for this reconstruction */
+      }
+      .comp-main-header {
+        padding: 16px 20px;
+      }
+    }
+  </style>
+  
+  <a href="#" class="logo">
+    <div class="logo-mark"></div>
+    <div class="logo-text">Andersen Windows<br>WINDOWS & DOORS</div>
+  </a>
+
+  <nav>
+    <ul>
+      <li><a href="#">Windows & Doors</a></li>
+      <li><a href="#">Inspiration</a></li>
+      <li><a href="#">Parts & Product Support</a></li>
+      <li><a href="#">Technical Documents</a></li>
+      <li><a href="#">For Professionals</a></li>
+    </ul>
+  </nav>
+
+  <div class="actions">
+    <a href="#" class="btn-quote">Request A Quote</a>
+    <button class="btn-search" aria-label="Search">
+      <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+    </button>
+  </div>
+</div>

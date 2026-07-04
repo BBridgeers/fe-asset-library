@@ -1,0 +1,150 @@
+<!--
+  Asset ID: card-grid-0609
+  Name: Personalized Support Grid
+  Category: Card Grid
+  Vertical: Accounting & CPA Firms
+  Position: Mid Page
+  Conversion: navigation, lead-gen
+  Tags: large-cards, image-top, outline-button
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-support-grid">
+  <style>
+    .comp-support-grid {
+      --bg-light: #f4f5f6;
+      --text-dark: #000000;
+      --card-bg: #ffffff;
+      --primary: #72246c;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-light);
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .comp-support-grid h2 {
+      font-size: 30px;
+      font-weight: 300;
+      margin: 0 0 40px;
+      color: var(--text-dark);
+      line-height: 1.2;
+    }
+    .comp-support-grid .grid-container {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      max-width: 1000px;
+      margin: 0 auto 40px;
+    }
+    .comp-support-grid .support-card {
+      background-color: var(--card-bg);
+      border-radius: 0;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-support-grid .support-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background-color: #e0e0e0;
+    }
+    .comp-support-grid .card-body {
+      padding: 30px 24px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-support-grid .support-card h3 {
+      margin: 0 0 16px;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--text-dark);
+    }
+    .comp-support-grid .divider {
+      height: 1px;
+      background-color: #eaeaea;
+      margin: 0 0 20px;
+      width: 100%;
+    }
+    .comp-support-grid .support-card p {
+      margin: 0;
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+    }
+    .comp-support-grid .btn-outline {
+      background-color: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      padding: 12px 32px;
+      font-size: 15px;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: 500;
+      transition: background-color 0.2s ease;
+    }
+    .comp-support-grid .btn-outline:hover {
+      background-color: rgba(114, 36, 108, 0.05);
+    }
+    @media (min-width: 768px) {
+      .comp-support-grid .grid-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+      .comp-support-grid .support-card {
+        width: calc(50% - 15px);
+      }
+    }
+  </style>
+  
+  <h2>Personalized support to<br>fit your specific needs</h2>
+  
+  <div class="grid-container">
+    <div class="support-card">
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" alt="Students">
+      <div class="card-body">
+        <h3>Students</h3>
+        <div class="divider"></div>
+        <p>Advance your accounting and finance career with our global network. Gain the tools, insights, and support to thrive in the finance profession.</p>
+      </div>
+    </div>
+    
+    <div class="support-card">
+      <img src="https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&w=600&q=80" alt="Public Accounting">
+      <div class="card-body">
+        <h3>Public Accounting</h3>
+        <div class="divider"></div>
+        <p>From guidance to leadership, we equip public accounting professionals with the resources, learning, and insights to thrive in a rapidly evolving profession.</p>
+      </div>
+    </div>
+    
+    <div class="support-card">
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=80" alt="Management Accounting">
+      <div class="card-body">
+        <h3>Management<br>Accounting</h3>
+        <div class="divider"></div>
+        <p>Unlock exclusive benefits, professional qualifications, and globally recognized credentials — designed to keep finance professionals ahead in a competitive landscape.</p>
+      </div>
+    </div>
+    
+    <div class="support-card">
+      <div class="card-body" style="justify-content: center; min-height: 300px;">
+        <h3>Business Solutions</h3>
+        <div class="divider"></div>
+        <p>Discover in-demand training and upskilling opportunities designed for firms, organizations, and corporations.</p>
+      </div>
+    </div>
+  </div>
+  
+  <a href="#" class="btn-outline">Set up your free account</a>
+</div>

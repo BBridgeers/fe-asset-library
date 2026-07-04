@@ -1,0 +1,66 @@
+<!--
+  Asset ID: navigation-0604
+  Name: Header Search Input
+  Category: Navigation
+  Vertical: Accounting & CPA Firms
+  Position: Header
+  Conversion: navigation
+  Tags: search, input, placeholder, header-utility
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--input-text-color: #526675` (Estimated from visual to match the slate-grey/blue tint, overriding the generic `#000000` token for fidelity)
+  - Typography: `--input-font-family: system-ui, sans-serif`, `--input-font-size: 18px`, `font-weight: 400`
+  ---
+  ## Page: Mobile-Dark.Png
+-->
+
+<div class="comp-header-search-input">
+  <style>
+    .comp-header-search-input {
+      /* Visual approximations based on screenshot, as provided tokens only listed #000000 */
+      --input-text-color: #526675; 
+      --input-font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --input-font-size: 18px;
+      
+      display: flex;
+      align-items: center;
+      padding: 4px 8px 4px 0; /* Slight padding for breathing room */
+    }
+
+    .comp-header-search-input__field {
+      border: none;
+      background-color: transparent;
+      color: var(--input-text-color);
+      font-family: var(--input-font-family);
+      font-size: var(--input-font-size);
+      font-weight: 400;
+      letter-spacing: 0.2px;
+      padding: 0;
+      margin: 0;
+      outline: none;
+      width: 100%;
+      min-width: 260px;
+      -webkit-appearance: none;
+    }
+
+    .comp-header-search-input__field::placeholder {
+      color: var(--input-text-color);
+      opacity: 1; /* Ensure placeholder color is solid */
+    }
+    
+    /* Focus state for accessibility, though not explicitly shown in default state screenshot */
+    .comp-header-search-input__field:focus {
+      color: #000000; /* Darker text on focus */
+    }
+    
+    .comp-header-search-input__field:focus::placeholder {
+      opacity: 0.7;
+    }
+  </style>
+  <input type="text" class="comp-header-search-input__field" placeholder="Search AICPA.com" aria-label="Search website">
+</div>

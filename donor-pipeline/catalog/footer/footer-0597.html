@@ -1,0 +1,100 @@
+<!--
+  Asset ID: footer-0597
+  Name: Footer
+  Category: Footer
+  Vertical: Accounting & CPA Firms
+  Position: below fold
+  Conversion: navigation, legal
+  Tags: dark-theme, simple-links
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-footer">
+  <style>
+    .comp-footer {
+      --bg-dark: #282937;
+      --text-light: #ffffff;
+      --text-muted: #a0a0a0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding: 40px;
+      font-size: 12px;
+    }
+
+    .comp-footer * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .comp-footer .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+    }
+
+    .comp-footer .copyright {
+      flex: 1;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    .comp-footer .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: flex-end;
+      max-width: 600px;
+    }
+
+    .comp-footer .links a {
+      color: var(--text-light);
+      text-decoration: none;
+    }
+
+    .comp-footer .links a:hover {
+      text-decoration: underline;
+    }
+    
+    .comp-footer .links .separator {
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 768px) {
+      .comp-footer .container {
+        flex-direction: column;
+      }
+      .comp-footer .links {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="copyright">
+      This site is brought to you by the Association of International Certified Professional Accountants, the global voice of the accounting and finance profession, founded by the American Institute of CPAs and The Chartered Institute of Management Accountants.
+    </div>
+    <div class="links">
+      <a href="#">About</a> <span class="separator">|</span>
+      <a href="#">Terms & Conditions</a> <span class="separator">|</span>
+      <a href="#">Accessibility</a> <span class="separator">|</span>
+      <a href="#">Privacy Policy</a> <span class="separator">|</span>
+      <a href="#">Contact</a> <span class="separator">|</span>
+      <a href="#">Help</a> <span class="separator">|</span>
+      <a href="#">Site Map</a>
+      <br>
+      <a href="#" style="font-weight: bold;">CA Do Not Sell or Share My Personal Information</a>
+    </div>
+  </div>
+</div>

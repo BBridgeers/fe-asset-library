@@ -1,0 +1,136 @@
+<!--
+  Asset ID: service-grid-0596
+  Name: Critical Resources Grid
+  Category: Service Grid
+  Vertical: Accounting & CPA Firms
+  Position: lower page
+  Conversion: education, navigation
+  Tags: simple-cards, light-background
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-resources-grid">
+  <style>
+    .comp-resources-grid {
+      --primary-purple: #72246c;
+      --text-dark: #282937;
+      --text-light: #666666;
+      --bg-light: #f4f4f4;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-light);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .comp-resources-grid * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .comp-resources-grid .header {
+      margin-bottom: 50px;
+    }
+
+    .comp-resources-grid h2 {
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--text-dark);
+      margin-bottom: 15px;
+    }
+
+    .comp-resources-grid p.subtitle {
+      font-size: 16px;
+      color: var(--text-light);
+    }
+
+    .comp-resources-grid .grid-container {
+      max-width: 1000px;
+      margin: 0 auto 40px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .comp-resources-grid .card {
+      background: white;
+      border-radius: 4px;
+      padding: 40px 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .comp-resources-grid .card h3 {
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+      min-height: 48px; /* Align titles */
+    }
+
+    .comp-resources-grid .card p {
+      font-size: 14px;
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    .comp-resources-grid .btn-outline {
+      display: inline-block;
+      background-color: transparent;
+      color: var(--primary-purple);
+      border: 1px solid var(--primary-purple);
+      padding: 12px 30px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .comp-resources-grid .btn-outline:hover {
+      background-color: rgba(114, 36, 108, 0.05);
+    }
+
+    @media (max-width: 900px) {
+      .comp-resources-grid .grid-container {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+      }
+      .comp-resources-grid .card h3 {
+        min-height: auto;
+      }
+    }
+  </style>
+
+  <div class="header">
+    <h2>Critical accounting and finance resources</h2>
+    <p class="subtitle">For individuals and organizations.</p>
+  </div>
+
+  <div class="grid-container">
+    <div class="card">
+      <h3>Global Wellbeing Support</h3>
+      <p>Are you struggling or know someone who is? Help is here. If you're in immediate danger, call emergency services. For free, confidential support, explore 1,300+ vetted services on the world's largest helpline directory here.</p>
+    </div>
+
+    <div class="card">
+      <h3>Upcoming Events</h3>
+      <p>Gain insights from leading experts on a wide range of critical topics at our conferences and events — in-person, live online, or both.</p>
+    </div>
+
+    <div class="card">
+      <h3>Specialized Learning</h3>
+      <p>Enjoy professional development opportunities to hone your skills, maintain relevant licensure, and take your career to the next level.</p>
+    </div>
+  </div>
+
+  <a href="#" class="btn-outline">Explore all learning options</a>
+</div>

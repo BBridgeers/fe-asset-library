@@ -1,0 +1,87 @@
+<!--
+  Asset ID: hero-0720
+  Name: [Brand Hero Section]
+  Category: Hero
+  Vertical: Window & Door Replacement
+  Position: Above fold
+  Conversion: Trust-building
+  Tags: hero-image, brand-statement, large-typography
+  Reusability: Medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-brand-hero">
+  <style>
+    .comp-brand-hero {
+      --text-light: #ffffff;
+      --text-muted: #686869;
+      --font-heading: 'Futura PT', 'Futura', system-ui, sans-serif;
+      --font-body: 'Open Sans', system-ui, sans-serif;
+      font-family: var(--font-body);
+      width: 100%;
+    }
+    .comp-brand-hero .hero-image-container {
+      position: relative;
+      width: 100%;
+      height: 600px;
+      background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      padding: 0 5%;
+    }
+    .comp-brand-hero .hero-image-container::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 50%, transparent 100%);
+    }
+    .comp-brand-hero .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 600px;
+    }
+    .comp-brand-hero h1 {
+      font-family: var(--font-heading);
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-light);
+      margin: 0;
+    }
+    .comp-brand-hero .legal-text {
+      padding: 16px 5%;
+      font-size: 10px;
+      color: var(--text-muted);
+      background-color: #ffffff;
+    }
+    @media (max-width: 768px) {
+      .comp-brand-hero .hero-image-container {
+        height: 400px;
+        align-items: flex-end;
+        padding-bottom: 40px;
+      }
+      .comp-brand-hero .hero-image-container::before {
+        background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+      }
+      .comp-brand-hero h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+  <div class="hero-image-container">
+    <div class="hero-content">
+      <h1>America's most loved brand of windows and doors¹</h1>
+    </div>
+  </div>
+  <div class="legal-text">
+    ¹2022 Brand Surveys of U.S. realtors, contractors, builders & homeowners
+  </div>
+</div>

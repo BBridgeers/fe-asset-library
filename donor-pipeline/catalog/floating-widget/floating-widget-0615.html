@@ -1,0 +1,162 @@
+<!--
+  Asset ID: floating-widget-0615
+  Name: Floating Overlays
+  Category: Floating Widget
+  Vertical: Accounting & CPA Firms
+  Position: fixed
+  Conversion: support, accessibility
+  Tags: chat-widget, floating-buttons, accessibility
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-floating-overlays">
+  <style>
+    .comp-floating-overlays {
+      --primary: #72246c;
+      --bg-white: #ffffff;
+      --text-dark: #222222;
+      --text-light: #ffffff;
+      --shadow: 0 4px 12px rgba(0,0,0,0.15);
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    /* Left Floating Tools */
+    .comp-floating-overlays .left-tools {
+      position: fixed;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 100;
+    }
+
+    .comp-floating-overlays .tool-btn {
+      width: 40px;
+      height: 40px;
+      background-color: var(--primary);
+      color: var(--text-light);
+      border-radius: 0 20px 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      border: none;
+    }
+    .comp-floating-overlays .tool-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    /* Right Chat Widget */
+    .comp-floating-overlays .chat-widget {
+      position: fixed;
+      right: 20px;
+      bottom: 80px;
+      width: 280px;
+      background-color: var(--bg-white);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 20px;
+      text-align: center;
+      z-index: 100;
+    }
+
+    .comp-floating-overlays .chat-close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #999;
+    }
+    .comp-floating-overlays .chat-close svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .comp-floating-overlays .chat-title {
+      font-size: 16px;
+      font-weight: bold;
+      color: var(--text-dark);
+      margin: 0 0 8px 0;
+    }
+
+    .comp-floating-overlays .chat-desc {
+      font-size: 12px;
+      color: #666;
+      margin: 0 0 16px 0;
+      line-height: 1.4;
+    }
+
+    .comp-floating-overlays .chat-btn {
+      background-color: var(--primary);
+      color: var(--text-light);
+      border: none;
+      padding: 8px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .comp-floating-overlays .chat-icon-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 50px;
+      height: 50px;
+      background-color: var(--primary);
+      color: var(--text-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      border: none;
+      z-index: 100;
+    }
+    .comp-floating-overlays .chat-icon-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+  </style>
+
+  <!-- Left Tools -->
+  <div class="left-tools">
+    <button class="tool-btn" aria-label="Share">
+      <svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg>
+    </button>
+    <button class="tool-btn" aria-label="Accessibility">
+      <svg viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg>
+    </button>
+  </div>
+
+  <!-- Right Chat -->
+  <div class="chat-widget">
+    <button class="chat-close" aria-label="Close">
+      <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+    </button>
+    <h3 class="chat-title">Let us assist you</h3>
+    <p class="chat-desc">Browse our quick answers, or chat with an Advisor</p>
+    <button class="chat-btn">Start chat</button>
+  </div>
+
+  <button class="chat-icon-btn" aria-label="Open Chat">
+    <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+  </button>
+</div>

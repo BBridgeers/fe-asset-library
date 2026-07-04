@@ -1,0 +1,141 @@
+<!--
+  Asset ID: service-grid-0607
+  Name: Service Topic List
+  Category: Service Grid
+  Vertical: Accounting & CPA Firms
+  Position: Mid Page
+  Conversion: navigation, education
+  Tags: list-view, icon-cards, service-menu
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-service-list">
+  <style>
+    .comp-service-list {
+      --bg-light: #f4f5f6;
+      --text-dark: #000000;
+      --card-bg: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-light);
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .comp-service-list h2 {
+      font-size: 26px;
+      font-weight: 300;
+      margin: 0 0 16px;
+      color: var(--text-dark);
+      line-height: 1.3;
+    }
+    .comp-service-list > p {
+      font-size: 15px;
+      color: #555;
+      max-width: 600px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+    }
+    .comp-service-list .list-container {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .comp-service-list .list-item {
+      background-color: var(--card-bg);
+      border-radius: 8px;
+      display: flex;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      text-align: left;
+    }
+    .comp-service-list .list-item img {
+      width: 110px;
+      height: 110px;
+      object-fit: cover;
+      background-color: #e0e0e0;
+    }
+    .comp-service-list .item-content {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .comp-service-list .item-content h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--text-dark);
+    }
+    .comp-service-list .item-content p {
+      margin: 0;
+      font-size: 14px;
+      color: #666;
+      line-height: 1.4;
+    }
+    @media (min-width: 768px) {
+      .comp-service-list .list-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+      .comp-service-list .list-item {
+        width: calc(50% - 8px);
+      }
+    }
+  </style>
+  
+  <h2>How we help you and the<br>profession evolve</h2>
+  <p>We empower accounting and finance professionals to adapt, grow, and lead through our lineup of conferences, courses and guides.</p>
+  
+  <div class="list-container">
+    <div class="list-item">
+      <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=200&q=80" alt="Audit & Assurance">
+      <div class="item-content">
+        <h3>Audit & Assurance</h3>
+        <p>Maintain trust in audit and attestation practices</p>
+      </div>
+    </div>
+    <div class="list-item">
+      <img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=200&q=80" alt="Tax">
+      <div class="item-content">
+        <h3>Tax</h3>
+        <p>Access guidance and insights on tax developments</p>
+      </div>
+    </div>
+    <div class="list-item">
+      <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=200&q=80" alt="Management Accounting">
+      <div class="item-content">
+        <h3>Management Accounting & Finance</h3>
+        <p>Enhance corporate finance strategy</p>
+      </div>
+    </div>
+    <div class="list-item">
+      <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&w=200&q=80" alt="People Leadership">
+      <div class="item-content">
+        <h3>People, Leadership, & Advancement</h3>
+        <p>Build leadership, management and coaching skills</p>
+      </div>
+    </div>
+    <div class="list-item">
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=200&q=80" alt="Technology">
+      <div class="item-content">
+        <h3>Technology</h3>
+        <p>Get AI, data analysis, and cybersecurity learning</p>
+      </div>
+    </div>
+    <div class="list-item">
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=200&q=80" alt="Firm Practice">
+      <div class="item-content">
+        <h3>Firm Practice Management</h3>
+        <p>Manage talent, grow services and adapt today</p>
+      </div>
+    </div>
+  </div>
+</div>

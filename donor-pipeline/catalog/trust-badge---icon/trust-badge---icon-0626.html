@@ -1,0 +1,55 @@
+<!--
+  Asset ID: trust-badge---icon-0626
+  Name: Shield Icon Badge
+  Category: Trust Badge / Icon
+  Vertical: Locksmith Services
+  Position: versatile (can be used in buttons, headers, or feature lists)
+  Conversion: trust-building, credibility
+  Tags: icon, shield, security, trust-badge, primary-color
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #da2b15`, `--color-white: #ffffff`
+  - Spacing/Sizing: `48px` container, `28px` icon (inferred for optimal visual weight matching the source)
+  ---
+  ## Page: Button-Default-2.Png
+-->
+
+<div class="comp-shield-icon-badge">
+  <style>
+    .comp-shield-icon-badge {
+      /* Design Tokens */
+      --color-primary: #da2b15;
+      --color-white: #ffffff;
+      
+      /* Component Styles */
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      
+      /* Sizing based on typical icon button proportions, 
+         as the source image is a tight crop */
+      width: 48px;
+      height: 48px;
+      
+      /* Assuming sharp corners based on the cropped image, 
+         though buttons often have slight radii */
+      border-radius: 0; 
+    }
+
+    .comp-shield-icon-badge .shield-svg {
+      width: 28px;
+      height: 28px;
+      color: var(--color-white);
+    }
+  </style>
+  
+  <svg class="shield-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+  </svg>
+</div>

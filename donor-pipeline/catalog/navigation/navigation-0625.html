@@ -1,0 +1,78 @@
+<!--
+  Asset ID: navigation-0625
+  Name: Button - About
+  Category: Navigation
+  Vertical: Locksmith Services
+  Position: mid page
+  Conversion: navigation
+  Tags: button, icon-button, primary-cta
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-button-about">
+  <style>
+    .comp-button-about {
+      /* Design Tokens */
+      --color-primary: #da2b15;
+      --color-text: #ffffff;
+      --font-family: 'aktiv-grotesk-condensed', 'Arial Narrow', system-ui, -apple-system, sans-serif;
+      --radius-sm: 5px;
+      
+      display: inline-block;
+    }
+
+    .comp-button-about .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-primary);
+      color: var(--color-text);
+      font-family: var(--font-family);
+      font-size: 24px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      gap: 14px;
+      line-height: 1;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 4px;
+    }
+
+    .comp-button-about .btn-primary:hover {
+      background-color: #a82f28; /* Darker red from tokens */
+      transform: translateY(-1px);
+    }
+
+    .comp-button-about .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .comp-button-about .icon-shield {
+      width: 24px;
+      height: 28px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.5;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  
+  <a href="#" class="btn-primary" aria-label="About Us">
+    <svg class="icon-shield" viewBox="0 0 24 28" aria-hidden="true">
+      <!-- Custom shield path matching the upward-pointing top edge in the design -->
+      <path d="M12 2 L3 6 V14 C3 20 8 25 12 27 C16 25 21 20 21 14 V6 L12 2 Z" />
+    </svg>
+    <span>ABOUT</span>
+  </a>
+</div>

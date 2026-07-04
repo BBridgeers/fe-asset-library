@@ -1,0 +1,146 @@
+<!--
+  Asset ID: service-grid-0602
+  Name: Audience Support Grid
+  Category: Service Grid
+  Vertical: Accounting & CPA Firms
+  Position: mid page
+  Conversion: navigation, lead-gen
+  Tags: card-grid, audience-segmentation
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-audience-support">
+  <style>
+    .comp-audience-support {
+      --bg-color: #f4f4f6;
+      --text-main: #333333;
+      --text-muted: #666666;
+      --card-bg: #ffffff;
+      --primary: #72246c;
+      font-family: Roboto, system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      padding: 80px 24px;
+      text-align: center;
+    }
+    .comp-audience-support .title {
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--text-main);
+      margin: 0 0 48px 0;
+    }
+    .comp-audience-support .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto 48px auto;
+    }
+    .comp-audience-support .card {
+      background-color: var(--card-bg);
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+    .comp-audience-support .card-image {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .comp-audience-support .card-content {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-audience-support .card-title {
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--text-main);
+      margin: 0 0 16px 0;
+    }
+    .comp-audience-support .card-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0;
+      flex: 1;
+    }
+    .comp-audience-support .btn-outline {
+      display: inline-block;
+      background-color: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      padding: 12px 32px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-audience-support .btn-outline:hover {
+      background-color: #f9f0f8;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-audience-support .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 768px) {
+      .comp-audience-support {
+        padding: 48px 20px;
+      }
+      .comp-audience-support .grid {
+        grid-template-columns: 1fr;
+      }
+      .comp-audience-support .title {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <h2 class="title">Personalized support to fit your specific needs</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="/images/students.jpg" alt="Students studying" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Students</h3>
+        <p class="card-desc">Advance your accounting and finance career with AICPA & AICPA. Gain the tools, insights, and support to thrive in the finance profession.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="/images/public-accounting.jpg" alt="Professionals looking at a laptop" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Public Accounting</h3>
+        <p class="card-desc">From guidance to leadership, AICPA & AICPA equip public accounting professionals with the resources, learning, and insights to thrive in a rapidly evolving profession.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="/images/management-accounting-group.jpg" alt="Group discussion" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Management Accounting</h3>
+        <p class="card-desc">Unlock exclusive benefits, professional qualifications, and the globally recognized CGMA qualification — designed to keep finance professionals ahead in a competitive landscape.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="/images/business-solutions.jpg" alt="Office environment" class="card-image">
+      <div class="card-content">
+        <h3 class="card-title">Business Solutions</h3>
+        <p class="card-desc">Discover in-demand training and upskilling opportunities designed for firms, organizations, and corporations.</p>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="btn-outline">Set up your free account</a>
+</div>

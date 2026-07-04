@@ -1,0 +1,156 @@
+<!--
+  Asset ID: service-grid-0619
+  Name: Personalized Support Cards
+  Category: Service Grid
+  Vertical: Accounting & CPA Firms
+  Position: mid page
+  Conversion: navigation, direct-response
+  Tags: 4-column-grid, image-cards, light-background
+  Reusability: high
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-support-cards">
+  <style>
+    .comp-support-cards {
+      --bg-section: #f4f4f6;
+      --bg-white: #ffffff;
+      --text-dark: #222222;
+      --text-muted: #555555;
+      --primary: #72246c;
+      --border-color: #eaeaea;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-section);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .comp-support-cards .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-support-cards .section-title {
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--text-dark);
+      margin: 0 0 40px 0;
+    }
+
+    .comp-support-cards .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .comp-support-cards .card {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .comp-support-cards .card-img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .comp-support-cards .card-content {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .comp-support-cards .card-title {
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+      min-height: 44px; /* Align titles */
+    }
+
+    .comp-support-cards .card-desc {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .comp-support-cards .btn-outline {
+      display: inline-block;
+      background-color: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      padding: 10px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background-color 0.2s;
+    }
+
+    .comp-support-cards .btn-outline:hover {
+      background-color: rgba(114, 36, 108, 0.05);
+    }
+
+    @media (max-width: 1024px) {
+      .comp-support-cards .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .comp-support-cards .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <h2 class="section-title">Personalized support to fit your specific needs</h2>
+    
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=400&q=80" alt="Students" class="card-img">
+        <div class="card-content">
+          <h3 class="card-title">Students</h3>
+          <p class="card-desc">Advance your accounting and finance career. Gain the tools, insights, and support to thrive in the profession.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=400&q=80" alt="Public Accounting" class="card-img">
+        <div class="card-content">
+          <h3 class="card-title">Public Accounting</h3>
+          <p class="card-desc">From guidance to leadership, equip public accounting professionals with the resources, learning, and insights to thrive.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=400&q=80" alt="Management Accounting" class="card-img">
+        <div class="card-content">
+          <h3 class="card-title">Management Accounting</h3>
+          <p class="card-desc">Unlock exclusive benefits, professional qualifications, and globally recognized credentials designed to keep you ahead.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&w=400&q=80" alt="Business Solutions" class="card-img">
+        <div class="card-content">
+          <h3 class="card-title">Business Solutions</h3>
+          <p class="card-desc">Discover in-demand training and upskilling opportunities designed for firms, organizations, and corporations.</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" class="btn-outline">Set up your free account</a>
+  </div>
+</div>

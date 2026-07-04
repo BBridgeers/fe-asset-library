@@ -1,0 +1,167 @@
+<!--
+  Asset ID: sticky-mobile-bar---navigation-0716
+  Name: Site Header (Utility + Main Nav)
+  Category: Sticky Mobile Bar / Navigation
+  Vertical: Window & Door Replacement
+  Position: top (visually mid-page in screenshot)
+  Conversion: navigation, direct-response
+  Tags: sticky-header, utility-bar, main-nav, quote-button
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-site-header">
+  <style>
+    .comp-site-header {
+      --primary: #f26924;
+      --bg-black: #000000;
+      --bg-white: #ffffff;
+      --text-light: #ffffff;
+      --text-main: #000000;
+      --font-heading: 'futura-pt', system-ui, sans-serif;
+      --font-body: 'open-sans', system-ui, sans-serif;
+      font-family: var(--font-body);
+      width: 100%;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .comp-site-header .utility-bar {
+      background-color: var(--bg-black);
+      color: var(--text-light);
+      padding: 8px 40px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      font-size: 12px;
+      gap: 16px;
+    }
+    .comp-site-header .utility-link {
+      color: var(--text-light);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .comp-site-header .utility-link:hover {
+      text-decoration: underline;
+    }
+    .comp-site-header .divider {
+      color: #686869;
+    }
+    .comp-site-header .main-nav {
+      background-color: var(--bg-white);
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .comp-site-header .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+    .comp-site-header .logo-icon {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, var(--primary) 50%, var(--bg-black) 50%);
+    }
+    .comp-site-header .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+    .comp-site-header .nav-item {
+      color: var(--text-main);
+      text-decoration: none;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .comp-site-header .nav-item:hover {
+      color: var(--primary);
+    }
+    .comp-site-header .actions {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .comp-site-header .btn-quote {
+      padding: 10px 24px;
+      border: 2px solid var(--primary);
+      border-radius: 50px;
+      color: var(--text-main);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .comp-site-header .btn-quote:hover {
+      background-color: var(--primary);
+      color: var(--bg-white);
+    }
+    .comp-site-header .search-icon {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+    }
+    @media (max-width: 1024px) {
+      .comp-site-header .nav-links { display: none; }
+      .comp-site-header .utility-bar { justify-content: center; flex-wrap: wrap; }
+    }
+    @media (max-width: 768px) {
+      .comp-site-header .utility-bar, .comp-site-header .main-nav { padding: 12px 24px; }
+      .comp-site-header .btn-quote { display: none; }
+    }
+  </style>
+
+  <div class="utility-bar">
+    <a href="#" class="utility-link">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+      Where to Buy
+    </a>
+    <span class="divider">|</span>
+    <a href="#" class="utility-link">Find A Contractor</a>
+    <span class="divider">|</span>
+    <a href="#" class="utility-link">Installed Product Service</a>
+    <span class="divider">|</span>
+    <a href="#" class="utility-link">Become A Certified Contractor</a>
+    <span class="divider">|</span>
+    <a href="#" class="utility-link">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+      My Favorites (0)
+    </a>
+    <span class="divider">|</span>
+    <a href="tel:18004264261" class="utility-link" style="font-weight: bold;">1-800-426-4261</a>
+  </div>
+
+  <div class="main-nav">
+    <a href="#" class="logo">
+      <div class="logo-icon"></div>
+      Andersen Windows
+    </a>
+    
+    <div class="nav-links">
+      <a href="#" class="nav-item">Windows & Doors</a>
+      <a href="#" class="nav-item">Inspiration</a>
+      <a href="#" class="nav-item">Parts & Product Support</a>
+      <a href="#" class="nav-item">Technical Documents</a>
+      <a href="#" class="nav-item">For Professionals</a>
+    </div>
+    
+    <div class="actions">
+      <a href="#" class="btn-quote">Request A Quote</a>
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+    </div>
+  </div>
+</div>

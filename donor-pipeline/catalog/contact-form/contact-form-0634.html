@@ -1,0 +1,188 @@
+<!--
+  Asset ID: contact-form-0634
+  Name: Contact Form
+  Category: Contact Form
+  Vertical: Locksmith Services
+  Position: mid page
+  Conversion: lead-gen, direct-response
+  Tags: form, recaptcha, input-fields
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-contact-form-section">
+  <style>
+    .comp-contact-form-section {
+      --primary: #da2b15;
+      --heading-color: #a82f28;
+      --border-color: #333333;
+      --input-border: #cccccc;
+      --bg-white: #ffffff;
+      --text-main: #333333;
+      --font-main: 'aktiv-grotesk', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-main);
+      padding: 0 20px 60px 20px;
+      background-color: #ffffff;
+    }
+
+    .comp-contact-form-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-contact-form-section .form-wrapper {
+      border: 1px solid var(--border-color);
+      padding: 40px;
+      background-color: var(--bg-white);
+      border-radius: 5px;
+    }
+
+    .comp-contact-form-section h2 {
+      color: var(--heading-color);
+      font-size: 28px;
+      font-weight: 700;
+      margin-top: 0;
+      margin-bottom: 25px;
+    }
+
+    .comp-contact-form-section .form-group {
+      margin-bottom: 20px;
+    }
+
+    .comp-contact-form-section input[type="text"],
+    .comp-contact-form-section input[type="email"],
+    .comp-contact-form-section input[type="tel"],
+    .comp-contact-form-section textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid var(--input-border);
+      border-radius: 5px;
+      font-size: 16px;
+      font-family: var(--font-main);
+      color: var(--text-main);
+      box-sizing: border-box;
+    }
+
+    .comp-contact-form-section input::placeholder,
+    .comp-contact-form-section textarea::placeholder {
+      color: #999;
+    }
+
+    .comp-contact-form-section textarea {
+      height: 120px;
+      resize: vertical;
+    }
+
+    .comp-contact-form-section .recaptcha-placeholder {
+      width: 300px;
+      height: 78px;
+      background-color: #f9f9f9;
+      border: 1px solid #d3d3d3;
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      margin-bottom: 25px;
+      box-shadow: 0px 0px 4px 1px rgba(0,0,0,0.08);
+    }
+
+    .comp-contact-form-section .recaptcha-placeholder .checkbox {
+      width: 28px;
+      height: 28px;
+      border: 2px solid #c1c1c1;
+      border-radius: 2px;
+      background: #fff;
+      margin-right: 12px;
+    }
+
+    .comp-contact-form-section .recaptcha-placeholder .text {
+      font-family: Roboto, helvetica, arial, sans-serif;
+      font-size: 14px;
+      color: #222;
+      flex: 1;
+    }
+
+    .comp-contact-form-section .recaptcha-placeholder .logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .comp-contact-form-section .recaptcha-placeholder .logo svg {
+      width: 32px;
+      height: 32px;
+      fill: #4285f4;
+    }
+    
+    .comp-contact-form-section .recaptcha-placeholder .logo span {
+      font-size: 10px;
+      color: #555;
+      margin-top: 2px;
+    }
+
+    .comp-contact-form-section .submit-btn {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 12px 30px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      border-radius: 3px;
+      text-transform: uppercase;
+      transition: background-color 0.3s;
+    }
+
+    .comp-contact-form-section .submit-btn:hover {
+      background-color: #b82210;
+    }
+
+    @media (max-width: 768px) {
+      .comp-contact-form-section .form-wrapper {
+        padding: 20px;
+      }
+      .comp-contact-form-section .recaptcha-placeholder {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="form-wrapper">
+      <h2>Contact Us</h2>
+      <form action="#" method="POST">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" name="phone" placeholder="Phone">
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Your Message" required></textarea>
+        </div>
+        
+        <!-- Simulated reCAPTCHA -->
+        <div class="recaptcha-placeholder">
+          <div class="checkbox"></div>
+          <div class="text">I'm not a robot</div>
+          <div class="logo">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+            <span>reCAPTCHA</span>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">SEND</button>
+      </form>
+    </div>
+  </div>
+</div>

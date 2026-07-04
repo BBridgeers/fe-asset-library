@@ -1,0 +1,184 @@
+<!--
+  Asset ID: service-grid-0628
+  Name: News Grid
+  Category: Service Grid
+  Vertical: Locksmith Services
+  Position: mid page
+  Conversion: education, navigation
+  Tags: grid-layout, news-cards, announcements, responsive
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 4
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-news-grid">
+  <style>
+    .comp-news-grid {
+      --bg-card: #f4f4f4;
+      --text-dark: #242828;
+      --text-body: #333333;
+      --text-link: #a82f28;
+      --font-main: 'aktiv-grotesk', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-main);
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .comp-news-grid .news-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    
+    .comp-news-grid .news-card {
+      background-color: var(--bg-card);
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      border: 1px solid #eaeaea;
+      display: flex;
+      overflow: hidden;
+    }
+    
+    .comp-news-grid .news-card-img-col {
+      flex: 0 0 35%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+    
+    .comp-news-grid .news-card.person-card .news-card-img-col {
+      padding: 0;
+      background-color: #ffffff;
+    }
+    
+    .comp-news-grid .news-card-img-col img {
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+    
+    .comp-news-grid .news-card.person-card .news-card-img-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+    
+    .comp-news-grid .news-card-content {
+      flex: 1;
+      padding: 30px 30px 30px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    
+    .comp-news-grid .news-card-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 12px 0;
+      line-height: 1.2;
+    }
+    
+    .comp-news-grid .news-card-text {
+      font-size: 16px;
+      color: var(--text-body);
+      margin: 0 0 16px 0;
+      line-height: 1.5;
+    }
+    
+    .comp-news-grid .news-card-link {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-link);
+      text-decoration: none;
+      text-transform: uppercase;
+      display: inline-block;
+      transition: color 0.2s ease;
+    }
+    
+    .comp-news-grid .news-card-link:hover {
+      text-decoration: underline;
+      color: #8a2520; /* Slightly darker red for hover */
+    }
+
+    @media (max-width: 991px) {
+      .comp-news-grid .news-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .comp-news-grid .news-card {
+        flex-direction: column;
+      }
+      .comp-news-grid .news-card-img-col {
+        flex: none;
+        width: 100%;
+        padding: 20px;
+      }
+      .comp-news-grid .news-card.person-card .news-card-img-col {
+        height: 250px;
+      }
+      .comp-news-grid .news-card-content {
+        padding: 20px;
+      }
+    }
+  </style>
+  
+  <div class="news-grid">
+    <!-- Card 1 -->
+    <div class="news-card">
+      <div class="news-card-img-col">
+        <img src="https://picsum.photos/400/300" alt="Play Your Cards Right 70 Years Las Vegas" />
+      </div>
+      <div class="news-card-content">
+        <h3 class="news-card-title">ALOA 2026 Registration Is Open!</h3>
+        <p class="news-card-text">Join us June 21-27 in Las Vegas.</p>
+        <div><a href="#" class="news-card-link">FIND OUT MORE</a></div>
+      </div>
+    </div>
+    
+    <!-- Card 2 -->
+    <div class="news-card person-card">
+      <div class="news-card-img-col">
+        <img src="https://picsum.photos/400/300" alt="Keynote Speaker Lee Odess" />
+      </div>
+      <div class="news-card-content">
+        <h3 class="news-card-title">NEW! Keynote Speaker at ALOA 2026 in Las Vegas</h3>
+        <p class="news-card-text">Keynote speaker Lee Odess will discuss the changing trends shaping our industry.</p>
+        <div><a href="#" class="news-card-link">LEARN MORE</a></div>
+      </div>
+    </div>
+    
+    <!-- Card 3 -->
+    <div class="news-card">
+      <div class="news-card-img-col">
+        <img src="https://picsum.photos/400/300" alt="ALOA Security Professionals Association, Inc." />
+      </div>
+      <div class="news-card-content">
+        <h3 class="news-card-title">ALOA Announces 2026 Board Election Results</h3>
+        <p class="news-card-text">Meet your ALOA Board members who have been elected for 2026-2028.</p>
+        <div><a href="#" class="news-card-link">LEARN MORE</a></div>
+      </div>
+    </div>
+    
+    <!-- Card 4 -->
+    <div class="news-card">
+      <div class="news-card-img-col">
+        <img src="https://picsum.photos/400/300" alt="Play Your Cards Right 70 Years Las Vegas" />
+      </div>
+      <div class="news-card-content">
+        <h3 class="news-card-title">NOTICE: ALOA Does Not Sell Attendee Lists</h3>
+        <p class="news-card-text">If a vendor contacts you about purchasing an ALOA Convention attendee list, please ignore the message.</p>
+      </div>
+    </div>
+  </div>
+</div>

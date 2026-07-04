@@ -1,0 +1,290 @@
+<!--
+  Asset ID: hero-0584
+  Name: Hero Section
+  Category: Hero
+  Vertical: Accounting & CPA Firms
+  Position: Above fold
+  Conversion: urgency, lead-gen
+  Tags: gradient-bg, cta-button, floating-widget
+  Reusability: medium
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --primary: #72246c;
+      --bg-gradient: linear-gradient(135deg, #d97b29 0%, #a65d1c 100%);
+      --text-light: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: relative;
+      background: var(--bg-gradient);
+      color: var(--text-light);
+      overflow: hidden;
+    }
+
+    .comp-hero-section .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 1;
+    }
+
+    .comp-hero-section .hero-content {
+      max-width: 500px;
+    }
+
+    .comp-hero-section .welcome-text {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .comp-hero-section .hero-title {
+      font-size: 42px;
+      line-height: 1.2;
+      font-weight: 400;
+      margin-bottom: 16px;
+    }
+
+    .comp-hero-section .hero-subtitle {
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 24px;
+    }
+
+    .comp-hero-section .hero-desc {
+      font-size: 16px;
+      line-height: 1.5;
+      margin-bottom: 32px;
+    }
+
+    .comp-hero-section .btn-primary {
+      display: inline-block;
+      background-color: #ffffff;
+      color: var(--primary);
+      padding: 12px 32px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-hero-section .btn-primary:hover {
+      background-color: #f0f0f0;
+    }
+
+    .comp-hero-section .hero-image-container {
+      position: absolute;
+      right: -10%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 60%;
+      max-width: 800px;
+      z-index: 0;
+      opacity: 0.9;
+    }
+    .comp-hero-section .hero-image-container img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* Floating Chat Widget */
+    .comp-hero-section .chat-widget {
+      position: absolute;
+      right: 40px;
+      bottom: 40px;
+      background: white;
+      color: #333;
+      padding: 24px;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      width: 300px;
+      text-align: center;
+      z-index: 10;
+    }
+    .comp-hero-section .chat-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      cursor: pointer;
+      color: #999;
+    }
+    .comp-hero-section .chat-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    .comp-hero-section .chat-desc {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 16px;
+      line-height: 1.4;
+    }
+    .comp-hero-section .btn-chat {
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+      width: 100%;
+    }
+    .comp-hero-section .chat-bubble-icon {
+      position: absolute;
+      right: -20px;
+      bottom: -20px;
+      background: var(--primary);
+      color: white;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      cursor: pointer;
+    }
+
+    /* Floating Left Icons */
+    .comp-hero-section .floating-tools {
+      position: absolute;
+      left: 20px;
+      bottom: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 10;
+    }
+    .comp-hero-section .tool-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(114, 36, 108, 0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border: 2px solid rgba(255,255,255,0.3);
+    }
+    .comp-hero-section .tool-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: white;
+    }
+
+    /* Bottom Login Banner */
+    .comp-hero-section .login-banner {
+      background-color: #f4f4f4;
+      color: #333;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      position: relative;
+      z-index: 2;
+    }
+    .comp-hero-section .login-banner-text {
+      font-size: 16px;
+    }
+    .comp-hero-section .login-banner-actions {
+      display: flex;
+      gap: 12px;
+    }
+    .comp-hero-section .btn-banner {
+      padding: 8px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1px solid var(--primary);
+    }
+    .comp-hero-section .btn-banner-login {
+      background-color: var(--primary);
+      color: white;
+    }
+    .comp-hero-section .btn-banner-register {
+      background-color: white;
+      color: var(--primary);
+    }
+
+    @media (max-width: 768px) {
+      .comp-hero-section .hero-container {
+        flex-direction: column;
+        padding: 40px 24px;
+      }
+      .comp-hero-section .hero-image-container {
+        position: relative;
+        right: auto;
+        top: auto;
+        transform: none;
+        width: 100%;
+        margin-top: 40px;
+      }
+      .comp-hero-section .chat-widget {
+        display: none; /* Hide on mobile for simplicity, or adjust position */
+      }
+      .comp-hero-section .login-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+      }
+    }
+  </style>
+
+  <div class="hero-container">
+    <div class="hero-content">
+      <span class="welcome-text">Welcome to Organization Name</span>
+      <h1 class="hero-title">Is Your June 30 CPE Deadline Approaching?</h1>
+      <h2 class="hero-subtitle">Save 20% Before Time Runs Out</h2>
+      <p class="hero-desc">Earn the credits you need with flexible online learning from Organization Name.<br><strong>Save 20%</strong> on eligible CPE products with code <strong>JUNE26</strong>.</p>
+      <a href="#" class="btn-primary">Secure Your CPE</a>
+    </div>
+    
+    <div class="hero-image-container">
+      <img src="/images/coffee-clock-hero.png" alt="Coffee cup with clock face showing time running out">
+    </div>
+
+    <div class="chat-widget">
+      <div class="chat-close">✕</div>
+      <div class="chat-title">Let us assist you</div>
+      <div class="chat-desc">Browse our quick answers, or chat with an Advisor</div>
+      <button class="btn-chat">Start chat</button>
+      <div class="chat-bubble-icon">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg>
+      </div>
+    </div>
+
+    <div class="floating-tools">
+      <div class="tool-icon">
+        <svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg>
+      </div>
+      <div class="tool-icon">
+        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="login-banner">
+    <div class="login-banner-text">There's more to see when you sign in to Organization.com</div>
+    <div class="login-banner-actions">
+      <a href="#" class="btn-banner btn-banner-login">Log in</a>
+      <a href="#" class="btn-banner btn-banner-register">Register</a>
+    </div>
+  </div>
+</div>

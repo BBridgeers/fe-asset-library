@@ -1,0 +1,146 @@
+<!--
+  Asset ID: service-grid-0705
+  Name: Core Values Grid (Turning possibility into reality)
+  Category: Service Grid
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: education, credibility
+  Tags: image-grid, values, cta-buttons
+  Reusability: medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-values-grid">
+  <style>
+    .comp-values-grid {
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      --primary: #f26924;
+      --text-dark: #000000;
+      
+      font-family: var(--font-family);
+      padding: 40px 40px 80px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .comp-values-grid h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-top: 0;
+      margin-bottom: 40px;
+    }
+
+    .comp-values-grid .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+    }
+
+    .comp-values-grid .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .comp-values-grid .card-image {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      margin-bottom: 24px;
+    }
+
+    .comp-values-grid h3 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-values-grid .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 24px;
+      border: 2px solid var(--primary);
+      border-radius: 65px;
+      background-color: transparent;
+      color: var(--text-dark);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .comp-values-grid .btn-pill:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .comp-values-grid .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      margin-left: 8px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-values-grid {
+        padding: 40px 24px;
+      }
+      .comp-values-grid .grid {
+        grid-template-columns: 1fr;
+      }
+      .comp-values-grid h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <h2>Turning possibility into reality</h2>
+  
+  <div class="grid">
+    <div class="card">
+      <img src="/images/value-quality.jpg" alt="Worker inspecting window frame" class="card-image">
+      <h3>Quality</h3>
+      <a href="#" class="btn-pill">
+        We do what's right
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </a>
+    </div>
+    
+    <div class="card">
+      <img src="/images/value-innovation.jpg" alt="Worker bending material in factory" class="card-image">
+      <h3>Innovation</h3>
+      <a href="#" class="btn-pill">
+        We imagine what's possible
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </a>
+    </div>
+
+    <div class="card">
+      <img src="/images/value-culture.jpg" alt="Three smiling employees in factory" class="card-image">
+      <h3>ANDERSEN WINDOWS Culture</h3>
+      <a href="#" class="btn-pill">
+        We're stronger together
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </a>
+    </div>
+
+    <div class="card">
+      <img src="/images/value-community.jpg" alt="Two women in hard hats smiling" class="card-image">
+      <h3>Community</h3>
+      <a href="#" class="btn-pill">
+        We support our communities
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

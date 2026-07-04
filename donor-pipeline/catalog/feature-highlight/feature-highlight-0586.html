@@ -1,0 +1,114 @@
+<!--
+  Asset ID: feature-highlight-0586
+  Name: Feature Highlight (Advocacy)
+  Category: Feature Highlight
+  Vertical: Accounting & CPA Firms
+  Position: Mid page
+  Conversion: education, trust-building
+  Tags: dark-theme, overlapping-card, abstract-bg
+  Reusability: medium
+  Source Donor: aicpa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-advocacy">
+  <style>
+    .comp-feature-advocacy {
+      --primary: #72246c;
+      --bg-dark: #1a1b26;
+      --text-dark: #333333;
+      --text-light: #666666;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: relative;
+      background-color: var(--bg-dark);
+      /* Fallback background if image fails */
+      background-image: linear-gradient(to right, #1a1b26, #3a1c4a);
+      padding: 100px 24px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      min-height: 500px;
+    }
+
+    /* Abstract background graphic simulation */
+    .comp-feature-advocacy::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      background: url('/images/abstract-glow-rings.jpg') no-repeat center right;
+      background-size: cover;
+      opacity: 0.8;
+      z-index: 0;
+    }
+
+    .comp-feature-advocacy .content-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      position: relative;
+      z-index: 1;
+    }
+
+    .comp-feature-advocacy .info-card {
+      background-color: #ffffff;
+      padding: 48px;
+      max-width: 450px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .comp-feature-advocacy .card-title {
+      font-size: 32px;
+      font-weight: 300;
+      color: var(--text-dark);
+      margin-bottom: 24px;
+    }
+
+    .comp-feature-advocacy .card-desc {
+      font-size: 16px;
+      color: var(--text-light);
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+
+    .comp-feature-advocacy .btn-primary {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-feature-advocacy .btn-primary:hover {
+      background-color: #892265;
+    }
+
+    @media (max-width: 768px) {
+      .comp-feature-advocacy {
+        padding: 60px 24px;
+      }
+      .comp-feature-advocacy .info-card {
+        padding: 32px;
+        max-width: 100%;
+      }
+    }
+  </style>
+
+  <div class="content-container">
+    <div class="info-card">
+      <h2 class="card-title">Advocacy</h2>
+      <p class="card-desc">Advocacy is a core element of our purpose and value proposition. It is a strong mechanism for promoting trust and confidence in the profession as well as our credentials around the world.</p>
+      <a href="#" class="btn-primary">Learn more</a>
+    </div>
+  </div>
+</div>
