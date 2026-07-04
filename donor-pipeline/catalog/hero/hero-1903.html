@@ -1,0 +1,203 @@
+<!--
+  Asset ID: hero-1903
+  Name: Hero Sale Grid
+  Category: Hero
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: direct-response, urgency
+  Tags: grid-layout, sale-banner, image-cards
+  Reusability: medium
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-sale-grid">
+  <style>
+    .comp-hero-sale-grid {
+      --brand-red: #cc0008;
+      --text-light: #ffffff;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 0 24px 24px 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+    .comp-hero-sale-grid .main-banner {
+      background-color: var(--brand-red);
+      color: var(--text-light);
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      min-height: 400px;
+    }
+    .comp-hero-sale-grid .main-banner h1 {
+      font-size: 64px;
+      font-weight: 700;
+      line-height: 1.1;
+      margin: 0 0 16px 0;
+      letter-spacing: -1px;
+    }
+    .comp-hero-sale-grid .main-banner h2 {
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0 0 48px 0;
+    }
+    .comp-hero-sale-grid .main-banner .cta-text {
+      font-size: 18px;
+      font-weight: 700;
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .comp-hero-sale-grid .pause-btn {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      width: 40px;
+      height: 40px;
+      background: rgba(0,0,0,0.5);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      cursor: pointer;
+    }
+    .comp-hero-sale-grid .pause-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    .comp-hero-sale-grid .sub-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 16px;
+    }
+    .comp-hero-sale-grid .grid-item {
+      position: relative;
+      overflow: hidden;
+      background-color: #e5e5e5;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      min-height: 200px;
+    }
+    .comp-hero-sale-grid .grid-item img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .comp-hero-sale-grid .grid-item-content {
+      position: relative;
+      z-index: 1;
+      padding: 24px;
+      background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+      color: var(--text-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .comp-hero-sale-grid .grid-item h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.3;
+      max-width: 80%;
+    }
+    .comp-hero-sale-grid .arrow-icon {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+    .comp-hero-sale-grid .disclaimer {
+      grid-column: 1 / -1;
+      font-size: 12px;
+      color: #484848;
+      margin-top: 8px;
+    }
+    @media (max-width: 992px) {
+      .comp-hero-sale-grid {
+        grid-template-columns: 1fr;
+      }
+      .comp-hero-sale-grid .main-banner {
+        min-height: 300px;
+      }
+      .comp-hero-sale-grid .main-banner h1 {
+        font-size: 48px;
+      }
+    }
+    @media (max-width: 576px) {
+      .comp-hero-sale-grid {
+        padding: 0 16px 16px 16px;
+      }
+      .comp-hero-sale-grid .sub-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  
+  <div class="main-banner">
+    <div class="pause-btn">
+      <svg viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+    </div>
+    <p style="font-size: 24px; font-weight: 700; margin: 0 0 8px 0;">The IKEA</p>
+    <h1>Summer<br>Sale</h1>
+    <h2>Up to 50% off<br>select items</h2>
+    <div class="cta-text">
+      Hurry! Offer valid in store and online ends 7/2
+      <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59c.39-.39.39-1.02 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41l4.88 4.88H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></svg>
+    </div>
+  </div>
+  
+  <div class="sub-grid">
+    <a href="#" class="grid-item">
+      <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&q=80&w=600" alt="Dresser">
+      <div class="grid-item-content">
+        <h3>Tidy up while prices are down</h3>
+        <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59c.39-.39.39-1.02 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41l4.88 4.88H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></svg>
+      </div>
+    </a>
+    <a href="#" class="grid-item">
+      <img src="https://images.unsplash.com/photo-1599696848652-f0ff23bc911f?auto=format&fit=crop&q=80&w=600" alt="Outdoor furniture">
+      <div class="grid-item-content">
+        <h3>Last chance! Outdoor furniture deals end 7/2</h3>
+        <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59c.39-.39.39-1.02 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41l4.88 4.88H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></svg>
+      </div>
+    </a>
+    <a href="#" class="grid-item">
+      <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&q=80&w=600" alt="Kids tent">
+      <div class="grid-item-content">
+        <h3>Big deals for your little ones</h3>
+        <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59c.39-.39.39-1.02 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41l4.88 4.88H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></svg>
+      </div>
+    </a>
+    <a href="#" class="grid-item">
+      <img src="https://images.unsplash.com/photo-1563805042-7684c8a9e9cb?auto=format&fit=crop&q=80&w=600" alt="Dessert">
+      <div class="grid-item-content">
+        <h3>40% off dessert with fish ball entrée now thru 7/2</h3>
+        <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 13h11.17l-4.88 4.88c-.39.39-.39 1.03 0 1.42.39.39 1.02.39 1.41 0l6.59-6.59c.39-.39.39-1.02 0-1.41l-6.58-6.6a.996.996 0 1 0-1.41 1.41l4.88 4.88H5c-.55 0-1 .45-1 1s.45 1 1 1z"/></svg>
+      </div>
+    </a>
+  </div>
+  <div class="disclaimer">
+    See full Terms and Conditions. Discount applied at checkout. While supplies last.
+  </div>
+</div>

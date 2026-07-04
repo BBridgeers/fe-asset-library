@@ -1,0 +1,121 @@
+<!--
+  Asset ID: call-to-action-2093
+  Name: Join Our Team CTA
+  Category: Call to Action
+  Vertical: Window & Door Replacement
+  Position: below fold
+  Conversion: lead-gen, recruitment
+  Tags: full-width-bg, cta-banner
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-join-team">
+  <style>
+    .comp-join-team {
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      position: relative;
+      font-family: var(--font-family);
+      width: 100%;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .comp-join-team .bg-image {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+
+    .comp-join-team .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%);
+      z-index: 2;
+    }
+
+    .comp-join-team .content {
+      position: relative;
+      z-index: 3;
+      padding: 0 80px;
+      color: #ffffff;
+      max-width: 600px;
+    }
+
+    .comp-join-team h2 {
+      font-size: 36px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+    }
+
+    .comp-join-team p {
+      font-size: 16px;
+      margin: 0 0 32px 0;
+    }
+
+    .comp-join-team .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 28px;
+      border-radius: 65px;
+      background-color: #ffffff;
+      color: #000000;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.2s;
+    }
+
+    .comp-join-team .btn-pill:hover {
+      background-color: #f26924;
+      color: #ffffff;
+    }
+
+    .comp-join-team .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      margin-left: 8px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-join-team {
+        height: 350px;
+      }
+      .comp-join-team .content {
+        padding: 0 24px;
+      }
+      .comp-join-team h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <img src="/images/join-team-bg.jpg" alt="Smiling woman looking off camera" class="bg-image">
+  <div class="overlay"></div>
+  
+  <div class="content">
+    <h2>Join our team</h2>
+    <p>Ready to make a difference? We're excited to meet you.</p>
+    <a href="#" class="btn-pill">
+      Explore career opportunities
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    </a>
+  </div>
+</div>

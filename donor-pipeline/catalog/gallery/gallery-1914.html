@@ -1,0 +1,150 @@
+<!--
+  Asset ID: gallery-1914
+  Name: Explore All Kitchen Inspiration
+  Category: Gallery
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: inspiration, navigation
+  Tags: masonry-grid, image-cards
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-explore-all">
+  <style>
+    .comp-explore-all {
+      --text-main: #111111;
+      --text-muted: #484848;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 48px 5%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .comp-explore-all h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-explore-all .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px 24px;
+    }
+
+    .comp-explore-all .card {
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .comp-explore-all .card img {
+      width: 100%;
+      aspect-ratio: 16/10;
+      object-fit: cover;
+      margin-bottom: 16px;
+    }
+
+    .comp-explore-all .card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 8px 0;
+      line-height: 1.4;
+    }
+
+    .comp-explore-all .card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0 0 16px 0;
+      line-height: 1.5;
+    }
+
+    .comp-explore-all .arrow-link {
+      display: flex;
+      align-items: center;
+      color: var(--text-main);
+      margin-top: auto;
+    }
+
+    .comp-explore-all .arrow-link svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform 0.2s;
+    }
+
+    .comp-explore-all .card:hover .arrow-link svg {
+      transform: translateX(4px);
+    }
+
+    @media (max-width: 768px) {
+      .comp-explore-all .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <h2>Explore all kitchen inspiration</h2>
+  <div class="grid">
+    <!-- Row 1 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?auto=format&fit=crop&w=800&q=80" alt="Green kitchen">
+      <h3>ASPUDDEN: A small family kitchen where a highchair meets high style</h3>
+      <div class="arrow-link"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="White kitchen">
+      <h3>ASPUDDEN: Kitchen organization ideas that take calm to a new level</h3>
+      <div class="arrow-link"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    
+    <!-- Row 2 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Large kitchen">
+      <h3>BODBYN: Large kitchen layout ideas for many hands and big appetites</h3>
+      <div class="arrow-link"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80" alt="Affordable kitchen">
+      <h3>KNOXHULT: A truly affordable kitchen – perfect for one, with room for more</h3>
+      <div class="arrow-link"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1588854337236-6889d631faa8?auto=format&fit=crop&w=800&q=80" alt="Blue kitchen">
+      <h3>LERHYTTAN: A custom kitchen design in blue, made for family time</h3>
+      <div class="arrow-link"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="Organized family kitchen">
+      <h3>SINARP: An organized family kitchen, full of color and cheer</h3>
+      <div class="arrow-link"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=80" alt="Traditional kitchen">
+      <h3>AXSTAD: A family kitchen in traditional style with mud room & pantry</h3>
+      <div class="arrow-link"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80" alt="Modern style kitchen">
+      <h3>VEDDINGE: This modern style kitchen with an island creates a safe hub for family activities</h3>
+      <div class="arrow-link"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+  </div>
+</div>

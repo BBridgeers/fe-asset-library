@@ -1,0 +1,88 @@
+<!--
+  Asset ID: button-1789
+  Name: Button Solid
+  Category: Button
+  Vertical: Garage Door Repair
+  Position: any
+  Conversion: direct-response
+  Tags: button, solid, primary-action, interactive
+  Reusability: high
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #0051c3`, `--color-accent: #0045a6`, `--color-white: #ffffff`
+  - Spacing: `padding: 8px 16px`
+  - Typography: `font-size: 13px`, `font-weight: 400`, `font-family: 'Arial', sans-serif`
+  - Border Radius: `--radius-sm: 4px`
+  ---
+  ## Page: Button-Solid-1.Png
+-->
+
+<div class="comp-button-solid">
+  <style>
+    .comp-button-solid {
+      /* Design Tokens */
+      --color-primary: #0051c3;
+      --color-accent: #0045a6;
+      --color-white: #ffffff;
+      --radius-sm: 4px;
+      --font-size-13: 13px;
+      
+      /* Interaction State Colors */
+      --hover-bg: rgb(50, 94, 154);
+      --hover-text: rgb(205, 221, 243);
+      --hover-ring: rgb(205, 221, 243);
+      --focus-bg: rgb(0, 54, 129);
+      --focus-text: #ffffff;
+      --focus-ring: rgb(16, 16, 16);
+      
+      /* Container styles for isolated presentation */
+      display: inline-block;
+      padding: 16px;
+    }
+
+    .comp-button-solid .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-white);
+      color: var(--color-primary);
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--color-accent);
+      font-size: var(--font-size-13);
+      font-weight: 400;
+      font-family: 'Arial', sans-serif;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s cubic-bezier(0, 0, 0.2, 1);
+      line-height: normal;
+      box-sizing: border-box;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .comp-button-solid .btn:hover {
+      background-color: var(--hover-bg);
+      color: var(--hover-text);
+      box-shadow: 0 0 0 3px var(--hover-ring);
+      border-color: var(--hover-bg);
+    }
+
+    .comp-button-solid .btn:focus {
+      background-color: var(--focus-bg);
+      color: var(--focus-text);
+      outline: 1px auto var(--focus-ring);
+      outline-offset: 2px;
+    }
+    
+    .comp-button-solid .btn:active {
+      transform: translateY(1px);
+    }
+  </style>
+  
+  <button class="btn" type="button">Yes</button>
+</div>

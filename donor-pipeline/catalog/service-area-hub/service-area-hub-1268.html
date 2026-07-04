@@ -1,0 +1,134 @@
+<!--
+  Asset ID: service-area-hub-1268
+  Name: Contact Information & Image
+  Category: Service Area Hub
+  Vertical: Locksmith Services
+  Position: mid page
+  Conversion: education, direct-response
+  Tags: contact-details, image-grid, email-links
+  Reusability: medium
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-contact-info-section">
+  <style>
+    .comp-contact-info-section {
+      --text-dark: #242828;
+      --text-main: #333333;
+      --link-color: #a82f28;
+      --font-main: 'aktiv-grotesk', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-main);
+      padding: 60px 20px;
+      background-color: #ffffff;
+    }
+
+    .comp-contact-info-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .comp-contact-info-section .info-column {
+      color: var(--text-main);
+      font-size: 19.2px;
+      line-height: 1.5;
+    }
+
+    .comp-contact-info-section h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+
+    .comp-contact-info-section p {
+      margin-bottom: 25px;
+    }
+
+    .comp-contact-info-section .divider {
+      height: 1px;
+      background-color: #cccccc;
+      margin: 30px 0;
+    }
+
+    .comp-contact-info-section h3 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-top: 30px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .comp-contact-info-section a {
+      color: var(--link-color);
+      text-decoration: underline;
+      font-weight: 400;
+    }
+
+    .comp-contact-info-section a:hover {
+      text-decoration: none;
+    }
+
+    .comp-contact-info-section .image-column img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      object-fit: cover;
+    }
+
+    @media (max-width: 991px) {
+      .comp-contact-info-section .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="info-column">
+      <h2>Mailing Address:</h2>
+      <p>
+        1408 N. Riverfront Blvd.<br>
+        Suite 303<br>
+        Dallas, TX 75207
+      </p>
+
+      <h2>Shipping/Warehouse Address for Freight and Packages:</h2>
+      <p>
+        1471 Prudential Drive<br>
+        Dallas, TX 75235
+      </p>
+
+      <div class="divider"></div>
+
+      <p>
+        For general inquiries, fill out the form below. Otherwise, please use the following email addresses, or call (214) 819-9733 or (800) 532-2562.
+      </p>
+
+      <h3>MEMBERSHIP</h3>
+      <p><a href="mailto:membership@example.org">membership@example.org</a></p>
+
+      <h3>EDUCATION</h3>
+      <p><a href="mailto:education@example.org">education@example.org</a></p>
+
+      <h3>CONVENTIONS</h3>
+      <p><a href="mailto:conventions@example.org">conventions@example.org</a></p>
+    </div>
+
+    <div class="image-column">
+      <img src="https://images.unsplash.com/photo-1558025137-0b406e9cb1db?auto=format&fit=crop&q=80&w=800" alt="Lock hardware and cylinders">
+    </div>
+  </div>
+</div>

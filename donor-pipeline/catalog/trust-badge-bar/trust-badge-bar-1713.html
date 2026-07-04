@@ -1,0 +1,65 @@
+<!--
+  Asset ID: trust-badge-bar-1713
+  Name: [Featured In Section]
+  Category: Trust Badge Bar
+  Vertical: Solar Panel Installation
+  Position: below fold
+  Conversion: trust-building
+  Tags: logo-grid
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-featured-in">
+  <style>
+    .comp-featured-in {
+      --bg-color: #ddedff;
+      --text-dark: #1b1763;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      padding: 64px 24px;
+      background: var(--bg-color);
+      text-align: center;
+    }
+    .comp-featured-in h2 {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin: 0 0 32px 0;
+    }
+    .comp-featured-in .logo-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+    }
+    @media (min-width: 768px) {
+      .comp-featured-in .logo-grid {
+        flex-direction: row;
+        justify-content: center;
+        gap: 24px;
+      }
+    }
+    .comp-featured-in .logo-box {
+      background: #ffffff;
+      border-radius: 8px;
+      width: 100%;
+      max-width: 200px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+  <h2>As featured in</h2>
+  <div class="logo-grid">
+    <div class="logo-box"></div>
+    <div class="logo-box"></div>
+    <div class="logo-box"></div>
+  </div>
+</div>

@@ -1,0 +1,249 @@
+<!--
+  Asset ID: header,-navigation-2143
+  Name: Global Header & Navigation
+  Category: Header, Navigation
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: sticky-bar, top-bar, main-nav, breadcrumbs, search
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-global-header">
+  <style>
+    .comp-global-header {
+      --primary: #f26924;
+      --bg-dark: #000000;
+      --bg-light: #ffffff;
+      --text-light: #ffffff;
+      --text-dark: #000000;
+      --text-muted: #686869;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      width: 100%;
+    }
+
+    /* Top Bar */
+    .comp-global-header .top-bar {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding: 8px 24px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-global-header .top-bar-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .comp-global-header .top-bar a {
+      color: var(--text-light);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .comp-global-header .top-bar a:hover {
+      text-decoration: underline;
+    }
+
+    .comp-global-header .top-bar .divider {
+      color: #666;
+    }
+
+    /* Main Nav */
+    .comp-global-header .main-nav {
+      background-color: var(--bg-light);
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .comp-global-header .logo-container {
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-global-header .logo-placeholder {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .comp-global-header .logo-icon {
+      width: 32px;
+      height: 32px;
+      background-color: var(--primary);
+      clip-path: polygon(0 100%, 50% 0, 100% 100%);
+    }
+
+    .comp-global-header .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .comp-global-header .nav-links a {
+      color: var(--text-dark);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: capitalize;
+    }
+
+    .comp-global-header .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .comp-global-header .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .comp-global-header .btn-quote {
+      border: 2px solid var(--primary);
+      background: transparent;
+      color: var(--text-dark);
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .comp-global-header .btn-quote:hover {
+      background: var(--primary);
+      color: var(--text-light);
+    }
+
+    .comp-global-header .search-icon {
+      cursor: pointer;
+    }
+
+    /* Breadcrumbs */
+    .comp-global-header .breadcrumbs {
+      padding: 12px 40px;
+      background-color: var(--bg-light);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .comp-global-header .breadcrumbs a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .comp-global-header .breadcrumbs a:hover {
+      text-decoration: underline;
+    }
+
+    .comp-global-header .breadcrumbs span {
+      margin: 0 4px;
+    }
+
+    /* Feedback Tab */
+    .comp-global-header .feedback-tab {
+      position: fixed;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%) rotate(-90deg);
+      transform-origin: left top;
+      background-color: var(--primary);
+      color: var(--text-light);
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      z-index: 1000;
+      border-radius: 0 0 4px 4px;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-global-header .nav-links {
+        display: none;
+      }
+      .comp-global-header .top-bar {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .comp-global-header .top-bar-links {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+
+  <div class="feedback-tab">Feedback</div>
+
+  <div class="top-bar">
+    <div class="top-bar-links">
+      <a href="#">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        Where to Buy
+      </a>
+      <span class="divider">|</span>
+      <a href="#">Find A Contractor</a>
+      <span class="divider">|</span>
+      <a href="#">Installed Product Service</a>
+      <span class="divider">|</span>
+      <a href="#">Become A Certified Contractor</a>
+      <span class="divider">|</span>
+      <a href="#">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        My Favorites (0)
+      </a>
+      <span class="divider">|</span>
+      <a href="tel:1-800-555-0199">1-800-555-0199</a>
+    </div>
+  </div>
+
+  <div class="main-nav">
+    <div class="logo-container">
+      <div class="logo-placeholder">
+        <div class="logo-icon"></div>
+        <span>Andersen Windows</span>
+      </div>
+    </div>
+    
+    <div class="nav-links">
+      <a href="#">Windows & Doors</a>
+      <a href="#">Inspiration</a>
+      <a href="#">Parts & Product Support</a>
+      <a href="#">Technical Documents</a>
+      <a href="#">For Professionals</a>
+    </div>
+
+    <div class="nav-actions">
+      <a href="#" class="btn-quote">Request A Quote</a>
+      <div class="search-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="breadcrumbs">
+    <a href="#">Home</a> <span>&gt;</span> About
+  </div>
+</div>

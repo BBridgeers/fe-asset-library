@@ -1,0 +1,155 @@
+<!--
+  Asset ID: header-1952
+  Name: Main Header
+  Category: Header
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: navigation
+  Tags: navigation, search, logo, desktop-nav
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-main-header">
+  <style>
+    .comp-main-header {
+      --primary: #da291c;
+      --secondary: #2a1768;
+      --text-main: #212529;
+      --text-light: #767676;
+      --border-color: #dee2e6;
+      
+      background-color: #ffffff;
+      font-family: 'Acumin Pro', system-ui, -apple-system, sans-serif;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .comp-main-header .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .comp-main-header .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 10px 0;
+      gap: 20px;
+      font-size: 12px;
+    }
+    .comp-main-header .top-links {
+      display: flex;
+      gap: 15px;
+    }
+    .comp-main-header .top-links a {
+      color: var(--text-main);
+      text-decoration: none;
+    }
+    .comp-main-header .top-links a:hover {
+      color: var(--primary);
+    }
+    .comp-main-header .search-box {
+      display: flex;
+      align-items: center;
+      border: 1px solid var(--border-color);
+      border-radius: 2px;
+      padding: 4px 8px;
+      width: 200px;
+    }
+    .comp-main-header .search-box input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 12px;
+      color: var(--text-main);
+    }
+    .comp-main-header .search-box input::placeholder {
+      color: var(--text-light);
+    }
+    .comp-main-header .search-box svg {
+      color: var(--text-main);
+      cursor: pointer;
+    }
+    .comp-main-header .main-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+    .comp-main-header .logo {
+      display: flex;
+      align-items: center;
+    }
+    .comp-main-header .logo svg {
+      height: 40px;
+      width: auto;
+    }
+    .comp-main-header .main-nav {
+      display: flex;
+      gap: 25px;
+    }
+    .comp-main-header .main-nav a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .comp-main-header .main-nav a:hover {
+      color: var(--primary);
+    }
+    .comp-main-header .nav-arrow {
+      width: 8px;
+      height: 8px;
+      fill: currentColor;
+    }
+    @media (max-width: 1024px) {
+      .comp-main-header .main-nav {
+        display: none; /* Hide on smaller screens, assume hamburger menu elsewhere */
+      }
+      .comp-main-header .top-bar {
+        display: none;
+      }
+    }
+  </style>
+  <div class="container">
+    <div class="top-bar">
+      <div class="top-links">
+        <a href="#">Careers</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Resources</a>
+      </div>
+      <div class="search-box">
+        <input type="text" placeholder="How can we help you today?">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      </div>
+    </div>
+    <div class="main-bar">
+      <div class="logo">
+        <!-- Placeholder for Logo -->
+        <svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10,30 Q30,10 50,30 T90,30" fill="none" stroke="#2a1768" stroke-width="8"/>
+          <text x="100" y="35" font-family="Arial" font-weight="bold" font-size="24" fill="#da291c" font-style="italic">ROTO-ROOTER</text>
+          <text x="100" y="50" font-family="Arial" font-size="10" fill="#2a1768">PLUMBING & WATER CLEANUP</text>
+        </svg>
+      </div>
+      <nav class="main-nav">
+        <a href="#">LOCATIONS</a>
+        <a href="#">PLUMBING <svg class="nav-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">DRAINS <svg class="nav-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">COMMERCIAL <svg class="nav-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">WATER QUALITY <svg class="nav-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">WATER DAMAGE <svg class="nav-arrow" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">COUPONS</a>
+      </nav>
+    </div>
+  </div>
+</div>

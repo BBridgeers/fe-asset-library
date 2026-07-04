@@ -1,0 +1,85 @@
+<!--
+  Asset ID: utility-navigation-1844
+  Name: Utility Zip Code Indicator
+  Category: Utility Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: Header / Global Navigation
+  Conversion: Navigation, Local SEO
+  Tags: zip-code, store-selector, icon-text, utility-bar, dark-theme
+  Reusability: High
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-utility-zip-code">
+  <style>
+    .comp-utility-zip-code {
+      /* Design Tokens */
+      --color-text: #ffffff;
+      --color-bg: #111111;
+      --font-family: 'Noto IKEA', Arial, sans-serif;
+      --font-size: 18px;
+      --icon-size: 28px;
+      --gap: 12px;
+      --radius: 4px;
+
+      /* Component Styles */
+      display: inline-flex;
+      align-items: center;
+      gap: var(--gap);
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: 400;
+      line-height: 1.2;
+      padding: 8px 12px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      /* Ensure text rendering is crisp */
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .comp-utility-zip-code:hover {
+      /* Subtle hover state based on typical dark mode interactions */
+      background-color: #333333; 
+    }
+
+    .comp-utility-zip-code svg {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .comp-utility-zip-code span {
+      /* Slight letter spacing adjustment to match screenshot */
+      letter-spacing: 0.5px; 
+    }
+  </style>
+  
+  <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- Truck Body -->
+    <path d="M3 9H15V21H12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M3 21V9" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M3 21H6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Truck Cab -->
+    <path d="M15 13H19L24 18V21H22" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M15 21H17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Wheels -->
+    <circle cx="9" cy="21" r="3" stroke="currentColor" stroke-width="2"/>
+    <circle cx="19.5" cy="21" r="3" stroke="currentColor" stroke-width="2"/>
+    <!-- Wheel Hubs -->
+    <circle cx="9" cy="21" r="1" fill="currentColor"/>
+    <circle cx="19.5" cy="21" r="1" fill="currentColor"/>
+  </svg>
+  
+  <span>02293</span>
+</div>

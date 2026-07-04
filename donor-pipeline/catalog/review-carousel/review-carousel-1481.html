@@ -1,0 +1,146 @@
+<!--
+  Asset ID: review-carousel-1481
+  Name: Testimonials
+  Category: Review Carousel
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: social-proof
+  Tags: red-background, stars, quote
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-testimonials">
+  <style>
+    .comp-testimonials {
+      --bg-color: #c22c24; /* Primary Red */
+      --text-color: #ffffff;
+      --font-sans: 'Montserrat', system-ui, sans-serif;
+      --font-serif: 'Cinzel', 'Times New Roman', serif;
+      
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      padding: 80px 5%;
+      text-align: center;
+      font-family: var(--font-sans);
+    }
+
+    .comp-testimonials .subtitle {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      display: block;
+      opacity: 0.9;
+    }
+
+    .comp-testimonials h2 {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      font-weight: 400;
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+    }
+
+    .comp-testimonials .stars {
+      color: #fff300; /* Yellow stars */
+      font-size: 20px;
+      margin-bottom: 30px;
+      letter-spacing: 5px;
+    }
+
+    .comp-testimonials .quote {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      font-size: 16px;
+      line-height: 1.8;
+      font-weight: 300;
+    }
+
+    .comp-testimonials .quote strong {
+      font-weight: 600;
+    }
+
+    .comp-testimonials .author {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    .comp-testimonials .author-icon {
+      width: 30px;
+      height: 30px;
+      background-color: var(--text-color);
+      color: var(--bg-color);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: var(--font-sans);
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .comp-testimonials .nav-arrows {
+      display: flex;
+      justify-content: space-between;
+      max-width: 1000px;
+      margin: -60px auto 0 auto;
+      position: relative;
+      z-index: 10;
+      pointer-events: none; /* Let clicks pass through to content if needed, but buttons should be clickable */
+    }
+
+    .comp-testimonials .arrow-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-color);
+      font-size: 30px;
+      cursor: pointer;
+      pointer-events: auto;
+      opacity: 0.7;
+      transition: opacity 0.3s;
+    }
+
+    .comp-testimonials .arrow-btn:hover {
+      opacity: 1;
+    }
+
+    @media (max-width: 768px) {
+      .comp-testimonials .nav-arrows {
+        margin-top: 20px;
+        justify-content: center;
+        gap: 40px;
+      }
+    }
+  </style>
+
+  <span class="subtitle">CLIENT SUCCESS STORIES</span>
+  <h2>TESTIMONIALS</h2>
+  
+  <div class="stars">★★★★★</div>
+
+  <div class="quote">
+    <strong>Took away all the hassle with the insurance DOLMAN LAW GROUP.</strong> Attorney John Smith took care of all the hassles and paperwork I was being sent by the Insurance Companies. This allowed me to treat with the doctors and focus on getting better. They handled all the doctor's bill and even got them reduced to put more money in my pocket.
+  </div>
+
+  <div class="author">
+    <div class="author-icon">G</div>
+    — BRYAN
+  </div>
+
+  <div class="nav-arrows">
+    <button class="arrow-btn" aria-label="Previous">&larr;</button>
+    <button class="arrow-btn" aria-label="Next">&rarr;</button>
+  </div>
+</div>

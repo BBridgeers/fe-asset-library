@@ -1,0 +1,99 @@
+<!--
+  Asset ID: hero-1267
+  Name: Page Title Hero
+  Category: Hero
+  Vertical: Locksmith Services
+  Position: above fold
+  Conversion: navigation, context-setting
+  Tags: page-header, background-image
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-page-title-hero">
+  <style>
+    .comp-page-title-hero {
+      --bg-color: #e8e8e8;
+      --text-dark: #242828;
+      --font-main: 'aktiv-grotesk', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-main);
+      background-color: var(--bg-color);
+      background-image: linear-gradient(to right, rgba(232,232,232,1) 40%, rgba(232,232,232,0.7) 100%), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=2000');
+      background-size: cover;
+      background-position: center right;
+      padding: 80px 20px 40px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .comp-page-title-hero .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .comp-page-title-hero h1 {
+      font-size: 51.2px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0;
+      line-height: 1.1;
+      padding-bottom: 15px;
+      display: inline-block;
+      position: relative;
+    }
+
+    .comp-page-title-hero h1::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 150%; /* Extends past the text */
+      max-width: 600px;
+      height: 3px;
+      background-color: #000000;
+    }
+
+    .comp-page-title-hero .watermark {
+      position: absolute;
+      right: 10%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 300px;
+      height: 300px;
+      opacity: 0.15;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      .comp-page-title-hero {
+        padding: 60px 20px 30px 20px;
+      }
+      .comp-page-title-hero h1 {
+        font-size: 36px;
+      }
+      .comp-page-title-hero h1::after {
+        width: 100%;
+      }
+      .comp-page-title-hero .watermark {
+        width: 200px;
+        height: 200px;
+        right: -50px;
+      }
+    }
+  </style>
+
+  <img src="https://picsum.photos/1440/600" alt="" class="watermark">
+  
+  <div class="container">
+    <h1>Get In Touch</h1>
+  </div>
+</div>

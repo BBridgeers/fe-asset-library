@@ -1,0 +1,104 @@
+<!--
+  Asset ID: sidebar,-faq-accordion-1461
+  Name: Sidebar Dark FAQ Block
+  Category: Sidebar, FAQ Accordion
+  Vertical: Law Firms / Legal Services
+  Position: right sidebar
+  Conversion: education, trust-building
+  Tags: dark-theme, sidebar-widget, faq
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-sidebar-dark-faq">
+  <style>
+    .comp-sidebar-dark-faq {
+      --bg-dark: #081421;
+      --text-light: #ffffff;
+      --text-muted: #a1a5aa;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Arial', sans-serif;
+      
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding: 30px 20px;
+      font-family: var(--font-body);
+      text-align: center;
+    }
+
+    .comp-sidebar-dark-faq__title {
+      font-family: var(--font-heading);
+      font-size: 20px;
+      font-weight: 400;
+      text-transform: uppercase;
+      margin: 0 0 20px 0;
+      letter-spacing: 2px;
+    }
+
+    .comp-sidebar-dark-faq__item {
+      text-align: left;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 15px 0;
+    }
+
+    .comp-sidebar-dark-faq__question {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .comp-sidebar-dark-faq__question::after {
+      content: '-';
+      font-size: 18px;
+    }
+
+    .comp-sidebar-dark-faq__answer {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-muted);
+    }
+
+    .comp-sidebar-dark-faq__read-more {
+      display: inline-block;
+      margin-top: 10px;
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .comp-sidebar-dark-faq__item-closed .comp-sidebar-dark-faq__question::after {
+      content: '+';
+    }
+    .comp-sidebar-dark-faq__item-closed .comp-sidebar-dark-faq__answer,
+    .comp-sidebar-dark-faq__item-closed .comp-sidebar-dark-faq__read-more {
+      display: none;
+    }
+  </style>
+
+  <h3 class="comp-sidebar-dark-faq__title">FAQS</h3>
+  
+  <div class="comp-sidebar-dark-faq__item">
+    <div class="comp-sidebar-dark-faq__question">#1 - What Does A Personal Injury Lawyer Do?</div>
+    <div class="comp-sidebar-dark-faq__answer">
+      When you are seriously injured in an accident, you may need to hire a personal injury lawyer to handle your claim, but exactly what does a personal injury lawyer do? Most people know that if you are hurt in a car accident, personal injury law firms can help you recover compensation for your injuries. However, most [...]
+    </div>
+    <a href="#" class="comp-sidebar-dark-faq__read-more">Read More →</a>
+  </div>
+
+  <div class="comp-sidebar-dark-faq__item comp-sidebar-dark-faq__item-closed">
+    <div class="comp-sidebar-dark-faq__question">#2 - What Does A Wrongful Death Lawyer Do?</div>
+    <div class="comp-sidebar-dark-faq__answer"></div>
+  </div>
+</div>

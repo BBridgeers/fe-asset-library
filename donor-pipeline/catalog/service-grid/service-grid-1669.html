@@ -1,0 +1,192 @@
+<!--
+  Asset ID: service-grid-1669
+  Name: Service Carousel
+  Category: Service Grid
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: navigation
+  Tags: carousel, image-cards
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-services">
+  <style>
+    .comp-services {
+      --text-dark: #222633;
+      --primary: #2e46b9;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      padding: 80px 20px;
+      max-width: 1400px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .comp-services-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .comp-services-header h2 {
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0;
+    }
+    .comp-services-carousel {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding-bottom: 20px;
+      scrollbar-width: none; /* Firefox */
+    }
+    .comp-services-carousel::-webkit-scrollbar {
+      display: none; /* Chrome/Safari */
+    }
+    .comp-service-card {
+      flex: 0 0 280px;
+      height: 400px;
+      border-radius: 12px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 24px;
+      text-decoration: none;
+      background-color: #ccc;
+      background-size: cover;
+      background-position: center;
+    }
+    .comp-service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0) 40%, rgba(0,0,0,0.8) 100%);
+      z-index: 1;
+    }
+    .comp-service-card-content {
+      position: relative;
+      z-index: 2;
+      color: #ffffff;
+    }
+    .comp-service-card h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      line-height: 1.2;
+    }
+    .comp-service-card p {
+      font-size: 14px;
+      margin: 0 0 16px 0;
+      opacity: 0.9;
+      display: none; /* Hidden on most cards in screenshot until hover or specific ones */
+    }
+    .comp-service-card.has-desc p {
+      display: block;
+    }
+    .comp-service-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255,255,255,0.4);
+      color: #ffffff;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .comp-service-card:hover .comp-service-btn {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+    .comp-service-btn.solid {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+    .comp-services-nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .comp-services-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #cfd1df;
+      cursor: pointer;
+    }
+    .comp-services-dot.active {
+      background-color: var(--primary);
+    }
+    .comp-services-arrow {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid #cfd1df;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      cursor: pointer;
+      background: transparent;
+    }
+    @media (max-width: 768px) {
+      .comp-services-header h2 { font-size: 30px; }
+      .comp-service-card { flex: 0 0 240px; height: 340px; }
+    }
+  </style>
+  <div class="comp-services-header">
+    <h2>Power your home, your way</h2>
+  </div>
+  <div class="comp-services-carousel">
+    <a href="#" class="comp-service-card" style="background-image: url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600');">
+      <div class="comp-service-card-content">
+        <h3>Heating +<br>cooling</h3>
+        <div class="comp-service-btn">Get started &rarr;</div>
+      </div>
+    </a>
+    <a href="#" class="comp-service-card" style="background-image: url('https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600');">
+      <div class="comp-service-card-content">
+        <h3>Electricity<br>plans</h3>
+        <div class="comp-service-btn">Get started &rarr;</div>
+      </div>
+    </a>
+    <a href="#" class="comp-service-card" style="background-image: url('https://images.unsplash.com/photo-1508599589920-14cfa1c1fe4d?auto=format&fit=crop&q=80&w=600');">
+      <div class="comp-service-card-content">
+        <h3>Solar</h3>
+        <div class="comp-service-btn">Get started &rarr;</div>
+      </div>
+    </a>
+    <a href="#" class="comp-service-card" style="background-image: url('https://images.unsplash.com/photo-1620288627223-53302f4e8c74?auto=format&fit=crop&q=80&w=600');">
+      <div class="comp-service-card-content">
+        <h3>Home<br>battery</h3>
+        <div class="comp-service-btn">Get started &rarr;</div>
+      </div>
+    </a>
+    <a href="#" class="comp-service-card has-desc" style="background-image: url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=600'); flex: 0 0 320px;">
+      <div class="comp-service-card-content">
+        <h3>Charge at home.<br>Skip the hassle.</h3>
+        <p>Install a safe, reliable EV charger—handled end to end.</p>
+        <div class="comp-service-btn solid">Get started &rarr;</div>
+      </div>
+    </a>
+  </div>
+  <div class="comp-services-nav">
+    <button class="comp-services-arrow">&larr;</button>
+    <div class="comp-services-dot active"></div>
+    <div class="comp-services-dot"></div>
+    <div class="comp-services-dot"></div>
+    <div class="comp-services-dot"></div>
+    <button class="comp-services-arrow">&rarr;</button>
+  </div>
+</div>

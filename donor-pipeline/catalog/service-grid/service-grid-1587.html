@@ -1,0 +1,171 @@
+<!--
+  Asset ID: service-grid-1587
+  Name: Popular Rental Equipment
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: navigation, direct-response
+  Tags: grid-layout, product-categories, icons
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-equipment-grid">
+  <style>
+    .comp-equipment-grid {
+      --bg-light: #ffffff;
+      --text-dark: #262522;
+      --text-gray: #4f4e4a;
+      --accent: #9a7d32;
+      --font-sans: 'Roboto', sans-serif;
+      
+      background-color: var(--bg-light);
+      padding: 60px 20px;
+      font-family: var(--font-sans);
+    }
+
+    .comp-equipment-grid .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-equipment-grid h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 30px 0;
+    }
+
+    .comp-equipment-grid .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .comp-equipment-grid .card {
+      background: #f7f7f7;
+      border-radius: 6px;
+      padding: 20px 10px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: var(--text-dark);
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+
+    .comp-equipment-grid .card:hover {
+      box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 14px 0px;
+    }
+
+    .comp-equipment-grid .card img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+      margin-bottom: 12px;
+    }
+
+    .comp-equipment-grid .card span {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .comp-equipment-grid .badge-new {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 60px;
+      height: 60px;
+      overflow: hidden;
+    }
+
+    .comp-equipment-grid .badge-new::before {
+      content: 'NEW';
+      position: absolute;
+      top: 12px;
+      right: -18px;
+      background: var(--accent);
+      color: white;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 24px;
+      transform: rotate(45deg);
+    }
+
+    .comp-equipment-grid .see-all {
+      display: inline-flex;
+      align-items: center;
+      color: var(--text-gray);
+      font-size: 14px;
+      text-decoration: none;
+      font-weight: 400;
+    }
+
+    .comp-equipment-grid .see-all svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+      margin-left: 6px;
+      background: #e8e8e8;
+      border-radius: 50%;
+      padding: 2px;
+    }
+
+    @media (min-width: 768px) {
+      .comp-equipment-grid .grid {
+        grid-template-columns: repeat(7, 1fr);
+      }
+    }
+  </style>
+
+  <div class="container">
+    <h2>Popular Rental Equipment</h2>
+    <div class="grid">
+      <a href="#" class="card">
+        <img src="/images/equip-compact-track-loader.png" alt="Compact Track Loader" />
+        <span>Compact Track<br>Loader</span>
+      </a>
+      <a href="#" class="card">
+        <img src="/images/equip-excavator.png" alt="Excavator" />
+        <span>Excavator</span>
+      </a>
+      <a href="#" class="card">
+        <img src="/images/equip-boom-lift.png" alt="Articulating Boom Lift" />
+        <span>Articulating<br>Boom Lift</span>
+      </a>
+      <a href="#" class="card">
+        <img src="/images/equip-scissor-lift.png" alt="Scissor Lift" />
+        <span>Scissor Lift</span>
+      </a>
+      <a href="#" class="card">
+        <img src="/images/equip-forklift.png" alt="Forklift" />
+        <span>Forklift</span>
+      </a>
+      <a href="#" class="card">
+        <div class="badge-new"></div>
+        <img src="/images/equip-truck.png" alt="Truck" />
+        <span>Truck</span>
+      </a>
+      <a href="#" class="card">
+        <img src="/images/equip-dozer.png" alt="Dozer" />
+        <span>Dozer</span>
+      </a>
+    </div>
+    <a href="#" class="see-all">
+      See all 
+      <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+    </a>
+  </div>
+</div>

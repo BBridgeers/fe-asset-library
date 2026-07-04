@@ -1,0 +1,81 @@
+<!--
+  Asset ID: direct-response-1791
+  Name: Button Component
+  Category: Direct-Response
+  Vertical: Garage Door Repair
+  Position: mid page
+  Conversion: direct-response
+  Tags: button, interactive, primary-action
+  Reusability: high
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #0051c3`, `--color-accent: #0045a6`, `--color-white: #ffffff`
+  - Spacing: `padding: 8px 16px`
+  - Typography: `font-size: 13px`, `font-weight: 400`, `font-family: 'Arial'`
+  - Borders: `border-radius: 4px`, `border: 1px solid #0045a6`
+  ---
+  ## Page: Desktop-Dark.Png
+-->
+
+<div class="comp-button-yes">
+  <style>
+    .comp-button-yes {
+      /* Design Tokens */
+      --color-primary: #0051c3;
+      --color-accent: #0045a6;
+      --color-white: #ffffff;
+      
+      /* Interaction State Colors */
+      --color-hover-bg: rgb(50, 94, 154);
+      --color-hover-text: rgb(205, 221, 243);
+      --color-focus-bg: rgb(0, 54, 129);
+      --color-focus-text: #ffffff;
+      --color-focus-outline: rgb(16, 16, 16);
+      
+      /* Typography & Spacing */
+      --font-size-13: 13px;
+      --radius-sm: 4px;
+      --spacing-y: 8px;
+      --spacing-x: 16px;
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-button-yes .btn-primary {
+      background-color: var(--color-white);
+      color: var(--color-primary);
+      padding: var(--spacing-y) var(--spacing-x);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--color-accent);
+      font-size: var(--font-size-13);
+      font-weight: 400;
+      font-family: 'Arial', system-ui, -apple-system, sans-serif;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+      outline: none;
+      line-height: normal;
+      text-align: center;
+      text-decoration: none;
+      box-sizing: border-box;
+    }
+
+    .comp-button-yes .btn-primary:hover {
+      color: var(--color-hover-text);
+      background-color: var(--color-hover-bg);
+    }
+
+    .comp-button-yes .btn-primary:focus {
+      color: var(--color-focus-text);
+      background-color: var(--color-focus-bg);
+      outline: 1px auto var(--color-focus-outline);
+    }
+  </style>
+  
+  <button class="btn-primary" type="button">Yes</button>
+</div>

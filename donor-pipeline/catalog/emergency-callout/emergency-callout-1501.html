@@ -1,0 +1,71 @@
+<!--
+  Asset ID: emergency-callout-1501
+  Name: CTA Banner
+  Category: Emergency Callout
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: direct-response, lead-gen
+  Tags: mobile-responsive, full-width-cta
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cta-banner">
+  <style>
+    .comp-cta-banner {
+      --bg-color: #c12c24;
+      --text-color: #ffffff;
+      background-color: var(--bg-color);
+      padding: 25px 20px;
+      text-align: center;
+      font-family: 'Cinzel', 'Times New Roman', serif;
+    }
+
+    .comp-cta-banner a {
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 400;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.3s ease;
+    }
+
+    .comp-cta-banner a:hover {
+      opacity: 0.8;
+    }
+
+    .comp-cta-banner svg {
+      width: 20px;
+      height: 20px;
+      margin-left: 10px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    @media (min-width: 768px) {
+      .comp-cta-banner a {
+        font-size: 24px;
+      }
+    }
+  </style>
+
+  <a href="#consultation">
+    Book Your Free Consultation
+    <svg viewBox="0 0 24 24">
+      <path d="M5 12h14M12 5l7 7-7 7"/>
+    </svg>
+  </a>
+</div>

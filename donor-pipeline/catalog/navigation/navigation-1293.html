@@ -1,0 +1,68 @@
+<!--
+  Asset ID: navigation-1293
+  Name: Search Input Bar
+  Category: Navigation
+  Vertical: Locksmith Services
+  Position: Header / Top Bar
+  Conversion: navigation
+  Tags: search-bar, input-field, pill-shape, utility
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-primary: #da2b15`, `--input-bg: #ffffff`, `--input-border: #cccccc`, `--text-placeholder: #7b7b7b`
+  - Spacing: `padding: 6px` (container), `padding: 12px 20px` (input)
+  - Typography: `font-size: 16px`, `font-family: system-ui`
+  - Border Radius: `border-radius: 500px`
+  ---
+  ## Page: Input.Png
+-->
+
+<div class="comp-search-input-bar">
+  <style>
+    .comp-search-input-bar {
+      --bg-primary: #da2b15;
+      --input-bg: #ffffff;
+      --input-border: #cccccc;
+      --text-placeholder: #7b7b7b;
+      --text-main: #333333;
+      --radius-pill: 500px;
+      --font-base: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      
+      background-color: var(--bg-primary);
+      padding: 6px; /* Matches the visible red margin around the input */
+      display: flex;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .comp-search-input-bar__field {
+      width: 100%;
+      background-color: var(--input-bg);
+      border: 1px solid var(--input-border);
+      border-radius: var(--radius-pill);
+      padding: 12px 20px;
+      font-family: var(--font-base);
+      font-size: 16px;
+      color: var(--text-main);
+      box-sizing: border-box;
+      outline: none;
+      -webkit-appearance: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .comp-search-input-bar__field::placeholder {
+      color: var(--text-placeholder);
+      opacity: 1; /* Ensures consistent color across browsers */
+      font-weight: 400;
+    }
+
+    .comp-search-input-bar__field:focus {
+      border-color: #a82f28; /* Darker red for focus state based on palette */
+    }
+  </style>
+  <input type="text" class="comp-search-input-bar__field" placeholder="Search..." aria-label="Search site content">
+</div>

@@ -1,0 +1,85 @@
+<!--
+  Asset ID: service-card-1647
+  Name: Service Category Button
+  Category: Service Card
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: navigation
+  Tags: service-card, large-tap-target, category-selection
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text-primary: #1b1763` (Text), `--color-bg-surface: #f4f7fb` (Background)
+  - Typography: `font-family: 'Plus Jakarta Sans'`, `font-size: 30px`, `font-weight: 600`
+  - Border Radius: `8px` (Standard medium radius)
+  ---
+  ## Page: Button-Default-1.Png
+-->
+
+<div class="comp-service-category-button">
+  <style>
+    .comp-service-category-button {
+      /* Design Tokens */
+      --color-text-primary: #1b1763; /* Matches --color-text-3 from tokens */
+      --color-bg-surface: #f4f7fb; /* Exact color sampled from screenshot */
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-size-heading: 30px; /* Matches h2 scale from tokens */
+      --font-weight-semibold: 600;
+      --radius-md: 8px;
+    }
+
+    .comp-service-category-button .category-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-width: 240px;
+      min-height: 200px;
+      background-color: var(--color-bg-surface);
+      border: none;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      padding: 32px;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .comp-service-category-button .category-btn:hover {
+      background-color: #e9edf5; /* Slightly darker shade for hover state */
+    }
+    
+    .comp-service-category-button .category-btn:active {
+      transform: scale(0.98);
+    }
+
+    .comp-service-category-button .category-label {
+      color: var(--color-text-primary);
+      font-family: var(--font-sans);
+      font-size: var(--font-size-heading);
+      font-weight: var(--font-weight-semibold);
+      line-height: 1.2;
+      text-align: center;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .comp-service-category-button .category-btn {
+        min-height: 160px;
+        min-width: 100%;
+      }
+      .comp-service-category-button .category-label {
+        font-size: 24px; /* Scale down slightly on smaller screens */
+      }
+    }
+  </style>
+  
+  <button class="category-btn" type="button">
+    <span class="category-label">Home solar</span>
+  </button>
+</div>

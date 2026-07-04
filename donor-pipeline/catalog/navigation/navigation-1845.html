@@ -1,0 +1,68 @@
+<!--
+  Asset ID: navigation-1845
+  Name: Location Zip Button
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: Header
+  Conversion: Utility
+  Tags: location-selector, header-utility, dark-theme, icon-button
+  Reusability: High
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-location-zip-button">
+  <style>
+    .comp-location-zip-button {
+      --bg-color: #111111;
+      --text-color: #ffffff;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-family);
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: opacity 0.2s ease;
+      user-select: none;
+    }
+    
+    .comp-location-zip-button:hover {
+      opacity: 0.8;
+    }
+
+    .comp-location-zip-button svg {
+      width: 32px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .comp-location-zip-button .zip-text {
+      font-size: 21px;
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: 0.5px;
+    }
+  </style>
+  
+  <svg viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M2 4H16V16H2V4Z" stroke="currentColor" stroke-width="2"/>
+    <path d="M16 8H21L25 13V16H16V8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="8" cy="17" r="3.5" fill="var(--bg-color)"/>
+    <circle cx="8" cy="17" r="2.5" stroke="currentColor" stroke-width="2"/>
+    <circle cx="8" cy="17" r="1" fill="currentColor"/>
+    <circle cx="20" cy="17" r="3.5" fill="var(--bg-color)"/>
+    <circle cx="20" cy="17" r="2.5" stroke="currentColor" stroke-width="2"/>
+    <circle cx="20" cy="17" r="1" fill="currentColor"/>
+  </svg>
+  <span class="zip-text">02293</span>
+</div>

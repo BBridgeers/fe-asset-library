@@ -1,0 +1,121 @@
+<!--
+  Asset ID: header-1736
+  Name: Header Navigation
+  Category: Header
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: navigation
+  Tags: desktop-nav, logo, sign-in
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --bg-color: #ffffff;
+      --text-color: #222633;
+      --hover-color: #2e46b9;
+      --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      font-family: var(--font-family);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eaecf4;
+    }
+    
+    .comp-header-nav .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 24px;
+      font-weight: 700;
+      color: #ff9d51;
+      text-decoration: none;
+    }
+    
+    .comp-header-nav .logo svg {
+      width: 32px;
+      height: 32px;
+    }
+    
+    .comp-header-nav .logo-text {
+      color: #222633;
+    }
+    
+    .comp-header-nav .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+    
+    .comp-header-nav .nav-link {
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    
+    .comp-header-nav .nav-link:hover {
+      color: var(--hover-color);
+    }
+    
+    .comp-header-nav .actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    
+    .comp-header-nav .sign-in {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    
+    .comp-header-nav .sign-in svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    @media (max-width: 992px) {
+      .comp-header-nav .nav-links {
+        display: none;
+      }
+    }
+  </style>
+  
+  <a href="#" class="logo">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 22h20L12 2zm0 3.5l7.5 15h-15L12 5.5z"/></svg>
+    <span class="logo-text">ENERGYSAGELogo</span>
+  </a>
+  
+  <div class="nav-links">
+    <a href="#" class="nav-link">Home solar</a>
+    <a href="#" class="nav-link">Home batteries</a>
+    <a href="#" class="nav-link">Heat pumps</a>
+    <a href="#" class="nav-link">EV charging</a>
+    <a href="#" class="nav-link">More projects</a>
+    <a href="#" class="nav-link">About us</a>
+  </div>
+  
+  <div class="actions">
+    <a href="#" class="sign-in">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+      Sign in
+    </a>
+  </div>
+</div>

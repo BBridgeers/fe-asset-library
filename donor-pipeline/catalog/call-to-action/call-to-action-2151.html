@@ -1,0 +1,123 @@
+<!--
+  Asset ID: call-to-action-2151
+  Name: CTA Banner: Join Our Team
+  Category: Call to Action
+  Vertical: Window & Door Replacement
+  Position: below fold
+  Conversion: lead-gen, recruitment
+  Tags: full-width-banner, image-background
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cta-banner">
+  <style>
+    .comp-cta-banner {
+      --primary: #f26924;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      width: 100%;
+      position: relative;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .comp-cta-banner .bg-image {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+
+    .comp-cta-banner .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%);
+      z-index: 2;
+    }
+
+    .comp-cta-banner .content {
+      position: relative;
+      z-index: 3;
+      padding: 0 5%;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      color: #ffffff;
+    }
+
+    .comp-cta-banner h2 {
+      font-size: 36px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+    }
+
+    .comp-cta-banner p {
+      font-size: 18px;
+      margin: 0 0 32px 0;
+    }
+
+    .comp-cta-banner .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border: 2px solid #ffffff;
+      border-radius: 50px;
+      background: #ffffff;
+      color: #000000;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .comp-cta-banner .btn-pill:hover {
+      background: #f0f0f0;
+    }
+
+    .comp-cta-banner .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--primary);
+    }
+
+    @media (max-width: 768px) {
+      .comp-cta-banner {
+        height: 300px;
+      }
+      .comp-cta-banner h2 {
+        font-size: 28px;
+      }
+      .comp-cta-banner p {
+        font-size: 16px;
+      }
+    }
+  </style>
+
+  <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Smiling female employee" class="bg-image">
+  <div class="overlay"></div>
+  
+  <div class="content">
+    <h2>Join our team</h2>
+    <p>Ready to make a difference? We're excited to meet you.</p>
+    <a href="#" class="btn-pill">
+      Explore career opportunities
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</div>

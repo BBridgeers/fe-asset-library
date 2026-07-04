@@ -1,0 +1,73 @@
+<!--
+  Asset ID: navigation-1424
+  Name: Header & Navigation
+  Category: Navigation
+  Vertical: Emergency Tree Removal
+  Position: above fold
+  Conversion: navigation
+  Tags: responsive, mobile-menu, search-bar, utility-links
+  Reusability: high
+  Source Donor: davey-com
+  Sanitization Passed: True
+  Text Substitutions: 4
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<header class="w-full bg-white border-b border-neutral-800">
+  <!-- Desktop Top Utility Bar -->
+  <div class="hidden lg:flex justify-between items-center max-w-7xl mx-auto px-4 py-2 text-sm">
+    <div class="flex items-center w-1/3">
+      <div class="relative w-full max-w-xs">
+        <input type="text" placeholder="Search" class="w-full border border-neutral-500 pl-3 pr-10 py-1 text-sm focus:outline-none focus:border-primary">
+        <button class="absolute right-0 top-0 bottom-0 bg-primary px-3 flex items-center justify-center text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center space-x-4 text-neutral-50 font-semibold">
+      <a href="#" class="hover:text-primary">Careers</a>
+      <span class="text-neutral-500">|</span>
+      <a href="#" class="hover:text-primary">Corporate Responsibility</a>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+    <!-- Mobile Menu Button -->
+    <button class="lg:hidden flex flex-col items-center justify-center text-neutral-50">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      <span class="text-[10px] font-bold uppercase">Menu</span>
+    </button>
+
+    <!-- Logo -->
+    <a href="#" class="flex-shrink-0">
+      <img src="https://picsum.photos/200/80" alt="DAVEY TREE EXPERT Davey Tree Expert davey tree expert davey tree expert company Logo" class="h-10 lg:h-12 object-contain">
+    </a>
+
+    <!-- Desktop Nav Links -->
+    <nav class="hidden lg:flex space-x-8 text-[15px] font-bold text-neutral-50">
+      <a href="#" class="flex items-center hover:text-primary">Residential <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+      <a href="#" class="flex items-center hover:text-primary">Commercial <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+      <a href="#" class="flex items-center hover:text-primary">Utility Solutions <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+      <a href="#" class="flex items-center hover:text-primary">Environmental Consulting <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+      <a href="#" class="hover:text-primary">Portfolio</a>
+      <a href="#" class="flex items-center hover:text-primary">About <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+      <a href="#" class="flex items-center hover:text-primary">Knowledge Center <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+    </nav>
+
+    <!-- Mobile Right Icons -->
+    <div class="flex lg:hidden items-center space-x-6">
+      <button class="flex flex-col items-center justify-center text-neutral-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
+        <span class="text-[10px] font-bold uppercase">Account</span>
+      </button>
+      <button class="flex flex-col items-center justify-center text-primary">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+        <span class="text-[10px] font-bold uppercase">Search</span>
+      </button>
+    </div>
+  </div>
+</header>

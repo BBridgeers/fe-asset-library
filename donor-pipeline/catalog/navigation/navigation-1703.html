@@ -1,0 +1,87 @@
+<!--
+  Asset ID: navigation-1703
+  Name: [Header Navigation]
+  Category: Navigation
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: navigation
+  Tags: mobile-responsive, sticky-bar, hamburger-menu
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --bg-color: #ffffff;
+      --text-color: #222633;
+      --border-color: #eaecf4;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background-color: var(--bg-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .comp-header-nav .menu-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .comp-header-nav .menu-btn span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background-color: var(--text-color);
+      border-radius: 2px;
+    }
+    .comp-header-nav .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--text-color);
+      font-weight: 700;
+      font-size: 20px;
+      margin-right: auto;
+      margin-left: 16px;
+    }
+    .comp-header-nav .logo svg {
+      height: 24px;
+      width: auto;
+    }
+    .comp-header-nav .logo-text {
+      color: #1b1763;
+      font-size: 22px;
+      letter-spacing: -0.5px;
+    }
+    .comp-header-nav .logo-icon {
+      color: #ff9d51;
+    }
+  </style>
+  <button class="menu-btn" aria-label="Open menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <a href="/" class="logo">
+    <svg class="logo-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2L2 12h7v10l10-10h-7L12 2z"/>
+    </svg>
+    <span class="logo-text">energysage</span>
+  </a>
+</div>

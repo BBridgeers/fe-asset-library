@@ -1,0 +1,195 @@
+<!--
+  Asset ID: review-carousel-1673
+  Name: Reviews Section
+  Category: Review Carousel
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: social-proof
+  Tags: dark-theme, carousel, star-rating
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-reviews">
+  <style>
+    .comp-reviews-wrapper {
+      background-color: #1b1763;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .comp-reviews {
+      --text-light: #ffffff;
+      --secondary: #ff9d51;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-reviews h2 {
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--text-light);
+      margin: 0 0 16px 0;
+    }
+    .comp-reviews-summary {
+      color: var(--text-light);
+      font-size: 16px;
+      margin-bottom: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .comp-stars {
+      color: var(--secondary);
+      display: flex;
+      gap: 2px;
+    }
+    .comp-stars svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    .comp-reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-bottom: 40px;
+      text-align: left;
+    }
+    .comp-review-card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-review-header {
+      margin-bottom: 12px;
+    }
+    .comp-review-name {
+      font-weight: 700;
+      color: #222633;
+      font-size: 16px;
+      margin: 0 0 4px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .comp-review-verified {
+      font-size: 12px;
+      color: #646776;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .comp-review-verified svg {
+      width: 12px;
+      height: 12px;
+      fill: #00a759;
+    }
+    .comp-review-text {
+      font-size: 14px;
+      color: #555555;
+      line-height: 1.5;
+      flex: 1;
+      margin: 0 0 16px 0;
+    }
+    .comp-review-date {
+      font-size: 12px;
+      color: #878999;
+      text-align: right;
+    }
+    .comp-reviews-btn {
+      display: inline-block;
+      background-color: var(--secondary);
+      color: #222633;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 16px;
+      transition: opacity 0.2s;
+    }
+    .comp-reviews-btn:hover {
+      opacity: 0.9;
+    }
+    .comp-reviews-logo {
+      margin-top: 20px;
+      display: flex;
+      justify-content: flex-end;
+      opacity: 0.7;
+    }
+    .comp-reviews-logo img {
+      height: 20px;
+    }
+    @media (max-width: 992px) {
+      .comp-reviews-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .comp-reviews-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <div class="comp-reviews-wrapper">
+    <div class="comp-reviews">
+      <h2>An unmatched customer experience</h2>
+      <div class="comp-reviews-summary">
+        Excellent
+        <div class="comp-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        4.74 based on 736 reviews
+      </div>
+      
+      <div class="comp-reviews-grid">
+        <div class="comp-review-card">
+          <div class="comp-review-header">
+            <h4 class="comp-review-name">Peter. <div class="comp-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div></h4>
+            <div class="comp-review-verified"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Verified Customer</div>
+          </div>
+          <p class="comp-review-text">It is a very easy way to get a variety of quotes for your energy needs. Low pressure way to look at different configurations. Would highl...</p>
+          <div class="comp-review-date">9 months ago</div>
+        </div>
+        <div class="comp-review-card">
+          <div class="comp-review-header">
+            <h4 class="comp-review-name">Julie. <div class="comp-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div></h4>
+            <div class="comp-review-verified"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Verified Customer</div>
+          </div>
+          <p class="comp-review-text">Great resourcew for helping figure out a reliable vendor to work with in our area :)</p>
+          <div class="comp-review-date">9 months ago</div>
+        </div>
+        <div class="comp-review-card">
+          <div class="comp-review-header">
+            <h4 class="comp-review-name">Norine. <div class="comp-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div></h4>
+            <div class="comp-review-verified"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Verified Customer</div>
+          </div>
+          <p class="comp-review-text">Wow! What a great idea to have a neutral, knowledgeable advisor. The people at EnergySage are quick to respond and look a...</p>
+          <div class="comp-review-date">9 months ago</div>
+        </div>
+        <div class="comp-review-card">
+          <div class="comp-review-header">
+            <h4 class="comp-review-name">Joshua S. <div class="comp-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div></h4>
+            <div class="comp-review-verified"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Verified Customer</div>
+          </div>
+          <p class="comp-review-text">Excellent service. The reviews of service providers and equipment are very helpful, the live consultants do a good job of going...</p>
+          <div class="comp-review-date">10 months ago</div>
+        </div>
+      </div>
+      
+      <a href="#" class="comp-reviews-btn">Get started</a>
+      
+      <div class="comp-reviews-logo">
+        <span style="color:white; font-size: 12px; display:flex; align-items:center; gap:4px;"><svg viewBox="0 0 24 24" width="16" height="16" fill="white"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> REVIEWS.io</span>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,192 @@
+<!--
+  Asset ID: trust-badge-bar-1476
+  Name: Stats & Trust Bar
+  Category: Trust Badge Bar
+  Vertical: Law Firms / Legal Services
+  Position: below fold
+  Conversion: trust-building, urgency
+  Tags: statistics, red-background, cta
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-stats-bar">
+  <style>
+    .comp-stats-bar {
+      --bg-color: #c22c24; /* Primary Red */
+      --text-color: #ffffff;
+      --font-sans: 'Montserrat', system-ui, sans-serif;
+      --font-serif: 'Cinzel', 'Times New Roman', serif;
+      
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      padding: 60px 5%;
+      position: relative;
+    }
+
+    .comp-stats-bar .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .comp-stats-bar .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px 40px;
+      flex: 1;
+      min-width: 60%;
+    }
+
+    .comp-stats-bar .stat-item {
+      text-align: center;
+      border-right: 1px solid rgba(255,255,255,0.2);
+      padding-right: 20px;
+    }
+    
+    .comp-stats-bar .stat-item:nth-child(4n) {
+      border-right: none;
+    }
+
+    .comp-stats-bar .stat-number {
+      font-family: var(--font-serif);
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 400;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .comp-stats-bar .stat-label {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      opacity: 0.9;
+      line-height: 1.4;
+    }
+
+    .comp-stats-bar .trust-text {
+      flex: 0 1 300px;
+      font-family: var(--font-sans);
+      font-size: 24px;
+      font-weight: 300;
+      line-height: 1.4;
+      text-align: right;
+    }
+
+    .comp-stats-bar .trust-text strong {
+      font-weight: 600;
+    }
+
+    .comp-stats-bar .cta-container {
+      width: 100%;
+      text-align: center;
+      margin-top: 50px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .comp-stats-bar .cta-link {
+      color: var(--text-color);
+      text-decoration: none;
+      font-family: var(--font-serif);
+      font-size: 24px;
+      letter-spacing: 2px;
+      display: inline-flex;
+      align-items: center;
+      gap: 15px;
+      transition: opacity 0.3s ease;
+    }
+
+    .comp-stats-bar .cta-link:hover {
+      opacity: 0.8;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-stats-bar .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .comp-stats-bar .stat-item:nth-child(2n) {
+        border-right: none;
+      }
+      .comp-stats-bar .trust-text {
+        text-align: center;
+        flex: 1 1 100%;
+        margin-top: 30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .comp-stats-bar .stats-grid {
+        grid-template-columns: 1fr;
+      }
+      .comp-stats-bar .stat-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        padding-bottom: 20px;
+        padding-right: 0;
+      }
+      .comp-stats-bar .stat-item:last-child {
+        border-bottom: none;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-number">$6.7M</span>
+        <span class="stat-label">WRONGFUL DEATH</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">$5M</span>
+        <span class="stat-label">CAR ACCIDENT</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">$3.2M</span>
+        <span class="stat-label">BRAIN INJURY</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">$3.85M</span>
+        <span class="stat-label">TRUCK ACCIDENT</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">400+</span>
+        <span class="stat-label">SETTLEMENTS THAT<br>BEAT PRE-TRIAL<br>OFFER</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">$400+</span>
+        <span class="stat-label">MILLION IN<br>SETTLEMENTS</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">40K</span>
+        <span class="stat-label">THOUSANDS OF<br>CLIENTS HELPED</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">120+</span>
+        <span class="stat-label">COMBINED YEARS<br>EXPERIENCE</span>
+      </div>
+    </div>
+
+    <div class="trust-text">
+      skillfully,<br>relentlessly,<br>and<br>compassionately<br>devoted to its<br>clients to<br>achieve <strong>true<br>justice.</strong>
+    </div>
+
+    <div class="cta-container">
+      <a href="#" class="cta-link">
+        BOOK YOUR FREE CONSULTATION &rarr;
+      </a>
+    </div>
+  </div>
+</div>

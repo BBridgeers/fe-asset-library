@@ -1,0 +1,142 @@
+<!--
+  Asset ID: faq-accordion,-timeline-1459
+  Name: Accordion Timeline (Lawsuit Updates)
+  Category: FAQ Accordion, Timeline
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: education
+  Tags: accordion, timeline, updates, collapsible
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-accordion-timeline">
+  <style>
+    .comp-accordion-timeline {
+      --text-main: #000000;
+      --border-color: #e0e0e0;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Times New Roman', serif;
+      
+      font-family: var(--font-body);
+      margin: 40px 0;
+    }
+
+    .comp-accordion-timeline__header {
+      font-family: var(--font-heading);
+      font-size: 30px;
+      font-weight: 300;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      color: var(--text-main);
+    }
+
+    .comp-accordion-timeline__intro {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .comp-accordion-timeline__item {
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .comp-accordion-timeline__item:first-of-type {
+      border-top: 1px solid var(--border-color);
+    }
+
+    .comp-accordion-timeline__trigger {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 20px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-family: var(--font-heading);
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--text-main);
+      text-transform: uppercase;
+    }
+
+    .comp-accordion-timeline__icon {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform 0.3s ease;
+    }
+
+    .comp-accordion-timeline__item.is-open .comp-accordion-timeline__icon {
+      transform: rotate(180deg);
+    }
+
+    .comp-accordion-timeline__content {
+      display: none;
+      padding: 0 0 20px 0;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    .comp-accordion-timeline__item.is-open .comp-accordion-timeline__content {
+      display: block;
+    }
+  </style>
+
+  <h2 class="comp-accordion-timeline__header">Product Lawsuit Updates – December 2025</h2>
+  <p class="comp-accordion-timeline__intro">
+    Our law firm is closely monitoring the ongoing litigation. Below is a timeline of significant events and updates regarding the consolidated lawsuits. We will continue to update this section as new information becomes available.
+  </p>
+
+  <div class="comp-accordion-timeline__list">
+    <!-- Open Item -->
+    <div class="comp-accordion-timeline__item is-open">
+      <button class="comp-accordion-timeline__trigger">
+        March 20, 2026 – New Lawsuits Filed in State Courts
+        <svg class="comp-accordion-timeline__icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="comp-accordion-timeline__content">
+        <p>Recent filings indicate a shift in strategy as plaintiffs begin filing claims in state courts across Pennsylvania, Florida, and Illinois, bypassing the federal MDL for strategic reasons.</p>
+      </div>
+    </div>
+
+    <!-- Closed Items -->
+    <div class="comp-accordion-timeline__item">
+      <button class="comp-accordion-timeline__trigger">
+        February 26, 2026 – Judge Refuses to Dismiss Lawsuit Filed by Attorney General
+        <svg class="comp-accordion-timeline__icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="comp-accordion-timeline__content"></div>
+    </div>
+
+    <div class="comp-accordion-timeline__item">
+      <button class="comp-accordion-timeline__trigger">
+        December 1, 2025 – Appellate Court Considers the Lower Court's Dismissal
+        <svg class="comp-accordion-timeline__icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="comp-accordion-timeline__content"></div>
+    </div>
+    
+    <div class="comp-accordion-timeline__item">
+      <button class="comp-accordion-timeline__trigger">
+        November 1, 2025 – A Glimmer of Hope for the Plaintiffs
+        <svg class="comp-accordion-timeline__icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="comp-accordion-timeline__content"></div>
+    </div>
+  </div>
+</div>

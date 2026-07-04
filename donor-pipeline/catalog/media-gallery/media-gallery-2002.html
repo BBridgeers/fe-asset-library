@@ -1,0 +1,129 @@
+<!--
+  Asset ID: media-gallery-2002
+  Name: Video Section
+  Category: Media Gallery
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: education
+  Tags: video-thumbnails
+  Reusability: medium
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-video-section">
+  <style>
+    .comp-video-section {
+      --bg-color: #ffffff;
+      --text-primary: #2a1768;
+      --btn-color: #da291c;
+      --font-family: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 60px 20px;
+      font-family: var(--font-family);
+      text-align: center;
+    }
+    .comp-video-section .container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .comp-video-section .section-title {
+      color: var(--text-primary);
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 40px 0;
+      text-transform: uppercase;
+    }
+    .comp-video-section .video-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+    .comp-video-section .video-card {
+      text-align: left;
+    }
+    .comp-video-section .video-thumbnail {
+      background-color: #f8f9fa;
+      aspect-ratio: 16/9;
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 15px;
+      position: relative;
+      border: 1px solid #dee2e6;
+    }
+    .comp-video-section .play-icon {
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255,255,255,0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .comp-video-section .video-title {
+      color: var(--text-primary);
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 0;
+    }
+    .comp-video-section .btn {
+      background-color: var(--btn-color);
+      color: #ffffff;
+      border: none;
+      padding: 15px 30px;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 3px;
+      cursor: pointer;
+      text-transform: uppercase;
+      display: inline-block;
+      text-decoration: none;
+    }
+    
+    @media (max-width: 768px) {
+      .comp-video-section .video-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  
+  <div class="container">
+    <h2 class="section-title">WATCH. LEARN. FIX. DOWNLOAD OUR MOBILE APP!</h2>
+    
+    <div class="video-grid">
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <div class="play-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#2a1768" stroke="none">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+          </div>
+        </div>
+        <h3 class="video-title">TIPS ON MAINTAINING A SUMP PUMP</h3>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <div class="play-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#2a1768" stroke="none">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+          </div>
+        </div>
+        <h3 class="video-title">Roto-Rooter | WE DO BOTH SEQUEL</h3>
+      </div>
+    </div>
+    
+    <a href="#" class="btn">EXPLORE VIDEOS</a>
+  </div>
+</div>

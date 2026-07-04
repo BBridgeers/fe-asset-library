@@ -1,0 +1,236 @@
+<!--
+  Asset ID: header-navigation-1266
+  Name: Header Navigation
+  Category: Header Navigation
+  Vertical: Locksmith Services
+  Position: above fold
+  Conversion: navigation, direct-response (login/join)
+  Tags: mobile-responsive, sticky-bar, search-bar, multi-level-nav
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --primary: #da2b15;
+      --text-dark: #333333;
+      --text-light: #ffffff;
+      --bg-white: #ffffff;
+      --font-main: 'aktiv-grotesk', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-main);
+      position: relative;
+      z-index: 100;
+    }
+
+    .comp-header-nav .top-bar {
+      background-color: var(--primary);
+      color: var(--text-light);
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    .comp-header-nav .top-bar-left {
+      flex: 1;
+      max-width: 400px;
+    }
+
+    .comp-header-nav .search-input {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 20px;
+      border: none;
+      outline: none;
+      font-family: var(--font-main);
+    }
+
+    .comp-header-nav .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .comp-header-nav .top-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    .comp-header-nav .top-links a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .comp-header-nav .top-links a:hover {
+      text-decoration: underline;
+    }
+
+    .comp-header-nav .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .comp-header-nav .social-icons svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .main-nav {
+      background-color: var(--bg-white);
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 60px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    .comp-header-nav .logo-container {
+      position: absolute;
+      top: 0;
+      left: 20px;
+      z-index: 10;
+    }
+
+    .comp-header-nav .logo {
+      width: 120px;
+      height: 120px;
+      background-color: var(--bg-white);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      padding: 5px;
+    }
+
+    .comp-header-nav .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .comp-header-nav .nav-links {
+      display: flex;
+      gap: 25px;
+      margin-left: 160px; /* Space for logo */
+      flex: 1;
+      justify-content: flex-end;
+    }
+
+    .comp-header-nav .nav-links a {
+      color: var(--text-dark);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .comp-header-nav .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .comp-header-nav .dropdown-icon {
+      width: 10px;
+      height: 10px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .comp-header-nav .mobile-menu-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--text-dark);
+    }
+
+    @media (max-width: 991px) {
+      .comp-header-nav .top-bar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+      }
+      .comp-header-nav .top-bar-left {
+        max-width: 100%;
+      }
+      .comp-header-nav .nav-links {
+        display: none;
+      }
+      .comp-header-nav .mobile-menu-btn {
+        display: block;
+        margin-left: auto;
+      }
+      .comp-header-nav .logo {
+        width: 100px;
+        height: 100px;
+      }
+      .comp-header-nav .logo-container {
+        left: 10px;
+      }
+    }
+  </style>
+
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <input type="text" class="search-input" placeholder="Search...">
+    </div>
+    <div class="top-bar-right">
+      <div class="top-links">
+        <a href="#">Member Login</a>
+        <a href="#">Join ALOA</a>
+        <a href="#">Donate to ASF</a>
+      </div>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-nav">
+    <div class="logo-container">
+      <div class="logo">
+        <img src="https://picsum.photos/80/80" alt="ALOA Logo">
+      </div>
+    </div>
+    
+    <div class="nav-links">
+      <a href="#">About ALOA <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#">Membership <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#">Education <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#">Conventions <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#">Divisions <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#">Keynotes Magazine</a>
+      <a href="#">For Consumers</a>
+      <a href="#">ALOA Store</a>
+    </div>
+
+    <button class="mobile-menu-btn" aria-label="Menu">
+      <svg viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+    </button>
+  </div>
+</div>

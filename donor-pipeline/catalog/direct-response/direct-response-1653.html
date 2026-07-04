@@ -1,0 +1,91 @@
+<!--
+  Asset ID: direct-response-1653
+  Name: Primary Call to Action Button
+  Category: Direct-Response
+  Vertical: Solar Panel Installation
+  Position: flexible
+  Conversion: lead-gen
+  Tags: button, cta, primary-action, high-contrast
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--btn-bg-color: #ff9d51`, `--btn-text-color: #1b1763`, wrapper background `#1b1763`
+  - Spacing: padding `18px 48px`
+  - Typography: font-family `Plus Jakarta Sans`, font-size `24px`, font-weight `700`
+  - Border Radius: `24px`
+  ---
+  ## Page: Button-Outline-Md-0.Png
+-->
+
+<div class="comp-primary-cta-button">
+  <style>
+    .comp-primary-cta-button {
+      /* Design Tokens */
+      --btn-bg-color: #ff9d51; /* Secondary brand color */
+      --btn-text-color: #1b1763; /* Primary dark blue */
+      --font-family-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --btn-border-radius: 24px;
+      
+      /* Presentation wrapper to match the screenshot's dark starry background */
+      background-color: #1b1763;
+      background-image: 
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,0.15) 1px, transparent 1.5px),
+        radial-gradient(circle at 80% 70%, rgba(255,255,255,0.15) 1.5px, transparent 2px),
+        radial-gradient(circle at 50% 10%, rgba(255,255,255,0.1) 1px, transparent 1.5px);
+      background-size: 100px 100px;
+      padding: 48px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .comp-primary-cta-button .btn-primary {
+      background-color: var(--btn-bg-color);
+      color: var(--btn-text-color);
+      font-family: var(--font-family-sans);
+      font-size: 24px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 18px 48px;
+      border-radius: var(--btn-border-radius);
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      transition: transform 0.2s ease, filter 0.2s ease;
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    }
+
+    .comp-primary-cta-button .btn-primary:hover {
+      filter: brightness(1.05);
+      transform: translateY(-2px);
+      box-shadow: rgba(0, 0, 0, 0.15) 0px 6px 16px;
+    }
+    
+    .comp-primary-cta-button .btn-primary:active {
+      transform: translateY(0);
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 8px;
+    }
+
+    @media (max-width: 768px) {
+      .comp-primary-cta-button {
+        padding: 32px 20px;
+      }
+      .comp-primary-cta-button .btn-primary {
+        font-size: 20px;
+        padding: 16px 40px;
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+  </style>
+  
+  <a href="#" class="btn-primary">Get started</a>
+</div>

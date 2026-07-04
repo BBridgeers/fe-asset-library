@@ -1,0 +1,111 @@
+<!--
+  Asset ID: content-card-1869
+  Name: Simple Content Card
+  Category: Content Card
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation
+  Tags: card, informational, link-button, light-theme
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f5f5f5`, `--text-primary: #111111`, `--text-secondary: #484848`
+  - Spacing: `padding: 48px 40px`, `margin-bottom: 16px`, `margin-bottom: 40px`
+  - Typography: `font-size: 32px`, `font-size: 18px`, `font-weight: 700`
+  ---
+  ## Page: Card-Default-Small-2.Png
+-->
+
+<div class="comp-simple-content-card">
+  <style>
+    .comp-simple-content-card {
+      --bg-color: #f5f5f5;
+      --text-primary: #111111;
+      --text-secondary: #484848;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 48px 40px;
+      font-family: var(--font-family);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+
+    .comp-simple-content-card .card-title {
+      color: var(--text-primary);
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .comp-simple-content-card .card-description {
+      color: var(--text-secondary);
+      font-size: 18px;
+      line-height: 1.5;
+      margin: 0 0 40px 0;
+    }
+
+    .comp-simple-content-card .card-action-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid var(--text-primary);
+      background-color: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      padding: 0;
+    }
+
+    .comp-simple-content-card .card-action-btn:hover {
+      background-color: rgba(17, 17, 17, 0.05);
+    }
+
+    .comp-simple-content-card .card-action-btn:active {
+      transform: scale(0.95);
+    }
+
+    .comp-simple-content-card .icon-arrow {
+      width: 24px;
+      height: 24px;
+    }
+
+    @media (max-width: 768px) {
+      .comp-simple-content-card {
+        padding: 32px 24px;
+      }
+      
+      .comp-simple-content-card .card-title {
+        font-size: 28px;
+      }
+      
+      .comp-simple-content-card .card-description {
+        font-size: 16px;
+        margin: 0 0 32px 0;
+      }
+    }
+  </style>
+
+  <h2 class="card-title">KNOXHULT kitchens</h2>
+  <p class="card-description">
+    A straightforward kitchen with everything included.<br>
+    Simple, affordable, ready to go.
+  </p>
+  <button class="card-action-btn" aria-label="Explore KNOXHULT kitchens">
+    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+</div>

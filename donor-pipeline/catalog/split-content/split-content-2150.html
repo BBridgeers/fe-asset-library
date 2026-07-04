@@ -1,0 +1,153 @@
+<!--
+  Asset ID: split-content-2150
+  Name: Split Content: Corporate Responsibility
+  Category: Split Content
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: education, trust-building
+  Tags: csr, values, text-and-image
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-corp-responsibility">
+  <style>
+    .comp-corp-responsibility {
+      --primary: #f26924;
+      --text-dark: #000000;
+      --text-muted: #686869;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      padding: 60px 5% 100px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .comp-corp-responsibility .image-col img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .comp-corp-responsibility .content-col {
+      padding-left: 20px;
+    }
+
+    .comp-corp-responsibility h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+
+    .comp-corp-responsibility p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+
+    .comp-corp-responsibility .button-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .comp-corp-responsibility .btn-pill-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border: 2px solid var(--primary);
+      border-radius: 50px;
+      background: transparent;
+      color: var(--text-dark);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .comp-corp-responsibility .btn-pill-primary:hover {
+      background: #f9f9f9;
+    }
+
+    .comp-corp-responsibility .btn-pill-primary svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--primary);
+    }
+
+    .comp-corp-responsibility .btn-pill-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border: 2px solid var(--text-dark);
+      border-radius: 50px;
+      background: transparent;
+      color: var(--text-dark);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .comp-corp-responsibility .btn-pill-secondary:hover {
+      background: #f9f9f9;
+    }
+
+    .comp-corp-responsibility .btn-pill-secondary svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--text-dark);
+    }
+
+    @media (max-width: 900px) {
+      .comp-corp-responsibility {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .comp-corp-responsibility .image-col {
+        order: -1; /* Keep image on top for mobile */
+      }
+      .comp-corp-responsibility .content-col {
+        padding-left: 0;
+      }
+      .comp-corp-responsibility h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <div class="image-col">
+    <img src="https://images.unsplash.com/photo-1504307651254-35680f356f58?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Workers wearing 'The Strongest Foundations Are Built Together' shirts">
+  </div>
+
+  <div class="content-col">
+    <h2>Corporate Responsibility</h2>
+    <p>We understand that our corporate policies have an impact on our people, planet, and communities. That's why we're committed to ethical business practices that reflect our vision to make the world a better place by living up to the promise that everyone benefits from their association with ANDERSEN WINDOWS.</p>
+    
+    <div class="button-group">
+      <a href="#" class="btn-pill-primary">
+        Learn more
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#" class="btn-pill-secondary">
+        Explore our terms and policies
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

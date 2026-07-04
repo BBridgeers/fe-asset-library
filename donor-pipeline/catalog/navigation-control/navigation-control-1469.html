@@ -1,0 +1,79 @@
+<!--
+  Asset ID: navigation-control-1469
+  Name: Slider Navigation Button - Previous
+  Category: Navigation Control
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: navigation
+  Tags: slider-control, carousel-nav, button, icon-only, red-theme
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-primary: #c22c24`, `--icon-color: #ffffff`
+  - Spacing: Custom dimensions to match the specific UI crop provided.
+  - Typography: N/A (Icon only)
+  ---
+  ## Page: Button.Png
+-->
+
+<div class="comp-slider-nav-button-prev">
+  <style>
+    .comp-slider-nav-button-prev {
+      /* Design Tokens */
+      --bg-primary: #c22c24; /* Extracted from tokens: --color-bg-3 */
+      --icon-color: #ffffff; /* Extracted from tokens: --color-neutral-100 */
+      
+      /* Component sizing based on provided crop aspect ratio */
+      width: 134px;
+      height: 328px;
+      display: inline-block;
+    }
+    
+    .comp-slider-nav-button-prev .nav-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      background-color: var(--bg-primary);
+      border: none;
+      cursor: pointer;
+      transition: filter 0.2s ease;
+      padding: 0;
+      margin: 0;
+    }
+
+    .comp-slider-nav-button-prev .nav-btn:hover,
+    .comp-slider-nav-button-prev .nav-btn:focus {
+      filter: brightness(0.9);
+      outline: none;
+    }
+
+    .comp-slider-nav-button-prev .nav-btn svg {
+      width: 80px;
+      height: 80px;
+      color: var(--icon-color);
+    }
+
+    /* Responsive adjustments for smaller screens */
+    @media (max-width: 768px) {
+      .comp-slider-nav-button-prev {
+        width: 60px;
+        height: 120px;
+      }
+      .comp-slider-nav-button-prev .nav-btn svg {
+        width: 36px;
+        height: 36px;
+      }
+    }
+  </style>
+  <button class="nav-btn" aria-label="Previous Slide">
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M44 24H6M6 24L24 6M6 24L24 42" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+</div>

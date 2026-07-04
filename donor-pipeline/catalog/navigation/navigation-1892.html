@@ -1,0 +1,108 @@
+<!--
+  Asset ID: navigation-1892
+  Name: Global Search Input
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: navigation
+  Tags: search, input, pill-shape, global-nav
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f5f5f5`, `--text-color: #484848`, `--icon-color: #484848`
+  - Spacing: `padding: 14px 24px`, `gap: 16px`
+  - Typography: `font-size: 16px`, `font-family: 'Noto IKEA', system-ui, sans-serif`
+  - Border Radius: `border-radius: 500px` (pill shape)
+  ---
+  ## Page: Input.Png
+-->
+
+<div class="comp-global-search-input">
+  <style>
+    .comp-global-search-input {
+      /* Design Tokens */
+      --bg-color: #f5f5f5; /* --color-bg-3 */
+      --hover-bg-color: #dfdfdf; /* --color-bg-2 */
+      --text-color: #484848; /* --color-text-1 */
+      --icon-color: #484848; /* Matching text color for consistency */
+      --border-radius: 500px; /* Pill shape */
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size: 16px;
+      --padding-y: 14px;
+      --padding-x: 24px;
+      --icon-size: 24px;
+      --gap: 16px;
+    }
+
+    .comp-global-search-input__wrapper {
+      display: flex;
+      align-items: center;
+      background-color: var(--bg-color);
+      border-radius: var(--border-radius);
+      padding: var(--padding-y) var(--padding-x);
+      gap: var(--gap);
+      width: 100%;
+      box-sizing: border-box;
+      transition: background-color 0.2s ease;
+      cursor: text;
+    }
+
+    .comp-global-search-input__wrapper:hover {
+      background-color: var(--hover-bg-color);
+    }
+
+    .comp-global-search-input__icon {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      color: var(--icon-color);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-global-search-input__field {
+      border: none;
+      background: transparent;
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      color: var(--text-color);
+      width: 100%;
+      outline: none;
+      padding: 0;
+      margin: 0;
+      line-height: 1.5;
+      -webkit-appearance: none;
+    }
+
+    .comp-global-search-input__field::placeholder {
+      color: var(--text-color);
+      opacity: 1;
+    }
+
+    /* Focus state for accessibility, though not explicitly shown in static screenshot */
+    .comp-global-search-input__wrapper:focus-within {
+      background-color: #ffffff;
+      box-shadow: 0 0 0 2px #0058a3; /* Using accent color for focus ring */
+    }
+  </style>
+  
+  <div class="comp-global-search-input__wrapper">
+    <div class="comp-global-search-input__icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+        <line x1="21" y1="21" x2="15.5" y2="15.5"></line>
+      </svg>
+    </div>
+    <input 
+      type="text" 
+      class="comp-global-search-input__field" 
+      placeholder="What are you looking for?" 
+      aria-label="Search for products, rooms, or ideas"
+    >
+  </div>
+</div>

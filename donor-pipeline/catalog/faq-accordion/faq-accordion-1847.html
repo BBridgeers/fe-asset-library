@@ -1,0 +1,98 @@
+<!--
+  Asset ID: faq-accordion-1847
+  Name: Accordion Toggle
+  Category: FAQ Accordion
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation
+  Tags: accordion, toggle, expandable, mobile-responsive, interactive
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-accordion-toggle">
+  <style>
+    .comp-accordion-toggle {
+      --color-text-primary: #111111;
+      --color-border-light: #dfdfdf;
+      --color-bg-surface: #ffffff;
+      --font-family-sans: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      
+      width: 100%;
+      background-color: var(--color-bg-surface);
+      font-family: var(--font-family-sans);
+    }
+    
+    .comp-accordion-toggle__button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 32px 0;
+      background: transparent;
+      border: none;
+      border-top: 1px solid var(--color-border-light);
+      border-bottom: 1px solid var(--color-border-light);
+      cursor: pointer;
+      text-align: left;
+      color: var(--color-text-primary);
+      transition: background-color 0.2s ease;
+      /* Reset default button styles */
+      appearance: none;
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    
+    /* Prevent double borders if multiple accordions are stacked */
+    .comp-accordion-toggle + .comp-accordion-toggle .comp-accordion-toggle__button {
+      border-top: none;
+    }
+
+    .comp-accordion-toggle__button:hover .comp-accordion-toggle__title {
+      text-decoration: underline;
+    }
+
+    .comp-accordion-toggle__title {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    .comp-accordion-toggle__icon {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      margin-left: 16px;
+      color: currentColor;
+      transition: transform 0.3s ease;
+    }
+    
+    /* State for when accordion is open (optional, for completeness) */
+    .comp-accordion-toggle__button[aria-expanded="true"] .comp-accordion-toggle__icon {
+      transform: rotate(180deg);
+    }
+
+    @media (max-width: 768px) {
+      .comp-accordion-toggle__button {
+        padding: 24px 0;
+      }
+      .comp-accordion-toggle__title {
+        font-size: 16px;
+      }
+    }
+  </style>
+  
+  <button class="comp-accordion-toggle__button" aria-expanded="false" type="button">
+    <span class="comp-accordion-toggle__title">Discover your kitchen style</span>
+    <svg class="comp-accordion-toggle__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <path d="M4.5 8.5L12 16L19.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+</div>

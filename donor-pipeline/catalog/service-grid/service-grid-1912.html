@@ -1,0 +1,142 @@
+<!--
+  Asset ID: service-grid-1912
+  Name: Explore by Style
+  Category: Service Grid
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation
+  Tags: image-cards, section-title
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-explore-style">
+  <style>
+    .comp-explore-style {
+      --text-main: #111111;
+      --bg-card: #f5f5f5;
+      --btn-bg: #111111;
+      --btn-color: #ffffff;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      padding: 48px 5%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .comp-explore-style h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-explore-style .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .comp-explore-style .card {
+      background-color: var(--bg-card);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .comp-explore-style .card img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+    }
+
+    .comp-explore-style .card-content {
+      padding: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-grow: 1;
+    }
+
+    .comp-explore-style .card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0;
+      color: var(--text-main);
+    }
+
+    .comp-explore-style .arrow-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--btn-bg);
+      color: var(--btn-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    .comp-explore-style .card:hover .arrow-btn {
+      transform: scale(1.05);
+    }
+
+    .comp-explore-style .arrow-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-explore-style .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .comp-explore-style .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <h2>Explore by style</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="Shaker kitchens">
+      <div class="card-content">
+        <h3>Shaker kitchens</h3>
+        <div class="arrow-btn">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Modern kitchens">
+      <div class="card-content">
+        <h3>Modern kitchens</h3>
+        <div class="arrow-btn">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80" alt="Traditional kitchens">
+      <div class="card-content">
+        <h3>Traditional kitchens</h3>
+        <div class="arrow-btn">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

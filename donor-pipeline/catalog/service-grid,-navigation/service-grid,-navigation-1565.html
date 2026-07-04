@@ -1,0 +1,339 @@
+<!--
+  Asset ID: service-grid,-navigation-1565
+  Name: Equipment Category Card
+  Category: Service Grid, Navigation
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: navigation, direct-response
+  Tags: service-card, category-link, image-card
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-light: #f7f7f7`, `--text-dark: #383733`
+  - Spacing: `gap: 4px`, `padding: 40px 20px`, `padding: 28px 20px`
+  - Typography: `font-family: 'Roboto'`, `font-size: 36px`, `font-weight: 700`
+  - Borders: `border-radius: 12px`
+  ---
+  ## Page: Card.Png
+  ```html
+  <div class="comp-equipment-grid">
+    <style>
+      .comp-equipment-grid {
+        --color-primary: #0000ee;
+        --color-accent: #9a7d32;
+        --color-bg-card: #f7f7f7;
+        --color-bg-white: #ffffff;
+        --color-text-main: #383733;
+        --color-text-light: #ffffff;
+        --font-main: 'Roboto', sans-serif;
+        --radius-card: 6px;
+        --shadow-popup: rgba(0, 0, 0, 0.1) 0px 3px 15px 0px;
+        --shadow-fab: rgba(0, 0, 0, 0.15) 0px 4px 14px 0px;
+        font-family: var(--font-main);
+        padding: 40px 20px;
+        background-color: var(--color-bg-white);
+        position: relative;
+        min-height: 600px; /* Ensure enough space for fixed chat widget in preview */
+      }
+      .comp-equipment-grid__container {
+        max-width: 1440px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 12px;
+      }
+      .comp-equipment-grid__card {
+        background-color: var(--color-bg-card);
+        border-radius: var(--radius-card);
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        overflow: hidden;
+        transition: transform 0.2s ease-in-out;
+      }
+      .comp-equipment-grid__card:hover {
+        transform: translateY(-2px);
+      }
+      .comp-equipment-grid__image-wrap {
+        height: 170px;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .comp-equipment-grid__image-wrap img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+      }
+      .comp-equipment-grid__title {
+        color: var(--color-text-main);
+        font-size: 17px;
+        font-weight: 700;
+        text-align: center;
+        padding: 0 10px 20px;
+        margin: 0;
+        line-height: 1.3;
+      }
+      .comp-equipment-grid__badge {
+        position: absolute;
+        top: 12px;
+        right: -32px;
+        background-color: var(--color-accent);
+        color: var(--color-text-light);
+        font-size: 11px;
+        font-weight: 700;
+        padding: 4px 35px;
+        transform: rotate(45deg);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        z-index: 2;
+      }
+      /* Chat Widget Styles */
+      .comp-equipment-grid__chat-wrapper {
+        position: fixed;
+        bottom: 30px;
+        right: 0; /* Aligned to right edge as in screenshot */
+        display: flex;
+        align-items: flex-end;
+        gap: 15px;
+        z-index: 100;
+        transform: translateX(30px); /* Push FAB partially off-screen to match screenshot */
+      }
+      .comp-equipment-grid__chat-popup {
+        background-color: var(--color-bg-white);
+        border-radius: 8px;
+        box-shadow: var(--shadow-popup);
+        padding: 15px 20px;
+        width: 260px;
+        position: relative;
+        margin-bottom: 15px; /* Lift slightly above FAB center */
+      }
+      .comp-equipment-grid__chat-header {
+        text-align: right;
+        margin-bottom: 8px;
+      }
+      .comp-equipment-grid__chat-logo {
+        color: var(--color-accent);
+        font-weight: 900;
+        font-size: 15px;
+        letter-spacing: 0.5px;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .comp-equipment-grid__chat-logo svg {
+        width: 16px;
+        height: 16px;
+        fill: currentColor;
+      }
+      .comp-equipment-grid__chat-text {
+        color: var(--color-text-main);
+        font-size: 14px;
+        line-height: 1.5;
+        margin: 0;
+      }
+      .comp-equipment-grid__chat-fab {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background-color: #262522; /* Dark neutral from tokens */
+        box-shadow: var(--shadow-fab);
+        flex-shrink: 0;
+      }
+      /* Responsive adjustments */
+      @media (max-width: 1200px) {
+        .comp-equipment-grid__container {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+      @media (max-width: 900px) {
+        .comp-equipment-grid__container {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      @media (max-width: 600px) {
+        .comp-equipment-grid__container {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .comp-equipment-grid__chat-wrapper {
+          transform: translateX(0);
+          right: 20px;
+          bottom: 20px;
+        }
+        .comp-equipment-grid__chat-popup {
+          display: none; /* Hide popup on small screens to save space */
+        }
+      }
+    </style>
+    <div class="comp-equipment-grid__container">
+      <!-- Card 1 -->
+      <a href="#" class="comp-equipment-grid__card">
+        <div class="comp-equipment-grid__image-wrap">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=300&h=200" alt="Compact Track Loader" style="object-fit: contain; mix-blend-mode: multiply;" />
+        </div>
+        <h3 class="comp-equipment-grid__title">Compact Track<br>Loader</h3>
+      </a>
+      <!-- Card 2 -->
+      <a href="#" class="comp-equipment-grid__card">
+        <div class="comp-equipment-grid__image-wrap">
+          <img src="https://images.unsplash.com/photo-1578319439584-104c94d37305?auto=format&fit=crop&q=80&w=300&h=200" alt="Excavator" style="object-fit: contain; mix-blend-mode: multiply;" />
+        </div>
+        <h3 class="comp-equipment-grid__title">Excavator</h3>
+      </a>
+      <!-- Card 3 -->
+      <a href="#" class="comp-equipment-grid__card">
+        <div class="comp-equipment-grid__image-wrap">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=300&h=200" alt="Articulating Boom Lift" style="object-fit: contain; mix-blend-mode: multiply;" />
+        </div>
+        <h3 class="comp-equipment-grid__title">Articulating<br>Boom Lift</h3>
+      </a>
+      <!-- Card 4 -->
+      <a href="#" class="comp-equipment-grid__card">
+        <div class="comp-equipment-grid__image-wrap">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356f12?auto=format&fit=crop&q=80&w=300&h=200" alt="Scissor Lift" style="object-fit: contain; mix-blend-mode: multiply;" />
+        </div>
+        <h3 class="comp-equipment-grid__title">Scissor Lift</h3>
+      </a>
+      <!-- Card 5 -->
+      <a href="#" class="comp-equipment-grid__card">
+        <div class="comp-equipment-grid__image-wrap">
+          <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&q=80&w=300&h=200" alt="Forklift" style="object-fit: contain; mix-blend-mode: multiply;" />
+        </div>
+        <h3 class="comp-equipment-grid__title">Forklift</h3>
+      </a>
+      <!-- Card 6 -->
+      <a href="#" class="comp-equipment-grid__card">
+        <div class="comp-equipment-grid__badge">NEW</div>
+        <div class="comp-equipment-grid__image-wrap">
+          <img src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&q=80&w=300&h=200" alt="Truck" style="object-fit: contain; mix-blend-mode: multiply;" />
+        </div>
+        <h3 class="comp-equipment-grid__title">Truck</h3>
+      </a>
+      <!-- Card 7 (Second Row) -->
+      <a href="#" class="comp-equipment-grid__card">
+        <div class="comp-equipment-grid__image-wrap">
+          <img src="https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&fit=crop&q=80&w=300&h=200" alt="Dozer" style="object-fit: contain; mix-blend-mode: multiply;" />
+        </div>
+        <h3 class="comp-equipment-grid__title">Dozer</h3>
+      </a>
+    </div>
+    <!-- Floating Chat Widget -->
+    <div class="comp-equipment-grid__chat-wrapper">
+      <div class="comp-equipment-grid__chat-popup">
+        <div class="comp-equipment-grid__chat-header">
+          <span class="comp-equipment-grid__chat-logo">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18-.21 0-.41-.06-.57-.18l-7.9-4.44A.991.991 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18.21 0 .41.06.57.18l7.9 4.44c.32.17.53.5.53.88v9zM12 4.15L5.4 7.86l6.6 3.71 6.6-3.71L12 4.15zm-6.6 5.43v6.27l5.6 3.15v-6.27l-5.6-3.15zm13.2 0l-5.6 3.15v6.27l5.6-3.15v-6.27z"/>
+            </svg>
+            BRAND
+          </span>
+        </div>
+        <p class="comp-equipment-grid__chat-text">
+          Equipment questions? Help with rentals, let us know!
+        </p>
+      </div>
+      <div class="comp-equipment-grid__chat-fab"></div>
+    </div>
+  </div>
+  ```
+  ---
+  ## Page: Desktop-Dark.Png
+-->
+
+<div class="comp-equipment-category-card">
+  <style>
+    .comp-equipment-category-card {
+      /* Design Tokens */
+      --bg-light: #f7f7f7;
+      --text-dark: #383733;
+      --font-main: 'Roboto', sans-serif;
+      --border-radius: 12px;
+      --card-gap: 4px;
+
+      display: flex;
+      flex-direction: column;
+      gap: var(--card-gap);
+      width: 100%;
+      max-width: 380px; /* Constrain width for standalone viewing */
+      font-family: var(--font-main);
+      box-sizing: border-box;
+      cursor: pointer;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .comp-equipment-category-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .comp-equipment-category-card *,
+    .comp-equipment-category-card *::before,
+    .comp-equipment-category-card *::after {
+      box-sizing: inherit;
+    }
+
+    .comp-equipment-category-card .card-image-container {
+      background-color: var(--bg-light);
+      border-radius: var(--border-radius) var(--border-radius) 0 0;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      aspect-ratio: 1.15 / 1;
+      overflow: hidden;
+    }
+
+    .comp-equipment-category-card .card-image-container img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      transition: transform 0.3s ease;
+    }
+    
+    .comp-equipment-category-card:hover .card-image-container img {
+      transform: scale(1.05);
+    }
+
+    .comp-equipment-category-card .card-text-container {
+      background-color: var(--bg-light);
+      border-radius: 0 0 var(--border-radius) var(--border-radius);
+      padding: 28px 20px;
+      text-align: center;
+    }
+
+    .comp-equipment-category-card .card-title {
+      margin: 0;
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+    }
+
+    @media (max-width: 768px) {
+      .comp-equipment-category-card .card-title {
+        font-size: 28px;
+      }
+      .comp-equipment-category-card .card-image-container {
+        padding: 30px 15px;
+      }
+      .comp-equipment-category-card .card-text-container {
+        padding: 20px 15px;
+      }
+    }
+  </style>
+
+  <div class="card-image-container">
+    <!-- Placeholder representing the yellow and black excavator -->
+    <img src="https://images.unsplash.com/photo-1578885136359-16c8bd4d3a8e?auto=format&fit=crop&q=80&w=600&h=500" alt="Heavy construction excavator equipment" />
+  </div>
+  <div class="card-text-container">
+    <h3 class="card-title">Excavator</h3>
+  </div>
+</div>

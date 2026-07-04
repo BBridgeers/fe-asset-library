@@ -1,0 +1,170 @@
+<!--
+  Asset ID: service-grid-2126
+  Name: Core Values Grid
+  Category: Service Grid
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: education
+  Tags: image-grid, core-values, sticky-feedback
+  Reusability: medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-values-grid">
+  <style>
+    .comp-values-grid {
+      --bg-color: #ffffff;
+      --primary: #f26924;
+      --text-main: #000000;
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      background-color: var(--bg-color);
+      padding: 48px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      font-family: var(--font-family);
+      position: relative;
+    }
+    .comp-values-grid h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-top: 0;
+      margin-bottom: 40px;
+    }
+    .comp-values-grid .grid-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px 24px;
+    }
+    .comp-values-grid .grid-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .comp-values-grid .image-wrapper {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      margin-bottom: 20px;
+      background-color: #f0f0f0;
+    }
+    .comp-values-grid .image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .comp-values-grid h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      color: var(--text-main);
+    }
+    .comp-values-grid .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border: 2px solid var(--primary);
+      border-radius: 50px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      width: 100%;
+      max-width: 300px;
+    }
+    .comp-values-grid .btn-outline:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+    .comp-values-grid .btn-outline svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    
+    /* Sticky Feedback Tab */
+    .comp-values-grid .feedback-tab {
+      position: fixed;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%) rotate(-90deg);
+      transform-origin: left bottom;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px 8px 0 0;
+      z-index: 1000;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+
+    @media (max-width: 768px) {
+      .comp-values-grid .grid-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  
+  <a href="#" class="feedback-tab">Feedback</a>
+
+  <h2>Turning possibility into reality</h2>
+  
+  <div class="grid-container">
+    <!-- Item 1 -->
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="/images/quality-worker.jpg" alt="Worker inspecting window quality" />
+      </div>
+      <h3>Quality</h3>
+      <a href="#" class="btn-outline">
+        We do what's right
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <!-- Item 2 -->
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="/images/innovation-worker.jpg" alt="Worker handling materials" />
+      </div>
+      <h3>Innovation</h3>
+      <a href="#" class="btn-outline">
+        We imagine what's possible
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <!-- Item 3 -->
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="/images/culture-team.jpg" alt="Diverse team of employees" />
+      </div>
+      <h3>ANDERSEN WINDOWS Culture</h3>
+      <a href="#" class="btn-outline">
+        We're stronger together
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <!-- Item 4 -->
+    <div class="grid-item">
+      <div class="image-wrapper">
+        <img src="/images/community-volunteer.jpg" alt="Employee volunteering in community" />
+      </div>
+      <h3>Community</h3>
+      <a href="#" class="btn-outline">
+        We support our communities
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

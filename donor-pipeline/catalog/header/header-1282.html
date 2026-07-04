@@ -1,0 +1,221 @@
+<!--
+  Asset ID: header-1282
+  Name: Header Navigation
+  Category: Header
+  Vertical: Locksmith Services
+  Position: above fold
+  Conversion: navigation
+  Tags: mobile-responsive, sticky-bar, search-bar
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header">
+  <style>
+    .comp-header {
+      --primary-red: #da2b15;
+      --dark-red: #a82f28;
+      --dark-gray: #242828;
+      --light-gray: #f4f4f4;
+      --white: #ffffff;
+      --text-main: #333333;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    /* Top Bar */
+    .comp-header .top-bar {
+      background-color: var(--primary-red);
+      color: var(--white);
+      padding: 8px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    .comp-header .top-bar-left {
+      flex: 1;
+    }
+
+    .comp-header .search-input {
+      width: 100%;
+      max-width: 400px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      border: none;
+      font-size: 14px;
+    }
+
+    .comp-header .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .comp-header .top-link {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .comp-header .top-link:hover {
+      text-decoration: underline;
+    }
+
+    .comp-header .social-icons {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .comp-header .social-icon {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    /* Main Nav */
+    .comp-header .main-nav {
+      background-color: var(--white);
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .comp-header .logo-container {
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-header .logo-placeholder {
+      width: 80px;
+      height: 80px;
+      background-color: var(--dark-gray);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-weight: bold;
+      text-align: center;
+      font-size: 10px;
+      border: 4px solid var(--primary-red);
+    }
+
+    .comp-header .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .comp-header .nav-link {
+      color: var(--dark-gray);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .comp-header .nav-link:hover {
+      color: var(--primary-red);
+    }
+
+    .comp-header .dropdown-icon {
+      width: 10px;
+      height: 10px;
+      fill: currentColor;
+    }
+
+    .comp-header .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 10px;
+    }
+
+    .comp-header .hamburger-icon {
+      width: 30px;
+      height: 24px;
+      fill: var(--dark-gray);
+    }
+
+    @media (max-width: 991px) {
+      .comp-header .top-bar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+      }
+      .comp-header .search-input {
+        max-width: 100%;
+      }
+      .comp-header .top-bar-right {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+      .comp-header .nav-links {
+        display: none;
+      }
+      .comp-header .mobile-menu-btn {
+        display: block;
+      }
+      .comp-header .logo-placeholder {
+        width: 60px;
+        height: 60px;
+      }
+    }
+  </style>
+
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <input type="text" class="search-input" placeholder="Search...">
+    </div>
+    <div class="top-bar-right">
+      <a href="#" class="top-link">Member Login</a>
+      <a href="#" class="top-link">Join Association</a>
+      <a href="#" class="top-link">Donate to Fund</a>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook" class="top-link">
+          <svg class="social-icon" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" class="top-link">
+          <svg class="social-icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-nav">
+    <div class="logo-container">
+      <div class="logo-placeholder">LOGO<br>HERE</div>
+    </div>
+    
+    <div class="nav-links">
+      <a href="#" class="nav-link">About Us <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#" class="nav-link">Membership <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#" class="nav-link">Education <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#" class="nav-link">Conventions <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#" class="nav-link">Divisions <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg></a>
+      <a href="#" class="nav-link">Magazine</a>
+      <a href="#" class="nav-link">For Consumers</a>
+      <a href="#" class="nav-link">Store</a>
+    </div>
+
+    <button class="mobile-menu-btn" aria-label="Open Menu">
+      <svg class="hamburger-icon" viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"></path></svg>
+    </button>
+  </div>
+</div>

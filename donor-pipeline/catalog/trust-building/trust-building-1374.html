@@ -1,0 +1,96 @@
+<!--
+  Asset ID: trust-building-1374
+  Name: About Section
+  Category: Trust-Building
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education, credibility
+  Tags: text-block, floating-action
+  Reusability: medium
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-about-section">
+  <style>
+    .comp-about-section {
+      --primary: #6e2405;
+      --text-main: #3b3a3a;
+      --text-light: #808080;
+      --font-sans: 'Open Sans', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-sans);
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      position: relative;
+      border-top: 1px solid #e7e7e7;
+    }
+    .comp-about-title {
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 15px;
+      line-height: 1.3;
+      max-width: 900px;
+    }
+    .comp-about-text {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--text-light);
+      line-height: 1.6;
+      margin-bottom: 25px;
+      max-width: 1000px;
+    }
+    .comp-about-btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 10px 25px;
+      text-decoration: none;
+      font-size: 14px;
+      border-radius: 2px;
+      transition: background-color 0.3s;
+    }
+    .comp-about-btn:hover {
+      background-color: #521a03;
+    }
+    .comp-about-floating-icon {
+      position: absolute;
+      right: 0;
+      top: 40px;
+      width: 50px;
+      height: 50px;
+      background-color: #f5f5f5;
+      border: 1px solid #ddd;
+      border-right: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: -2px 2px 5px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+    .comp-about-floating-icon svg {
+      width: 30px;
+      height: 30px;
+      fill: #23527c;
+    }
+    @media (max-width: 768px) {
+      .comp-about-floating-icon {
+        display: none; /* Hide on small screens to prevent overlap */
+      }
+    }
+  </style>
+  
+  <h3 class="comp-about-title">Since the mid 1950's, Bomanite has remained the most recognized decorative concrete systems brand.</h3>
+  <p class="comp-about-text">Learn more about the ongoing legacy, the history, and the brand that started it all. With our network of thousands of licensed professionals, Bomanite is the only brand in the United States and Canada with the products, systems, technology, training and tools to get the job done...</p>
+  <a href="#" class="comp-about-btn">Learn More</a>
+  
+  <div class="comp-about-floating-icon">
+    <svg viewBox="0 0 24 24"><path d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+  </div>
+</div>

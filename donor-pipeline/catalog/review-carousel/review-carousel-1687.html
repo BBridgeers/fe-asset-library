@@ -1,0 +1,169 @@
+<!--
+  Asset ID: review-carousel-1687
+  Name: [Service Carousel]
+  Category: Review Carousel
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education
+  Tags: mobile-responsive, carousel, cards
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 3
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-service-carousel">
+  <style>
+    .comp-service-carousel {
+      --text-main: #222633;
+      --primary: #2e46b9;
+      --bg-light: #eaecf4;
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 40px 0;
+      overflow: hidden;
+    }
+    .comp-service-carousel h2 {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--text-main);
+      text-align: center;
+      margin: 0 0 24px 0;
+      padding: 0 20px;
+    }
+    .comp-service-carousel .carousel-container {
+      display: flex;
+      gap: 16px;
+      padding: 0 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none; /* Firefox */
+    }
+    .comp-service-carousel .carousel-container::-webkit-scrollbar {
+      display: none; /* Chrome/Safari */
+    }
+    .comp-service-carousel .card {
+      flex: 0 0 85%;
+      scroll-snap-align: center;
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 400px;
+      background-color: #333;
+    }
+    .comp-service-carousel .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .comp-service-carousel .card-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 40px 24px 24px;
+      background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.6) 50%, transparent 100%);
+      color: #ffffff;
+    }
+    .comp-service-carousel .card h3 {
+      font-size: 24px;
+      font-weight: 600;
+      margin: 0 0 12px 0;
+      line-height: 1.2;
+    }
+    .comp-service-carousel .card p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 0 0 20px 0;
+      opacity: 0.9;
+    }
+    .comp-service-carousel .card button {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .comp-service-carousel .controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .comp-service-carousel .arrow-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: var(--bg-light);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--primary);
+    }
+    .comp-service-carousel .dots {
+      display: flex;
+      gap: 6px;
+    }
+    .comp-service-carousel .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: #c8dfff;
+    }
+    .comp-service-carousel .dot.active {
+      background-color: var(--primary);
+    }
+  </style>
+  
+  <h2>Power your home, your way</h2>
+  
+  <div class="carousel-container">
+    <!-- Partial previous card -->
+    <div class="card" style="flex: 0 0 10%; opacity: 0.5;">
+      <img src="https://picsum.photos/400/300" alt="Previous">
+    </div>
+    
+    <!-- Active card -->
+    <div class="card">
+      <img src="https://picsum.photos/400/300" alt="Modern home exterior">
+      <div class="card-overlay">
+        <h3>Lower your electric bills for decades.</h3>
+        <p>Compare solar quotes and see long-term savings for your home.</p>
+        <button>Get started <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    
+    <!-- Partial next card -->
+    <div class="card" style="flex: 0 0 10%; opacity: 0.5;">
+      <img src="https://picsum.photos/400/300" alt="Next">
+    </div>
+  </div>
+  
+  <div class="controls">
+    <button class="arrow-btn" aria-label="Previous">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    </button>
+    <div class="dots">
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+    <button class="arrow-btn" aria-label="Next">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+</div>

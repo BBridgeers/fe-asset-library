@@ -1,0 +1,86 @@
+<!--
+  Asset ID: button-1862
+  Name: Button Tertiary Small Heart
+  Category: Button
+  Vertical: Kitchen & Bath Remodeling
+  Position: Any
+  Conversion: engagement, navigation
+  Tags: icon-button, favorites, heart, tertiary, micro-interaction
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-icon: #111111`, `--color-bg-hover: #f5f5f5`, `--color-bg-active: #cccccc`
+  - Spacing/Sizing: `--btn-size: 40px`, `--icon-size: 24px`
+  - Border Radius: `50%` for circular hover state
+  ---
+  ## Page: Button-Tertiary-Small-1.Png
+-->
+
+<div class="comp-button-tertiary-small-heart">
+  <style>
+    .comp-button-tertiary-small-heart {
+      /* Design Tokens */
+      --color-icon: #111111;
+      --color-bg-hover: #f5f5f5;
+      --color-bg-active: #cccccc;
+      --color-focus-ring: #0058a3;
+      
+      --btn-size: 40px;
+      --icon-size: 24px;
+      --transition-speed: 0.2s;
+      
+      display: inline-flex;
+    }
+
+    .comp-button-tertiary-small-heart .btn-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--btn-size);
+      height: var(--btn-size);
+      border: none;
+      background: transparent;
+      border-radius: 50%;
+      cursor: pointer;
+      color: var(--color-icon);
+      transition: background-color var(--transition-speed) ease, transform var(--transition-speed) ease;
+      padding: 0;
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .comp-button-tertiary-small-heart .btn-icon:hover {
+      background-color: var(--color-bg-hover);
+    }
+
+    .comp-button-tertiary-small-heart .btn-icon:active {
+      background-color: var(--color-bg-active);
+      transform: scale(0.95);
+    }
+
+    .comp-button-tertiary-small-heart .btn-icon:focus-visible {
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--color-icon);
+    }
+
+    .comp-button-tertiary-small-heart .btn-icon svg {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: block;
+    }
+  </style>
+  
+  <button class="btn-icon" aria-label="Save to favorites" type="button" title="Save to favorites">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+    </svg>
+  </button>
+</div>

@@ -1,0 +1,112 @@
+<!--
+  Asset ID: action-bar-1996
+  Name: Sub-Header Action Bar
+  Category: Action Bar
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: lead-gen
+  Tags: location, tap-to-call, schedule-service, mobile-responsive
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-subheader-action">
+  <style>
+    .comp-subheader-action {
+      --bg-color: #ffffff;
+      --primary-color: #da291c;
+      --secondary-color: #2a1768;
+      --text-color: #2a1768;
+      --font-family: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-family);
+      border-bottom: 1px solid #dee2e6;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .comp-subheader-action .location-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-color);
+      font-weight: 700;
+      font-size: 14px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .comp-subheader-action .action-buttons {
+      display: flex;
+      gap: 10px;
+    }
+    .comp-subheader-action .btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 3px;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+    .comp-subheader-action .btn-schedule {
+      background-color: var(--primary-color);
+    }
+    .comp-subheader-action .btn-call {
+      background-color: var(--secondary-color);
+    }
+    
+    @media (max-width: 768px) {
+      .comp-subheader-action {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+      }
+      .comp-subheader-action .action-buttons {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      .comp-subheader-action .btn {
+        justify-content: center;
+      }
+    }
+  </style>
+  
+  <div class="location-group">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#da291c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+      <circle cx="12" cy="10" r="3"></circle>
+    </svg>
+    <span>Find Your Local Plumber</span>
+  </div>
+  
+  <div class="action-buttons">
+    <button class="btn btn-schedule">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+        <line x1="16" y1="2" x2="16" y2="6"></line>
+        <line x1="8" y1="2" x2="8" y2="6"></line>
+        <line x1="3" y1="10" x2="21" y2="10"></line>
+      </svg>
+      Schedule
+    </button>
+    <button class="btn btn-call">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      Call
+    </button>
+  </div>
+</div>

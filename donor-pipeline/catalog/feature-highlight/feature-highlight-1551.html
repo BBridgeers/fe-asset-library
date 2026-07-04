@@ -1,0 +1,142 @@
+<!--
+  Asset ID: feature-highlight-1551
+  Name: Feature Single ("We Rent It All")
+  Category: Feature Highlight
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education
+  Tags: centered-text, circular-image, chat-widget
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f7f7f7`, `--text-main: #000000`, Chat button `--secondary: #346fd5`
+  - Typography: `font-size: 36px`, `font-size: 16px`
+  - Radius: `border-radius: 50%`
+  ---
+-->
+
+<div class="comp-feature-single">
+  <style>
+    .comp-feature-single {
+      --bg-color: #f7f7f7;
+      --text-main: #000000;
+      --text-gray: #4f4e4a;
+      --font-main: 'Roboto', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      padding: 80px 20px;
+      font-family: var(--font-main);
+      text-align: center;
+      position: relative;
+    }
+    .comp-feature-single h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 15px 0;
+    }
+    .comp-feature-single p {
+      font-size: 16px;
+      color: var(--text-gray);
+      max-width: 800px;
+      margin: 0 auto 50px;
+      line-height: 1.5;
+    }
+    .comp-feature-circle {
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      background-color: #ffffff;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: rgba(0, 0, 0, 0.05) 0px 10px 30px;
+      overflow: hidden;
+    }
+    .comp-feature-circle img {
+      max-width: 80%;
+      max-height: 80%;
+      object-fit: contain;
+    }
+    .comp-chat-widget {
+      position: absolute;
+      right: 40px;
+      bottom: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      z-index: 10;
+    }
+    .comp-chat-tooltip {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+      font-size: 14px;
+      color: var(--text-main);
+      max-width: 200px;
+      text-align: left;
+      position: relative;
+    }
+    .comp-chat-tooltip::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      right: 20px;
+      border-width: 8px 8px 0;
+      border-style: solid;
+      border-color: white transparent transparent transparent;
+    }
+    .comp-chat-tooltip-close {
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      font-size: 12px;
+      color: #999;
+      cursor: pointer;
+    }
+    .comp-chat-btn {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: #346fd5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 12px;
+      cursor: pointer;
+    }
+    .comp-chat-btn svg {
+      width: 30px;
+      height: 30px;
+      fill: white;
+    }
+    @media (max-width: 768px) {
+      .comp-feature-single h2 { font-size: 28px; }
+      .comp-feature-circle { width: 250px; height: 250px; }
+      .comp-chat-widget { right: 20px; bottom: 20px; }
+      .comp-chat-tooltip { display: none; } /* Hide tooltip on mobile for space */
+    }
+  </style>
+  <h2>We Rent It All</h2>
+  <p>With man lifts, earthmovers, compact loaders, compactors, and rollers, we have the equipment you need to get the job done.</p>
+  <div class="comp-feature-circle">
+    <img src="/images/compactor-roller.png" alt="Compactor Roller Equipment">
+  </div>
+  
+  <div class="comp-chat-widget">
+    <div class="comp-chat-tooltip">
+      <span class="comp-chat-tooltip-close">✕</span>
+      <strong>EQUIPCO</strong><br>
+      Equipment questions? Help on rentals, let us know!
+    </div>
+    <div class="comp-chat-btn">
+      <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"/></svg>
+    </div>
+  </div>
+</div>

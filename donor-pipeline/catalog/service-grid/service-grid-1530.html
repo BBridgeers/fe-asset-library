@@ -1,0 +1,163 @@
+<!--
+  Asset ID: service-grid-1530
+  Name: Cases We Take Grid
+  Category: Service Grid
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: navigation, education
+  Tags: image-cards, grid-layout, service-links
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cases-grid">
+  <style>
+    .comp-cases-grid {
+      --text-dark: #081421;
+      --text-light: #ffffff;
+      --font-serif: Georgia, "Times New Roman", Times, serif;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      
+      padding: 80px 20px;
+      background-color: #ffffff;
+      font-family: var(--font-sans);
+    }
+
+    .comp-cases-grid .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-cases-grid h2 {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      font-weight: 400;
+      color: var(--text-dark);
+      margin: 0 0 40px 0;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .comp-cases-grid .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .comp-cases-grid .card {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      text-decoration: none;
+      background-color: #f4f4f5;
+    }
+
+    .comp-cases-grid .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .comp-cases-grid .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .comp-cases-grid .card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 60%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 30px;
+    }
+
+    .comp-cases-grid .card-title {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--text-light);
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      max-width: 80%;
+      line-height: 1.3;
+    }
+
+    .comp-cases-grid .card-icon {
+      color: var(--text-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-cases-grid .card-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: transform 0.3s ease;
+    }
+
+    .comp-cases-grid .card:hover .card-icon svg {
+      transform: translateX(5px);
+    }
+
+    @media (max-width: 768px) {
+      .comp-cases-grid {
+        padding: 50px 20px;
+      }
+      .comp-cases-grid .grid {
+        grid-template-columns: 1fr;
+      }
+      .comp-cases-grid .card-title {
+        font-size: 20px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <h2>Cases We Take</h2>
+    <div class="grid">
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1562184552-997c461abbe6?auto=format&fit=crop&q=80&w=800" alt="Car Accident">
+        <div class="card-overlay">
+          <h3 class="card-title">Car Accident<br>Lawyer</h3>
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&q=80&w=800" alt="Motorcycle Accident">
+        <div class="card-overlay">
+          <h3 class="card-title">Motorcycle<br>Accident Lawyer</h3>
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&q=80&w=800" alt="Pedestrian Accident">
+        <div class="card-overlay">
+          <h3 class="card-title">Pedestrian<br>Accident Lawyer</h3>
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+      <a href="#" class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&q=80&w=800" alt="Bicycle Accident">
+        <div class="card-overlay">
+          <h3 class="card-title">Bicycle Accident<br>Lawyer</h3>
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,79 @@
+<!--
+  Asset ID: navigation-1562
+  Name: Search Icon Trigger
+  Category: Navigation
+  Vertical: Concrete Contractors
+  Position: Header (implied)
+  Conversion: navigation
+  Tags: search, icon, button, header-utility, dark-theme
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #262522`, `--icon-color: #ffffff`
+  - Typography: `font-family: 'Roboto'` (inherited context)
+  - Spacing: `padding: 12px` (contextual wrapper)
+  ---
+  ## Page: Card-Default-0.Png
+-->
+
+<div class="comp-search-trigger">
+  <style>
+    .comp-search-trigger {
+      /* Design Tokens */
+      --bg-color: #262522; /* primitive.color.background.bg0 */
+      --icon-color: #ffffff; /* primitive.color.text.text1 */
+      
+      /* Component Styles */
+      background-color: var(--bg-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px; /* Padding added to demonstrate the background context from the screenshot */
+      font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+    }
+
+    .comp-search-trigger .search-btn {
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin: 0;
+      cursor: pointer;
+      color: var(--icon-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.2s ease;
+    }
+
+    .comp-search-trigger .search-btn:hover {
+      opacity: 0.8;
+    }
+
+    .comp-search-trigger .search-btn:focus-visible {
+      outline: 2px solid var(--icon-color);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    .comp-search-trigger svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      stroke-width: 2.5; /* Slightly thicker stroke to match the visual weight in the screenshot */
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+  
+  <button class="search-btn" aria-label="Open search">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="8"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+  </button>
+</div>

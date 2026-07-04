@@ -1,0 +1,78 @@
+<!--
+  Asset ID: button-1852
+  Name: Small Primary Button
+  Category: Button
+  Vertical: Kitchen & Bath Remodeling
+  Position: Any
+  Conversion: direct-response
+  Tags: button, primary, small, dark-theme
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--btn-bg: #111111`, `--btn-text: #ffffff`, `--btn-bg-hover: #333333`
+  - Spacing: `--btn-padding-y: 8px`, `--btn-padding-x: 16px`
+  - Typography: `--btn-font-size: 12px`, `--btn-font-weight: 700`
+  - Border Radius: `--btn-radius: 64px`
+  ---
+  ## Page: Button-Primary-Small-1.Png
+-->
+
+<div class="comp-small-primary-button">
+  <style>
+    .comp-small-primary-button {
+      /* Design Tokens */
+      --btn-bg: #111111;
+      --btn-bg-hover: #333333;
+      --btn-bg-pressed: #000000;
+      --btn-text: #ffffff;
+      --btn-radius: 64px;
+      --btn-font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --btn-font-size: 12px;
+      --btn-font-weight: 700;
+      --btn-padding-y: 8px;
+      --btn-padding-x: 16px;
+      --btn-line-height: 1.5;
+    }
+
+    .comp-small-primary-button .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      border-radius: var(--btn-radius);
+      font-family: var(--btn-font-family);
+      font-size: var(--btn-font-size);
+      font-weight: var(--btn-font-weight);
+      padding: var(--btn-padding-y) var(--btn-padding-x);
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      line-height: var(--btn-line-height);
+      transition: background-color 0.2s ease;
+      text-align: center;
+      /* Ensure text doesn't wrap awkwardly in small buttons */
+      white-space: nowrap; 
+    }
+
+    .comp-small-primary-button .btn:hover {
+      background-color: var(--btn-bg-hover);
+    }
+
+    .comp-small-primary-button .btn:active {
+      background-color: var(--btn-bg-pressed);
+    }
+    
+    .comp-small-primary-button .btn:focus-visible {
+      outline: 2px solid #0058a3;
+      outline-offset: 2px;
+    }
+  </style>
+  <button class="btn" type="button">
+    Action
+  </button>
+</div>

@@ -1,0 +1,61 @@
+<!--
+  Asset ID: utility-1985
+  Name: Cookie Consent Banner
+  Category: Utility
+  Vertical: Plumbing
+  Position: Mid page (inline in screenshot)
+  Conversion: Compliance
+  Tags: cookie-banner, compliance
+  Reusability: High
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cookie-banner">
+  <style>
+    .comp-cookie-banner {
+      --bg-color: #f8f8f8;
+      --text-color: #767676;
+      --link-color: #2a1768;
+      --font-family: system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 15px 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      font-family: var(--font-family);
+      border-bottom: 1px solid #dee2e6;
+    }
+    .comp-cookie-banner .text-content {
+      font-size: 10px;
+      color: var(--text-color);
+      line-height: 1.4;
+      padding-right: 20px;
+    }
+    .comp-cookie-banner a {
+      color: var(--text-color);
+      text-decoration: underline;
+    }
+    .comp-cookie-banner .close-btn {
+      background: none;
+      border: none;
+      font-size: 16px;
+      color: var(--text-color);
+      cursor: pointer;
+      padding: 0;
+      line-height: 1;
+    }
+  </style>
+  
+  <div class="text-content">
+    We use cookies to enhance your experience.<br>
+    <a href="#">Cookies Settings</a>
+  </div>
+  <button class="close-btn" aria-label="Close">✕</button>
+</div>

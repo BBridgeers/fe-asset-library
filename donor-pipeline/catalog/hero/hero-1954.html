@@ -1,0 +1,141 @@
+<!--
+  Asset ID: hero-1954
+  Name: Hero Section
+  Category: Hero
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: lead-gen
+  Tags: zip-search, phone-number, hero-image
+  Reusability: medium
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero">
+  <style>
+    .comp-hero {
+      --primary: #da291c;
+      --secondary: #2a1768;
+      --bg-color: #eceef6;
+      --text-main: #212529;
+      
+      background-color: var(--bg-color);
+      font-family: 'Acumin Pro', system-ui, -apple-system, sans-serif;
+      overflow: hidden;
+    }
+    .comp-hero .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      padding: 40px 20px;
+      min-height: 500px;
+    }
+    .comp-hero .image-col {
+      flex: 1;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+    }
+    .comp-hero .image-col img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-hero .text-col {
+      flex: 1;
+      padding-left: 40px;
+    }
+    .comp-hero h1 {
+      color: var(--secondary);
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.2;
+      margin: 0 0 20px 0;
+      text-transform: uppercase;
+    }
+    .comp-hero .subhead {
+      color: var(--primary);
+      font-size: 34px;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+    }
+    .comp-hero .phone {
+      color: var(--secondary);
+      font-size: 62px;
+      font-weight: 700;
+      margin: 0 0 30px 0;
+      line-height: 1;
+    }
+    .comp-hero .form-label {
+      color: var(--text-main);
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+      display: block;
+    }
+    .comp-hero .search-form {
+      display: flex;
+      max-width: 400px;
+      box-shadow: 0 4px 16px rgba(33, 33, 33, 0.15);
+    }
+    .comp-hero .search-form input {
+      flex: 1;
+      padding: 15px 20px;
+      border: 1px solid #dee2e6;
+      border-right: none;
+      font-size: 16px;
+      outline: none;
+    }
+    .comp-hero .search-form button {
+      background-color: var(--secondary);
+      color: white;
+      border: none;
+      padding: 0 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    @media (max-width: 992px) {
+      .comp-hero .container {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 60px;
+      }
+      .comp-hero .text-col {
+        padding-left: 0;
+        margin-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .comp-hero h1 { font-size: 28px; }
+      .comp-hero .phone { font-size: 48px; }
+    }
+  </style>
+  <div class="container">
+    <div class="image-col">
+      <!-- Placeholder for Van and Plumber Image -->
+      <div style="width: 500px; height: 400px; background: #d4d1e1; border-radius: 10px 10px 0 0; display: flex; align-items: center; justify-content: center; color: #2a1768; font-weight: bold;">[Van & Plumber Image]</div>
+    </div>
+    <div class="text-col">
+      <h1>THE PLUMBING EXPERTS YOU'VE TRUSTED FOR OVER 90 YEARS</h1>
+      <div class="subhead">Call Us Now!</div>
+      <div class="phone">800-768-6911</div>
+      <label class="form-label">Find Your Local Plumber</label>
+      <div class="search-form">
+        <input type="text" placeholder="Enter ZIP, City or Postal Code">
+        <button aria-label="Search">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,121 @@
+<!--
+  Asset ID: service-area-hub-1742
+  Name: Feature Section (Heat Pumps)
+  Category: Service Area Hub
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education
+  Tags: text-image-split
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-heat">
+  <style>
+    .comp-feature-heat {
+      --primary: #2e46b9;
+      --text-dark: #222633;
+      --text-light: #646776;
+      --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-family);
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 64px;
+    }
+    
+    .comp-feature-heat .content {
+      flex: 1;
+    }
+    
+    .comp-feature-heat h2 {
+      font-size: 38px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin: 0 0 24px 0;
+      line-height: 1.2;
+    }
+    
+    .comp-feature-heat p {
+      font-size: 18px;
+      color: var(--text-light);
+      line-height: 1.6;
+      margin: 0 0 32px 0;
+    }
+    
+    .comp-feature-heat .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: white;
+      padding: 16px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    
+    .comp-feature-heat .media {
+      flex: 1;
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    
+    .comp-feature-heat .media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .comp-feature-heat .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      cursor: pointer;
+    }
+    
+    .comp-feature-heat .play-btn svg {
+      width: 24px;
+      height: 24px;
+      margin-left: 4px;
+    }
+
+    @media (max-width: 992px) {
+      .comp-feature-heat {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+      }
+    }
+  </style>
+  
+  <div class="content">
+    <h2>Switch to energy-efficient heat pumps</h2>
+    <p>Heat and cool your home with high-efficiency heat pumps to slash your energy bills and stay comfortable all year. ENERGYSAGEName connects homeowners with pre-screened, certified heat pump installers so you can easily compare your options and confidently make the switch.</p>
+    <a href="#" class="btn">Learn more about heat pumps</a>
+  </div>
+  
+  <div class="media">
+    <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&q=80&w=800" alt="Person using heat pump remote">
+    <div class="play-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,85 @@
+<!--
+  Asset ID: navigation-2074
+  Name: Button Secondary Large
+  Category: Navigation
+  Vertical: Window & Door Replacement
+  Position: inline
+  Conversion: navigation
+  Tags: button, secondary, large, pill-shape, icon-right
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--btn-bg: #ffffff`, `--btn-text: #000000`, `--btn-border: #000000`
+  - Spacing: `--btn-padding-y: 14px`, `--btn-padding-x: 36px`, `--btn-gap: 12px`
+  - Typography: `--btn-font-size: 20px`, `--btn-font-weight: 700`, `--btn-font-family: 'futura-pt'`
+  - Borders: `--btn-border-width: 4px`, `--btn-radius: 9999px`
+  ---
+  ## Page: Button.Png
+-->
+
+<div class="comp-button-secondary-lg">
+  <style>
+    .comp-button-secondary-lg {
+      /* Design Tokens */
+      --btn-bg: #ffffff;
+      --btn-text: #000000;
+      --btn-border: #000000;
+      --btn-border-width: 4px;
+      --btn-radius: 9999px; /* Pill shape */
+      --btn-padding-y: 14px;
+      --btn-padding-x: 36px;
+      --btn-font-family: 'futura-pt', system-ui, -apple-system, sans-serif;
+      --btn-font-size: 20px;
+      --btn-font-weight: 700;
+      --btn-gap: 12px;
+      
+      /* Hover States based on tokens */
+      --btn-hover-bg: #000000;
+      --btn-hover-text: #ffffff;
+      
+      display: inline-block;
+    }
+
+    .comp-button-secondary-lg .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--btn-gap);
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      border: var(--btn-border-width) solid var(--btn-border);
+      border-radius: var(--btn-radius);
+      padding: var(--btn-padding-y) var(--btn-padding-x);
+      font-family: var(--btn-font-family);
+      font-size: var(--btn-font-size);
+      font-weight: var(--btn-font-weight);
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      line-height: 1.2;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-button-secondary-lg .btn:hover {
+      background-color: var(--btn-hover-bg);
+      color: var(--btn-hover-text);
+    }
+
+    .comp-button-secondary-lg .btn svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 3px;
+    }
+  </style>
+  
+  <a href="#" class="btn">
+    <span>Explore our terms and policies</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M5 12h14M12 5l7 7-7 7"/>
+    </svg>
+  </a>
+</div>

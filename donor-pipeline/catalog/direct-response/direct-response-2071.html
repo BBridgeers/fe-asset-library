@@ -1,0 +1,79 @@
+<!--
+  Asset ID: direct-response-2071
+  Name: Button Large Outline
+  Category: Direct-Response
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: lead-gen
+  Tags: button, cta, outline, large, primary-action
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--primary-color: #f26924`, `--text-color: #000000`, `--bg-color: #ffffff`
+  - Spacing: `padding: 14px 42px`, `border-width: 5px`
+  - Typography: `font-size: 24px`, `font-weight: 700`, `font-family: 'futura-pt'`
+  - Radius: `border-radius: 65px`
+  ---
+  ## Page: Button-Default-Lg-1.Png
+-->
+
+<div class="comp-button-large-outline">
+  <style>
+    .comp-button-large-outline {
+      /* Design Tokens */
+      --primary-color: #f26924;
+      --text-color: #000000;
+      --bg-color: #ffffff;
+      --font-main: 'futura-pt', system-ui, -apple-system, sans-serif;
+      --radius-pill: 65px;
+      
+      /* Container styles for isolation */
+      display: inline-block;
+      padding: 16px;
+    }
+
+    .comp-button-large-outline .btn-primary-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 42px;
+      border: 5px solid var(--primary-color);
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-main);
+      font-size: 24px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+      line-height: 1.2;
+      white-space: nowrap;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .comp-button-large-outline .btn-primary-outline:hover,
+    .comp-button-large-outline .btn-primary-outline:focus {
+      background-color: var(--primary-color);
+      color: var(--bg-color);
+      outline: none;
+    }
+    
+    /* Responsive adjustments for smaller screens */
+    @media (max-width: 768px) {
+      .comp-button-large-outline .btn-primary-outline {
+        font-size: 20px;
+        padding: 12px 32px;
+        border-width: 4px;
+      }
+    }
+  </style>
+  
+  <a href="#request-quote" class="btn-primary-outline">Request A Quote</a>
+</div>

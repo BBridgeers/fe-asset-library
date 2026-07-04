@@ -1,0 +1,68 @@
+<!--
+  Asset ID: error-page-1779
+  Name: Access Denied Error Page
+  Category: Error Page
+  Vertical: Roofing
+  Position: full page
+  Conversion: none (system error)
+  Tags: error-page, unstyled, system-message, text-only
+  Reusability: low
+  Source Donor: gaf-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #000000`, `--bg-color: #ffffff`
+  - Spacing: Standard browser default em-based margins for `h1` and `p`, `8px` padding on container.
+  - Typography: `--font-family: 'Times New Roman', serif`, `--font-size-h1: 32px`, `--font-size-body: 16px`
+  ---
+  ## Page: Full-Page.Png
+-->
+
+<div class="comp-access-denied-error">
+  <style>
+    .comp-access-denied-error {
+      /* Design Tokens */
+      --color-text: #000000;
+      --bg-color: #ffffff;
+      --font-family: 'Times New Roman', serif;
+      --font-size-h1: 32px;
+      --font-size-body: 16px;
+      --font-weight-bold: 700;
+      --font-weight-regular: 400;
+      
+      /* Base Styles */
+      font-family: var(--font-family);
+      color: var(--color-text);
+      background-color: var(--bg-color);
+      padding: 8px; /* Standard unstyled browser body margin approximation */
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    .comp-access-denied-error h1 {
+      font-size: var(--font-size-h1);
+      font-weight: var(--font-weight-bold);
+      margin-top: 0.67em;
+      margin-bottom: 0.67em;
+      line-height: normal;
+    }
+
+    .comp-access-denied-error p {
+      font-size: var(--font-size-body);
+      font-weight: var(--font-weight-regular);
+      margin-top: 1em;
+      margin-bottom: 1em;
+      line-height: normal;
+    }
+  </style>
+
+  <h1>Access Denied</h1>
+  
+  <p>You don't have permission to access "http://www.example.com/" on this server.</p>
+  
+  <p>Reference #18.111bd017.1782120656.f48b1be</p>
+  
+  <p>https://errors.cdn-provider.net/18.111bd017.1782120656.f48b1be</p>
+</div>

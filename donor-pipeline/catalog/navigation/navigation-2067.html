@@ -1,0 +1,76 @@
+<!--
+  Asset ID: navigation-2067
+  Name: Search Icon Button
+  Category: Navigation
+  Vertical: Window & Door Replacement
+  Position: Header / Navigation Bar
+  Conversion: navigation, search
+  Tags: icon-button, search, circular, utility
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--btn-bg: #f8f6f4`, `--btn-icon-color: #000000`
+  - Spacing: `width: 48px`, `height: 48px` (container sizing)
+  - Typography: N/A
+  ---
+  ## Page: Button-Default-1.Png
+-->
+
+<div class="comp-search-icon-button">
+  <style>
+    .comp-search-icon-button {
+      /* Design Tokens */
+      --btn-bg: #f8f6f4; /* Maps to --color-light-gray */
+      --btn-icon-color: #000000; /* Maps to --color-black */
+      --btn-size: 48px; /* Standard touch target size */
+      --icon-size: 20px;
+      
+      display: inline-flex;
+    }
+    
+    .comp-search-icon-button .btn-circle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--btn-size);
+      height: var(--btn-size);
+      background-color: var(--btn-bg);
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      outline: none;
+      transition: background-color 0.2s ease;
+    }
+    
+    .comp-search-icon-button .btn-circle:hover {
+      background-color: #e8e6e4; /* Slight darken for hover state */
+    }
+    
+    .comp-search-icon-button .btn-circle:focus-visible {
+      /* Using primary brand color for accessibility focus ring */
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #f26924; 
+    }
+    
+    .comp-search-icon-button svg {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      stroke: var(--btn-icon-color);
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+  </style>
+  
+  <button class="btn-circle" aria-label="Search">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="7.5"></circle>
+      <line x1="21" y1="21" x2="15.8" y2="15.8"></line>
+    </svg>
+  </button>
+</div>

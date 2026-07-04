@@ -1,0 +1,111 @@
+<!--
+  Asset ID: header-2123
+  Name: Main Navigation Header
+  Category: Header
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation
+  Tags: mobile-responsive, sticky-header, logo
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-main-header">
+  <style>
+    .comp-main-header {
+      --bg-color: #ffffff;
+      --icon-color: #000000;
+      --border-color: #e5e5e5;
+      background-color: var(--bg-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 100;
+    }
+    .comp-main-header .menu-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .comp-main-header .menu-btn span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--icon-color);
+    }
+    .comp-main-header .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #000;
+    }
+    .comp-main-header .logo svg {
+      height: 24px;
+      width: auto;
+    }
+    .comp-main-header .logo-text {
+      font-family: 'futura-pt', system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      line-height: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-main-header .logo-text span:last-child {
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 2px;
+    }
+    .comp-main-header .search-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+    }
+    .comp-main-header .search-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--icon-color);
+    }
+  </style>
+  
+  <button class="menu-btn" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <a href="#" class="logo" aria-label="Home">
+    <!-- Placeholder for Logo Graphic -->
+    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 40L20 0L40 40H0Z" fill="#f26924"/>
+      <path d="M10 40L20 20L30 40H10Z" fill="#001722"/>
+    </svg>
+    <div class="logo-text">
+      <span>Andersen Windows</span>
+      <span>Windows & Doors</span>
+    </div>
+  </a>
+
+  <button class="search-btn" aria-label="Search">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+    </svg>
+  </button>
+</div>

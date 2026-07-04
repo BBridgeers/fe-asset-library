@@ -1,0 +1,57 @@
+<!--
+  Asset ID: navigation-1810
+  Name: Breadcrumbs
+  Category: Navigation
+  Vertical: Pest Control
+  Position: above fold
+  Conversion: navigation
+  Tags: breadcrumbs
+  Reusability: high
+  Source Donor: greenhow-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-breadcrumbs">
+  <style>
+    .comp-breadcrumbs {
+      --text-gray: #686868;
+      --border-light: #e1e1e1;
+      font-family: "open sans", system-ui, -apple-system, sans-serif;
+      border-bottom: 1px solid var(--border-light);
+      background-color: #ffffff;
+    }
+
+    .comp-breadcrumbs .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 15px 20px;
+      text-align: right;
+      font-size: 11px;
+      color: var(--text-gray);
+    }
+
+    .comp-breadcrumbs a {
+      color: var(--text-gray);
+      text-decoration: none;
+    }
+
+    .comp-breadcrumbs a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 992px) {
+      .comp-breadcrumbs .container {
+        text-align: center;
+      }
+    }
+  </style>
+
+  <div class="container">
+    You are here: <a href="/">Home</a> / Blog
+  </div>
+</div>

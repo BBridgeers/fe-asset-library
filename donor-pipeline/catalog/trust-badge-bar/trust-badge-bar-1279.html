@@ -1,0 +1,87 @@
+<!--
+  Asset ID: trust-badge-bar-1279
+  Name: Partner Logos Grid
+  Category: Trust Badge Bar
+  Vertical: Locksmith Services
+  Position: mid page
+  Conversion: credibility, social-proof
+  Tags: logo-grid, sponsors
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-partner-logos">
+  <style>
+    .comp-partner-logos {
+      --bg-white: #ffffff;
+      background-color: var(--bg-white);
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .logos-container {
+      max-width: 1200px;
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 40px 60px;
+    }
+    .logo-item {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 60px;
+      opacity: 0.8;
+      transition: opacity 0.3s;
+    }
+    .logo-item:hover {
+      opacity: 1;
+    }
+    .logo-item svg {
+      max-height: 100%;
+      max-width: 200px;
+      fill: #333;
+    }
+    @media (max-width: 768px) {
+      .logos-container {
+        gap: 30px;
+      }
+      .logo-item {
+        height: 40px;
+      }
+    }
+  </style>
+  
+  <div class="logos-container">
+    <!-- Placeholder Logos using SVG text/shapes to mimic the layout -->
+    <div class="logo-item">
+      <svg viewBox="0 0 200 50"><text x="10" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#007aff">SmartLocks</text></svg>
+    </div>
+    <div class="logo-item">
+      <svg viewBox="0 0 150 50"><rect width="150" height="50" fill="#211f54"/><text x="25" y="32" font-family="sans-serif" font-size="20" font-weight="bold" fill="#fff">TURN 10</text></svg>
+    </div>
+    <div class="logo-item">
+      <svg viewBox="0 0 200 50"><circle cx="25" cy="25" r="15" fill="#da2b15"/><text x="50" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#555" letter-spacing="2">SECLOCK</text></svg>
+    </div>
+    <div class="logo-item">
+      <svg viewBox="0 0 150 50"><text x="10" y="40" font-family="sans-serif" font-size="40" font-weight="900" fill="#f28e2b" stroke="#211f54" stroke-width="2" font-style="italic">SDC</text></svg>
+    </div>
+    <div class="logo-item">
+      <svg viewBox="0 0 150 50"><text x="10" y="35" font-family="sans-serif" font-size="30" font-weight="bold" fill="#000">medeco</text><path d="M10 45 L140 45" stroke="#000" stroke-width="2"/></svg>
+    </div>
+    <div class="logo-item">
+      <svg viewBox="0 0 200 50"><rect x="10" y="10" width="180" height="30" rx="15" fill="none" stroke="#555" stroke-width="3"/><text x="30" y="32" font-family="sans-serif" font-size="22" font-weight="900" fill="#555" font-style="italic">SCHLAGE</text></svg>
+    </div>
+    <div class="logo-item">
+      <svg viewBox="0 0 150 50"><text x="10" y="35" font-family="sans-serif" font-size="28" font-weight="900" fill="#000">DESL<tspan fill="#da2b15">O</tspan>C</text></svg>
+    </div>
+  </div>
+</div>

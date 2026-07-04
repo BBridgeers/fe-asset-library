@@ -1,0 +1,55 @@
+<!--
+  Asset ID: navigation-1642
+  Name: Header Navigation
+  Category: Navigation
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: header, logo, main-menu, cta-button, sticky
+  Reusability: high
+  Source Donor: edwardsplumbingllc-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<header class="bg-[#0d3e5e] text-white sticky top-0 z-50 shadow-md">
+  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <div class="flex items-center">
+      <a href="/" class="flex items-center space-x-2">
+        <img src="https://picsum.photos/200/80" alt="Edwardsplumbingllc Com Logo" class="h-12 w-auto">
+        <span class="text-xl font-bold tracking-wider uppercase">Edwardsplumbingllc Com</span>
+      </a>
+    </div>
+    
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex items-center space-x-8">
+      <div class="relative group">
+        <a href="#" class="hover:text-[#a8dc16] transition-colors flex items-center py-2">
+          Residential
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </a>
+        <!-- Dropdown placeholder -->
+        <div class="absolute left-0 mt-2 w-48 bg-white text-gray-800 rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Service 1</a>
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Service 2</a>
+        </div>
+      </div>
+      <a href="#" class="hover:text-[#a8dc16] transition-colors py-2">Commercial</a>
+      <a href="#" class="hover:text-[#a8dc16] transition-colors py-2">Videos</a>
+      <a href="#" class="hover:text-[#a8dc16] transition-colors py-2">Blog</a>
+      <a href="#" class="hover:text-[#a8dc16] transition-colors py-2">Contact</a>
+      <a href="tel:(555) 000-0000" class="bg-[#a8dc16] text-[#0d3e5e] font-bold py-2 px-6 rounded-full hover:bg-white transition-colors shadow-md">
+        (555) 000-0000
+      </a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button class="md:hidden text-white focus:outline-none">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+    </button>
+  </div>
+</header>

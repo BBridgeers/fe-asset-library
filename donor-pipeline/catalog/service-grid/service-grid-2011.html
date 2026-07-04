@@ -1,0 +1,185 @@
+<!--
+  Asset ID: service-grid-2011
+  Name: [Services Grid]
+  Category: Service Grid
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: navigation, education
+  Tags: service-cards, icons, grid-layout
+  Reusability: medium
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 4
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-services">
+  <style>
+    .comp-services {
+      --secondary: #2a1768;
+      --bg-white: #ffffff;
+      --text-main: #212529;
+      --text-light: #767676;
+      --shadow: rgba(0, 0, 0, 0.1) 0px 6px 12px 0px;
+      font-family: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      position: relative;
+      width: 100%;
+      box-sizing: border-box;
+      padding-bottom: 80px;
+    }
+    .comp-services * { box-sizing: border-box; }
+    
+    /* Diagonal Background Split */
+    .comp-services .bg-split {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 65%;
+      background-color: var(--secondary);
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);
+      z-index: 0;
+    }
+    
+    .comp-services .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 60px 40px 0;
+    }
+    
+    .comp-services h2 {
+      color: var(--bg-white);
+      font-size: 34px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 60px;
+      text-align: left;
+      padding-left: 20px;
+    }
+    
+    .comp-services .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+    
+    .comp-services .card {
+      background-color: var(--bg-white);
+      border-radius: 3px;
+      padding: 40px 30px 30px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+    }
+    
+    .comp-services .icon-wrapper {
+      width: 90px;
+      height: 90px;
+      background-color: var(--bg-white);
+      border-radius: 50%;
+      border: 3px solid var(--secondary);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: absolute;
+      top: -45px;
+      left: 50%;
+      transform: translateX(-50%);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .comp-services .icon-wrapper img { width: 50px; height: 50px; }
+    
+    .comp-services .card-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 30px 0 15px;
+    }
+    
+    .comp-services .card-desc {
+      font-size: 14px;
+      color: var(--text-light);
+      line-height: 1.5;
+      margin-bottom: 30px;
+      flex-grow: 1;
+    }
+    
+    .comp-services .card-link {
+      color: var(--secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: color 0.2s;
+    }
+    .comp-services .card-link:hover { color: #da291c; }
+    .comp-services .card-link svg { fill: currentColor; width: 16px; height: 16px; }
+
+    @media (max-width: 1024px) {
+      .comp-services .grid { grid-template-columns: repeat(2, 1fr); gap: 60px 30px; }
+      .comp-services .bg-split { height: 75%; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 90%); }
+    }
+    @media (max-width: 600px) {
+      .comp-services .grid { grid-template-columns: 1fr; gap: 60px 20px; }
+      .comp-services .bg-split { height: 85%; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 95%); }
+      .comp-services h2 { text-align: center; padding-left: 0; }
+    }
+  </style>
+  
+  <div class="bg-split"></div>
+  
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="icon-wrapper">
+          <img src="https://picsum.photos/400/300" alt="Water Damage Icon">
+        </div>
+        <h3 class="card-title">Water Damage</h3>
+        <p class="card-desc">Our teams are equipped with state-of-the-art water extraction and cleanup equipment.</p>
+        <a href="#" class="card-link">Explore This Service <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="icon-wrapper">
+          <img src="https://picsum.photos/400/300" alt="Water Heaters Icon">
+        </div>
+        <h3 class="card-title">Water Heaters</h3>
+        <p class="card-desc">Trust Roto-Rooter for repair and replacement of gas, electric and tankless water heaters.</p>
+        <a href="#" class="card-link">Explore This Service <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="icon-wrapper">
+          <img src="https://picsum.photos/400/300" alt="Emergency Plumber Icon">
+        </div>
+        <h3 class="card-title">Emergency Plumber</h3>
+        <p class="card-desc">Our plumbers are ready to go for emergencies</p>
+        <a href="#" class="card-link">Emergency Plumber <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+      
+      <!-- Card 4 -->
+      <div class="card">
+        <div class="icon-wrapper">
+          <img src="https://picsum.photos/400/300" alt="Drain Cleaning Icon">
+        </div>
+        <h3 class="card-title">Drain Cleaning</h3>
+        <p class="card-desc">Powerful drain cleaning to clear clogs and restore flow</p>
+        <a href="#" class="card-link">Drain Cleaning <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>

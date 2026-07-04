@@ -1,0 +1,68 @@
+<!--
+  Asset ID: navigation-1351
+  Name: Global Header Navigation
+  Category: Navigation
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: sticky-header, mobile-responsive, tap-to-call, dropdown-menus
+  Reusability: high
+  Source Donor: aspenmtnplumbing-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<header class="bg-[#ffffff] py-4 px-4 md:px-8 flex justify-between items-center border-b border-[#e7e7e7] sticky top-0 z-50 shadow-sm">
+  <!-- Logo -->
+  <div class="flex items-center">
+    <a href="/">
+      <img src="/images/ASPENMTNPLUMBING COM-logo-header.png" alt="ASPENMTNPLUMBING COM Plumbing Logo" class="h-10 md:h-12 w-auto object-contain">
+    </a>
+  </div>
+
+  <!-- Desktop Navigation -->
+  <nav class="hidden lg:flex items-center space-x-8">
+    <div class="relative group cursor-pointer">
+      <a href="#" class="text-[#000000] font-bold text-[16px] flex items-center hover:text-[#333333] transition-colors">
+        Services 
+        <svg class="w-4 h-4 ml-1 text-[#000000]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+      </a>
+    </div>
+    <div class="relative group cursor-pointer">
+      <a href="#" class="text-[#000000] font-bold text-[16px] flex items-center hover:text-[#333333] transition-colors">
+        Locations 
+        <svg class="w-4 h-4 ml-1 text-[#000000]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+      </a>
+    </div>
+    <div class="relative group cursor-pointer">
+      <a href="#" class="text-[#000000] font-bold text-[16px] flex items-center hover:text-[#333333] transition-colors">
+        ASPENMTNPLUMBING COM 
+        <svg class="w-4 h-4 ml-1 text-[#000000]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+      </a>
+    </div>
+    <div class="relative group cursor-pointer">
+      <a href="#" class="text-[#000000] font-bold text-[16px] flex items-center hover:text-[#333333] transition-colors">
+        Contact 
+        <svg class="w-4 h-4 ml-1 text-[#000000]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Desktop CTA -->
+  <div class="hidden lg:block">
+    <a href="tel:8332697794" class="inline-block bg-[#ffde00] text-[#000000] font-bold text-[16px] py-2.5 px-6 border border-[#000000] rounded-[4px] shadow-[0_2px_5px_rgba(0,0,0,0.2)] hover:bg-[#fff424] transition-colors">
+      (833) 269-7794
+    </a>
+  </div>
+
+  <!-- Mobile Hamburger -->
+  <button class="lg:hidden text-[#000000] focus:outline-none" aria-label="Open Menu">
+    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+    </svg>
+  </button>
+</header>

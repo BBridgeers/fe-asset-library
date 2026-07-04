@@ -1,0 +1,135 @@
+<!--
+  Asset ID: hero-1729
+  Name: Hero Section
+  Category: Hero
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: lead-gen
+  Tags: zip-code-form, value-prop, background-image
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero">
+  <style>
+    .comp-hero {
+      --primary: #2e46b9;
+      --text-dark: #222633;
+      --bg-color: #eef5ff;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: relative;
+      background: linear-gradient(90deg, var(--bg-color) 0%, var(--bg-color) 50%, transparent 100%), url('https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&q=80') center right / cover no-repeat;
+      padding: 80px 0 120px;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+    }
+    .comp-hero .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      width: 100%;
+    }
+    .comp-hero .content {
+      max-width: 500px;
+    }
+    .comp-hero h1 {
+      font-size: 54px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--text-dark);
+      margin: 0 0 20px 0;
+    }
+    .comp-hero h1 span {
+      color: var(--primary);
+      display: block;
+    }
+    .comp-hero p {
+      font-size: 18px;
+      line-height: 1.5;
+      color: #555;
+      margin: 0 0 32px 0;
+    }
+    .comp-hero .form-group {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .comp-hero input {
+      flex: 1;
+      padding: 16px 20px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 16px;
+    }
+    .comp-hero button {
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      padding: 16px 32px;
+      border-radius: 4px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    .comp-hero button:hover {
+      background-color: #1d3297;
+    }
+    .comp-hero .trust-marks {
+      display: flex;
+      gap: 16px;
+      font-size: 13px;
+      color: #666;
+    }
+    .comp-hero .trust-mark {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .comp-hero .trust-mark svg {
+      width: 14px;
+      height: 14px;
+      fill: #00a759;
+    }
+    @media (max-width: 768px) {
+      .comp-hero {
+        background: var(--bg-color);
+        padding: 60px 0;
+      }
+      .comp-hero h1 { font-size: 40px; }
+      .comp-hero .form-group { flex-direction: column; }
+      .comp-hero .trust-marks { flex-wrap: wrap; }
+    }
+  </style>
+  <div class="container">
+    <div class="content">
+      <h1>Power your home.<br><span>Save more doing it.</span></h1>
+      <p>Solar, EV charging, batteries, electricity plans, and heat pumps all in one place. Compare quotes, get expert installation, and start saving.</p>
+      <div class="form-group">
+        <input type="text" placeholder="Enter ZIP or address">
+        <button>Get your free estimate</button>
+      </div>
+      <div class="trust-marks">
+        <div class="trust-mark">
+          <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          No commitment
+        </div>
+        <div class="trust-mark">
+          <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          No spam
+        </div>
+        <div class="trust-mark">
+          <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          Takes 2 minutes
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

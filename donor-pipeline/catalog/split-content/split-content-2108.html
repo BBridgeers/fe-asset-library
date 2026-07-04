@@ -1,0 +1,111 @@
+<!--
+  Asset ID: split-content-2108
+  Name: [Our Story Split Section]
+  Category: Split Content
+  Vertical: Window & Door Replacement
+  Position: Mid page
+  Conversion: Trust-building
+  Tags: history, about-us, split-layout
+  Reusability: High
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-story-split">
+  <style>
+    .comp-story-split {
+      --primary: #f26924;
+      --text-main: #000000;
+      --text-muted: #686869;
+      --bg-light: #ffffff;
+      --font-heading: 'Futura PT', 'Futura', system-ui, sans-serif;
+      --font-body: 'Open Sans', system-ui, sans-serif;
+      font-family: var(--font-body);
+      padding: 66px 5%;
+      background-color: var(--bg-light);
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 64px;
+    }
+    .comp-story-split .content-col {
+      flex: 1;
+    }
+    .comp-story-split .image-col {
+      flex: 1;
+    }
+    .comp-story-split .image-col img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-story-split h2 {
+      font-family: var(--font-heading);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 24px 0;
+    }
+    .comp-story-split p {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0 0 32px 0;
+    }
+    .comp-story-split .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 24px;
+      border-radius: 65px;
+      border: 2px solid var(--primary);
+      background-color: transparent;
+      color: var(--text-main);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+    .comp-story-split .btn-pill:hover {
+      background-color: var(--text-main);
+      color: var(--bg-light);
+      border-color: var(--text-main);
+    }
+    .comp-story-split .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+    @media (max-width: 768px) {
+      .comp-story-split {
+        flex-direction: column-reverse;
+        gap: 32px;
+        padding: 40px 5%;
+      }
+      .comp-story-split h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+  <div class="content-col">
+    <h2>Our story</h2>
+    <p>Since 1903, our drive to make windows and doors that are different and better has been at the heart of our ANDERSEN WINDOWS. It has led us to innovate new products, set higher standards for our entire industry and, ultimately, be the #1 trusted and recommended window and door brand².</p>
+    <a href="#" class="btn-pill">
+      Learn more about who we are
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+  <div class="image-col">
+    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80&sat=-100" alt="Historical black and white photo of workers">
+  </div>
+</div>

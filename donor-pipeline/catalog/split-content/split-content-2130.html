@@ -1,0 +1,131 @@
+<!--
+  Asset ID: split-content-2130
+  Name: Corporate Responsibility Split Section
+  Category: Split Content
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: trust-building
+  Tags: corporate-responsibility, split-layout, image-text
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-corp-responsibility">
+  <style>
+    .comp-corp-responsibility {
+      --bg-color: #ffffff;
+      --primary: #f26924;
+      --text-main: #000000;
+      --text-muted: #686869;
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      background-color: var(--bg-color);
+      padding: 48px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      font-family: var(--font-family);
+      display: flex;
+      align-items: center;
+      gap: 48px;
+    }
+    .comp-corp-responsibility .image-col {
+      flex: 1;
+    }
+    .comp-corp-responsibility .content-col {
+      flex: 1;
+    }
+    .comp-corp-responsibility h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+    .comp-corp-responsibility p {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+    .comp-corp-responsibility .btn-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .comp-corp-responsibility .btn-outline-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 32px;
+      border: 2px solid var(--primary);
+      border-radius: 50px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+    .comp-corp-responsibility .btn-outline-primary:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+    .comp-corp-responsibility .btn-outline-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 32px;
+      border: 2px solid var(--text-main);
+      border-radius: 50px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+    .comp-corp-responsibility .btn-outline-dark:hover {
+      background-color: var(--text-main);
+      color: #ffffff;
+    }
+    .comp-corp-responsibility svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    .comp-corp-responsibility img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    @media (max-width: 768px) {
+      .comp-corp-responsibility {
+        flex-direction: column;
+      }
+    }
+  </style>
+  
+  <div class="image-col">
+    <img src="/images/responsibility-workers.jpg" alt="Workers wearing shirts that say 'The strongest foundations are built together'" />
+  </div>
+  <div class="content-col">
+    <h2>Corporate Responsibility</h2>
+    <p>We understand that our corporate policies have an impact on our people, planet, and communities. That's why we're committed to ethical business practices that reflect our vision to make the world a better place by living up to the promise that everyone benefits from their association with Andersen Windows.</p>
+    <div class="btn-group">
+      <a href="#" class="btn-outline-primary">
+        Learn more
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#" class="btn-outline-dark">
+        Explore our terms and policies
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

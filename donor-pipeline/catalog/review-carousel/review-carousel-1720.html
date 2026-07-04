@@ -1,0 +1,177 @@
+<!--
+  Asset ID: review-carousel-1720
+  Name: Reviews Section
+  Category: Review Carousel
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: social-proof, trust-building
+  Tags: dark-theme, review-card, star-rating
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-reviews">
+  <style>
+    .comp-reviews {
+      --bg-dark: #2e3b84; /* Adjusted to match screenshot's lighter dark blue */
+      --text-light: #ffffff;
+      --text-main: #222633;
+      --text-muted: #646776;
+      --star-color: #ff9d51;
+      --btn-color: #ff9d51;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-dark);
+      padding: 48px 24px;
+      color: var(--text-light);
+      text-align: center;
+    }
+    .comp-reviews h2 {
+      font-size: 24px;
+      font-weight: 600;
+      margin: 0 0 16px;
+    }
+    .comp-reviews .overall-rating {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 18px;
+      margin-bottom: 32px;
+    }
+    .comp-reviews .stars {
+      color: var(--star-color);
+      letter-spacing: 2px;
+    }
+    .comp-reviews .rating-number {
+      font-weight: 700;
+    }
+    .comp-reviews .carousel-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .comp-reviews .nav-arrow {
+      background: none;
+      border: none;
+      color: var(--text-light);
+      cursor: pointer;
+      padding: 8px;
+    }
+    .comp-reviews .nav-arrow svg {
+      width: 24px;
+      height: 24px;
+    }
+    .comp-reviews .review-card {
+      background-color: #ffffff;
+      color: var(--text-main);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: left;
+      flex: 1;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .comp-reviews .reviewer-info {
+      margin-bottom: 12px;
+    }
+    .comp-reviews .reviewer-name {
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .comp-reviews .reviewer-name .stars {
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+    .comp-reviews .verified {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 4px;
+    }
+    .comp-reviews .verified svg {
+      width: 12px;
+      height: 12px;
+      fill: #00a759;
+    }
+    .comp-reviews .review-text {
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 0 0 16px;
+    }
+    .comp-reviews .review-date {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+    .comp-reviews .reviews-logo {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 32px;
+      opacity: 0.9;
+    }
+    .comp-reviews .btn {
+      display: inline-block;
+      background-color: var(--btn-color);
+      color: var(--text-main);
+      padding: 14px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+    }
+  </style>
+  
+  <h2>An unmatched customer experience</h2>
+  <div class="overall-rating">
+    <span>Excellent</span>
+    <span class="stars">★★★★★</span>
+    <span class="rating-number">4.74</span>
+    <span>based on <strong>736</strong> reviews</span>
+  </div>
+  
+  <div class="carousel-wrapper">
+    <button class="nav-arrow" aria-label="Previous review">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    
+    <div class="review-card">
+      <div class="reviewer-info">
+        <div class="reviewer-name">
+          Peter. <span class="stars">★★★★★</span>
+        </div>
+        <div class="verified">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          Verified Customer
+        </div>
+      </div>
+      <p class="review-text">It is a very easy way to get a variety of quotes for your energy needs. Low pressure way to look at different configurations. Would highly recommend to people that are interested in solar.</p>
+      <div class="review-date">9 months ago</div>
+    </div>
+    
+    <button class="nav-arrow" aria-label="Next review">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+  
+  <div class="reviews-logo">
+    <!-- Placeholder for REVIEWS.io logo -->
+    <span style="font-weight: 700; display: flex; align-items: center; gap: 4px;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 22h20L12 2zm0 4l6 14H6l6-14z"/></svg>
+      REVIEWS.io
+    </span>
+  </div>
+  
+  <a href="#" class="btn">Get started</a>
+</div>

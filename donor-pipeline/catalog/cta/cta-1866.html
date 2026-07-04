@@ -1,0 +1,103 @@
+<!--
+  Asset ID: cta-1866
+  Name: [Promo Banner Simple]
+  Category: CTA
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: direct-response, navigation
+  Tags: promo, banner, cta, arrow-link, text-heavy
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #111111`, `--color-bg: #ffffff`
+  - Typography: `--font-size-desktop: 24px`, `--line-height-desktop: 36px`, `--font-weight-bold: 700`, `--letter-spacing-desktop: -0.535714px`
+  - Spacing: `--spacing-padding: 24px 0`
+  ---
+  ## Page: Card-Default-2.Png
+-->
+
+<div class="comp-promo-banner-simple">
+  <style>
+    .comp-promo-banner-simple {
+      /* Design Tokens */
+      --color-text: #111111;
+      --color-bg: #ffffff;
+      --font-sans: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size-desktop: 24px;
+      --line-height-desktop: 36px;
+      --letter-spacing-desktop: -0.535714px;
+      --font-size-mobile: 21px;
+      --line-height-mobile: 32.991px;
+      --font-weight-bold: 700;
+      --icon-size: 24px;
+      --spacing-padding: 24px 0;
+      
+      background-color: var(--color-bg);
+      font-family: var(--font-sans);
+      width: 100%;
+      display: block;
+    }
+
+    .comp-promo-banner-simple .promo-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--color-text);
+      padding: var(--spacing-padding);
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+
+    .comp-promo-banner-simple .promo-link:hover .promo-text {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-thickness: 2px;
+    }
+
+    .comp-promo-banner-simple .promo-text {
+      font-size: var(--font-size-desktop);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--line-height-desktop);
+      letter-spacing: var(--letter-spacing-desktop);
+      margin-right: 32px;
+      display: block;
+    }
+
+    .comp-promo-banner-simple .promo-icon {
+      flex-shrink: 0;
+      width: var(--icon-size);
+      height: var(--icon-size);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-promo-banner-simple .promo-icon svg {
+      width: 100%;
+      height: 100%;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-promo-banner-simple .promo-text {
+        font-size: var(--font-size-mobile);
+        line-height: var(--line-height-mobile);
+        letter-spacing: normal;
+      }
+    }
+  </style>
+  
+  <a href="#" class="promo-link" aria-label="Save on select kitchen fronts, countertops & faucets">
+    <span class="promo-text">Save on select kitchen fronts,<br>countertops &amp; faucets*</span>
+    <span class="promo-icon" aria-hidden="true">
+      <svg focusable="false" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M20.0001 11.9998L13.293 5.29272L11.8788 6.70694L16.1716 10.9998H4V12.9998H16.1716L11.8788 17.2927L13.293 18.7069L20.0001 11.9998Z"></path>
+      </svg>
+    </span>
+  </a>
+</div>

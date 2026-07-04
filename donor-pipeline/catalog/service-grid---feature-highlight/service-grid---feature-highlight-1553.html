@@ -1,0 +1,110 @@
+<!--
+  Asset ID: service-grid---feature-highlight-1553
+  Name: Value Proposition Grid
+  Category: Service Grid / Feature Highlight
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education, trust-building
+  Tags: light-theme, grid-layout, value-props
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-light: #ffffff`, `--text-main: #000000`, `--text-gray: #4f4e4a`
+  - Typography: `font-size: 36px`, `font-size: 18px`, `font-weight: 700`
+  - Spacing: `padding: 100px 20px`, `gap: 40px`
+  ---
+-->
+
+<div class="comp-value-props">
+  <style>
+    .comp-value-props {
+      --bg-light: #ffffff;
+      --text-main: #000000;
+      --text-gray: #4f4e4a;
+      --font-main: 'Roboto', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-light);
+      padding: 100px 20px;
+      font-family: var(--font-main);
+      text-align: center;
+    }
+    .comp-value-props h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 15px 0;
+    }
+    .comp-value-props > p {
+      font-size: 16px;
+      color: var(--text-gray);
+      max-width: 600px;
+      margin: 0 auto 60px;
+      line-height: 1.5;
+    }
+    .comp-value-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      align-items: start;
+    }
+    .comp-value-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+    .comp-value-img {
+      height: 120px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .comp-value-img img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+    }
+    .comp-value-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.4;
+      max-width: 250px;
+    }
+    @media (max-width: 768px) {
+      .comp-value-inner {
+        grid-template-columns: 1fr;
+        gap: 60px;
+      }
+      .comp-value-props h2 { font-size: 28px; }
+    }
+  </style>
+  <h2>Everything you need in one place.</h2>
+  <p>No more wasting time calling multiple rental companies. Find what you need with just one contact and manage all you rentals and invoices on one site.</p>
+  
+  <div class="comp-value-inner">
+    <div class="comp-value-card">
+      <div class="comp-value-img">
+        <img src="/images/icon-laptop-compare.png" alt="Compare pricing on laptop">
+      </div>
+      <div class="comp-value-title">Compare pricing and availability in one place</div>
+    </div>
+    <div class="comp-value-card">
+      <div class="comp-value-img">
+        <img src="/images/icon-rent-button.png" alt="Easy online orders button">
+      </div>
+      <div class="comp-value-title">Easy online orders</div>
+    </div>
+    <div class="comp-value-card">
+      <div class="comp-value-img">
+        <img src="/images/icon-user-account.png" alt="Single user account">
+      </div>
+      <div class="comp-value-title">Order from any supplier and pay under one EQUIPCO Account</div>
+    </div>
+  </div>
+</div>

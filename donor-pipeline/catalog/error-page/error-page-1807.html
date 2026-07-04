@@ -1,0 +1,264 @@
+<!--
+  Asset ID: error-page-1807
+  Name: Cloudflare Error Page
+  Category: Error Page
+  Vertical: Garage Door Repair
+  Position: full page
+  Conversion: information, navigation
+  Tags: error-1001, cloudflare, dns-error, responsive, standalone
+  Reusability: low
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cloudflare-error">
+  <style>
+    .comp-cloudflare-error {
+      --color-text-main: #404040;
+      --color-text-muted: #999999;
+      --color-link: #2f7bbf;
+      --color-link-hover: #e98a2a;
+      --color-primary: #0051c3;
+      --color-button-border: #0045a6;
+      --color-button-hover-text: #cdddf3;
+      --color-button-hover-bg: #325e9a;
+      --color-reveal-hover: #dc7018;
+      --color-border: #ebebeb;
+      --color-bg: #ffffff;
+      
+      --font-sans: 'Arial', system-ui, -apple-system, sans-serif;
+      --font-mono: 'monaco', ui-monospace, SFMono-Regular, monospace;
+      
+      font-family: var(--font-sans);
+      color: var(--color-text-main);
+      background-color: var(--color-bg);
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+      line-height: 1.5;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    .comp-cloudflare-error *, .comp-cloudflare-error *::before, .comp-cloudflare-error *::after {
+      box-sizing: inherit;
+    }
+
+    .comp-cloudflare-error__container {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .comp-cloudflare-error__content-wrapper {
+      max-width: 650px;
+    }
+
+    .comp-cloudflare-error__header {
+      margin-bottom: 40px;
+    }
+
+    .comp-cloudflare-error__title-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 8px;
+    }
+
+    .comp-cloudflare-error__h1 {
+      font-size: 60px;
+      font-weight: 300;
+      line-height: 1.25;
+      margin: 0;
+      color: var(--color-text-main);
+      letter-spacing: normal;
+    }
+
+    .comp-cloudflare-error__meta {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error__subtitle {
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1.3;
+      margin: 0;
+      color: var(--color-text-muted);
+    }
+
+    .comp-cloudflare-error__content {
+      margin-bottom: 60px;
+    }
+
+    .comp-cloudflare-error__h2 {
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1.3;
+      margin: 0 0 20px 0;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error__p {
+      font-size: 15px;
+      margin: 0 0 16px 0;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error__ul {
+      font-size: 15px;
+      margin: 0 0 16px 0;
+      padding-left: 24px;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error__li {
+      margin-bottom: 12px;
+    }
+
+    .comp-cloudflare-error__link {
+      color: var(--color-link);
+      text-decoration: none;
+      transition: color 0.15s cubic-bezier(0, 0, 0.2, 1), border-color 0.15s cubic-bezier(0, 0, 0.2, 1);
+    }
+
+    .comp-cloudflare-error__link:hover {
+      color: var(--color-link-hover);
+      text-decoration: underline;
+    }
+
+    .comp-cloudflare-error__feedback {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 80px;
+      margin-bottom: 40px;
+      font-size: 15px;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error__button {
+      background-color: var(--color-bg);
+      color: var(--color-primary);
+      border: 1px solid var(--color-button-border);
+      border-radius: 4px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .comp-cloudflare-error__button:hover {
+      color: var(--color-button-hover-text);
+      background-color: var(--color-button-hover-bg);
+      border-color: var(--color-button-hover-text);
+    }
+
+    .comp-cloudflare-error__footer {
+      border-top: 1px solid var(--color-border);
+      padding-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--color-text-main);
+    }
+
+    .comp-cloudflare-error__footer-btn {
+      color: var(--color-primary);
+      text-decoration: none;
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      cursor: pointer;
+      transition: color 0.15s cubic-bezier(0, 0, 0.2, 1);
+    }
+    
+    .comp-cloudflare-error__footer-btn:hover {
+      color: var(--color-reveal-hover);
+      text-decoration: underline;
+    }
+
+    .comp-cloudflare-error__footer-link {
+      color: var(--color-primary);
+      text-decoration: none;
+      transition: color 0.15s cubic-bezier(0, 0, 0.2, 1);
+    }
+
+    .comp-cloudflare-error__footer-link:hover {
+      color: var(--color-reveal-hover);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .comp-cloudflare-error {
+        padding: 40px 16px;
+      }
+      .comp-cloudflare-error__h1 {
+        font-size: 30px;
+        line-height: 1.3;
+      }
+      .comp-cloudflare-error__subtitle {
+        font-size: 20px;
+      }
+      .comp-cloudflare-error__h2 {
+        font-size: 24px;
+      }
+      .comp-cloudflare-error__title-row {
+        flex-direction: column;
+        gap: 8px;
+      }
+      .comp-cloudflare-error__feedback {
+        flex-direction: column;
+        gap: 12px;
+      }
+      .comp-cloudflare-error__footer {
+        line-height: 1.8;
+      }
+    }
+  </style>
+
+  <div class="comp-cloudflare-error__container">
+    <div class="comp-cloudflare-error__content-wrapper">
+      <div class="comp-cloudflare-error__header">
+        <div class="comp-cloudflare-error__title-row">
+          <h1 class="comp-cloudflare-error__h1">Error 1001</h1>
+          <span class="comp-cloudflare-error__meta">Ray ID: a0fa57796fdeacc5 &bull; 2026-06-22 09:49:12 UTC</span>
+        </div>
+        <h2 class="comp-cloudflare-error__subtitle">DNS resolution error</h2>
+      </div>
+
+      <div class="comp-cloudflare-error__content">
+        <h2 class="comp-cloudflare-error__h2">What happened?</h2>
+        <p class="comp-cloudflare-error__p">
+          You've requested a page on a website (www.[GARAGE DOOR NATION-domain].com) that is on the <a href="#" class="comp-cloudflare-error__link">Cloudflare</a> network. Cloudflare is currently unable to resolve your requested domain (www.[GARAGE DOOR NATION-domain].com). There are two potential causes of this:
+        </p>
+        <ul class="comp-cloudflare-error__ul">
+          <li class="comp-cloudflare-error__li"><strong>Most likely:</strong> if the owner just signed up for Cloudflare it can take a few minutes for the website's information to be distributed to our global network.</li>
+          <li class="comp-cloudflare-error__li"><strong>Less likely:</strong> something is wrong with this site's configuration. Usually this happens when accounts have been signed up with a partner organization (e.g., a hosting provider) and the provider's DNS fails.</li>
+        </ul>
+        <p class="comp-cloudflare-error__p">
+          Please see <a href="#" class="comp-cloudflare-error__link">https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1001/</a> for more details.
+        </p>
+      </div>
+    </div>
+
+    <div class="comp-cloudflare-error__feedback">
+      <span>Was this page helpful?</span>
+      <button class="comp-cloudflare-error__button">Yes</button>
+      <button class="comp-cloudflare-error__button">No</button>
+    </div>
+
+    <div class="comp-cloudflare-error__footer">
+      Cloudflare Ray ID: <strong>a0fa57796fdeacc5</strong> &bull; Your IP: <button class="comp-cloudflare-error__footer-btn">Click to reveal</button> &bull; Performance &amp; security by <a href="#" class="comp-cloudflare-error__footer-link">Cloudflare</a>
+    </div>
+  </div>
+</div>

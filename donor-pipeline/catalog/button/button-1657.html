@@ -1,0 +1,79 @@
+<!--
+  Asset ID: button-1657
+  Name: Button Primary Medium
+  Category: Button
+  Vertical: Solar Panel Installation
+  Position: N/A
+  Conversion: direct-response
+  Tags: button, cta, primary, icon-right
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: Custom visual match `#524b43` (background), `--color-neutral-200: #ffffff` (text)
+  - Typography: `--font-sans: 'Plus Jakarta Sans'`, `--font-size-24: 24px`, weight 600
+  - Spacing: Custom padding to match visual proportions
+  ---
+  ## Page: Button-Primary-Md-2.Png
+-->
+
+<div class="comp-button-primary-md">
+  <style>
+    .comp-button-primary-md {
+      /* Using a visual match for the background as it appears to be a specific contextual color or overlay not explicitly defined in the core palette */
+      --btn-bg: #524b43; 
+      --btn-text: #ffffff;
+      --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-size: 24px;
+      --font-weight: 600;
+      --padding-y: 14px;
+      --padding-x: 28px;
+      --gap: 12px;
+      --radius: 4px; /* Estimated radius as corners are cropped in source */
+      
+      display: inline-block;
+    }
+
+    .comp-button-primary-md .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--gap);
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      padding: var(--padding-y) var(--padding-x);
+      border: none;
+      border-radius: var(--radius);
+      cursor: pointer;
+      text-decoration: none;
+      line-height: 1;
+      transition: opacity 0.2s ease;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .comp-button-primary-md .btn:hover {
+      opacity: 0.9;
+    }
+
+    .comp-button-primary-md .btn svg {
+      width: 1.1em;
+      height: 1.1em;
+      display: block;
+      margin-top: 2px; /* Slight optical alignment adjustment */
+    }
+  </style>
+  <button class="btn" type="button">
+    Get started
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="5" y1="12" x2="19" y2="12"></line>
+      <polyline points="12 5 19 12 12 19"></polyline>
+    </svg>
+  </button>
+</div>

@@ -1,0 +1,113 @@
+<!--
+  Asset ID: utility-bar-2084
+  Name: Top Navigation Bar
+  Category: Utility Bar
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: utility-nav, contact-info, dark-theme
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-top-nav">
+  <style>
+    .comp-top-nav {
+      --bg-color: #000000;
+      --text-color: #ffffff;
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      --font-size: 12px;
+      --spacing-x: 16px;
+      
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      padding: 8px 24px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    .comp-top-nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-top-nav li {
+      display: flex;
+      align-items: center;
+    }
+
+    .comp-top-nav li:not(:last-child)::after {
+      content: "|";
+      margin: 0 var(--spacing-x);
+      color: #686869;
+    }
+
+    .comp-top-nav a {
+      color: var(--text-color);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 0.2s;
+    }
+
+    .comp-top-nav a:hover {
+      opacity: 0.8;
+    }
+
+    .comp-top-nav svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    .comp-top-nav .phone-number {
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .comp-top-nav {
+        justify-content: center;
+        padding: 8px 12px;
+      }
+      .comp-top-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+      }
+      .comp-top-nav li:not(:last-child)::after {
+        display: none;
+      }
+    }
+  </style>
+  <ul>
+    <li>
+      <a href="#">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        Where to Buy
+      </a>
+    </li>
+    <li><a href="#">Find A Contractor</a></li>
+    <li><a href="#">Installed Product Service</a></li>
+    <li><a href="#">Become A Certified Contractor</a></li>
+    <li>
+      <a href="#">
+        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        My Favorites (0)
+      </a>
+    </li>
+    <li><a href="#" class="phone-number">1-800-426-4261</a></li>
+  </ul>
+</div>

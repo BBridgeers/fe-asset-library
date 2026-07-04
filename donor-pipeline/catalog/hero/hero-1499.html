@@ -1,0 +1,120 @@
+<!--
+  Asset ID: hero-1499
+  Name: Hero Section
+  Category: Hero
+  Vertical: Law Firms / Legal Services
+  Position: above fold
+  Conversion: urgency, direct-response
+  Tags: mobile-responsive, hero-image, cta-button
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --text-color: #ffffff;
+      --overlay-color: rgba(0, 0, 0, 0.5);
+      position: relative;
+      height: 60vh;
+      min-height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--text-color);
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      overflow: hidden;
+    }
+
+    .comp-hero-section .bg-image {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      z-index: 1;
+    }
+
+    .comp-hero-section .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%);
+      z-index: 2;
+    }
+
+    .comp-hero-section .content {
+      position: relative;
+      z-index: 3;
+      padding: 20px;
+      max-width: 800px;
+    }
+
+    .comp-hero-section h1 {
+      font-family: 'Cinzel', 'Times New Roman', serif;
+      font-size: 45px;
+      font-weight: 400;
+      line-height: 1.1;
+      margin: 0 0 20px 0;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .comp-hero-section .cta-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--text-color);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+
+    .comp-hero-section .cta-link:hover {
+      border-color: var(--text-color);
+    }
+
+    .comp-hero-section .cta-link svg {
+      width: 20px;
+      height: 20px;
+      margin-left: 10px;
+      fill: currentColor;
+    }
+
+    @media (min-width: 768px) {
+      .comp-hero-section h1 {
+        font-size: 64px;
+      }
+      .comp-hero-section .cta-link {
+        font-size: 18px;
+      }
+    }
+  </style>
+
+  <img src="/images/hero-lawyers-group.jpg" alt="Group of professional lawyers" class="bg-image" />
+  <div class="overlay"></div>
+  
+  <div class="content">
+    <h1>Our Fight.<br>Your Victory.</h1>
+    <a href="#contact" class="cta-link">
+      Contact Us
+      <svg viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+    </a>
+  </div>
+</div>

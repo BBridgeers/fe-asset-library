@@ -1,0 +1,138 @@
+<!--
+  Asset ID: hero,-article-header-1458
+  Name: Article Hero Section
+  Category: Hero, Article Header
+  Vertical: Law Firms / Legal Services
+  Position: above fold
+  Conversion: education, trust-building
+  Tags: article-header, breadcrumbs, author-info, featured-image
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-article-hero">
+  <style>
+    .comp-article-hero {
+      --bg-red: #c22c24;
+      --text-light: #ffffff;
+      --text-muted: rgba(255, 255, 255, 0.7);
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Arial', sans-serif;
+      --spacing-md: 24px;
+      --spacing-lg: 48px;
+      
+      background-color: var(--bg-red);
+      color: var(--text-light);
+      font-family: var(--font-body);
+      padding: 60px 20px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .comp-article-hero__container {
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    .comp-article-hero__meta {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+      color: var(--text-muted);
+    }
+
+    .comp-article-hero__title {
+      font-family: var(--font-heading);
+      font-size: 48px;
+      font-weight: 300;
+      line-height: 1.2;
+      margin: 0 0 24px 0;
+      text-transform: uppercase;
+    }
+
+    .comp-article-hero__author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      font-size: 14px;
+    }
+
+    .comp-article-hero__author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: #eee;
+      object-fit: cover;
+    }
+
+    .comp-article-hero__author-text a {
+      color: var(--text-light);
+      text-decoration: underline;
+      font-weight: bold;
+    }
+
+    .comp-article-hero__breadcrumbs {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+    }
+
+    .comp-article-hero__breadcrumbs a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .comp-article-hero__image-wrapper {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+      transform: translateY(40px);
+    }
+
+    .comp-article-hero__image {
+      width: 100%;
+      height: auto;
+      display: block;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      .comp-article-hero__title {
+        font-size: 32px;
+      }
+      .comp-article-hero__image-wrapper {
+        transform: translateY(20px);
+      }
+    }
+  </style>
+
+  <div class="comp-article-hero__container">
+    <div class="comp-article-hero__meta">March 15, 2026</div>
+    <h1 class="comp-article-hero__title">Product Liability Lawsuit – Settlement & Claims (June 2026)</h1>
+    
+    <div class="comp-article-hero__author">
+      <img src="/images/author-avatar.jpg" alt="Author" class="comp-article-hero__author-avatar" />
+      <div class="comp-article-hero__author-text">
+        Legally reviewed by <a href="#">Matthew Doe, Esq.</a><br>
+        <span style="color: var(--text-muted)">National Trial Attorney - Founding Partner, Law Group</span>
+      </div>
+    </div>
+
+    <div class="comp-article-hero__breadcrumbs">
+      <a href="#">Home</a> » <a href="#">Dangerous Drugs</a> » Product Liability Lawsuit – Settlement & Claims (June 2026)
+    </div>
+  </div>
+
+  <div class="comp-article-hero__image-wrapper">
+    <img src="/images/hero-featured-product.jpg" alt="Featured Product Image" class="comp-article-hero__image" />
+  </div>
+</div>

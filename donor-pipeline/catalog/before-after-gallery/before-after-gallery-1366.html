@@ -1,0 +1,74 @@
+<!--
+  Asset ID: before-after-gallery-1366
+  Name: Texture Detail Image
+  Category: Before/After Gallery
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: trust-building
+  Tags: image-only, texture, detail-shot, concrete-pattern
+  Reusability: high
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #ffffff`, `--placeholder-bg: #e7e7e7`
+  - Spacing: `padding: 20px`
+  - Border Radius: `--radius-sm: 4px`
+  - Shadow: `--shadow-sm: rgb(128, 128, 128) 0px 0px 5px 0px`
+  ---
+  ## Page: Button-Default-1.Png
+-->
+
+<div class="comp-texture-detail-image">
+  <style>
+    .comp-texture-detail-image {
+      /* Design Tokens */
+      --radius-sm: 4px;
+      --shadow-sm: rgb(128, 128, 128) 0px 0px 5px 0px;
+      --bg-color: #ffffff;
+      --placeholder-bg: #e7e7e7;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      padding: 20px;
+      box-sizing: border-box;
+      background-color: var(--bg-color);
+    }
+
+    .comp-texture-detail-image .image-frame {
+      width: 100%;
+      max-width: 240px; /* Constrained width for a detail shot */
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      background-color: var(--placeholder-bg);
+      /* The provided screenshot is a tall, narrow crop */
+      aspect-ratio: 1 / 2; 
+    }
+
+    .comp-texture-detail-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (max-width: 768px) {
+      .comp-texture-detail-image {
+        padding: 10px;
+      }
+      .comp-texture-detail-image .image-frame {
+        max-width: 100%; /* Allow it to fill more space on smaller screens if needed, though typically detail shots remain small */
+        max-width: 200px;
+      }
+    }
+  </style>
+  
+  <div class="image-frame">
+    <img src="/images/concrete-striped-texture-detail.jpg" alt="Close-up detail of decorative concrete featuring a striped pattern and a structural step in the background" />
+  </div>
+</div>

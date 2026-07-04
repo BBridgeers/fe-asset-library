@@ -1,0 +1,75 @@
+<!--
+  Asset ID: heading-1871
+  Name: Section Title
+  Category: Heading
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: navigation, education
+  Tags: heading, title, typography
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #f5f5f5`, `--text-color: #111111`
+  - Typography: `font-size: 40px` (desktop) / `28px` (mobile), `font-weight: 700`, `line-height: 60px` (desktop) / `36px` (mobile)
+  - Spacing: `padding: 16px 24px`
+  ---
+  ## Page: Card-Default-Xl-1.Png
+-->
+
+<div class="comp-section-title">
+  <style>
+    .comp-section-title {
+      /* Colors */
+      --bg-color: #f5f5f5;
+      --text-color: #111111;
+      
+      /* Typography */
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size-desktop: 40px;
+      --font-weight: 700;
+      --line-height-desktop: 60px;
+      --letter-spacing-desktop: -1.39286px;
+      
+      --font-size-mobile: 28px;
+      --line-height-mobile: 36px;
+      --letter-spacing-mobile: normal;
+      
+      /* Spacing */
+      --padding-x: 24px;
+      --padding-y: 16px;
+      
+      background-color: var(--bg-color);
+      padding: var(--padding-y) var(--padding-x);
+      box-sizing: border-box;
+      width: 100%;
+      display: flex;
+      align-items: center;
+    }
+    
+    .comp-section-title h2 {
+      margin: 0;
+      color: var(--text-color);
+      font-family: var(--font-family);
+      font-size: var(--font-size-desktop);
+      font-weight: var(--font-weight);
+      line-height: var(--line-height-desktop);
+      letter-spacing: var(--letter-spacing-desktop);
+    }
+
+    @media (max-width: 768px) {
+      .comp-section-title {
+        --padding-x: 16px;
+      }
+      .comp-section-title h2 {
+        font-size: var(--font-size-mobile);
+        line-height: var(--line-height-mobile);
+        letter-spacing: var(--letter-spacing-mobile);
+      }
+    }
+  </style>
+  <h2>SEKTION kitchens</h2>
+</div>

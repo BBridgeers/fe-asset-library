@@ -1,0 +1,190 @@
+<!--
+  Asset ID: header-1574
+  Name: [Header Navigation]
+  Category: Header
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: dark-theme, sticky-bar, tap-to-call, dropdown-menu
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --bg-color: #262522;
+      --text-color: #ffffff;
+      --text-muted: #afaeac;
+      --border-color: #4f4e4a;
+      --accent-color: #9a7d32;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-sans);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 32px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 14px;
+    }
+
+    .comp-header-nav .logo {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .comp-header-nav .logo-icon {
+      width: 24px;
+      height: 24px;
+      background-color: var(--accent-color);
+      border-radius: 4px;
+    }
+
+    .comp-header-nav .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .comp-header-nav .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .comp-header-nav .nav-item svg {
+      width: 12px;
+      height: 12px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .contact-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-left: auto;
+      margin-right: 32px;
+    }
+
+    .comp-header-nav .contact-icon {
+      width: 16px;
+      height: 16px;
+      fill: var(--text-muted);
+    }
+
+    .comp-header-nav .contact-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .comp-header-nav .contact-phone {
+      font-weight: 700;
+    }
+
+    .comp-header-nav .contact-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .comp-header-nav .actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .comp-header-nav .btn-outline {
+      border: 1px solid var(--border-color);
+      background: transparent;
+      color: var(--text-color);
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .comp-header-nav .btn-outline svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .btn-cart {
+      background: var(--text-color);
+      color: var(--bg-color);
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .comp-header-nav .btn-cart svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-header-nav .nav-links,
+      .comp-header-nav .contact-info {
+        display: none;
+      }
+    }
+  </style>
+
+  <div class="logo">
+    <div class="logo-icon"></div>
+    DOZR
+  </div>
+
+  <div class="nav-links">
+    <div class="nav-item">
+      Equipment Rentals
+      <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="nav-item">
+      List Your Equipment
+      <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+  </div>
+
+  <div class="contact-info">
+    <svg class="contact-icon" viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+    <div class="contact-text">
+      <span class="contact-phone">Sales: (555) 000-0000</span>
+      <span class="contact-sub">Support: (555) 000-0000</span>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn-outline">
+      <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      Browse Rentals
+    </button>
+    <button class="btn-cart">
+      <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+      0
+    </button>
+  </div>
+</div>

@@ -1,0 +1,125 @@
+<!--
+  Asset ID: service-grid-2107
+  Name: [News & Announcements Grid]
+  Category: Service Grid
+  Vertical: Window & Door Replacement
+  Position: Mid page
+  Conversion: Education
+  Tags: news-cards, blog-feed
+  Reusability: High
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-news-grid">
+  <style>
+    .comp-news-grid {
+      --text-main: #000000;
+      --text-muted: #686869;
+      --bg-light: #ffffff;
+      --font-heading: 'Futura PT', 'Futura', system-ui, sans-serif;
+      --font-body: 'Open Sans', system-ui, sans-serif;
+      font-family: var(--font-body);
+      padding: 66px 5%;
+      background-color: var(--bg-light);
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-news-grid h2 {
+      font-family: var(--font-heading);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 40px;
+    }
+    .comp-news-grid .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+    .comp-news-grid .card {
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-news-grid .card-image {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+    .comp-news-grid .card-category {
+      font-size: 12px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      letter-spacing: 0.05em;
+    }
+    .comp-news-grid .card-title {
+      font-family: var(--font-heading);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin: 0 0 12px 0;
+      line-height: 1.3;
+    }
+    .comp-news-grid .card-excerpt {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0 0 24px 0;
+      flex-grow: 1;
+    }
+    .comp-news-grid .read-more {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 16px;
+      color: var(--text-main);
+      text-decoration: none;
+      gap: 8px;
+    }
+    .comp-news-grid .read-more svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+    @media (max-width: 768px) {
+      .comp-news-grid .grid-container {
+        grid-template-columns: 1fr;
+      }
+      .comp-news-grid h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+  <h2>Recent ANDERSEN WINDOWS news and announcements</h2>
+  <div class="grid-container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="Team volunteering" class="card-image">
+      <h3 class="card-title">Corporate Foundation Announces $1.2 Million in spring 2026 grants</h3>
+      <p class="card-excerpt">Our philanthropic foundation donated over $1.2 million dollars in community grants this spring.</p>
+      <a href="#" class="read-more">Read more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=600&q=80" alt="Interns group photo" class="card-image">
+      <h3 class="card-title">Fueling the Future: Meet Our 2026 interns</h3>
+      <p class="card-excerpt">We welcome its 2026 intern class, investing in future leaders through hands-on experience, mentorship and meaningful work across the enterprise.</p>
+      <a href="#" class="read-more">Read more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Portrait of Shawn Brown" class="card-image">
+      <div class="card-category">ANDERSEN WINDOWS NEWS</div>
+      <h3 class="card-title">Corporation Names Shawn Brown President of Bright Wood ANDERSEN WINDOWS</h3>
+      <p class="card-excerpt">We announced the appointment of Shawn Brown as president of Bright Wood ANDERSEN WINDOWS LLC ("Bright Wood").</p>
+      <a href="#" class="read-more">Read more <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</div>

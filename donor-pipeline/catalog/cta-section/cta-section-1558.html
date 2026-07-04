@@ -1,0 +1,141 @@
+<!--
+  Asset ID: cta-section-1558
+  Name: Search CTA Section
+  Category: CTA Section
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: lead-gen, search
+  Tags: search-bar, inline-form
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-search-cta">
+  <style>
+    .comp-search-cta {
+      --bg-light: #f7f7f7;
+      --text-dark: #000000;
+      --text-main: #4f4e4a;
+      --border-color: #e8e8e8;
+      --font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-family);
+      background-color: var(--bg-light);
+      padding: 80px 24px;
+      text-align: center;
+    }
+
+    .comp-search-cta .content-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .comp-search-cta .title {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-search-cta .description {
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--text-main);
+      margin: 0 0 40px 0;
+    }
+
+    .comp-search-cta .search-form {
+      display: flex;
+      background: #ffffff;
+      border-radius: 6px;
+      box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 14px 0px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+    }
+
+    .comp-search-cta .input-group {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      position: relative;
+    }
+
+    .comp-search-cta .input-group:first-child::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 20%;
+      height: 60%;
+      width: 1px;
+      background-color: var(--border-color);
+    }
+
+    .comp-search-cta .input-icon {
+      width: 20px;
+      height: 20px;
+      fill: var(--text-main);
+      margin-right: 12px;
+      flex-shrink: 0;
+    }
+
+    .comp-search-cta .search-input {
+      width: 100%;
+      border: none;
+      padding: 20px 0;
+      font-size: 16px;
+      color: var(--text-dark);
+      outline: none;
+      background: transparent;
+    }
+
+    .comp-search-cta .search-input::placeholder {
+      color: #94928f;
+    }
+
+    @media (max-width: 768px) {
+      .comp-search-cta {
+        padding: 48px 24px;
+        text-align: left;
+      }
+      
+      .comp-search-cta .title {
+        font-size: 28px;
+      }
+      
+      .comp-search-cta .search-form {
+        flex-direction: column;
+      }
+      
+      .comp-search-cta .input-group:first-child::after {
+        right: 20%;
+        top: auto;
+        bottom: 0;
+        width: 60%;
+        height: 1px;
+        left: 20%;
+      }
+    }
+  </style>
+
+  <div class="content-wrapper">
+    <h2 class="title">Rent equipment with ease.</h2>
+    <p class="description">Rent the equipment you need from the brands you trust online with the DOZR Marketplace. Explore available rentals near you from the suppliers you love and create a quote with the click of a button.</p>
+    
+    <div class="search-form">
+      <div class="input-group">
+        <svg class="input-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        <input type="text" class="search-input" placeholder="Set Location">
+      </div>
+      <div class="input-group">
+        <svg class="input-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input type="text" class="search-input" placeholder="Select Equipment">
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,118 @@
+<!--
+  Asset ID: brand-asset-1764
+  Name: Brand Logo
+  Category: Brand Asset
+  Vertical: Fencing Contractors
+  Position: Global (Header/Footer)
+  Conversion: Trust-building, Brand Recognition
+  Tags: logo, svg, vector, brand-identity
+  Reusability: High
+  Source Donor: fenceworks-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-brand-logo">
+  <style>
+    .comp-brand-logo {
+      --primary: #b10b1c;
+      --secondary: #002a5c;
+      --neutral-black: #000000;
+      --neutral-white: #ffffff;
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      max-width: 100%;
+      /* Padding added for safe area, remove if placing in a tight header */
+      padding: 1rem; 
+    }
+    
+    .comp-brand-logo svg {
+      width: 100%;
+      max-width: 850px;
+      height: auto;
+      display: block;
+    }
+  </style>
+
+  <svg viewBox="0 0 1020 130" xmlns="http://www.w3.org/2000/svg" aria-label="FENCE WORKS Logo" role="img">
+    <defs>
+      <linearGradient id="logo-bg-grad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#d5d5d5" />
+        <stop offset="100%" stop-color="#ffffff" />
+      </linearGradient>
+      <style>
+        .fw-text {
+          font-family: 'Rockwell', 'Alfa Slab One', 'Georgia', serif;
+          font-weight: 900;
+          font-size: 115px;
+          fill: var(--primary);
+          stroke: var(--neutral-black);
+          stroke-width: 5px;
+          stroke-linejoin: miter;
+          stroke-miterlimit: 2;
+          letter-spacing: -1px;
+        }
+        .fw-shadow {
+          font-family: 'Rockwell', 'Alfa Slab One', 'Georgia', serif;
+          font-weight: 900;
+          font-size: 115px;
+          fill: var(--neutral-black);
+          letter-spacing: -1px;
+        }
+        .tn-text {
+          font-family: 'Arial', 'Helvetica', sans-serif;
+          font-weight: 900;
+          font-size: 78px;
+          fill: var(--secondary);
+          letter-spacing: -4px;
+        }
+      </style>
+    </defs>
+
+    <!-- Left Graphic Icon -->
+    <g transform="translate(10, 10)">
+      <!-- Arch Background -->
+      <path d="M 0 110 A 110 110 0 0 1 220 110 Z" fill="url(#logo-bg-grad)" />
+      <!-- Arch Border -->
+      <path d="M 0 110 A 110 110 0 0 1 220 110" fill="none" stroke="var(--secondary)" stroke-width="5" />
+      
+      <!-- Red Fence Graphic -->
+      <g fill="var(--primary)">
+        <!-- Left side pickets -->
+        <polygon points="20,110 20,90 23.5,85 27,90 27,110" />
+        <polygon points="32,110 32,82 35.5,77 39,82 39,110" />
+        <polygon points="44,110 44,74 47.5,69 51,74 51,110" />
+        <polygon points="56,110 56,66 59.5,61 63,66 63,110" />
+        <!-- Left side rails -->
+        <rect x="15" y="95" width="53" height="4" />
+        <rect x="15" y="105" width="53" height="4" />
+
+        <!-- Right side pickets -->
+        <polygon points="157,110 157,66 160.5,61 164,66 164,110" />
+        <polygon points="169,110 169,74 172.5,69 176,74 176,110" />
+        <polygon points="181,110 181,82 184.5,77 188,82 188,110" />
+        <polygon points="193,110 193,90 196.5,85 200,90 200,110" />
+        <!-- Right side rails -->
+        <rect x="152" y="95" width="53" height="4" />
+        <rect x="152" y="105" width="53" height="4" />
+      </g>
+
+      <!-- State Initials -->
+      <text x="66" y="108" class="tn-text">TN</text>
+    </g>
+
+    <!-- Right Wordmark -->
+    <g transform="translate(245, 110)">
+      <!-- Shadow layer (offset down and right) -->
+      <text x="7" y="7" class="fw-shadow">FENCEWORKS</text>
+      <!-- Main text layer with stroke -->
+      <text x="0" y="0" class="fw-text">FENCEWORKS</text>
+    </g>
+  </svg>
+</div>

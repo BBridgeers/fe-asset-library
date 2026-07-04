@@ -1,0 +1,139 @@
+<!--
+  Asset ID: content-2092
+  Name: Corporate Responsibility Section
+  Category: Content
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: brand-building, credibility
+  Tags: split-layout, text-image, dual-cta
+  Reusability: medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-corp-resp">
+  <style>
+    .comp-corp-resp {
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      --primary: #f26924;
+      --text-dark: #000000;
+      --text-gray: #686869;
+      
+      font-family: var(--font-family);
+      padding: 80px 40px;
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .comp-corp-resp .image-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .comp-corp-resp .content {
+      max-width: 500px;
+    }
+
+    .comp-corp-resp h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-top: 0;
+      margin-bottom: 24px;
+    }
+
+    .comp-corp-resp p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-gray);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-corp-resp .btn-group {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .comp-corp-resp .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 24px;
+      border: 2px solid var(--primary);
+      border-radius: 65px;
+      background-color: transparent;
+      color: var(--text-dark);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .comp-corp-resp .btn-pill.secondary {
+      border-color: var(--text-dark);
+    }
+
+    .comp-corp-resp .btn-pill:hover {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    
+    .comp-corp-resp .btn-pill.secondary:hover {
+      background-color: var(--text-dark);
+      color: #ffffff;
+    }
+
+    .comp-corp-resp .btn-pill svg {
+      width: 16px;
+      height: 16px;
+      margin-left: 8px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 900px) {
+      .comp-corp-resp {
+        grid-template-columns: 1fr;
+        padding: 40px 24px;
+        gap: 40px;
+      }
+      /* Swap order on mobile so image is on top */
+      .comp-corp-resp .image-container {
+        order: -1;
+      }
+      .comp-corp-resp .content {
+        max-width: 100%;
+      }
+    }
+  </style>
+
+  <div class="image-container">
+    <img src="/images/corp-resp-workers.jpg" alt="Workers in hard hats with shirts saying The Strongest Foundations Are Built Together">
+  </div>
+
+  <div class="content">
+    <h2>Corporate Responsibility</h2>
+    <p>We understand that our corporate policies have an impact on our people, planet, and communities. That's why we're committed to ethical business practices that reflect our vision to make the world a better place by living up to the promise that everyone benefits from their association with Andersen Windows.</p>
+    <div class="btn-group">
+      <a href="#" class="btn-pill">
+        Learn more
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </a>
+      <a href="#" class="btn-pill secondary">
+        Explore our terms and policies
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

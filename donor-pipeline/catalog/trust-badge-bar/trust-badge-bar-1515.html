@@ -1,0 +1,161 @@
+<!--
+  Asset ID: trust-badge-bar-1515
+  Name: Awards Timeline
+  Category: Trust Badge Bar
+  Vertical: Law Firms / Legal Services
+  Position: Mid page
+  Conversion: Credibility, trust-building
+  Tags: timeline, awards
+  Reusability: Medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-awards-timeline">
+  <style>
+    .comp-awards-timeline {
+      --bg-color: #ffffff;
+      --text-color: #404040;
+      --heading-color: #152738;
+      --accent-color: #c22c24;
+      --line-color: #d1d5db;
+      --font-serif: 'Cinzel', serif;
+      --font-sans: 'Montserrat', sans-serif;
+      background-color: var(--bg-color);
+      padding: 40px 20px;
+      font-family: var(--font-sans);
+    }
+    .comp-awards-timeline .timeline-container {
+      position: relative;
+      max-width: 400px;
+      margin: 0 auto;
+      padding: 20px 0;
+    }
+    .comp-awards-timeline .timeline-line {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background-color: var(--line-color);
+      transform: translateX(-50%);
+    }
+    .comp-awards-timeline .timeline-item {
+      display: flex;
+      width: 100%;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    .comp-awards-timeline .timeline-item.left {
+      justify-content: flex-start;
+    }
+    .comp-awards-timeline .timeline-item.right {
+      justify-content: flex-end;
+    }
+    .comp-awards-timeline .timeline-content {
+      width: calc(50% - 20px);
+    }
+    .comp-awards-timeline .timeline-item.left .timeline-content {
+      text-align: right;
+      padding-right: 15px;
+    }
+    .comp-awards-timeline .timeline-item.right .timeline-content {
+      text-align: left;
+      padding-left: 15px;
+    }
+    .comp-awards-timeline .timeline-dot {
+      position: absolute;
+      left: 50%;
+      top: 5px;
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-color);
+      border-radius: 50%;
+      transform: translateX(-50%);
+    }
+    .comp-awards-timeline h4 {
+      font-family: var(--font-serif);
+      color: var(--heading-color);
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0 0 5px 0;
+      line-height: 1.2;
+    }
+    .comp-awards-timeline p {
+      font-size: 12px;
+      color: var(--text-color);
+      margin: 0;
+      line-height: 1.4;
+    }
+    .comp-awards-timeline .view-history {
+      display: block;
+      text-align: center;
+      color: var(--accent-color);
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      margin-top: 40px;
+      letter-spacing: 1px;
+    }
+  </style>
+  
+  <div class="timeline-container">
+    <div class="timeline-line"></div>
+    
+    <div class="timeline-item left">
+      <div class="timeline-content">
+        <h4>FLORIDA<br>TRENDS LEGAL<br>ELITE 2014, 2019,<br>2020, & 2022</h4>
+        <p>Selected By Fellow Florida Bar Members</p>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="timeline-item right">
+      <div class="timeline-content">
+        <h4>BEST LAWYERS<br>OF 2022</h4>
+        <p>Best Lawyers</p>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="timeline-item left">
+      <div class="timeline-content">
+        <h4>TOP 100<br>LAWYERS</h4>
+        <p>National Trial Lawyers</p>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="timeline-item right">
+      <div class="timeline-content">
+        <h4>FLORIDA SUPER<br>LAWYER '13, '14,<br>'15, '16, '17, '18 &<br>'19</h4>
+        <p>"Up and Comer"<br>Florida Trend's Magazine</p>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="timeline-item left">
+      <div class="timeline-content">
+        <h4>CLIENTS<br>CHOICE FOR<br>PERSONAL<br>INJURY</h4>
+        <p>Avvo.com</p>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+    
+    <div class="timeline-item right">
+      <div class="timeline-content">
+        <h4>MULTI-<br>MILLION<br>DOLLAR<br>ADVOCATES<br>FORUM</h4>
+        <p>Lifetime Member</p>
+      </div>
+      <div class="timeline-dot"></div>
+    </div>
+  </div>
+  
+  <a href="#" class="view-history">VIEW OUR FULL HISTORY &rarr;</a>
+</div>

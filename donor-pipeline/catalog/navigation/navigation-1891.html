@@ -1,0 +1,860 @@
+<!--
+  Asset ID: navigation-1891
+  Name: [Kitchen Services Header]
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: navigation
+  Tags: header, utility-nav, horizontal-layout
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #111111`, background `#ffffff`
+  - Spacing: `padding: 24px 0`, `gap: 48px`
+  - Typography: `font-size: 24px` (heading), `font-size: 14px` (links), `font-weight: 700` (heading), `font-weight: 400` (links)
+  ---
+  ## Page: Home
+  ```html
+  <div class="comp-header-hero">
+    <style>
+      .comp-header-hero {
+        --primary: #0a8a00;
+        --secondary: #cc0008;
+        --accent: #0058a3;
+        --text-main: #111111;
+        --text-muted: #484848;
+        --bg-main: #ffffff;
+        --bg-muted: #f5f5f5;
+        --bg-card: #dfdfdf;
+        --border-color: #dfdfdf;
+        --border-dark: #111111;
+        --radius-sm: 4px;
+        --radius-full: 64px;
+        font-family: system-ui, -apple-system, sans-serif;
+        color: var(--text-main);
+        background: var(--bg-main);
+        padding: 16px 24px;
+        max-width: 1440px;
+        margin: 0 auto;
+      }
+      .comp-header-hero * {
+        box-sizing: border-box;
+      }
+      .comp-header-hero a {
+        color: inherit;
+        text-decoration: none;
+      }
+      /* Breadcrumb */
+      .breadcrumb {
+        font-size: 12px;
+        color: var(--text-muted);
+        margin-bottom: 24px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .breadcrumb a:hover {
+        text-decoration: underline;
+      }
+      /* Banner */
+      .info-banner {
+        background-color: var(--bg-muted);
+        padding: 16px;
+        border-radius: var(--radius-sm);
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 40px;
+        font-size: 14px;
+      }
+      .info-banner svg {
+        flex-shrink: 0;
+        width: 20px;
+        height: 20px;
+        fill: var(--accent);
+        margin-top: 2px;
+      }
+      .info-banner a {
+        text-decoration: underline;
+        font-weight: 700;
+      }
+      /* Category Nav */
+      .page-title {
+        font-size: 40px;
+        font-weight: 700;
+        margin-bottom: 24px;
+        letter-spacing: -1px;
+      }
+      .category-scroll {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        padding-bottom: 16px;
+        margin-bottom: 40px;
+        scrollbar-width: none; /* Firefox */
+      }
+      .category-scroll::-webkit-scrollbar {
+        display: none; /* Chrome/Safari */
+      }
+      .category-card {
+        flex: 0 0 auto;
+        width: 120px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+        cursor: pointer;
+      }
+      .category-card-img {
+        width: 120px;
+        height: 120px;
+        background-color: var(--bg-muted);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--radius-sm);
+        overflow: hidden;
+      }
+      .category-card-img img {
+        width: 80%;
+        height: 80%;
+        object-fit: contain;
+      }
+      .category-card-img.icon-only {
+        background-color: var(--bg-muted);
+      }
+      .category-card-img.icon-only svg {
+        width: 32px;
+        height: 32px;
+        fill: var(--text-main);
+      }
+      .category-card span {
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.4;
+      }
+      .category-card:hover span {
+        text-decoration: underline;
+      }
+      /* Hero Section */
+      .hero-container {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background-color: var(--bg-card);
+        border-radius: var(--radius-sm);
+        overflow: hidden;
+        margin-bottom: 16px;
+      }
+      .hero-container > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .hero-pills {
+        position: absolute;
+        top: 24px;
+        left: 24px;
+        display: flex;
+        gap: 8px;
+      }
+      .hero-pill {
+        background: var(--bg-main);
+        padding: 6px 12px;
+        border-radius: var(--radius-full);
+        font-size: 12px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .hero-controls {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+      }
+      .icon-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(17, 17, 17, 0.7);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        cursor: pointer;
+      }
+      .icon-btn svg {
+        fill: currentColor;
+        width: 16px;
+        height: 16px;
+      }
+      .hero-price-tag {
+        position: absolute;
+        bottom: 24px;
+        left: 24px;
+        color: var(--bg-main);
+        text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+      }
+      .hero-price-tag .system-name {
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 4px;
+        text-transform: uppercase;
+      }
+      .hero-price-tag .price {
+        font-size: 40px;
+        font-weight: 700;
+        letter-spacing: -1px;
+      }
+      .hero-caption {
+        font-size: 12px;
+        color: var(--text-muted);
+        margin-bottom: 48px;
+      }
+      /* Text CTA */
+      .text-cta {
+        max-width: 800px;
+        margin-bottom: 64px;
+      }
+      .text-cta h2 {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 16px;
+      }
+      .text-cta p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 24px;
+      }
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--text-main);
+        color: var(--bg-main);
+        padding: 0 24px;
+        height: 48px;
+        border-radius: var(--radius-full);
+        font-size: 14px;
+        font-weight: 700;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+      .btn-primary:hover {
+        background-color: #333;
+      }
+      @media (max-width: 768px) {
+        .comp-header-hero { padding: 16px; }
+        .hero-container { aspect-ratio: 4 / 3; }
+        .hero-price-tag .price { font-size: 32px; }
+        .page-title { font-size: 32px; }
+      }
+    </style>
+    <div class="breadcrumb">
+      <a href="#">Rooms</a>
+      <span>›</span>
+      <span>Kitchen</span>
+    </div>
+    <div class="info-banner">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+      <div>
+        Thinking about your dream kitchen? <a href="#">Book an appointment with a kitchen expert or call us at 1-888-888-4532 to get started.</a>
+      </div>
+    </div>
+    <h1 class="page-title">Kitchen</h1>
+    <div class="category-scroll">
+      <a href="#" class="category-card">
+        <div class="category-card-img icon-only">
+          <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        </div>
+        <span>Rooms</span>
+      </a>
+      <a href="#" class="category-card">
+        <div class="category-card-img">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?auto=format&fit=crop&w=120&q=80" alt="Kitchen systems">
+        </div>
+        <span>Kitchen systems</span>
+      </a>
+      <a href="#" class="category-card">
+        <div class="category-card-img">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=120&q=80" alt="Kitchen cabinets">
+        </div>
+        <span>Kitchen cabinets</span>
+      </a>
+      <a href="#" class="category-card">
+        <div class="category-card-img">
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=120&q=80" alt="Kitchen countertops">
+        </div>
+        <span>Kitchen countertops</span>
+      </a>
+      <a href="#" class="category-card">
+        <div class="category-card-img">
+          <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=120&q=80" alt="Kitchen appliances">
+        </div>
+        <span>Kitchen appliances</span>
+      </a>
+      <a href="#" class="category-card">
+        <div class="category-card-img">
+          <img src="https://images.unsplash.com/photo-1590725140246-201d2058b456?auto=format&fit=crop&w=120&q=80" alt="Kitchen cabinet & drawer organization">
+        </div>
+        <span>Kitchen cabinet &<br>drawer organization</span>
+      </a>
+      <a href="#" class="category-card">
+        <div class="category-card-img">
+          <img src="https://images.unsplash.com/photo-1590725140246-201d2058b456?auto=format&fit=crop&w=120&q=80" alt="Kitchen organization & wall storage">
+        </div>
+        <span>Kitchen organization<br>& wall storage</span>
+      </a>
+    </div>
+    <div class="hero-container">
+      <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?auto=format&fit=crop&w=1440&q=80" alt="Modern kitchen design">
+      <div class="hero-pills">
+        <div class="hero-pill">I-shape</div>
+        <div class="hero-pill">107 ft²</div>
+      </div>
+      <div class="hero-controls">
+        <button class="icon-btn" aria-label="Pause">
+          <svg viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        </button>
+      </div>
+      <div class="hero-price-tag">
+        <div class="system-name">[Kitchen System]/[Style Name]</div>
+        <div class="price">$9,575.98</div>
+      </div>
+    </div>
+    <p class="hero-caption">Price includes total kitchen including kitchen furniture and fittings, countertops and wall panels, lighting, home appliances. Excludes accessories and other room furniture. Book an appointment for a personalized quote.</p>
+    <div class="text-cta">
+      <h2>Design your dream kitchen</h2>
+      <p>Transform your dream kitchen into reality with [Company Name]! Explore our wide selection of materials, colors, finishes and styles to create a space that's uniquely yours.</p>
+      <button class="btn-primary">Book a free kitchen appointment</button>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-promos-systems">
+    <style>
+      .comp-promos-systems {
+        --primary: #0a8a00;
+        --text-main: #111111;
+        --text-muted: #484848;
+        --bg-main: #ffffff;
+        --bg-muted: #f5f5f5;
+        --border-color: #dfdfdf;
+        font-family: system-ui, -apple-system, sans-serif;
+        color: var(--text-main);
+        background: var(--bg-main);
+        padding: 0 24px 64px;
+        max-width: 1440px;
+        margin: 0 auto;
+      }
+      .comp-promos-systems * { box-sizing: border-box; }
+      /* Accordion Header */
+      .accordion-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 0;
+        border-top: 1px solid var(--border-color);
+        border-bottom: 1px solid var(--border-color);
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 16px;
+      }
+      .accordion-header svg {
+        width: 24px;
+        height: 24px;
+        fill: currentColor;
+        transition: transform 0.3s;
+      }
+      .accordion-header.open svg { transform: rotate(180deg); }
+      /* Promo Grid */
+      .promo-content {
+        padding: 24px 0;
+      }
+      .promo-text {
+        font-size: 14px;
+        margin-bottom: 24px;
+      }
+      .promo-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-bottom: 48px;
+      }
+      .promo-card {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        cursor: pointer;
+      }
+      .promo-card img {
+        width: 100%;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+      }
+      .promo-card-title {
+        font-weight: 700;
+        font-size: 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+      }
+      .promo-card-title svg {
+        width: 20px;
+        height: 20px;
+        fill: currentColor;
+        flex-shrink: 0;
+      }
+      .promo-card:hover .promo-card-title { text-decoration: underline; }
+      /* Accordion List */
+      .accordion-list {
+        border-top: 1px solid var(--border-color);
+        margin-bottom: 64px;
+      }
+      .accordion-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 0;
+        border-bottom: 1px solid var(--border-color);
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .accordion-item svg {
+        width: 20px;
+        height: 20px;
+        fill: currentColor;
+      }
+      .accordion-item:hover { text-decoration: underline; }
+      /* Systems Grid */
+      .section-title {
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 24px;
+      }
+      .systems-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+      .system-card {
+        display: flex;
+        flex-direction: column;
+        background: var(--bg-muted);
+        cursor: pointer;
+      }
+      .system-card img {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+      }
+      .system-card-content {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+      }
+      .system-card h3 {
+        font-size: 18px;
+        font-weight: 700;
+        margin: 0 0 8px 0;
+      }
+      .system-card p {
+        font-size: 14px;
+        color: var(--text-muted);
+        margin: 0 0 24px 0;
+        line-height: 1.5;
+        flex-grow: 1;
+      }
+      .icon-btn-outline {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid var(--text-main);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+        align-self: flex-start;
+        transition: background 0.2s;
+      }
+      .icon-btn-outline svg {
+        width: 20px;
+        height: 20px;
+        fill: currentColor;
+      }
+      .system-card:hover .icon-btn-outline {
+        background: var(--text-main);
+        color: var(--bg-main);
+      }
+      @media (max-width: 1024px) {
+        .promo-grid { grid-template-columns: repeat(2, 1fr); }
+        .systems-grid { grid-template-columns: repeat(2, 1fr); }
+      }
+      @media (max-width: 768px) {
+        .comp-promos-systems { padding: 0 16px 40px; }
+        .promo-grid { grid-template-columns: 1fr; }
+        .systems-grid { grid-template-columns: 1fr; }
+        .system-card img { aspect-ratio: 16/9; }
+      }
+    </style>
+    <div class="accordion-header open">
+      <span>Kitchen deals and offers</span>
+      <svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+    </div>
+    <div class="promo-content">
+      <p class="promo-text">[Company Name] Summer Sale savings, plus offers on custom countertops and dinnerware thru 7/2.</p>
+      <div class="promo-grid">
+        <div class="promo-card">
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=400&q=80" alt="Kitchen fronts">
+          <div class="promo-card-title">
+            Save on select kitchen fronts, countertops & faucets*
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </div>
+        </div>
+        <div class="promo-card">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=400&q=80" alt="Custom countertops">
+          <div class="promo-card-title">
+            15% off select custom countertops*
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </div>
+        </div>
+        <div class="promo-card">
+          <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=400&q=80" alt="Dinnerware">
+          <div class="promo-card-title">
+            20% off select dinnerware*
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="accordion-list">
+      <div class="accordion-item">
+        <span>Discover your kitchen style</span>
+        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+      </div>
+      <div class="accordion-item">
+        <span>Find a kitchen color that feels like you</span>
+        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+      </div>
+      <div class="accordion-item">
+        <span>Kitchen planning services - your vision, our expertise</span>
+        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+      </div>
+      <div class="accordion-item">
+        <span>Choose financing that fits you</span>
+        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+      </div>
+      <div class="accordion-item">
+        <span>Order today and install with ease</span>
+        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+      </div>
+    </div>
+    <h2 class="section-title">Explore our different kitchen systems</h2>
+    <div class="systems-grid">
+      <div class="system-card">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?auto=format&fit=crop&w=400&q=80" alt="[Kitchen System] kitchens">
+        <div class="system-card-content">
+          <h3>[Kitchen System] kitchens</h3>
+          <p>Our most flexible kitchen ever—endless choices, built to last, designed to be 100% you.</p>
+          <div class="icon-btn-outline">
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="system-card">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=400&q=80" alt="[Kitchen System] kitchens">
+        <div class="system-card-content">
+          <h3>[Kitchen System] kitchens</h3>
+          <p>A straightforward kitchen with everything included. Simple, affordable, ready to go.</p>
+          <div class="icon-btn-outline">
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="system-card">
+        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=400&q=80" alt="Kitchenettes">
+        <div class="system-card-content">
+          <h3>Kitchenettes</h3>
+          <p>Smart modular systems that fit your space, style, and everyday life.</p>
+          <div class="icon-btn-outline">
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="system-card">
+        <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=400&q=80" alt="[Kitchen System] kitchens">
+        <div class="system-card-content">
+          <h3>[Kitchen System] kitchens</h3>
+          <p>Open and closed storage solutions that are easy to assemble and customize.</p>
+          <div class="icon-btn-outline">
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-products-articles">
+    <style>
+      .comp-products-articles {
+        --primary: #0a8a00;
+        --secondary: #cc0008;
+        --accent: #0058a3;
+        --text-main: #111111;
+        --text-muted: #484848;
+        --bg-main: #ffffff;
+        --bg-muted: #f5f5f5;
+        --border-color: #dfdfdf;
+        --radius-full: 64px;
+        font-family: system-ui, -apple-system, sans-serif;
+        color: var(--text-main);
+        background: var(--bg-main);
+        padding: 0 24px 64px;
+        max-width: 1440px;
+        margin: 0 auto;
+      }
+      .comp-products-articles * { box-sizing: border-box; }
+      /* Section Headers */
+      .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin-bottom: 24px;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .section-title-block h2 {
+        font-size: 24px;
+        font-weight: 700;
+        margin: 0 0 8px 0;
+      }
+      .section-title-block p {
+        font-size: 14px;
+        margin: 0;
+        color: var(--text-muted);
+      }
+      .btn-outline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid var(--border-color);
+        background: var(--bg-main);
+        color: var(--text-main);
+        padding: 0 24px;
+        height: 40px;
+        border-radius: var(--radius-full);
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: border-color 0.2s;
+        white-space: nowrap;
+      }
+      .btn-outline:hover { border-color: var(--text-main); }
+      /* Product Carousel */
+      .product-carousel {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        padding-bottom: 24px;
+        margin-bottom: 48px;
+        scrollbar-width: none;
+      }
+      .product-carousel::-webkit-scrollbar { display: none; }
+      .product-card {
+        flex: 0 0 280px;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+      }
+      .product-img-wrap {
+        position: relative;
+        background: var(--bg-muted);
+        aspect-ratio: 1;
+        margin-bottom: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .product-img-wrap img {
+        width: 80%;
+        height: 80%;
+        object-fit: contain;
+      }
+      .badge {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        background: var(--secondary);
+        color: white;
+        font-size: 12px;
+        font-weight: 700;
+        padding: 4px 8px;
+      }
+      .product-info {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .product-title { font-weight: 700; font-size: 14px; }
+      .product-desc { font-size: 14px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .product-price { font-size: 24px; font-weight: 700; margin: 8px 0; display: flex; align-items: flex-start; }
+      .product-price span { font-size: 14px; margin-top: 2px; }
+      .product-rating { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--text-muted); margin-bottom: 8px; }
+      .product-rating svg { width: 12px; height: 12px; fill: var(--text-main); }
+      .product-actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 8px;
+      }
+      .variants { display: flex; gap: 4px; }
+      .variant-dot { width: 16px; height: 16px; border-radius: 50%; border: 1px solid var(--border-color); }
+      .action-btns { display: flex; gap: 8px; }
+      .btn-cart {
+        width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: white;
+        display: flex; align-items: center; justify-content: center; border: none; cursor: pointer;
+      }
+      .btn-cart svg { width: 20px; height: 20px; fill: currentColor; }
+      .btn-fav {
+        width: 40px; height: 40px; border-radius: 50%; background: transparent; color: var(--text-main);
+        display: flex; align-items: center; justify-content: center; border: none; cursor: pointer;
+      }
+      .btn-fav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; }
+      .availability { font-size: 12px; display: flex; align-items: center; gap: 6px; margin-top: 8px; color: var(--text-muted); }
+      .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
+      /* Articles Grid */
+      .articles-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-bottom: 64px;
+      }
+      .article-card { cursor: pointer; }
+      .article-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; margin-bottom: 12px; }
+      .article-title { font-weight: 700; font-size: 14px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+      .article-title svg { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
+      .article-card:hover .article-title { text-decoration: underline; }
+      /* Pills */
+      .pills-scroll {
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        padding-bottom: 16px;
+        margin-bottom: 24px;
+        scrollbar-width: none;
+      }
+      .pills-scroll::-webkit-scrollbar { display: none; }
+      .pill {
+        padding: 8px 16px;
+        border-radius: var(--radius-full);
+        background: var(--bg-muted);
+        font-size: 14px;
+        font-weight: 700;
+        white-space: nowrap;
+        cursor: pointer;
+        border: 1px solid transparent;
+      }
+      .
+  ---
+  ## Page: Input-Default-0.Png
+-->
+
+<div class="comp-kitchen-services-header">
+  <style>
+    .comp-kitchen-services-header {
+      /* Design Tokens */
+      --color-text: #111111;
+      --font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size-heading: 24px;
+      --font-size-link: 14px;
+      --spacing-gap: 48px;
+      
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 0;
+      font-family: var(--font-family);
+      width: 100%;
+      box-sizing: border-box;
+      background-color: #ffffff;
+    }
+
+    .comp-kitchen-services-header__title {
+      font-size: var(--font-size-heading);
+      font-weight: 700;
+      color: var(--color-text);
+      margin: 0;
+      line-height: 1.5;
+      letter-spacing: -0.535714px;
+    }
+
+    .comp-kitchen-services-header__nav {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-gap);
+    }
+
+    .comp-kitchen-services-header__link {
+      font-size: var(--font-size-link);
+      color: var(--color-text);
+      text-decoration: none;
+      font-weight: 400;
+      line-height: 21.994px;
+      white-space: nowrap;
+      transition: text-decoration 0.2s ease;
+    }
+
+    .comp-kitchen-services-header__link:hover,
+    .comp-kitchen-services-header__link:focus {
+      text-decoration: underline;
+      outline: none;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .comp-kitchen-services-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 24px 16px;
+      }
+      
+      .comp-kitchen-services-header__nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        width: 100%;
+      }
+      
+      .comp-kitchen-services-header__link {
+        width: 100%;
+        padding: 8px 0;
+        border-bottom: 1px solid #dfdfdf;
+      }
+      
+      .comp-kitchen-services-header__link:last-child {
+        border-bottom: none;
+      }
+    }
+  </style>
+  
+  <h1 class="comp-kitchen-services-header__title">Kitchen services</h1>
+  
+  <nav class="comp-kitchen-services-header__nav" aria-label="Secondary navigation">
+    <a href="#" class="comp-kitchen-services-header__link">Buyback & Resell</a>
+    <a href="#" class="comp-kitchen-services-header__link">Payment options for businesses</a>
+    <a href="#" class="comp-kitchen-services-header__link">Exchanges and returns</a>
+  </nav>
+</div>

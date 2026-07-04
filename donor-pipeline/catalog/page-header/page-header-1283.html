@@ -1,0 +1,93 @@
+<!--
+  Asset ID: page-header-1283
+  Name: Page Title & Top Actions
+  Category: Page Header
+  Vertical: Locksmith Services
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: title-section, call-to-action
+  Reusability: medium
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-page-header">
+  <style>
+    .comp-page-header {
+      --primary-red: #da2b15;
+      --text-dark: #242828;
+      --bg-color: #ffffff;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 40px 20px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      background-color: var(--bg-color);
+    }
+
+    .comp-page-header h1 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 15px 0;
+      letter-spacing: -0.5px;
+    }
+
+    .comp-page-header .divider {
+      height: 2px;
+      background-color: var(--text-dark);
+      width: 100%;
+      margin-bottom: 20px;
+    }
+
+    .comp-page-header .actions {
+      display: flex;
+      gap: 15px;
+    }
+
+    .comp-page-header .btn {
+      background-color: var(--primary-red);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 24px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      border-radius: 4px;
+      display: inline-block;
+      text-align: center;
+      transition: background-color 0.2s;
+    }
+
+    .comp-page-header .btn:hover {
+      background-color: #b82210;
+    }
+
+    @media (max-width: 768px) {
+      .comp-page-header {
+        padding: 30px 15px 15px;
+      }
+      .comp-page-header h1 {
+        font-size: 28px;
+      }
+      .comp-page-header .actions {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .comp-page-header .btn {
+        width: 100%;
+      }
+    }
+  </style>
+
+  <h1>Frequently Asked Questions</h1>
+  <div class="divider"></div>
+  <div class="actions">
+    <a href="#" class="btn">GET INFORMATION FOR CONSUMERS</a>
+    <a href="#" class="btn">ABOUT ASSOCIATION</a>
+  </div>
+</div>

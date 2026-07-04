@@ -1,0 +1,166 @@
+<!--
+  Asset ID: review-carousel-2127
+  Name: Awards & Recognition Carousel
+  Category: Review Carousel
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: credibility
+  Tags: awards, carousel, social-proof
+  Reusability: medium
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-awards-carousel">
+  <style>
+    .comp-awards-carousel {
+      --bg-color: #ffffff;
+      --text-main: #000000;
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      background-color: var(--bg-color);
+      padding: 48px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      font-family: var(--font-family);
+      text-align: center;
+      overflow: hidden;
+    }
+    .comp-awards-carousel h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-top: 0;
+      margin-bottom: 40px;
+      text-align: left;
+    }
+    .comp-awards-carousel .carousel-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      position: relative;
+      margin-bottom: 32px;
+    }
+    .comp-awards-carousel .award-item {
+      flex: 0 0 auto;
+      opacity: 0.5;
+      transform: scale(0.9);
+      transition: all 0.3s ease;
+    }
+    .comp-awards-carousel .award-item.active {
+      opacity: 1;
+      transform: scale(1);
+      z-index: 2;
+    }
+    .comp-awards-carousel .award-item img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-awards-carousel .award-caption {
+      margin-top: 16px;
+      font-size: 14px;
+      color: #333;
+      max-width: 250px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .comp-awards-carousel .nav-btn {
+      background: #ffffff;
+      border: 1px solid #c4bfb6;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+      color: #000;
+    }
+    .comp-awards-carousel .nav-btn:hover {
+      border-color: #000;
+    }
+    .comp-awards-carousel .nav-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+    .comp-awards-carousel .nav-btn.prev { left: 0; }
+    .comp-awards-carousel .nav-btn.next { right: 0; }
+    
+    .comp-awards-carousel .pagination {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+    .comp-awards-carousel .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #e5e5e5;
+      cursor: pointer;
+    }
+    .comp-awards-carousel .dot.active {
+      background-color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .comp-awards-carousel .award-item:not(.active) {
+        display: none;
+      }
+      .comp-awards-carousel .nav-btn {
+        display: none; /* Hide arrows on mobile, assume swipe */
+      }
+    }
+  </style>
+  
+  <h2>Awards & recognition</h2>
+  
+  <div class="carousel-container">
+    <button class="nav-btn prev" aria-label="Previous">
+      <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    
+    <!-- Left Item (Partial) -->
+    <div class="award-item">
+      <img src="/images/award-newsweek-workplaces.png" alt="Newsweek Greatest Workplaces 2023" style="width: 200px;" />
+    </div>
+    
+    <!-- Center Item (Active) -->
+    <div class="award-item active">
+      <img src="/images/award-forbes-engineers.png" alt="Forbes America's Best Employers for Engineers 2024" style="width: 300px;" />
+      <div class="award-caption">Forbes America's Best Employer for Engineers- 2024</div>
+    </div>
+    
+    <!-- Right Item (Partial) -->
+    <div class="award-item">
+      <img src="/images/award-newsweek-trustworthy.png" alt="Newsweek Most Trustworthy Companies in America 2024" style="width: 200px;" />
+    </div>
+
+    <button class="nav-btn next" aria-label="Next">
+      <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+  
+  <div class="pagination">
+    <div class="dot active"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+</div>

@@ -1,0 +1,106 @@
+<!--
+  Asset ID: trust-building-1637
+  Name: Why Contractors Choose Us
+  Category: Trust-Building
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: education, credibility
+  Tags: features-grid, white-bg
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-features">
+  <style>
+    .comp-features {
+      --font-sans: 'Roboto', sans-serif;
+      --text-dark: #383733;
+      --text-muted: #4f4e4a;
+      --bg-light: #f7f7f7;
+      
+      font-family: var(--font-sans);
+      padding: 64px 24px;
+      background-color: #ffffff;
+    }
+
+    .comp-features .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .comp-features h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-features .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .comp-features .feature-card {
+      background-color: var(--bg-light);
+      padding: 32px 24px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .comp-features .feature-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-features .feature-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    @media (max-width: 992px) {
+      .comp-features .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .comp-features .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <h2>Why Contractors Choose DOZR</h2>
+    
+    <div class="grid">
+      <div class="feature-card">
+        <h3>More Options</h3>
+        <p>Explore equipment across North America from nationwide, regional, and local rental partners, giving you more options than ever before.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Transparent Prices</h3>
+        <p>Compare rates and availability from multiple rental companies with the touch of a button.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Convenient & Easy</h3>
+        <p>Book, track, and manage your orders anytime from any device with our online rental platform.</p>
+      </div>
+      <div class="feature-card">
+        <h3>We've Got Your Back</h3>
+        <p>Need help with your order, or have an issue with your rental? Our knowledgeable support team is here to help you with every detail.</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,273 @@
+<!--
+  Asset ID: header-1555
+  Name: Header Navigation
+  Category: Header
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: dark-theme, sticky-bar, mobile-responsive
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --bg-dark: #262522;
+      --text-light: #ffffff;
+      --text-muted: #94928f;
+      --accent: #9a7d32;
+      --font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+      font-family: var(--font-family);
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      width: 100%;
+    }
+
+    .comp-header-nav .header-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .comp-header-nav .logo-area {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      gap: 4px;
+    }
+
+    .comp-header-nav .logo-text-1 {
+      color: var(--accent);
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .comp-header-nav .logo-text-2 {
+      color: var(--text-light);
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .comp-header-nav .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .comp-header-nav .nav-link {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .comp-header-nav .nav-link svg {
+      width: 12px;
+      height: 12px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .contact-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .comp-header-nav .phone-icon {
+      width: 20px;
+      height: 20px;
+      fill: var(--accent);
+    }
+
+    .comp-header-nav .contact-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .comp-header-nav .sales-text {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .comp-header-nav .support-text {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .comp-header-nav .actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .comp-header-nav .btn-outline {
+      background: transparent;
+      border: 1px solid var(--text-light);
+      color: var(--text-light);
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .comp-header-nav .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .comp-header-nav .btn-outline svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .cart-btn {
+      background: var(--text-light);
+      color: var(--bg-dark);
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .comp-header-nav .cart-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .mobile-nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-light);
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    .comp-header-nav .mobile-nav-toggle svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .mobile-actions {
+      display: none;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .comp-header-nav .mobile-icon-btn {
+      background: none;
+      border: none;
+      color: var(--text-light);
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    .comp-header-nav .mobile-icon-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-header-nav .desktop-nav,
+      .comp-header-nav .contact-info,
+      .comp-header-nav .actions {
+        display: none;
+      }
+
+      .comp-header-nav .mobile-nav-toggle {
+        display: block;
+      }
+
+      .comp-header-nav .mobile-actions {
+        display: flex;
+      }
+      
+      .comp-header-nav .header-container {
+        padding: 12px 16px;
+      }
+    }
+  </style>
+
+  <header class="header-container">
+    <button class="mobile-nav-toggle" aria-label="Menu">
+      <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+    </button>
+
+    <a href="#" class="logo-area">
+      <span class="logo-text-1">DOZR</span>
+      <span class="logo-text-2">HUB</span>
+    </a>
+
+    <nav class="desktop-nav">
+      <div class="nav-link">
+        Equipment Rentals
+        <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+      </div>
+      <div class="nav-link">
+        List Your Equipment
+        <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+      </div>
+    </nav>
+
+    <div class="contact-info">
+      <svg class="phone-icon" viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+      <div class="contact-text">
+        <span class="sales-text">Sales: 1-800-555-0199</span>
+        <span class="support-text">Support: 1-800-555-0198</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a href="#" class="btn-outline">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        Browse Rentals
+      </a>
+      <button class="cart-btn">
+        <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+        0
+      </button>
+    </div>
+
+    <div class="mobile-actions">
+      <button class="mobile-icon-btn" aria-label="Call">
+        <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+      </button>
+      <button class="mobile-icon-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+    </div>
+  </header>
+</div>

@@ -1,0 +1,93 @@
+<!--
+  Asset ID: service-grid-1510
+  Name: Statistics Grid
+  Category: Service Grid
+  Vertical: Law Firms / Legal Services
+  Position: Mid page
+  Conversion: Social-proof, credibility
+  Tags: stats-grid, red-theme
+  Reusability: High
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-stats-grid">
+  <style>
+    .comp-stats-grid {
+      --bg-color: #c22c24;
+      --text-color: #ffffff;
+      --border-color: rgba(255, 255, 255, 0.3);
+      --font-serif: 'Cinzel', serif;
+      --font-sans: 'Montserrat', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 40px 20px;
+    }
+    .comp-stats-grid .stat-item {
+      padding: 30px 15px;
+      text-align: center;
+      border-bottom: 1px dotted var(--border-color);
+    }
+    .comp-stats-grid .stat-item:nth-child(odd) {
+      border-right: 1px dotted var(--border-color);
+    }
+    .comp-stats-grid .stat-item:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+    .comp-stats-grid .stat-value {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      font-weight: 400;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .comp-stats-grid .stat-label {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      line-height: 1.4;
+      display: block;
+    }
+  </style>
+  <div class="stat-item">
+    <span class="stat-value">$6.7M</span>
+    <span class="stat-label">WRONGFUL<br>DEATH</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-value">$5M</span>
+    <span class="stat-label">CAR ACCIDENT</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-value">$3.2M</span>
+    <span class="stat-label">BRAIN INJURY</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-value">$3.85M</span>
+    <span class="stat-label">TRUCK ACCIDENT</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-value">400+</span>
+    <span class="stat-label">SETTLEMENTS<br>THAT BEAT PRE-<br>TRIAL OFFER</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-value">$400+</span>
+    <span class="stat-label">MILLION IN<br>SETTLEMENTS</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-value">40K</span>
+    <span class="stat-label">THOUSANDS OF<br>CLIENTS HELPED</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-value">120+</span>
+    <span class="stat-label">COMBINED<br>YEARS<br>EXPERIENCE</span>
+  </div>
+</div>

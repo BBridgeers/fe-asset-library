@@ -1,0 +1,118 @@
+<!--
+  Asset ID: feature-block-1671
+  Name: Feature Section: EV
+  Category: Feature Block
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education
+  Tags: text-image, dark-theme, video-thumbnail
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-ev">
+  <style>
+    .comp-feature-ev-wrapper {
+      background-color: #1b1763;
+      padding: 80px 20px;
+    }
+    .comp-feature-ev {
+      --text-light: #ffffff;
+      --text-muted: #c8dfff;
+      --secondary: #ff9d51;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      flex-direction: row-reverse;
+    }
+    .comp-feature-ev-content {
+      flex: 1;
+    }
+    .comp-feature-ev h2 {
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--text-light);
+      margin: 0 0 20px 0;
+      line-height: 1.2;
+    }
+    .comp-feature-ev p {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0 0 30px 0;
+    }
+    .comp-feature-ev-btn {
+      display: inline-block;
+      background-color: var(--secondary);
+      color: #222633;
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 16px;
+      transition: opacity 0.2s;
+    }
+    .comp-feature-ev-btn:hover {
+      opacity: 0.9;
+    }
+    .comp-feature-ev-media {
+      flex: 1;
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .comp-feature-ev-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .comp-play-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: #ffffff;
+      margin-left: 4px;
+    }
+    @media (max-width: 992px) {
+      .comp-feature-ev { flex-direction: column; gap: 40px; }
+      .comp-feature-ev-content { text-align: center; }
+    }
+  </style>
+  <div class="comp-feature-ev-wrapper">
+    <div class="comp-feature-ev">
+      <div class="comp-feature-ev-content">
+        <h2>Charge your EV—faster, safer, smarter—at home</h2>
+        <p>EnergySage partners with Qmerit—North America's #1 EV Installer and the trusted EV charger installer for leading automakers like BMW, Ford, Audi, and more. Licensed, insured, and vetted electricians deliver expert service you can trust. Discover why EnergySage and over 770,000 homeowners trust Qmerit.</p>
+        <a href="#" class="comp-feature-ev-btn">Learn more about EV charging</a>
+      </div>
+      <div class="comp-feature-ev-media">
+        <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=800" alt="EV Charging">
+        <div class="comp-play-btn">
+          <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

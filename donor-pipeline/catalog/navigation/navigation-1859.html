@@ -1,0 +1,73 @@
+<!--
+  Asset ID: navigation-1859
+  Name: Subtle Navigation Button
+  Category: Navigation
+  Vertical: Kitchen & Bath Remodeling
+  Position: header / navigation bar
+  Conversion: navigation
+  Tags: button, subtle, text-link, navigation
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #111111`
+  - Spacing: `--padding-y: 8px`, `--padding-x: 12px` (estimated for clickable area)
+  - Typography: `--font-size: 16px`, `--font-weight: 700`, `--font-sans: 'Noto IKEA', system-ui, -apple-system, sans-serif`
+  ---
+  ## Page: Button-Subtle-2.Png
+-->
+
+<div class="comp-button-subtle-1">
+  <style>
+    .comp-button-subtle-1 {
+      /* Design Tokens */
+      --color-text: #111111;
+      --color-text-hover: #111111;
+      --font-sans: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+      --font-size: 16px;
+      --font-weight: 700; /* Appears slightly bold in the crop */
+      --line-height: 1.5;
+      --padding-y: 8px;
+      --padding-x: 12px;
+    }
+
+    .comp-button-subtle-1 .subtle-btn {
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      line-height: var(--line-height);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      background: transparent;
+      border: none;
+      padding: var(--padding-y) var(--padding-x);
+      margin: 0;
+      transition: text-decoration 0.2s ease;
+    }
+
+    .comp-button-subtle-1 .subtle-btn:hover,
+    .comp-button-subtle-1 .subtle-btn:focus-visible {
+      text-decoration: underline;
+      color: var(--color-text-hover);
+      outline: none;
+    }
+    
+    /* Focus ring for accessibility */
+    .comp-button-subtle-1 .subtle-btn:focus-visible {
+      outline: 2px solid var(--color-text);
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+  </style>
+  
+  <button class="subtle-btn" type="button">
+    Rooms
+  </button>
+</div>

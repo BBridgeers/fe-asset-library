@@ -1,0 +1,83 @@
+<!--
+  Asset ID: call-to-action-banner-1933
+  Name: 4. Newsletter CTA Banner
+  Category: Call to Action Banner
+  Vertical: Locksmith Services
+  Position: Mid-page, full width of content area
+  Conversion: Lead Generation
+  Tags: newsletter, cta, banner
+  Reusability: High
+  Source Donor: locksmithledger-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-newsletter-cta">
+  <style>
+    .comp-newsletter-cta {
+      --primary: #c3161c;
+      --font-sans: 'Inter', system-ui, sans-serif;
+      
+      background-color: var(--primary);
+      padding: 30px 40px;
+      margin: 40px auto;
+      max-width: 1160px; /* Aligns with grid minus padding */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-sans);
+      color: #ffffff;
+    }
+
+    .comp-newsletter-cta .text-content {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .comp-newsletter-cta .cta-title {
+      font-size: 26px;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .comp-newsletter-cta .cta-subtitle {
+      font-size: 14px;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    .comp-newsletter-cta .cta-btn {
+      background-color: #ffffff;
+      color: var(--primary);
+      border: none;
+      padding: 10px 24px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (max-width: 768px) {
+      .comp-newsletter-cta {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 30px 20px;
+      }
+    }
+  </style>
+
+  <div class="text-content">
+    <h2 class="cta-title">Sign up for our eNewsletters</h2>
+    <p class="cta-subtitle">Get the latest news and updates</p>
+  </div>
+  <button class="cta-btn">SIGN UP &rarr;</button>
+</div>

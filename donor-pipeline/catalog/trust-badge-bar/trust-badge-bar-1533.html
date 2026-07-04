@@ -1,0 +1,88 @@
+<!--
+  Asset ID: trust-badge-bar-1533
+  Name: Featured In Bar
+  Category: Trust Badge Bar
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: credibility, social-proof
+  Tags: logos, as-seen-in
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-featured-logos">
+  <style>
+    .comp-featured-logos {
+      --bg-color: #b3241d; /* Slightly darker red than the section above */
+      --text-light: #ffffff;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 30px 20px;
+      font-family: var(--font-sans);
+    }
+
+    .comp-featured-logos .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .comp-featured-logos .label {
+      color: var(--text-light);
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .comp-featured-logos .logos {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .comp-featured-logos .logo-item {
+      height: 30px;
+      opacity: 0.9;
+      filter: brightness(0) invert(1); /* Makes black logos white */
+    }
+
+    @media (max-width: 768px) {
+      .comp-featured-logos .container {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .comp-featured-logos .logos {
+        gap: 20px;
+      }
+      .comp-featured-logos .logo-item {
+        height: 24px;
+      }
+    }
+  </style>
+
+  <div class="container">
+    <div class="label">FEATURED IN</div>
+    <div class="logos">
+      <!-- Using generic text SVGs as placeholders for logos to maintain self-containment -->
+      <svg class="logo-item" viewBox="0 0 100 30" width="100" height="30"><text x="0" y="22" font-family="Arial" font-size="24" font-weight="bold" fill="#000">Inc.</text></svg>
+      <svg class="logo-item" viewBox="0 0 120 30" width="120" height="30"><text x="0" y="22" font-family="Georgia" font-size="24" font-weight="bold" fill="#000">Forbes</text></svg>
+      <svg class="logo-item" viewBox="0 0 180 30" width="180" height="30"><text x="0" y="22" font-family="Arial" font-size="22" font-weight="bold" fill="#000">Entrepreneur</text></svg>
+      <svg class="logo-item" viewBox="0 0 100 30" width="100" height="30"><text x="0" y="22" font-family="Georgia" font-size="24" font-style="italic" fill="#000">People</text></svg>
+      <svg class="logo-item" viewBox="0 0 160 30" width="160" height="30"><text x="0" y="22" font-family="Arial" font-size="24" font-weight="900" fill="#000">HUFFPOST</text></svg>
+    </div>
+  </div>
+</div>

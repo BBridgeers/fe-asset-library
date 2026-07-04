@@ -1,0 +1,80 @@
+<!--
+  Asset ID: faq-callout-1965
+  Name: FAQ Teaser Section
+  Category: FAQ Callout
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: education, direct-response
+  Tags: faq, text-block, button
+  Reusability: medium
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg: #f8f8f8`, `--text-blue: #2a1768`, `--text-dark: #212529`
+  - Typography: `font-size: 53px`, `font-weight: 500`
+  ---
+-->
+
+<div class="comp-faq-teaser">
+  <style>
+    .comp-faq-teaser {
+      --bg: #f8f8f8;
+      --text-blue: #2a1768;
+      --text-dark: #212529;
+      background-color: var(--bg);
+      padding: 80px 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .comp-faq-teaser .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+    }
+    .comp-faq-teaser .content {
+      max-width: 600px;
+    }
+    .comp-faq-teaser h2 {
+      color: var(--text-blue);
+      font-size: 53px;
+      font-weight: 500;
+      line-height: 1.1;
+      margin: 0 0 20px 0;
+      text-transform: uppercase;
+    }
+    .comp-faq-teaser p {
+      color: var(--text-dark);
+      font-size: 24px;
+      line-height: 1.4;
+      margin: 0 0 30px 0;
+    }
+    .comp-faq-teaser .btn {
+      display: inline-block;
+      background-color: var(--text-blue);
+      color: white;
+      padding: 15px 30px;
+      border-radius: 3px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    @media (max-width: 768px) {
+      .comp-faq-teaser h2 {
+        font-size: 40px;
+      }
+      .comp-faq-teaser p {
+        font-size: 18px;
+      }
+    }
+  </style>
+  <div class="container">
+    <div class="content">
+      <h2>YOU HAVE QUESTIONS,<br>WE HAVE ANSWERS.</h2>
+      <p>Read our most frequently asked questions for your plumbing needs, or watch our latest videos</p>
+      <a href="#" class="btn">READ OUR FAQS</a>
+    </div>
+  </div>
+</div>

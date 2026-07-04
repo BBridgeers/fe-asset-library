@@ -1,0 +1,80 @@
+<!--
+  Asset ID: trust-badge-bar-1521
+  Name: Featured In Logos
+  Category: Trust Badge Bar
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: credibility
+  Tags: logos, as-seen-on, red-theme
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-featured-logos">
+  <style>
+    .comp-featured-logos {
+      --bg-color: #b3251e; /* Slightly darker red for contrast */
+      --text-color: #ffffff;
+      background-color: var(--bg-color);
+      padding: 24px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .comp-featured-logos .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+    }
+    .comp-featured-logos .label {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--text-color);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .comp-featured-logos .logos {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      opacity: 0.9;
+    }
+    .comp-featured-logos .logo-placeholder {
+      font-family: 'Cinzel', serif;
+      color: var(--text-color);
+      font-size: 20px;
+      font-weight: bold;
+    }
+    @media (max-width: 768px) {
+      .comp-featured-logos .container {
+        flex-direction: column;
+        gap: 16px;
+      }
+    }
+  </style>
+  <div class="container">
+    <span class="label">FEATURED IN</span>
+    <div class="logos">
+      <span class="logo-placeholder">Inc.</span>
+      <span class="logo-placeholder">Forbes</span>
+      <span class="logo-placeholder">Entrepreneur</span>
+      <span class="logo-placeholder">People</span>
+      <span class="logo-placeholder">HUFFPOST</span>
+      <span class="logo-placeholder">WIRED</span>
+      <span class="logo-placeholder">Bloomberg</span>
+      <span class="logo-placeholder">The Washington Post</span>
+    </div>
+  </div>
+</div>

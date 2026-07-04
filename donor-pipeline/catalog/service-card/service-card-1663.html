@@ -1,0 +1,137 @@
+<!--
+  Asset ID: service-card-1663
+  Name: Service CTA Card
+  Category: Service Card
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: lead-gen, direct-response
+  Tags: service-card, cta, icon-card
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-service-cta-card">
+  <style>
+    .comp-service-cta-card {
+      --primary: #2e46b9;
+      --text-main: #222633;
+      --bg-card: #ffffff;
+      --bg-icon: #ddedff;
+      --border-color: #dfe1eb;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius-card: 12px;
+      --radius-icon: 8px;
+      
+      font-family: var(--font-sans);
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      max-width: 360px;
+      box-sizing: border-box;
+      box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 1px, rgba(0, 0, 0, 0.05) 0px 4px 12px 0px;
+    }
+
+    .comp-service-cta-card__icon-wrapper {
+      background-color: var(--bg-icon);
+      border-radius: var(--radius-icon);
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .comp-service-cta-card__icon {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: var(--primary);
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .comp-service-cta-card__content {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .comp-service-cta-card__title-link {
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--primary);
+      text-decoration: none;
+      display: inline;
+    }
+
+    .comp-service-cta-card__arrow {
+      width: 20px;
+      height: 20px;
+      vertical-align: middle;
+      margin-left: 4px;
+      margin-top: -2px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform 0.2s ease;
+      display: inline-block;
+    }
+
+    .comp-service-cta-card__title-link:hover .comp-service-cta-card__arrow {
+      transform: translateX(4px);
+    }
+
+    .comp-service-cta-card__description {
+      font-size: 14px;
+      color: var(--text-main);
+      line-height: 1.6;
+      margin: 0;
+      font-weight: 400;
+    }
+
+    @media (max-width: 480px) {
+      .comp-service-cta-card {
+        max-width: 100%;
+        padding: 20px;
+      }
+    }
+  </style>
+  
+  <div class="comp-service-cta-card__icon-wrapper">
+    <svg class="comp-service-cta-card__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M3 21h12" />
+      <path d="M5 21V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v16" />
+      <path d="M9 9l-1.5 3.5h3L9 16" />
+      <path d="M11 8h3a2 2 0 0 1 2 2v2" />
+      <path d="M15 12v4a1 1 0 0 0 2 0v-4h-2z" />
+    </svg>
+  </div>
+  
+  <div class="comp-service-cta-card__content">
+    <a href="#" class="comp-service-cta-card__title-link">
+      Get a quote for installing an EV charger at home
+      <svg class="comp-service-cta-card__arrow" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5 12h14" />
+        <path d="M12 5l7 7-7 7" />
+      </svg>
+    </a>
+    <p class="comp-service-cta-card__description">
+      We partner with Acme Co., the leader in home EV charger installations, to get you a personalized estimate.
+    </p>
+  </div>
+</div>

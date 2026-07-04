@@ -1,0 +1,169 @@
+<!--
+  Asset ID: hero-1704
+  Name: [Hero Section]
+  Category: Hero
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: lead-gen
+  Tags: zip-code-form, value-prop, trust-badges
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --primary: #2e46b9;
+      --text-dark: #222633;
+      --text-light: #646776;
+      --bg-gradient: linear-gradient(180deg, #eef5ff 0%, #ffffff 100%);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg-gradient);
+      padding: 48px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    @media (min-width: 768px) {
+      .comp-hero-section {
+        flex-direction: row;
+        align-items: center;
+        padding: 64px 48px;
+      }
+      .comp-hero-section .content, .comp-hero-section .visual {
+        flex: 1;
+      }
+    }
+    .comp-hero-section .content {
+      max-width: 500px;
+    }
+    .comp-hero-section h1 {
+      font-size: 38px;
+      line-height: 1.2;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+      font-weight: 500;
+    }
+    .comp-hero-section h1 strong {
+      font-weight: 700;
+      color: var(--primary);
+      display: block;
+    }
+    .comp-hero-section p {
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text-dark);
+      margin: 0 0 32px 0;
+    }
+    .comp-hero-section .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .comp-hero-section input[type="text"] {
+      padding: 16px;
+      border: 1px solid #c8dfff;
+      border-radius: 8px;
+      font-size: 16px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .comp-hero-section button {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 16px 24px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      transition: background-color 0.2s;
+    }
+    .comp-hero-section button:hover {
+      background-color: #1d3297;
+    }
+    .comp-hero-section .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 14px;
+      color: var(--text-light);
+    }
+    .comp-hero-section .benefit-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .comp-hero-section .benefit-item svg {
+      width: 16px;
+      height: 16px;
+      color: #ff9d51;
+    }
+    .comp-hero-section .visual {
+      position: relative;
+    }
+    .comp-hero-section .visual img {
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      display: block;
+    }
+    .comp-hero-section .tag {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-dark);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      border-left: 4px solid #ff9d51;
+    }
+    .comp-hero-section .tag span {
+      font-size: 10px;
+      font-weight: 400;
+      color: var(--text-light);
+    }
+    .comp-hero-section .tag-solar { top: 10%; left: 10%; }
+    .comp-hero-section .tag-battery { top: 30%; right: 5%; }
+    .comp-hero-section .tag-ev { bottom: 20%; left: 20%; }
+  </style>
+  <div class="content">
+    <h1>Power your home. <strong>Save more doing it.</strong></h1>
+    <p>Solar, EV charging, batteries, electricity plans, and heat pumps all in one place. Compare quotes, get expert installation, and start saving.</p>
+    <div class="form-group">
+      <input type="text" placeholder="Enter ZIP or address" aria-label="ZIP code">
+      <button>Get your free estimate</button>
+    </div>
+    <div class="benefits">
+      <div class="benefit-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        No commitment
+      </div>
+      <div class="benefit-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        No spam
+      </div>
+      <div class="benefit-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        Takes 2 minutes
+      </div>
+    </div>
+  </div>
+  <div class="visual">
+    <img src="/images/hero-house-solar.jpg" alt="House with solar panels, battery, and EV charger">
+    <div class="tag tag-solar">SOLAR <span>$2,419 est. savings per year</span></div>
+    <div class="tag tag-battery">HOME BATTERY <span>52 hours est. outages avoided/year</span></div>
+    <div class="tag tag-ev">EV CHARGER <span>$1,189 est. savings per year</span></div>
+  </div>
+</div>

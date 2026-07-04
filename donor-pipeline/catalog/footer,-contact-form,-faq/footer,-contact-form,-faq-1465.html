@@ -1,0 +1,215 @@
+<!--
+  Asset ID: footer,-contact-form,-faq-1465
+  Name: Footer Split (Form & FAQs)
+  Category: Footer, Contact Form, FAQ
+  Vertical: Law Firms / Legal Services
+  Position: above footer
+  Conversion: lead-gen, education
+  Tags: split-layout, contact-form, dark-faq, red-theme
+  Reusability: low (specific to this page layout)
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-footer-split">
+  <style>
+    .comp-footer-split {
+      --bg-red: #c22c24;
+      --bg-dark: #081421;
+      --text-light: #ffffff;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Arial', sans-serif;
+      
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    @media (min-width: 992px) {
+      .comp-footer-split {
+        flex-direction: row;
+      }
+    }
+
+    /* Left Side: Form */
+    .comp-footer-split__form-section {
+      background-color: var(--bg-red);
+      color: var(--text-light);
+      padding: 60px 40px;
+      flex: 1;
+      font-family: var(--font-body);
+    }
+
+    .comp-footer-split__title {
+      font-family: var(--font-heading);
+      font-size: 32px;
+      font-weight: 300;
+      text-transform: uppercase;
+      margin: 0 0 30px 0;
+    }
+
+    .comp-footer-split__form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .comp-footer-split__input-group {
+      display: flex;
+      gap: 15px;
+    }
+    
+    @media (max-width: 600px) {
+      .comp-footer-split__input-group {
+        flex-direction: column;
+      }
+    }
+
+    .comp-footer-split__input,
+    .comp-footer-split__textarea {
+      width: 100%;
+      padding: 12px 15px;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.5);
+      color: var(--text-light);
+      font-family: var(--font-body);
+      font-size: 14px;
+    }
+
+    .comp-footer-split__input::placeholder,
+    .comp-footer-split__textarea::placeholder {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .comp-footer-split__textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .comp-footer-split__disclaimer {
+      font-size: 11px;
+      color: rgba(255,255,255,0.7);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .comp-footer-split__checkbox {
+      margin-top: 3px;
+    }
+
+    .comp-footer-split__submit {
+      background-color: var(--text-light);
+      color: var(--bg-red);
+      font-family: var(--font-heading);
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      border: none;
+      padding: 15px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background-color 0.3s;
+    }
+
+    .comp-footer-split__submit:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* Right Side: FAQs */
+    .comp-footer-split__faq-section {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      padding: 60px 40px;
+      flex: 1;
+      font-family: var(--font-heading);
+    }
+
+    .comp-footer-split__faq-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .comp-footer-split__faq-item {
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .comp-footer-split__faq-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .comp-footer-split__faq-link:hover {
+      color: #a1a5aa;
+    }
+
+    .comp-footer-split__faq-arrow {
+      font-size: 18px;
+    }
+  </style>
+
+  <div class="comp-footer-split__form-section">
+    <h2 class="comp-footer-split__title">Schedule A Free<br>Consultation</h2>
+    <form class="comp-footer-split__form">
+      <div class="comp-footer-split__input-group">
+        <input type="text" class="comp-footer-split__input" placeholder="First Name*" required>
+        <input type="text" class="comp-footer-split__input" placeholder="Last Name*" required>
+      </div>
+      <input type="email" class="comp-footer-split__input" placeholder="Email*" required>
+      <input type="tel" class="comp-footer-split__input" placeholder="Phone Number*" required>
+      <input type="text" class="comp-footer-split__input" placeholder="Location">
+      <textarea class="comp-footer-split__textarea" placeholder="How Can We Help You?"></textarea>
+      
+      <label class="comp-footer-split__disclaimer">
+        <input type="checkbox" class="comp-footer-split__checkbox" required>
+        <span>By checking this box, you agree to receive text messages from Law Group. You can reply STOP to opt-out at any time. Message and data rates may apply. Message frequency varies. View our Privacy Policy and Terms of Service.</span>
+      </label>
+      
+      <button type="submit" class="comp-footer-split__submit">Book A Free Consultation</button>
+    </form>
+  </div>
+
+  <div class="comp-footer-split__faq-section">
+    <h2 class="comp-footer-split__title">FAQ's</h2>
+    <ul class="comp-footer-split__faq-list">
+      <li class="comp-footer-split__faq-item">
+        <a href="#" class="comp-footer-split__faq-link">
+          What Does A Personal Injury Lawyer Do?
+          <span class="comp-footer-split__faq-arrow">→</span>
+        </a>
+      </li>
+      <li class="comp-footer-split__faq-item">
+        <a href="#" class="comp-footer-split__faq-link">
+          When Do You Need To Hire A Car Accident Lawyer?
+          <span class="comp-footer-split__faq-arrow">→</span>
+        </a>
+      </li>
+      <li class="comp-footer-split__faq-item">
+        <a href="#" class="comp-footer-split__faq-link">
+          What Does A Wrongful Death Lawyer Do?
+          <span class="comp-footer-split__faq-arrow">→</span>
+        </a>
+      </li>
+      <li class="comp-footer-split__faq-item" style="border-bottom: none; padding-top: 20px;">
+        <a href="#" class="comp-footer-split__faq-link" style="font-size: 12px; color: #a1a5aa;">
+          View All FAQ Posts →
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>

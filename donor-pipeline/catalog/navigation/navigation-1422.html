@@ -1,0 +1,83 @@
+<!--
+  Asset ID: navigation-1422
+  Name: [Header & Navigation]
+  Category: Navigation
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: mobile-responsive, search-bar, dropdown-menu, sticky-bar
+  Reusability: high
+  Source Donor: concretenetwork-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<header class="w-full bg-white font-sans">
+  <!-- Top Bar (Desktop) -->
+  <div class="hidden md:flex justify-between items-center max-w-[1140px] mx-auto py-4 px-4">
+    <a href="#" class="flex-shrink-0">
+      <img src="/images/logo.png" alt="Concrete Network Logo" class="h-12 object-contain" />
+    </a>
+    <div class="flex flex-col items-end gap-3">
+      <div class="flex items-center gap-5 text-[13px] font-bold">
+        <a href="#" class="text-[#e54c4c] hover:underline">Advertise With Us</a>
+        <a href="#" class="text-[#212529] hover:underline">About Us</a>
+        <a href="#" class="text-[#212529] hover:underline">Free Newsletters</a>
+      </div>
+      <div class="flex items-center">
+        <input type="text" placeholder="Search ConcreteNetwork.com" class="border border-[#cccccc] px-3 py-1.5 text-[13px] w-[280px] focus:outline-none focus:border-[#1a0dab] text-[#212529]" />
+        <button class="bg-[#808080] text-white px-4 py-1.5 text-[13px] font-bold hover:bg-[#666666] transition-colors">Search</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Bar (Mobile) -->
+  <div class="md:hidden flex flex-col w-full border-b border-[#cccccc]">
+    <div class="flex justify-between items-center p-4">
+      <a href="#" class="flex-shrink-0">
+        <img src="/images/logo.png" alt="Concrete Network Logo" class="h-8 object-contain" />
+      </a>
+      <div class="flex items-center gap-2">
+        <button class="p-1.5 bg-[#cccccc] rounded text-white hover:bg-[#aaaaaa] transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+        </button>
+        <button class="p-1.5 bg-[#cccccc] rounded text-white hover:bg-[#aaaaaa] transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </div>
+    <div class="px-4 pb-4">
+      <button class="w-full bg-[#e54c4c] text-white font-bold py-2.5 rounded text-[15px] text-center hover:bg-[#d43f3f] transition-colors">Advertise With Us</button>
+    </div>
+  </div>
+
+  <!-- Main Navigation (Desktop) -->
+  <nav class="hidden md:block w-full border-y border-[#cccccc] bg-white">
+    <div class="max-w-[1140px] mx-auto px-4">
+      <ul class="flex items-center justify-between text-[14px] font-bold text-[#1a0dab]">
+        <li class="py-3 border-r border-[#cccccc] pr-4 flex items-center gap-1 cursor-pointer hover:underline group">
+          HOME <span class="text-[9px] text-[#666666] group-hover:text-[#1a0dab]">▼</span>
+        </li>
+        <li class="py-3 border-r border-[#cccccc] px-4 flex items-center gap-1 cursor-pointer hover:underline group">
+          FIND A CONTRACTOR <span class="text-[9px] text-[#666666] group-hover:text-[#1a0dab]">▼</span>
+        </li>
+        <li class="py-3 border-r border-[#cccccc] px-4 cursor-pointer hover:underline">
+          BUY CONCRETE PRODUCTS
+        </li>
+        <li class="py-3 border-r border-[#cccccc] px-4 cursor-pointer hover:underline">
+          PHOTO GALLERY
+        </li>
+        <li class="py-3 border-r border-[#cccccc] px-4 cursor-pointer hover:underline">
+          TECHNICAL INFORMATION
+        </li>
+        <li class="py-3 pl-4 cursor-pointer hover:underline">
+          TRAINING & EVENTS
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>

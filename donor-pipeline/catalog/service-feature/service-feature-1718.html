@@ -1,0 +1,99 @@
+<!--
+  Asset ID: service-feature-1718
+  Name: Feature Section: EV Charging
+  Category: Service Feature
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education, direct-response
+  Tags: dark-theme, video-thumbnail, text-block, cta-button
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-ev">
+  <style>
+    .comp-feature-ev {
+      --text-light: #ffffff;
+      --text-muted: #dfe1eb;
+      --secondary-btn: #ff9d51;
+      --bg-dark: #1b1763;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-dark);
+      padding: 48px 24px;
+      color: var(--text-light);
+    }
+    .comp-feature-ev h2 {
+      font-size: 24px;
+      font-weight: 600;
+      margin: 0 0 16px;
+      line-height: 1.3;
+    }
+    .comp-feature-ev p {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0 0 32px;
+    }
+    .comp-feature-ev .video-thumb {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 32px;
+    }
+    .comp-feature-ev .video-thumb img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+    }
+    .comp-feature-ev .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      background-color: rgba(34, 38, 51, 0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .comp-feature-ev .play-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: #ffffff;
+      margin-left: 4px;
+    }
+    .comp-feature-ev .btn {
+      display: inline-block;
+      background-color: var(--secondary-btn);
+      color: #222633;
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      text-align: center;
+    }
+  </style>
+  
+  <h2>Charge your EV—faster, safer, smarter—at home</h2>
+  <p>EnergySage partners with Acme Co.—North America's #1 EV installer and the trusted EV charger installer for leading automakers like BMW, Ford, Audi, and more. Licensed, insured, and vetted electricians deliver expert service you can trust. Discover why EnergySage and over 770,000 homeowners trust Acme Co..</p>
+  
+  <div class="video-thumb">
+    <img src="https://picsum.photos/640/360" alt="EV Charging installation">
+    <div class="play-btn">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </div>
+  </div>
+  
+  <a href="#" class="btn">Learn more about EV charging</a>
+</div>

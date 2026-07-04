@@ -1,0 +1,147 @@
+<!--
+  Asset ID: navigation-1302
+  Name: Desktop Navigation Bar
+  Category: Navigation
+  Vertical: Locksmith Services
+  Position: header
+  Conversion: navigation
+  Tags: desktop-nav, dropdown-menus, main-menu
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-desktop-navigation">
+  <style>
+    .comp-desktop-navigation {
+      /* Design Tokens */
+      --nav-text-color: #a82f28; /* Primary brand red */
+      --nav-icon-color: #211f54; /* Accent dark blue */
+      --nav-bg-color: #ffffff;
+      --nav-font-family: 'aktiv-grotesk', system-ui, -apple-system, sans-serif;
+      --nav-font-size: 18px;
+      --nav-font-weight: 400;
+      --nav-item-spacing: 36px;
+      
+      background-color: var(--nav-bg-color);
+      padding: 24px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      box-sizing: border-box;
+      font-family: var(--nav-font-family);
+    }
+
+    .comp-desktop-navigation .nav-list {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      align-items: center;
+      gap: var(--nav-item-spacing);
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .comp-desktop-navigation .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      position: relative;
+      padding: 8px 0;
+    }
+
+    .comp-desktop-navigation .nav-link {
+      color: var(--nav-text-color);
+      text-decoration: none;
+      font-size: var(--nav-font-size);
+      font-weight: var(--nav-font-weight);
+      white-space: nowrap;
+      transition: opacity 0.2s ease;
+    }
+
+    .comp-desktop-navigation .nav-item:hover .nav-link {
+      opacity: 0.7;
+    }
+
+    .comp-desktop-navigation .dropdown-icon {
+      width: 14px;
+      height: 8px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: transform 0.3s ease;
+    }
+    
+    .comp-desktop-navigation .nav-item:hover .dropdown-icon {
+      transform: rotate(180deg);
+    }
+
+    /* Responsive adjustments for smaller desktop screens */
+    @media (max-width: 1200px) {
+      .comp-desktop-navigation .nav-list {
+        gap: 24px;
+      }
+      .comp-desktop-navigation .nav-link {
+        font-size: 16px;
+      }
+    }
+
+    /* Hide on mobile/tablet where a hamburger menu would typically take over */
+    @media (max-width: 991px) {
+      .comp-desktop-navigation {
+        display: none; 
+      }
+    }
+  </style>
+  
+  <nav aria-label="Main Navigation">
+    <ul class="nav-list">
+      <li class="nav-item">
+        <a href="#" class="nav-link">About ALOA</a>
+        <svg class="dropdown-icon" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M1 1L7 7L13 1" stroke="var(--nav-icon-color)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">Membership</a>
+        <svg class="dropdown-icon" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M1 1L7 7L13 1" stroke="var(--nav-icon-color)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">Education</a>
+        <svg class="dropdown-icon" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M1 1L7 7L13 1" stroke="var(--nav-icon-color)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">Conventions</a>
+        <svg class="dropdown-icon" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M1 1L7 7L13 1" stroke="var(--nav-icon-color)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">Divisions</a>
+        <svg class="dropdown-icon" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M1 1L7 7L13 1" stroke="var(--nav-icon-color)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">Keynotes Magazine</a>
+      </li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">For Consumers</a>
+      </li>
+      <li class="nav-item">
+        <a href="#" class="nav-link">ALOA Store</a>
+      </li>
+    </ul>
+  </nav>
+</div>

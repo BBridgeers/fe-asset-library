@@ -1,0 +1,119 @@
+<!--
+  Asset ID: split-section-2141
+  Name: Split Content (Corporate Responsibility)
+  Category: Split Section
+  Vertical: Window & Door Replacement
+  Position: mid page
+  Conversion: trust-building
+  Tags: values, image-left, dual-cta
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-responsibility">
+  <style>
+    .comp-responsibility {
+      --primary: #f26924;
+      --text-main: #000000;
+      --text-muted: #686869;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      padding: 0 24px 80px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 40px;
+    }
+    .comp-responsibility .content {
+      flex: 1;
+    }
+    .comp-responsibility .image-wrapper {
+      flex: 1;
+    }
+    .comp-responsibility img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    .comp-responsibility h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 24px 0;
+    }
+    .comp-responsibility p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin: 0 0 32px 0;
+    }
+    .comp-responsibility .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .comp-responsibility .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 65px;
+      background: #ffffff;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+      gap: 8px;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+    .comp-responsibility .btn-primary {
+      border: 2px solid var(--primary);
+    }
+    .comp-responsibility .btn-primary:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .comp-responsibility .btn-secondary {
+      border: 2px solid var(--text-main);
+    }
+    .comp-responsibility .btn-secondary:hover {
+      background: var(--text-main);
+      color: #ffffff;
+    }
+    
+    @media (min-width: 768px) {
+      .comp-responsibility {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+  </style>
+  
+  <div class="image-wrapper">
+    <img src="/images/responsibility-workers.jpg" alt="Workers in matching t-shirts building a frame" />
+  </div>
+  
+  <div class="content">
+    <h2>Corporate Responsibility</h2>
+    <p>We understand that our corporate policies have an impact on our people, planet, and communities. That's why we're committed to ethical business practices that reflect our vision to make the world a better place by living up to the promise that everyone benefits from their association with us.</p>
+    <div class="btn-group">
+      <a href="#" class="btn btn-primary">
+        Learn more
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#" class="btn btn-secondary">
+        Explore our terms and policies
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

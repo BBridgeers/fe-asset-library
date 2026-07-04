@@ -1,0 +1,61 @@
+<!--
+  Asset ID: header-1409
+  Name: [Global Navigation Header]
+  Category: Header
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: navigation, lead-gen
+  Tags: mobile-responsive, search-bar, top-nav
+  Reusability: high
+  Source Donor: concretenetwork-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 2
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<header class="w-full font-sans bg-white">
+  <!-- Mobile Header -->
+  <div class="md:hidden flex items-center justify-between p-4 border-b border-[#cccccc]">
+    <img src="https://picsum.photos/200/80" alt="Concrete Network" class="h-8 object-contain">
+    <div class="flex items-center gap-4">
+      <svg class="w-6 h-6 text-[#cccccc]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+      <svg class="w-8 h-8 text-[#cccccc]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+    </div>
+  </div>
+  <div class="md:hidden bg-[#e54c4c] text-white text-center py-3 font-bold text-[16px] cursor-pointer hover:bg-red-600 transition-colors">
+    Get Job Leads Today!
+  </div>
+
+  <!-- Desktop Header -->
+  <div class="hidden md:block max-w-[1140px] mx-auto px-[15px]">
+    <div class="flex justify-between items-end py-4">
+      <img src="https://picsum.photos/200/80" alt="Concrete Network" class="h-[45px] object-contain">
+      <div class="flex flex-col items-end gap-2">
+        <div class="flex items-center gap-4 text-[11px] font-bold">
+          <a href="#" class="text-[#e54c4c] underline hover:text-red-700">Get Job Leads Today!</a>
+          <a href="#" class="text-[#1a0dab] underline hover:text-blue-800">About Us</a>
+          <a href="#" class="text-[#1a0dab] underline hover:text-blue-800">Free Newsletters</a>
+        </div>
+        <div class="flex">
+          <input type="text" placeholder="Search ConcreteNetwork.com" class="border border-[#cccccc] px-2 py-1 text-[12px] w-[200px] focus:outline-none focus:border-[#1a0dab]">
+          <button class="bg-[#808080] text-white px-4 py-1 text-[12px] font-bold hover:bg-gray-600 transition-colors">Search</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Desktop Main Navigation -->
+  <div class="hidden md:block border-t border-b border-[#cccccc]">
+    <div class="max-w-[1140px] mx-auto px-[15px] flex">
+      <a href="#" class="flex-1 py-2 text-[13px] font-bold text-[#1a0dab] flex items-center justify-between border-r border-[#cccccc] pr-2 hover:bg-gray-50">HOME <span class="text-[10px] text-[#cccccc]">▼</span></a>
+      <a href="#" class="flex-1 py-2 px-2 text-[13px] font-bold text-[#1a0dab] flex items-center justify-between border-r border-[#cccccc] hover:bg-gray-50">FIND A CONTRACTOR <span class="text-[10px] text-[#cccccc]">▼</span></a>
+      <a href="#" class="flex-1 py-2 px-2 text-[13px] font-bold text-[#1a0dab] flex items-center justify-between border-r border-[#cccccc] hover:bg-gray-50">BUY CONCRETE PRODUCTS</a>
+      <a href="#" class="flex-1 py-2 px-2 text-[13px] font-bold text-[#1a0dab] flex items-center justify-between border-r border-[#cccccc] hover:bg-gray-50">PHOTO GALLERY</a>
+      <a href="#" class="flex-1 py-2 px-2 text-[13px] font-bold text-[#1a0dab] flex items-center justify-between border-r border-[#cccccc] hover:bg-gray-50">TECHNICAL INFORMATION</a>
+      <a href="#" class="flex-1 py-2 pl-2 text-[13px] font-bold text-[#1a0dab] flex items-center justify-between hover:bg-gray-50">TRAINING & EVENTS</a>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,127 @@
+<!--
+  Asset ID: utility-bar-1901
+  Name: Utility Header
+  Category: Utility Bar
+  Vertical: Kitchen & Bath Remodeling
+  Position: above fold
+  Conversion: navigation, trust-building
+  Tags: top-bar, language-selector, location, promo-banner
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-utility-header">
+  <style>
+    .comp-utility-header {
+      --bg-dark: #111111;
+      --text-light: #ffffff;
+      --bg-light: #ffffff;
+      --text-dark: #111111;
+      --border-color: #dfdfdf;
+      --link-color: #484848;
+      font-family: 'Noto IKEA', system-ui, -apple-system, sans-serif;
+    }
+    .comp-utility-header .top-bar {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 24px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .comp-utility-header .top-bar-left,
+    .comp-utility-header .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .comp-utility-header .top-bar-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+    .comp-utility-header .top-bar-item svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    .comp-utility-header .promo-banner {
+      background-color: var(--bg-light);
+      border-bottom: 1px solid var(--border-color);
+      padding: 16px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--text-dark);
+    }
+    .comp-utility-header .promo-icon {
+      color: #0058a3;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .comp-utility-header .promo-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+    .comp-utility-header .promo-content p {
+      margin: 0 0 4px 0;
+      line-height: 1.5;
+    }
+    .comp-utility-header .promo-content a {
+      color: var(--link-color);
+      text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      .comp-utility-header .top-bar {
+        padding: 8px 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .comp-utility-header .promo-banner {
+        padding: 16px;
+      }
+    }
+  </style>
+  
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <div class="top-bar-item">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+        US | English
+      </div>
+    </div>
+    <div class="top-bar-right">
+      <div class="top-bar-item">
+        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-4h11v4zm0-5H4V9h11v4zm5 5h-4V9h4v9z"/></svg>
+        75201
+      </div>
+      <div class="top-bar-item">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        University Park, TX
+      </div>
+    </div>
+  </div>
+
+  <div class="promo-banner">
+    <div class="promo-icon">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+    </div>
+    <div class="promo-content">
+      <p><strong>Save up to 50% at the IKEA Summer Sale</strong><br>
+      <a href="#">Shop online and in-store thru 7/2/26</a></p>
+      <p><a href="#">See full Terms and Conditions.</a></p>
+    </div>
+  </div>
+</div>

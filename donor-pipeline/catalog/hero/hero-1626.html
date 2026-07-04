@@ -1,0 +1,157 @@
+<!--
+  Asset ID: hero-1626
+  Name: Hero Search Section
+  Category: Hero
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: lead-gen, search
+  Tags: background-image, search-bar, location-search
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-search">
+  <style>
+    .comp-hero-search {
+      --font-sans: 'Roboto', sans-serif;
+      --accent-color: #9a7d32;
+      --text-light: #ffffff;
+      
+      position: relative;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-family: var(--font-sans);
+      padding: 0 20px;
+      background-color: #383733; /* Fallback */
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .comp-hero-search h1 {
+      color: var(--text-light);
+      font-size: 44px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .comp-hero-search p {
+      color: var(--text-light);
+      font-size: 18px;
+      margin: 0 0 32px 0;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+    }
+
+    .comp-hero-search .search-container {
+      display: flex;
+      background: #ffffff;
+      border-radius: 6px;
+      padding: 4px;
+      width: 100%;
+      max-width: 800px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .comp-hero-search .input-group {
+      display: flex;
+      align-items: center;
+      flex: 1;
+      padding: 8px 16px;
+      background: #ffffff;
+      border-radius: 4px;
+    }
+
+    .comp-hero-search .input-group:first-child {
+      border-right: 1px solid #e8e8e8;
+    }
+
+    .comp-hero-search .input-group svg {
+      width: 20px;
+      height: 20px;
+      fill: #6c6a65;
+      margin-right: 12px;
+    }
+
+    .comp-hero-search input {
+      border: none;
+      outline: none;
+      font-size: 16px;
+      width: 100%;
+      color: #383733;
+      font-family: var(--font-sans);
+    }
+
+    .comp-hero-search input::placeholder {
+      color: #94928f;
+    }
+
+    .comp-hero-search .btn-search {
+      background-color: var(--accent-color);
+      border: none;
+      border-radius: 4px;
+      width: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      margin-left: 4px;
+    }
+
+    .comp-hero-search .btn-search svg {
+      width: 20px;
+      height: 20px;
+      fill: #ffffff;
+    }
+
+    @media (max-width: 768px) {
+      .comp-hero-search h1 {
+        font-size: 32px;
+      }
+      .comp-hero-search .search-container {
+        flex-direction: column;
+        background: transparent;
+        box-shadow: none;
+        gap: 8px;
+      }
+      .comp-hero-search .input-group {
+        border-right: none;
+        border-radius: 6px;
+      }
+      .comp-hero-search .btn-search {
+        width: 100%;
+        padding: 12px;
+        margin-left: 0;
+      }
+    }
+  </style>
+
+  <h1>Rent the Equipment You Need, When You Need it</h1>
+  <p>Search construction equipment rental companies and book heavy equipment online.</p>
+  
+  <div class="search-container">
+    <div class="input-group">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      <input type="text" placeholder="Set your Location" value="Set your Location">
+      <svg viewBox="0 0 24 24" style="margin-right:0; margin-left:auto; width:16px; height:16px;"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <div class="input-group">
+      <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+      <input type="text" placeholder="Dates" value="Tue, Jun 30 - Wed, Jul 1">
+      <svg viewBox="0 0 24 24" style="margin-right:0; margin-left:auto; width:16px; height:16px;"><path d="M7 10l5 5 5-5z"/></svg>
+    </div>
+    <button class="btn-search" aria-label="Search">
+      <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+    </button>
+  </div>
+</div>

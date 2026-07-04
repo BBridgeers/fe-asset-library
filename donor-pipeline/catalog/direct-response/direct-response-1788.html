@@ -1,0 +1,78 @@
+<!--
+  Asset ID: direct-response-1788
+  Name: Reveal Button
+  Category: Direct Response
+  Vertical: Garage Door Repair
+  Position: mid page
+  Conversion: direct-response, interaction
+  Tags: button, text-button, reveal-action, micro-interaction
+  Reusability: high
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--primary: #0051c3`, hover state `rgb(220, 112, 24)`, focus state `rgb(238, 115, 10)`
+  - Spacing: `padding: 0px`
+  - Typography: `font-family: 'Arial', sans-serif`, `font-size: 13px`, `font-weight: 400`
+  - Animation: `transition: 0.15s cubic-bezier(0, 0, 0.2, 1)`
+  ---
+  ## Page: Button-Solid-0.Png
+-->
+
+<div class="comp-reveal-button">
+  <style>
+    .comp-reveal-button {
+      /* Design Tokens */
+      --color-primary: #0051c3;
+      --color-hover: rgb(220, 112, 24);
+      --color-focus: rgb(238, 115, 10);
+      --color-focus-outline: rgb(16, 16, 16);
+      
+      --font-family: 'Arial', sans-serif;
+      --font-size: 13px;
+      --font-weight: 400;
+      
+      --transition-duration: 0.15s;
+      --transition-easing: cubic-bezier(0, 0, 0.2, 1);
+      
+      display: inline-block;
+    }
+
+    .comp-reveal-button .reveal-btn {
+      background: rgba(0, 0, 0, 0);
+      color: var(--color-primary);
+      padding: 0px;
+      border: 0px none var(--color-primary);
+      border-radius: 0px;
+      
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      
+      cursor: pointer;
+      text-decoration: none;
+      
+      /* Transitions based on design language */
+      transition: color var(--transition-duration) var(--transition-easing),
+                  border-color var(--transition-duration) var(--transition-easing),
+                  outline var(--transition-duration) var(--transition-easing);
+    }
+
+    .comp-reveal-button .reveal-btn:hover {
+      color: var(--color-hover);
+      border-color: var(--color-hover);
+      outline: none;
+    }
+
+    .comp-reveal-button .reveal-btn:focus {
+      color: var(--color-focus);
+      border-color: var(--color-focus);
+      outline: 1px auto var(--color-focus-outline);
+      outline-offset: 2px;
+    }
+  </style>
+  
+  <button class="reveal-btn" type="button">Click to reveal</button>
+</div>

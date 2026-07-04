@@ -1,0 +1,108 @@
+<!--
+  Asset ID: service-grid-1707
+  Name: [Feature Section - Solar]
+  Category: Service Grid
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education
+  Tags: video-thumbnail, text-image-split
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-feature-solar">
+  <style>
+    .comp-feature-solar {
+      --primary: #2e46b9;
+      --text-dark: #222633;
+      --text-light: #555555;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      padding: 64px 24px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .comp-feature-solar .content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .comp-feature-solar h2 {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin: 0;
+    }
+    .comp-feature-solar p {
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text-light);
+      margin: 0;
+    }
+    .comp-feature-solar .visual {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+    }
+    .comp-feature-solar .visual img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-feature-solar .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border: none;
+    }
+    .comp-feature-solar .play-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: #ffffff;
+      margin-left: 4px;
+    }
+    .comp-feature-solar .btn {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      width: fit-content;
+      text-decoration: none;
+      margin-top: 16px;
+    }
+  </style>
+  <div class="content">
+    <h2>Simplify your solar shopping experience</h2>
+    <p>EnergySage is the nation's most trusted solar marketplace—connecting homeowners with pre-screened, certified installers. Compare quotes, explore financing options, and choose the right solar installer in your area.</p>
+  </div>
+  <div class="visual">
+    <img src="/images/solar-shopping-video-thumb.jpg" alt="Woman smiling with solar quote interface">
+    <button class="play-btn" aria-label="Play video">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+  </div>
+  <a href="#" class="btn">Learn more about solar</a>
+</div>

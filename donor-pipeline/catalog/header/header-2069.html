@@ -1,0 +1,131 @@
+<!--
+  Asset ID: header-2069
+  Name: [Header Navigation]
+  Category: Header
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation
+  Tags: mobile-responsive, sticky-bar, logo, top-bar
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --bg-top: #000000;
+      --text-top: #ffffff;
+      --bg-main: #ffffff;
+      --text-main: #001722;
+      --border-color: #c4bfb6;
+      --primary: #f26924;
+      font-family: 'futura-pt', system-ui, -apple-system, sans-serif;
+      width: 100%;
+      display: block;
+    }
+    .comp-header-nav .top-bar {
+      background-color: var(--bg-top);
+      color: var(--text-top);
+      padding: 12px 24px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .comp-header-nav .top-bar svg {
+      width: 16px;
+      height: 16px;
+      margin-right: 8px;
+      fill: currentColor;
+    }
+    .comp-header-nav .main-nav {
+      background-color: var(--bg-main);
+      padding: 24px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .comp-header-nav .logo {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+    }
+    .comp-header-nav .logo-mark {
+      display: flex;
+    }
+    .comp-header-nav .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .comp-header-nav .logo-text-main {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--text-main);
+    }
+    .comp-header-nav .logo-text-sub {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 5px;
+      color: var(--text-main);
+      text-transform: uppercase;
+      margin-top: 6px;
+    }
+    .comp-header-nav .nav-links {
+      display: flex;
+      gap: 32px;
+    }
+    .comp-header-nav .nav-link {
+      font-weight: 600;
+      font-size: 16px;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+    @media (max-width: 768px) {
+      .comp-header-nav .main-nav {
+        padding: 16px 24px;
+      }
+      .comp-header-nav .logo-text-main {
+        font-size: 24px;
+      }
+      .comp-header-nav .logo-text-sub {
+        font-size: 9px;
+      }
+      .comp-header-nav .nav-links {
+        display: none;
+      }
+    }
+  </style>
+  <div class="top-bar">
+    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+    <span>Where to buy</span>
+  </div>
+  <div class="main-nav">
+    <a href="#" class="logo">
+      <div class="logo-mark">
+        <svg width="64" height="32" viewBox="0 0 64 32">
+          <polygon points="0,32 18,0 18,32" fill="#001722" />
+          <polygon points="22,0 64,32 22,32" fill="#f26924" />
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-text-main">ANDERSEN WINDOWS</span>
+        <span class="logo-text-sub">WINDOWS & DOORS</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#" class="nav-link">Windows & Doors</a>
+    </div>
+  </div>
+</div>

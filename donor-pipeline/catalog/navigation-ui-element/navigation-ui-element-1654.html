@@ -1,0 +1,77 @@
+<!--
+  Asset ID: navigation-ui-element-1654
+  Name: Back Navigation Button
+  Category: Navigation UI Element
+  Vertical: Solar Panel Installation
+  Position: Typically top-left of a container, modal, or page header
+  Conversion: navigation, user-flow-control
+  Tags: icon-button, circular-button, back-arrow, micro-interaction
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #2e46b9` (Icon color), `--color-accent: #eaecf4` (Button background), `--color-neutral-700: #dfe1eb` (Hover state background)
+  - Spacing/Sizing: `48px` (Button diameter), `24px` (Icon size)
+  - Border Radius: `50%` (Circular shape)
+  ---
+  ## Page: Button-Outline-Md-1.Png
+-->
+
+<div class="comp-back-navigation-button">
+  <style>
+    .comp-back-navigation-button {
+      /* Design Tokens */
+      --color-primary: #2e46b9;
+      --color-accent: #eaecf4;
+      --color-accent-hover: #dfe1eb;
+      --btn-size: 48px;
+      --icon-size: 24px;
+      
+      display: inline-block;
+    }
+
+    .comp-back-navigation-button .back-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--btn-size);
+      height: var(--btn-size);
+      border-radius: 50%;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+      outline: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .comp-back-navigation-button .back-btn:hover {
+      background-color: var(--color-accent-hover);
+    }
+
+    .comp-back-navigation-button .back-btn:active {
+      transform: scale(0.95);
+    }
+
+    .comp-back-navigation-button .back-btn:focus-visible {
+      box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--color-primary);
+    }
+
+    .comp-back-navigation-button .back-btn svg {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      display: block;
+    }
+  </style>
+  
+  <button class="back-btn" aria-label="Go back">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 12H4M4 12L10 18M4 12L10 6" />
+    </svg>
+  </button>
+</div>

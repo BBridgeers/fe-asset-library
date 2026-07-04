@@ -1,0 +1,130 @@
+<!--
+  Asset ID: header-1368
+  Name: Main Navigation
+  Category: Header
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: navigation
+  Tags: desktop-nav, top-bar, horizontal-menu
+  Reusability: high
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-color: #ffffff`, `--text-color: #3b3a3a`, `--hover-color: #6e2405`
+  - Typography: `font-family: 'Open Sans', sans-serif`, `font-size: 14px`, `font-weight: 600`
+  - Spacing: `gap: 33px`, `height: 64px`
+  ---
+  ## Page: Input.Png
+-->
+
+<div class="comp-main-navigation">
+  <style>
+    .comp-main-navigation {
+      /* Design Tokens */
+      --bg-color: #ffffff;
+      --text-color: #3b3a3a;
+      --hover-color: #6e2405;
+      --font-family: 'Open Sans', sans-serif;
+      --font-size: 14px;
+      --height: 64px;
+      
+      width: 100%;
+      height: var(--height);
+      background-color: var(--bg-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 20px;
+      box-sizing: border-box;
+      font-family: var(--font-family);
+      border-bottom: 1px solid #e7e7e7;
+    }
+
+    .comp-main-navigation__container {
+      width: 100%;
+      max-width: 1200px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .comp-main-navigation__list {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 33px; /* Using spacing-33 token approximation */
+      align-items: center;
+    }
+
+    .comp-main-navigation__item {
+      display: block;
+    }
+
+    .comp-main-navigation__link {
+      text-decoration: none;
+      color: var(--text-color);
+      font-size: var(--font-size);
+      font-weight: 600;
+      transition: color 0.2s ease-in-out;
+      white-space: nowrap;
+    }
+
+    .comp-main-navigation__link:hover,
+    .comp-main-navigation__link:focus {
+      color: var(--hover-color);
+      outline: none;
+    }
+
+    /* Mobile Responsive Fallback */
+    @media (max-width: 900px) {
+      .comp-main-navigation {
+        justify-content: flex-start;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none; /* Firefox */
+      }
+      
+      .comp-main-navigation::-webkit-scrollbar {
+        display: none; /* Chrome/Safari */
+      }
+
+      .comp-main-navigation__container {
+        justify-content: flex-start;
+      }
+
+      .comp-main-navigation__list {
+        gap: 20px;
+        padding-right: 20px; /* Prevent last item from hugging edge */
+      }
+    }
+  </style>
+
+  <nav class="comp-main-navigation__container" aria-label="Main Navigation">
+    <ul class="comp-main-navigation__list">
+      <li class="comp-main-navigation__item">
+        <a href="#" class="comp-main-navigation__link">Colors</a>
+      </li>
+      <li class="comp-main-navigation__item">
+        <a href="#" class="comp-main-navigation__link">Showroom</a>
+      </li>
+      <li class="comp-main-navigation__item">
+        <a href="#" class="comp-main-navigation__link">Systems</a>
+      </li>
+      <li class="comp-main-navigation__item">
+        <a href="#" class="comp-main-navigation__link">Resources</a>
+      </li>
+      <li class="comp-main-navigation__item">
+        <a href="#" class="comp-main-navigation__link">Find Licensed Contractors</a>
+      </li>
+      <li class="comp-main-navigation__item">
+        <a href="#" class="comp-main-navigation__link">About Us</a>
+      </li>
+      <li class="comp-main-navigation__item">
+        <a href="#" class="comp-main-navigation__link">Licensing</a>
+      </li>
+    </ul>
+  </nav>
+</div>

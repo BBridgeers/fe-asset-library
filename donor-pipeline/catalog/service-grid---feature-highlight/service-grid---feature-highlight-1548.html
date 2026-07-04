@@ -1,0 +1,153 @@
+<!--
+  Asset ID: service-grid---feature-highlight-1548
+  Name: Search Feature Section
+  Category: Service Grid / Feature Highlight
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: lead-gen, navigation
+  Tags: interactive-list, split-layout, call-to-action
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg-light: #ffffff`, `--bg-circle: #f7f7f7`, `--text-main: #000000`, `--text-gray: #4f4e4a`, `--btn-bg: #383733`
+  - Typography: `font-size: 36px`, `font-size: 16px`, `font-weight: 700`
+  - Shadows: `box-shadow: rgba(0, 0, 0, 0.08) 0px -4px 14px 0px`
+  - Radius: `border-radius: 50%`, `border-radius: 50px`, `border-radius: 6px`
+  ---
+-->
+
+<div class="comp-search-feature">
+  <style>
+    .comp-search-feature {
+      --bg-light: #ffffff;
+      --bg-circle: #f7f7f7;
+      --text-main: #000000;
+      --text-gray: #4f4e4a;
+      --text-muted: #d9d9d9;
+      --btn-bg: #383733;
+      --btn-text: #ffffff;
+      --font-main: 'Roboto', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-light);
+      padding: 80px 20px;
+      font-family: var(--font-main);
+      display: flex;
+      justify-content: center;
+    }
+    .comp-search-feature-inner {
+      max-width: 1140px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 60px;
+    }
+    .comp-search-left {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+    .comp-search-circle {
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      background-color: var(--bg-circle);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      position: relative;
+    }
+    .comp-search-item {
+      color: var(--text-muted);
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: capitalize;
+    }
+    .comp-search-item.active {
+      background-color: #ffffff;
+      color: var(--text-main);
+      padding: 12px 24px;
+      border-radius: 50px;
+      box-shadow: rgba(0, 0, 0, 0.08) 0px -4px 14px 0px, rgba(0, 0, 0, 0.1) 0px 3px 15px 0px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      z-index: 2;
+      transform: scale(1.05);
+    }
+    .comp-search-item.active svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--text-main);
+    }
+    .comp-search-item.active img {
+      height: 24px;
+      margin-left: 10px;
+    }
+    .comp-search-right {
+      flex: 1;
+    }
+    .comp-search-right h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 20px 0;
+      line-height: 1.2;
+    }
+    .comp-search-right p {
+      font-size: 16px;
+      color: var(--text-gray);
+      line-height: 1.6;
+      margin: 0 0 30px 0;
+    }
+    .comp-search-btn {
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      border: none;
+      padding: 15px 30px;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .comp-search-btn:hover {
+      background-color: #262522;
+    }
+    @media (max-width: 900px) {
+      .comp-search-feature-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+      .comp-search-right h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+  <div class="comp-search-feature-inner">
+    <div class="comp-search-left">
+      <div class="comp-search-circle">
+        <div class="comp-search-item">Mini Excavators</div>
+        <div class="comp-search-item">Dozers</div>
+        <div class="comp-search-item">Scissor Lifts</div>
+        <div class="comp-search-item active">
+          <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          Compact Track Loader
+          <img src="/images/compact-track-loader-thumb.png" alt="Track Loader">
+        </div>
+        <div class="comp-search-item">Wheel Loaders</div>
+        <div class="comp-search-item">Tractors</div>
+        <div class="comp-search-item">Telehandlers</div>
+      </div>
+    </div>
+    <div class="comp-search-right">
+      <h2>Find the Construction Equipment You Need</h2>
+      <p>As the largest online marketplace for heavy equipment rentals, EQUIPCO helps hundreds of thousands of contractors find the equipment they need from national and regional rental companies. Search for equipment, compare prices, and book online with just one credit account.</p>
+      <button class="comp-search-btn">Start Searching</button>
+    </div>
+  </div>
+</div>

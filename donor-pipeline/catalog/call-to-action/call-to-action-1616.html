@@ -1,0 +1,90 @@
+<!--
+  Asset ID: call-to-action-1616
+  Name: [B2B Call to Action]
+  Category: Call to Action
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: lead-gen
+  Tags: centered-text, outline-button
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-b2b-cta">
+  <style>
+    .comp-b2b-cta {
+      --bg-white: #ffffff;
+      --text-dark: #383733;
+      --text-muted: #4f4e4a;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-white);
+      padding: 64px 24px;
+      font-family: var(--font-sans);
+      text-align: center;
+      border-top: 1px solid #e8e8e8;
+    }
+
+    .comp-b2b-cta__container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .comp-b2b-cta__title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 16px 0;
+    }
+
+    .comp-b2b-cta__desc {
+      font-size: 16px;
+      color: var(--text-muted);
+      margin: 0 0 32px 0;
+      line-height: 1.6;
+    }
+
+    .comp-b2b-cta__btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      border: 2px solid var(--text-dark);
+      color: var(--text-dark);
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .comp-b2b-cta__btn:hover {
+      background-color: var(--text-dark);
+      color: var(--bg-white);
+    }
+
+    .comp-b2b-cta__btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+  </style>
+
+  <div class="comp-b2b-cta__container">
+    <h2 class="comp-b2b-cta__title">DOZR for Equipment Rental Companies</h2>
+    <p class="comp-b2b-cta__desc">From ERP integration to eCommerce websites to easy order management, DOZR is bringing first-of-their-kind solutions to heavy equipment rental companies.</p>
+    <a href="#" class="comp-b2b-cta__btn">
+      Read more
+      <svg viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+    </a>
+  </div>
+</div>

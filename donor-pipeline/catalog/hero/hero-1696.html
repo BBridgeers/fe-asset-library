@@ -1,0 +1,209 @@
+<!--
+  Asset ID: hero-1696
+  Name: Hero Section
+  Category: Hero
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: lead-gen
+  Tags: mobile-responsive, form-input, video-thumbnail
+  Reusability: low
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-stories">
+  <style>
+    .comp-hero-stories {
+      --primary: #2e46b9;
+      --text-main: #222633;
+      --text-muted: #646776;
+      --bg-color: #ffffff;
+      --border-color: #dfe1eb;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      padding: 64px 20px;
+      color: var(--text-main);
+    }
+    .comp-hero-stories__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+    .comp-hero-stories__content {
+      flex: 1;
+    }
+    .comp-hero-stories__title {
+      font-size: 48px;
+      font-weight: 500;
+      line-height: 1.1;
+      margin-bottom: 24px;
+      color: var(--text-main);
+    }
+    .comp-hero-stories__desc {
+      font-size: 18px;
+      line-height: 1.5;
+      margin-bottom: 32px;
+      color: var(--text-main);
+    }
+    .comp-hero-stories__form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .comp-hero-stories__input-group {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .comp-hero-stories__input-icon {
+      position: absolute;
+      left: 16px;
+      width: 20px;
+      height: 20px;
+      fill: var(--text-muted);
+    }
+    .comp-hero-stories__input {
+      width: 100%;
+      padding: 16px 16px 16px 48px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+    }
+    .comp-hero-stories__input:focus {
+      border-color: var(--primary);
+    }
+    .comp-hero-stories__button {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 16px 32px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color 0.2s;
+    }
+    .comp-hero-stories__button:hover {
+      background-color: #1d3297;
+    }
+    .comp-hero-stories__security {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    .comp-hero-stories__security svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+    .comp-hero-stories__security a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .comp-hero-stories__media {
+      flex: 1;
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .comp-hero-stories__image {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      aspect-ratio: 16/9;
+    }
+    .comp-hero-stories__play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      background-color: rgba(34, 38, 51, 0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    .comp-hero-stories__play-btn:hover {
+      background-color: rgba(34, 38, 51, 1);
+    }
+    .comp-hero-stories__play-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: #ffffff;
+      margin-left: 4px;
+    }
+    .comp-hero-stories__media-text {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      color: #ffffff;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.1;
+      max-width: 200px;
+    }
+
+    @media (min-width: 768px) {
+      .comp-hero-stories__container {
+        flex-direction: row;
+        align-items: center;
+      }
+      .comp-hero-stories__form {
+        flex-direction: row;
+      }
+      .comp-hero-stories__input-group {
+        flex: 1;
+      }
+      .comp-hero-stories__button {
+        width: auto;
+      }
+    }
+  </style>
+  <div class="comp-hero-stories__container">
+    <div class="comp-hero-stories__content">
+      <h1 class="comp-hero-stories__title">Homeowner happiness stories</h1>
+      <p class="comp-hero-stories__desc">EnergySage has empowered over 60,000 homeowners to confidently electrify their homes. But don't just take our word for it—hear directly from those who've trusted EnergySage to guide them along the way.</p>
+      <div class="comp-hero-stories__form">
+        <div class="comp-hero-stories__input-group">
+          <svg class="comp-hero-stories__input-icon" viewBox="0 0 24 24">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+          <input type="text" class="comp-hero-stories__input" placeholder="02108" aria-label="Zip code">
+        </div>
+        <button class="comp-hero-stories__button">Start your journey</button>
+      </div>
+      <div class="comp-hero-stories__security">
+        <svg viewBox="0 0 24 24">
+          <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+        </svg>
+        <span>Your information is safe with us. <a href="#">Privacy Policy</a></span>
+      </div>
+    </div>
+    <div class="comp-hero-stories__media">
+      <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=800" alt="Happy homeowner" class="comp-hero-stories__image">
+      <div class="comp-hero-stories__media-text">HOMEOWNER HAPPINESS STORIES</div>
+      <div class="comp-hero-stories__play-btn" aria-label="Play video">
+        <svg viewBox="0 0 24 24">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>

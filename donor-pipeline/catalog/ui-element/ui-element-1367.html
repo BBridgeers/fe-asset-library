@@ -1,0 +1,126 @@
+<!--
+  Asset ID: ui-element-1367
+  Name: Slider Next Button
+  Category: UI Element
+  Vertical: Concrete Contractors
+  Position: Overlay (mid-page)
+  Conversion: Navigation
+  Tags: button, slider-arrow, carousel-control, next-button, overlay
+  Reusability: High
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-slider-next-button">
+  <style>
+    .comp-slider-next-button {
+      /* Design Tokens */
+      --color-primary: #6e2405;
+      --color-secondary: #23527c;
+      --color-neutral-50: #3b3a3a;
+      --color-neutral-100: #000000;
+      --color-neutral-200: #ffffff;
+      --color-neutral-300: #4c4c4c;
+      --color-neutral-400: #808080;
+      --color-neutral-500: #767769;
+      --color-neutral-600: #dad8c6;
+      --color-neutral-700: #cbcbcb;
+      --color-neutral-800: #555555;
+      --color-neutral-900: #e7e7e7;
+      
+      --font-sans: 'Open Sans', sans-serif;
+      
+      /* Component specific variables */
+      --arrow-size: 60px;
+      --arrow-thickness: 8px;
+
+      /* Contextual wrapper to demonstrate the overlay effect seen in the screenshot */
+      position: relative;
+      width: 100%;
+      max-width: 300px;
+      height: 300px;
+      background-color: var(--color-neutral-500);
+      background-image: linear-gradient(135deg, var(--color-neutral-600) 0%, var(--color-neutral-500) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 20px;
+      overflow: hidden;
+      font-family: var(--font-sans);
+    }
+
+    /* Simulated background texture/depth from the screenshot */
+    .comp-slider-next-button::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: 
+        linear-gradient(90deg, rgba(0,0,0,0.1) 0%, transparent 100%),
+        repeating-linear-gradient(
+          45deg,
+          transparent,
+          transparent 40px,
+          rgba(0,0,0,0.05) 40px,
+          rgba(0,0,0,0.05) 80px
+        );
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .comp-slider-next-button .nav-button {
+      position: relative;
+      z-index: 2;
+      background: transparent;
+      border: none;
+      padding: 15px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      opacity: 0.9;
+    }
+
+    .comp-slider-next-button .nav-button:hover {
+      opacity: 1;
+      transform: translateX(3px);
+    }
+
+    .comp-slider-next-button .nav-button:focus {
+      outline: 2px solid var(--color-secondary);
+      outline-offset: 4px;
+    }
+
+    /* Reconstructing the thick, sharp chevron using CSS borders for exact geometric matching */
+    .comp-slider-next-button .chevron-right {
+      display: inline-block;
+      width: var(--arrow-size);
+      height: var(--arrow-size);
+      border-top: var(--arrow-thickness) solid var(--color-neutral-200);
+      border-right: var(--arrow-thickness) solid var(--color-neutral-200);
+      transform: rotate(45deg);
+      /* Slight shadow to match the depth seen in the original image */
+      box-shadow: 2px -2px 4px rgba(0,0,0,0.1);
+    }
+
+    @media (max-width: 768px) {
+      .comp-slider-next-button {
+        height: 200px;
+      }
+      .comp-slider-next-button .chevron-right {
+        width: 40px;
+        height: 40px;
+        border-width: 6px;
+      }
+    }
+  </style>
+
+  <button class="nav-button" aria-label="Next Slide" type="button">
+    <span class="chevron-right"></span>
+  </button>
+</div>

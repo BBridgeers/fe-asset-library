@@ -1,0 +1,96 @@
+<!--
+  Asset ID: contact-form,-location-info-2051
+  Name: [Contact Form Section]
+  Category: Contact Form, Location Info
+  Vertical: Deck & Patio Builders
+  Position: mid page
+  Conversion: lead-gen, direct-response
+  Tags: two-column, form-validation, recaptcha, address-block
+  Reusability: high
+  Source Donor: trex-com
+  Sanitization Passed: True
+  Text Substitutions: 5
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="bg-[#ecede8] w-full px-8 py-16 font-sans">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16">
+    
+    <!-- Left Column: Headquarters Info -->
+    <div>
+      <h2 class="text-[32px] font-light mb-6 uppercase tracking-wider text-[#333333]">Trex HEADQUARTERS</h2>
+      <div class="text-[16px] text-[#555555] space-y-4 mb-8">
+        <p>2500 Trex Way, Local, CA 00000 USA</p>
+        <p>Phone: (555) 000-0000</p>
+      </div>
+      <button class="bg-[#00493d] text-white px-8 py-3 font-semibold text-[16px] hover:bg-opacity-90 transition-colors">
+        Questions? Read our FAQ
+      </button>
+    </div>
+    
+    <!-- Right Column: Contact Form -->
+    <div>
+      <h3 class="text-[24px] font-bold mb-2 text-[#333333]">Get in Touch</h3>
+      <p class="text-[14px] text-[#666666] mb-6">*Required Fields</p>
+      
+      <form class="space-y-5">
+        <div>
+          <label class="block text-[16px] text-[#333333] mb-1">Contact Name*</label>
+          <input type="text" placeholder="Enter contact name" class="w-full border border-gray-400 bg-transparent p-3 text-[16px] focus:outline-none focus:border-[#00493d]">
+        </div>
+        
+        <div>
+          <label class="block text-[16px] text-[#333333] mb-1">Email*</label>
+          <input type="email" placeholder="Enter contact email" class="w-full border border-gray-400 bg-transparent p-3 text-[16px] focus:outline-none focus:border-[#00493d]">
+        </div>
+        
+        <div>
+          <label class="block text-[16px] text-[#333333] mb-1">Phone*</label>
+          <input type="tel" placeholder="Enter contact phone number" class="w-full border border-gray-400 bg-transparent p-3 text-[16px] focus:outline-none focus:border-[#00493d]">
+        </div>
+        
+        <div>
+          <label class="block text-[16px] text-[#333333] mb-1">Case Reason*</label>
+          <div class="relative">
+            <select class="w-full border border-gray-400 bg-transparent p-3 text-[16px] focus:outline-none focus:border-[#00493d] appearance-none">
+              <option>--None--</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-600">
+              <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+            </div>
+          </div>
+        </div>
+        
+        <div>
+          <label class="block text-[16px] text-[#333333] mb-1">Questions / Comments*</label>
+          <textarea placeholder="Enter any questions or comments" rows="4" class="w-full border border-gray-400 bg-transparent p-3 text-[16px] focus:outline-none focus:border-[#00493d]"></textarea>
+        </div>
+        
+        <!-- reCAPTCHA Placeholder -->
+        <div class="border border-gray-300 bg-[#f8f8f8] p-4 flex items-center justify-between w-[300px] shadow-sm">
+          <div class="flex items-center gap-3">
+            <div class="w-7 h-7 border-2 border-gray-300 bg-white rounded-sm flex items-center justify-center cursor-pointer hover:border-gray-400"></div>
+            <span class="text-[14px] text-[#333333]">I'm not a robot</span>
+          </div>
+          <div class="flex flex-col items-center">
+            <img src="https://www.gstatic.com/recaptcha/api2/logo_48.png" alt="reCAPTCHA" class="w-8 opacity-80">
+            <span class="text-[10px] text-gray-500 mt-1">Privacy - Terms</span>
+          </div>
+        </div>
+        
+        <p class="text-[14px] text-[#666666] mt-6 leading-relaxed">
+          By submitting this form you agree to our <a href="#" class="underline hover:text-[#00493d]">Privacy Policy</a> and acknowledge that you have read Trex's <a href="#" class="underline hover:text-[#00493d]">Terms of Use</a>.
+        </p>
+        
+        <!-- Submit button is partially obscured in screenshot, adding a standard one -->
+        <button type="submit" class="bg-[#00493d] text-white px-10 py-3 font-semibold text-[16px] hover:bg-opacity-90 transition-colors mt-4">
+          Submit
+        </button>
+      </form>
+    </div>
+    
+  </div>
+</div>

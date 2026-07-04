@@ -1,0 +1,123 @@
+<!--
+  Asset ID: stats-grid-1725
+  Name: Clean Energy Future Section
+  Category: Stats Grid
+  Vertical: Solar Panel Installation
+  Position: lower mid page
+  Conversion: credibility, education
+  Tags: dark-theme, grid, stats
+  Reusability: medium
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-clean-energy-future">
+  <style>
+    .comp-clean-energy-future {
+      --bg-dark: #2e3b84; /* Matching the reviews section dark blue */
+      --text-light: #ffffff;
+      --text-main: #222633;
+      --text-muted: #555555;
+      --link-color: #2e46b9;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-dark);
+      padding: 48px 24px;
+      color: var(--text-light);
+    }
+    .comp-clean-energy-future h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin: 0 0 24px;
+    }
+    .comp-clean-energy-future .stats-card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 32px 24px;
+      color: var(--text-main);
+    }
+    .comp-clean-energy-future .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+    @media (min-width: 600px) {
+      .comp-clean-energy-future .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+      .comp-clean-energy-future .stat-item:nth-child(odd) {
+        border-right: 1px solid #eaecf4;
+        padding-right: 16px;
+      }
+    }
+    .comp-clean-energy-future .stat-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .comp-clean-energy-future .stat-value {
+      font-size: 24px;
+      font-weight: 600;
+    }
+    .comp-clean-energy-future .stat-label {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+    .comp-clean-energy-future .disclaimer {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+    .comp-clean-energy-future .link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--link-color);
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
+    }
+    .comp-clean-energy-future .link svg {
+      width: 16px;
+      height: 16px;
+    }
+  </style>
+  
+  <h2>Building our clean energy future</h2>
+  
+  <div class="stats-card">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-value">763 GWh</span>
+        <span class="stat-label">Of electricity produced every year</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">24 million+</span>
+        <span class="stat-label">Equivalent number of trees planted*</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">3 million+</span>
+        <span class="stat-label">Equivalent gas cars removed *</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">13 million+</span>
+        <span class="stat-label">Tons of offset CO2 emissions*</span>
+      </div>
+    </div>
+    
+    <div class="disclaimer">*based on 25-year environmental offset estimates</div>
+    
+    <a href="#" class="link">
+      Our mission and values
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</div>

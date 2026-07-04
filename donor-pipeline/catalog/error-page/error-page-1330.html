@@ -1,0 +1,51 @@
+<!--
+  Asset ID: error-page-1330
+  Name: Error Message
+  Category: Error Page
+  Vertical: Emergency Tree Removal
+  Position: above fold
+  Conversion: system-status
+  Tags: error-page, system-message, plain-text
+  Reusability: low
+  Source Donor: aspengrove-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-bg: #ffffff`, `--color-text: #000000`
+  - Typography: `--font-body: 'Times New Roman'`, `--font-size-base: 16px`, `font-weight: 700`
+  - Spacing: `padding: 16px 20px`
+  ---
+  ## Page: Wide-Dark.Png
+-->
+
+<div class="comp-error-message">
+  <style>
+    .comp-error-message {
+      /* Design Tokens */
+      --color-bg: #ffffff;
+      --color-text: #000000;
+      --font-body: 'Times New Roman', Times, serif;
+      --font-size-base: 16px;
+      
+      /* Component Styles */
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      min-height: 100vh;
+      width: 100%;
+      box-sizing: border-box;
+      padding: 16px 20px; /* Matches the slight offset in the screenshot */
+    }
+
+    .comp-error-message .error-text {
+      margin: 0;
+      font-size: var(--font-size-base);
+      font-weight: 700; /* Bold text as seen in screenshot */
+      line-height: 1.2;
+    }
+  </style>
+  
+  <p class="error-text">Error. Page cannot be displayed. Please contact your service provider for more details.</p>
+</div>

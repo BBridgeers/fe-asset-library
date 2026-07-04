@@ -1,0 +1,158 @@
+<!--
+  Asset ID: header-2077
+  Name: Main Navigation
+  Category: Header
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation, lead-gen
+  Tags: main-nav, sticky-header, logo, cta-button
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-main-nav">
+  <style>
+    .comp-main-nav {
+      --bg: #ffffff;
+      --text: #000000;
+      --primary: #f26924;
+      --border: #e5e5e5;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      border-bottom: 1px solid var(--border);
+      font-family: var(--font-sans);
+      position: relative;
+      z-index: 100;
+    }
+    .comp-main-nav .inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px;
+    }
+    .comp-main-nav .logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 20px;
+      gap: 8px;
+    }
+    .comp-main-nav .logo-icon {
+      width: 32px;
+      height: 32px;
+      background-color: var(--primary);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+    }
+    .comp-main-nav .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    .comp-main-nav .nav-link {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .comp-main-nav .nav-link:hover {
+      color: var(--primary);
+    }
+    .comp-main-nav .actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .comp-main-nav .btn-quote {
+      border: 2px solid var(--primary);
+      color: var(--text);
+      background: transparent;
+      padding: 8px 20px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .comp-main-nav .btn-quote:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+    .comp-main-nav .btn-search {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .comp-main-nav .btn-search svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--text);
+    }
+    .comp-main-nav .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .comp-main-nav .mobile-menu-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--text);
+    }
+    @media (max-width: 1024px) {
+      .comp-main-nav .nav-links {
+        display: none;
+      }
+      .comp-main-nav .mobile-menu-btn {
+        display: block;
+      }
+    }
+    @media (max-width: 600px) {
+      .comp-main-nav .btn-quote {
+        display: none;
+      }
+    }
+  </style>
+  <div class="inner">
+    <a href="#" class="logo">
+      <div class="logo-icon"></div>
+      <div>
+        <div style="line-height: 1; letter-spacing: 1px;">ANDERSEN WINDOWS</div>
+        <div style="font-size: 10px; font-weight: 400; letter-spacing: 2px; color: #686869;">WINDOWS & DOORS</div>
+      </div>
+    </a>
+    
+    <nav class="nav-links">
+      <a href="#" class="nav-link">Windows & Doors</a>
+      <a href="#" class="nav-link">Inspiration</a>
+      <a href="#" class="nav-link">Parts & Product Support</a>
+      <a href="#" class="nav-link">Technical Documents</a>
+      <a href="#" class="nav-link">For Professionals</a>
+    </nav>
+
+    <div class="actions">
+      <a href="#" class="btn-quote">Request A Quote</a>
+      <button class="btn-search" aria-label="Search">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+      <button class="mobile-menu-btn" aria-label="Menu">
+        <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>

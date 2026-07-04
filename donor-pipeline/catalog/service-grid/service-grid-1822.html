@@ -1,0 +1,114 @@
+<!--
+  Asset ID: service-grid-1822
+  Name: Service Grid
+  Category: Service Grid
+  Vertical: Pest Control
+  Position: mid page
+  Conversion: education, navigation
+  Tags: 2-column, service-cards
+  Reusability: high
+  Source Donor: greenhow-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-service-grid">
+  <style>
+    .comp-service-grid {
+      --primary: #719430;
+      --text-dark: #101709;
+      --text-gray: #686868;
+      --border-color: #e1e1e1;
+      --font-sans: 'Open Sans', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      padding: 0 20px 60px;
+      background-color: #ffffff;
+    }
+
+    .comp-service-grid__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 60px 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .comp-service-grid__item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .comp-service-grid__title {
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .comp-service-grid__subtitle {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    .comp-service-grid__text {
+      font-size: 16px;
+      color: var(--text-gray);
+      line-height: 1.8;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+
+    .comp-service-grid__link {
+      font-size: 14px;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.3s ease;
+    }
+
+    .comp-service-grid__link:hover {
+      opacity: 0.8;
+    }
+
+    @media (min-width: 768px) {
+      .comp-service-grid__container {
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+      }
+    }
+  </style>
+
+  <div class="comp-service-grid__container">
+    <div class="comp-service-grid__item">
+      <h3 class="comp-service-grid__title">Pest Control Services</h3>
+      <h4 class="comp-service-grid__subtitle">Comprehensive Pest and Exterminator Services Based in Newton, Plymouth, and Hyannis, MA</h4>
+      <p class="comp-service-grid__text">
+        Our business depends on solving your pest problems efficiently, effectively, and with the least risk to anything except the target pest. We have been a leader in Integrated Pest Management, the combination of different techniques & strategies to control pests, since we started.
+      </p>
+      <a href="#" class="comp-service-grid__link">Learn More</a>
+    </div>
+
+    <div class="comp-service-grid__item">
+      <h3 class="comp-service-grid__title">Lawn and Plant Health Care</h3>
+      <h4 class="comp-service-grid__subtitle">Comprehensive Lawn Fertility Services Based in Newton, MA</h4>
+      <p class="comp-service-grid__text">
+        We offer customized lawn and plant health care programs tailored to your specific needs. Starting with a site analysis and soil test, we determine what your soil requires for a lush, productive lawns and ornamental plants. You provide sunlight and water, and we handle the rest.
+      </p>
+      <a href="#" class="comp-service-grid__link">Learn More</a>
+    </div>
+  </div>
+</div>

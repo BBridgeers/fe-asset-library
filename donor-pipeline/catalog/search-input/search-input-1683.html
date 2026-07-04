@@ -1,0 +1,1153 @@
+<!--
+  Asset ID: search-input-1683
+  Name: Location Search Input
+  Category: Search Input
+  Vertical: Solar Panel Installation
+  Position: Unknown (likely hero or header)
+  Conversion: lead-gen, navigation
+  Tags: input, search, location, form-element
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--text-color: #2e46b9` (Primary Blue), `--bg-color: #c6c6c6` (Visual Match), `--border-color: #000000`
+  - Typography: `font-family: 'Plus Jakarta Sans'`, `font-size: 16px`
+  - Spacing: `padding: 14px 16px`
+  - Border Radius: `4px 0 0 4px` (Approximated from visual)
+  ---
+  ## Page: Mobile-Dark.Png
+  ```html
+  <div class="comp-header">
+    <style>
+      .comp-header {
+        --bg: #ffffff;
+        --icon-color: #ff9d51;
+        --border-color: #eaecf4;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--bg);
+        border-bottom: 1px solid var(--border-color);
+        padding: 16px 20px;
+        display: flex;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+      .comp-header__menu-btn {
+        background: none;
+        border: none;
+        padding: 8px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: -8px;
+      }
+      .comp-header__menu-icon {
+        width: 24px;
+        height: 24px;
+        fill: #222633;
+      }
+      .comp-header__logo-container {
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+        padding-right: 24px; /* offset for menu btn to center logo */
+      }
+      .comp-header__logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 700;
+        font-size: 20px;
+        color: #1b1763;
+        text-decoration: none;
+      }
+      .comp-header__logo-icon {
+        width: 24px;
+        height: 24px;
+        fill: var(--icon-color);
+      }
+    </style>
+    <button class="comp-header__menu-btn" aria-label="Open navigation menu">
+      <svg class="comp-header__menu-icon" viewBox="0 0 24 24">
+        <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+      </svg>
+    </button>
+    <div class="comp-header__logo-container">
+      <a href="#" class="comp-header__logo">
+        <svg class="comp-header__logo-icon" viewBox="0 0 24 24">
+          <path d="M12 2L2 22h20L12 2zm0 4.5l6.5 13h-13L12 6.5z"/>
+          <path d="M12 10l-3 6h6l-3-6z" fill="#ff9d51"/>
+        </svg>
+        [Company Name]
+      </a>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-hero">
+    <style>
+      .comp-hero {
+        --bg: #ffffff;
+        --text-dark: #222633;
+        --text-light: #ffffff;
+        --primary: #2e46b9;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--bg);
+        padding: 40px 20px 24px;
+        text-align: center;
+      }
+      .comp-hero__title {
+        font-size: 30px;
+        font-weight: 600;
+        color: var(--text-dark);
+        line-height: 1.2;
+        margin: 0 0 32px 0;
+      }
+      .comp-hero__carousel {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 16px;
+        margin: 0 -20px;
+        padding-left: 20px;
+        padding-right: 20px;
+        scrollbar-width: none; /* Firefox */
+      }
+      .comp-hero__carousel::-webkit-scrollbar {
+        display: none; /* Chrome/Safari */
+      }
+      .comp-hero__card {
+        flex: 0 0 90%;
+        scroll-snap-align: center;
+        position: relative;
+        border-radius: 16px;
+        overflow: hidden;
+        aspect-ratio: 3/4;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        text-align: left;
+        background-color: #e0e0e0; /* fallback */
+      }
+      .comp-hero__card-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+      }
+      .comp-hero__card-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, rgba(0,0,0,0) 30%, rgba(0,0,0,0.8) 100%);
+        z-index: 2;
+      }
+      .comp-hero__card-content {
+        position: relative;
+        z-index: 3;
+        padding: 24px;
+      }
+      .comp-hero__card-title {
+        font-size: 24px;
+        font-weight: 600;
+        color: var(--text-light);
+        margin: 0 0 12px 0;
+        line-height: 1.2;
+      }
+      .comp-hero__card-desc {
+        font-size: 16px;
+        color: var(--text-light);
+        margin: 0 0 24px 0;
+        line-height: 1.4;
+      }
+      .comp-hero__btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--primary);
+        color: var(--text-light);
+        font-weight: 600;
+        font-size: 16px;
+        padding: 14px 24px;
+        border-radius: 50px;
+        text-decoration: none;
+        width: 100%;
+        border: none;
+        cursor: pointer;
+      }
+      .comp-hero__btn svg {
+        margin-left: 8px;
+        width: 16px;
+        height: 16px;
+        fill: currentColor;
+      }
+      .comp-hero__pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        margin-top: 16px;
+      }
+      .comp-hero__nav-btn {
+        background: #eaecf4;
+        border: none;
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        color: var(--primary);
+      }
+      .comp-hero__nav-btn svg {
+        width: 16px;
+        height: 16px;
+        fill: currentColor;
+      }
+      .comp-hero__dots {
+        display: flex;
+        gap: 6px;
+      }
+      .comp-hero__dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: #c8dfff;
+      }
+      .comp-hero__dot--active {
+        background-color: var(--primary);
+      }
+    </style>
+    <h1 class="comp-hero__title">Power your home, your way</h1>
+    <div class="comp-hero__carousel">
+      <!-- Partial previous card hint -->
+      <div class="comp-hero__card" style="flex: 0 0 10%; opacity: 0.5;">
+        <img src="/images/hero-solar-partial.jpg" alt="" class="comp-hero__card-img" style="object-position: right;">
+      </div>
+      <!-- Main visible card -->
+      <div class="comp-hero__card">
+        <img src="/images/hero-battery.jpg" alt="Home battery system on a wall" class="comp-hero__card-img">
+        <div class="comp-hero__card-overlay"></div>
+        <div class="comp-hero__card-content">
+          <h2 class="comp-hero__card-title">Backup power for when it matters most.</h2>
+          <p class="comp-hero__card-desc">Store energy and keep your home running during outages.</p>
+          <a href="#" class="comp-hero__btn">
+            Get started
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </a>
+        </div>
+      </div>
+      <!-- Partial next card hint -->
+      <div class="comp-hero__card" style="flex: 0 0 10%; opacity: 0.5;">
+        <img src="/images/hero-ev-partial.jpg" alt="" class="comp-hero__card-img" style="object-position: left;">
+      </div>
+    </div>
+    <div class="comp-hero__pagination">
+      <button class="comp-hero__nav-btn" aria-label="Previous">
+        <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </button>
+      <div class="comp-hero__dots">
+        <div class="comp-hero__dot"></div>
+        <div class="comp-hero__dot comp-hero__dot--active"></div>
+        <div class="comp-hero__dot"></div>
+        <div class="comp-hero__dot"></div>
+        <div class="comp-hero__dot"></div>
+      </div>
+      <button class="comp-hero__nav-btn" aria-label="Next">
+        <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </button>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-service-solar">
+    <style>
+      .comp-service-solar {
+        --bg: #ffffff;
+        --text-dark: #222633;
+        --primary: #2e46b9;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--bg);
+        padding: 48px 20px;
+      }
+      .comp-service-solar__title {
+        font-size: 24px;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin: 0 0 16px 0;
+        line-height: 1.3;
+      }
+      .comp-service-solar__desc {
+        font-size: 16px;
+        color: var(--text-dark);
+        line-height: 1.5;
+        margin: 0 0 24px 0;
+      }
+      .comp-service-solar__video-wrapper {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 24px;
+        aspect-ratio: 16/9;
+        background-color: #eaecf4;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+      .comp-service-solar__video-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .comp-service-solar__play-btn {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 64px;
+        height: 64px;
+        background-color: rgba(34, 38, 51, 0.7);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        border: none;
+      }
+      .comp-service-solar__play-icon {
+        width: 24px;
+        height: 24px;
+        fill: #ffffff;
+        margin-left: 4px; /* optical alignment */
+      }
+      .comp-service-solar__btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        background-color: var(--primary);
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 16px;
+        padding: 16px 24px;
+        border-radius: 50px;
+        text-decoration: none;
+        border: none;
+      }
+    </style>
+    <h2 class="comp-service-solar__title">Simplify your solar shopping experience</h2>
+    <p class="comp-service-solar__desc">[Company Name] is the nation's most trusted solar marketplace—connecting homeowners with pre-screened, certified installers. Compare quotes, explore financing options, and choose the right solar installer in your area.</p>
+    <div class="comp-service-solar__video-wrapper">
+      <img src="/images/video-thumb-solar.jpg" alt="Woman looking at solar quotes on laptop" class="comp-service-solar__video-img">
+      <button class="comp-service-solar__play-btn" aria-label="Play video">
+        <svg class="comp-service-solar__play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+    <a href="#" class="comp-service-solar__btn">Learn more about solar</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-service-ev">
+    <style>
+      .comp-service-ev {
+        --bg: #1b1763;
+        --text-light: #ffffff;
+        --secondary: #ff9d51;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--bg);
+        padding: 48px 20px;
+        color: var(--text-light);
+      }
+      .comp-service-ev__title {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0 0 16px 0;
+        line-height: 1.3;
+      }
+      .comp-service-ev__desc {
+        font-size: 16px;
+        line-height: 1.5;
+        margin: 0 0 24px 0;
+      }
+      .comp-service-ev__video-wrapper {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 24px;
+        aspect-ratio: 16/9;
+        background-color: #222633;
+      }
+      .comp-service-ev__video-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .comp-service-ev__play-btn {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 64px;
+        height: 64px;
+        background-color: rgba(34, 38, 51, 0.7);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        border: none;
+      }
+      .comp-service-ev__play-icon {
+        width: 24px;
+        height: 24px;
+        fill: #ffffff;
+        margin-left: 4px;
+      }
+      .comp-service-ev__btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        background-color: var(--secondary);
+        color: #222633;
+        font-weight: 600;
+        font-size: 16px;
+        padding: 16px 24px;
+        border-radius: 50px;
+        text-decoration: none;
+        border: none;
+      }
+    </style>
+    <h2 class="comp-service-ev__title">Charge your EV—faster, safer, smarter—at home</h2>
+    <p class="comp-service-ev__desc">[Company Name] partners with [Partner Name]—North America's #1 EV Installer and the trusted EV charger installer for leading automakers like BMW, Ford, Audi, and more. Licensed, insured, and vetted electricians deliver expert service you can trust. Discover why [Company Name] and over 770,000 homeowners trust [Partner Name].</p>
+    <div class="comp-service-ev__video-wrapper">
+      <img src="/images/video-thumb-ev.jpg" alt="Person plugging in EV charger" class="comp-service-ev__video-img">
+      <button class="comp-service-ev__play-btn" aria-label="Play video">
+        <svg class="comp-service-ev__play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+    <a href="#" class="comp-service-ev__btn">Learn more about EV charging</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-service-heatpump">
+    <style>
+      .comp-service-heatpump {
+        --bg: #ffffff;
+        --text-dark: #222633;
+        --primary: #2e46b9;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--bg);
+        padding: 48px 20px;
+      }
+      .comp-service-heatpump__title {
+        font-size: 24px;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin: 0 0 16px 0;
+        line-height: 1.3;
+      }
+      .comp-service-heatpump__desc {
+        font-size: 16px;
+        color: var(--text-dark);
+        line-height: 1.5;
+        margin: 0 0 24px 0;
+      }
+      .comp-service-heatpump__video-wrapper {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 24px;
+        aspect-ratio: 16/9;
+        background-color: #eaecf4;
+      }
+      .comp-service-heatpump__video-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .comp-service-heatpump__play-btn {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 64px;
+        height: 64px;
+        background-color: rgba(34, 38, 51, 0.7);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        border: none;
+      }
+      .comp-service-heatpump__play-icon {
+        width: 24px;
+        height: 24px;
+        fill: #ffffff;
+        margin-left: 4px;
+      }
+      .comp-service-heatpump__btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        background-color: var(--primary);
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 16px;
+        padding: 16px 24px;
+        border-radius: 50px;
+        text-decoration: none;
+        border: none;
+      }
+    </style>
+    <h2 class="comp-service-heatpump__title">Switch to energy-efficient heat pumps</h2>
+    <p class="comp-service-heatpump__desc">Heat and cool your home with high-efficiency heat pumps to slash your energy bills and stay comfortable all year. [Company Name] connects homeowners with pre-screened, certified heat pump installers so you can easily compare your options and confidently make the switch.</p>
+    <div class="comp-service-heatpump__video-wrapper">
+      <img src="/images/video-thumb-heatpump.jpg" alt="Woman relaxing on couch with heat pump on wall" class="comp-service-heatpump__video-img">
+      <button class="comp-service-heatpump__play-btn" aria-label="Play video">
+        <svg class="comp-service-heatpump__play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+    <a href="#" class="comp-service-heatpump__btn">Learn more about heat pumps</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-reviews">
+    <style>
+      .comp-reviews {
+        --bg: #1b1763;
+        --text-light: #ffffff;
+        --text-dark: #222633;
+        --secondary: #ff9d51;
+        --card-bg: #ffffff;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--bg);
+        padding: 48px 20px;
+        text-align: center;
+        color: var(--text-light);
+      }
+      .comp-reviews__title {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0 0 24px 0;
+        line-height: 1.3;
+      }
+      .comp-reviews__rating-summary {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 32px;
+      }
+      .comp-reviews__rating-top {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 20px;
+        font-weight: 600;
+      }
+      .comp-reviews__stars {
+        display: flex;
+        gap: 4px;
+        color: var(--secondary);
+      }
+      .comp-reviews__star-icon {
+        width: 20px;
+        height: 20px;
+        fill: currentColor;
+      }
+      .comp-reviews__rating-text {
+        font-size: 16px;
+        font-weight: 400;
+      }
+      .comp-reviews__rating-text strong {
+        font-weight: 700;
+      }
+      .comp-reviews__carousel-container {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+      .comp-reviews__nav-btn {
+        background: none;
+        border: none;
+        color: var(--text-light);
+        padding: 8px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .comp-reviews__nav-icon {
+        width: 24px;
+        height: 24px;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .comp-reviews__card {
+        background-color: var(--card-bg);
+        color: var(--text-dark);
+        border-radius: 12px;
+        padding: 24px;
+        text-align: left;
+        flex-grow: 1;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+      .comp-reviews__card-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 4px;
+      }
+      .comp-reviews__author {
+        font-weight: 600;
+        font-size: 16px;
+      }
+      .comp-reviews__card-stars {
+        display: flex;
+        gap: 2px;
+        color: var(--secondary);
+      }
+      .comp-reviews__card-stars svg {
+        width: 14px;
+        height: 14px;
+        fill: currentColor;
+      }
+      .comp-reviews__verified {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 12px;
+        color: #646776;
+        margin-bottom: 16px;
+      }
+      .comp-reviews__verified-icon {
+        width: 14px;
+        height: 14px;
+        fill: #222633;
+      }
+      .comp-reviews__text {
+        font-size: 14px;
+        line-height: 1.5;
+        margin: 0 0 16px 0;
+      }
+      .comp-reviews__date {
+        font-size: 12px;
+        color: #646776;
+        text-align: right;
+      }
+      .comp-reviews__logo {
+        margin-bottom: 32px;
+        display: flex;
+        justify-content: center;
+      }
+      .comp-reviews__logo img {
+        height: 24px;
+      }
+      .comp-reviews__btn {
+        display: block;
+        width: 100%;
+        background-color: var(--secondary);
+        color: #222633;
+        font-weight: 600;
+        font-size: 16px;
+        padding: 16px 24px;
+        border-radius: 50px;
+        text-decoration: none;
+        border: none;
+      }
+    </style>
+    <h2 class="comp-reviews__title">An unmatched customer experience</h2>
+    <div class="comp-reviews__rating-summary">
+      <div class="comp-reviews__rating-top">
+        Excellent
+        <div class="comp-reviews__stars">
+          <svg class="comp-reviews__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="comp-reviews__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="comp-reviews__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="comp-reviews__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="comp-reviews__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+      </div>
+      <div class="comp-reviews__rating-text">
+        <strong>4.74</strong> based on <strong>736</strong> reviews
+      </div>
+    </div>
+    <div class="comp-reviews__carousel-container">
+      <button class="comp-reviews__nav-btn" aria-label="Previous review">
+        <svg class="comp-reviews__nav-icon" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="comp-reviews__card">
+        <div class="comp-reviews__card-header">
+          <span class="comp-reviews__author">Peter.</span>
+          <div class="comp-reviews__card-stars">
+            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+        </div>
+        <div class="comp-reviews__verified">
+          <svg class="comp-reviews__verified-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          Verified Customer
+        </div>
+        <p class="comp-reviews__text">It is a very easy way to get a variety of quotes for your energy needs. Low pressure way to look at different configurations. Would high...</p>
+        <div class="comp-reviews__date">9 months ago</div>
+      </div>
+      <button class="comp-reviews__nav-btn" aria-label="Next review">
+        <svg class="comp-reviews__nav-icon" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+    <div class="comp-reviews__logo">
+      <!-- Placeholder for REVIEWS.io logo -->
+      <svg height="24" viewBox="0 0 150 30" fill="#ffffff">
+        <text x="0" y="20" font-family="sans-serif" font-size="18" font-weight="bold">★ REVIEWS.io</text>
+      </svg>
+    </div>
+    <a href="#" class="comp-reviews__btn">Get started</a>
+  </div>
+  ```
+  ```html
+  <div class="comp-guides">
+    <style>
+      .comp-guides {
+        --bg: #ffffff;
+        --text-dark: #222633;
+        --primary: #2e46b9;
+        --border: #eaecf4;
+        --text-muted: #646776;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--bg);
+        padding: 48px 20px;
+      }
+      .comp-guides__title {
+        font-size: 24px;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin: 0 0 32px 0;
+        line-height: 1.3;
+        text-align: center;
+      }
+      .comp-guides__list {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-bottom: 32px;
+      }
+      .comp-guides__card {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      }
+      .comp-guides__card-category {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--text-dark);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .comp-guides__card-title {
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--primary);
+        margin: 0;
+        line-height: 1.4;
+      }
+      .comp-guides__card-meta {
+        font-size: 14px;
+        color: var(--text-muted);
+        line-height: 1.5;
+      }
+      .comp-guides__card-img-wrapper {
+        margin-top: 8px;
+        border-radius: 8px;
+        overflow: hidden;
+        aspect-ratio: 16/9;
+      }
+      .comp-guides__card-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .comp-guides__explore-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        color: var(--primary);
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+      }
+      .comp-guides__explore-link svg {
+        width: 20px;
+        height: 20px;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+    </style>
+    <h2 class="comp-guides__title">Home electrification guides from our expert researchers</h2>
+    <div class="comp-guides__list">
+      <!-- Card 1 -->
+      <div class="comp-guides__card">
+        <div class="comp-guides__card-category">NEWS</div>
+        <h3 class="comp-guides__card-title">Americans are rushing to install solar and batteries—here's why you should, too</h3>
+        <div class="comp-guides__card-meta">
+          Written by: Casey McDevitt | Apr 13, 2026<br>
+          3 min read
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="comp-guides__card">
+        <div class="comp-guides__card-category">BACKUP POWER</div>
+        <h3 class="comp-guides__card-title">Best solar batteries for your home in 2026</h3>
+        <div class="comp-guides__card-meta">
+          Written by: Emily Walker, Casey McDevitt | Apr 29, 2026<br>
+          8 min read
+        </div>
+        <div class="comp-guides__card-img-wrapper">
+          <img src="/images/guide-battery.jpg" alt="Solar batteries installed on exterior wall" class="comp-guides__card-img">
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="comp-guides__card">
+        <div class="comp-guides__card-category">NEWS</div>
+        <h3 class="comp-guides__card-title">Gas prices jumped 30%. EV drivers barely noticed.</h3>
+        <div class="comp-guides__card-meta">
+          Written by: Casey McDevitt | Apr 21, 2026<br>
+          3 min read
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="comp-guides__card">
+        <div class="comp-guides__card-category">HOME SOLAR</div>
+        <h3 class="comp-guides__card-title">Solar panel cost in 2026: It may be lower than you think</h3>
+        <div class="comp-guides__card-meta">
+          Written by: Emily Walker | Apr 21, 2026<br>
+          7 min read
+        </div>
+      </div>
+      <!-- Card 5 -->
+      <div class="comp-guides__card">
+        <div class="comp-guides__card-category">HEAT PUMPS</div>
+        <h3 class="comp-guides__card-title">How to maintain your heat pump</h3>
+        <div class="comp-guides__card-meta">
+          Written by: Casey McDevitt, Alicia Maggard | Mar 20, 2026<br>
+          5 min read
+        </div>
+      </div>
+    </div>
+    <a href="#" class="comp-guides__explore-link">
+      Explore clean energy news
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+  ```
+  ```html
+  <div class="comp-local-offers">
+    <style>
+      .comp-local-offers {
+        --bg: #1b1763;
+        --text-light: #ffffff;
+        --secondary: #ff9d51;
+        --input-bg: #ffffff;
+        --text-dark: #222633;
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--bg);
+        padding: 48px 20px;
+        border-radius: 16px;
+        margin: 0 20px; /* To match the inset look in the screenshot */
+        color: var(--text-light);
+        text-align: center;
+      }
+      .comp-local-offers__title {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0 0 24px 0;
+        line-height: 1.3;
+      }
+      .comp-local-offers__form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-bottom: 16px;
+      }
+      .comp-local-offers__input-group {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+      .comp-local-offers__input-icon {
+        position: absolute;
+        left: 16px;
+        width: 20px;
+        height: 20px;
+        fill: none;
+        stroke: var(--text-dark);
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .comp-local-offers__input {
+        width: 100%;
+        padding: 16px 16px 16px 48px;
+        border-radius: 8px;
+        border: none;
+        font-size: 16px;
+        color: var(--text-dark);
+        background-color: var(--input-bg);
+        font-family: inherit;
+      }
+      .comp-local-offers__btn {
+        width: 100%;
+        background-color: var(--secondary);
+        color: var(--text-dark);
+        font-weight: 600;
+        font-size: 16px;
+        padding: 16px 24px;
+        border-radius: 50px;
+        border: none;
+        cursor: pointer;
+      }
+      .comp-local-offers__privacy {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 8px;
+        font-size: 14px;
+        color: #eaecf4;
+        text-align: left;
+      }
+      .comp-local-offers__privacy-icon {
+        width: 16px;
+        height: 16px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+    </style>
+    <h2 class="comp-local-offers__title">Start saving with clean home energy</h2>
+    <form class="comp-local-offers__form">
+      <div class="comp-local-offers__input-group">
+        <svg class="comp-local-offers__input-icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        <input type="text" class="comp-local-offers__input" placeholder="02108" aria-label="Zip code">
+      </div>
+      <button type="button" class="comp-local-offers__btn">Shop local offers</button>
+    </form>
+    <div class="comp-local-offers__privacy">
+      <svg class="comp-local-offers__privacy-icon" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+      <span>Your information is safe with us.<br>Privacy policy</span>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-featured-stats">
+    <style>
+      .comp-featured-stats {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        margin-top: 48px;
+      }
+      /* Top Section: Light Blue */
+      .comp-featured-stats__top {
+        background-color: #ddedff;
+        padding: 48px 20px;
+        text-align: center;
+      }
+      .comp-featured-stats__title-dark {
+        font-size: 24px;
+        font-weight: 600;
+        color: #1b1763;
+        margin: 0 0 32px 0;
+      }
+      .comp-featured-stats__logos {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+      }
+      .comp-featured-stats__logo-box {
+        background-color: #ffffff;
+        border-radius: 8px;
+        width: 140px;
+        height: 60px;
+      }
+      /* Middle Section: Medium Blue/Gray */
+      .comp-featured-stats__mid {
+        background-color: #878999; /* Approximating the mid-tone */
+        padding: 48px 20px;
+        text-align: center;
+        color: #ffffff;
+      }
+      .comp-featured-stats__mid-title {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0 0 24px 0;
+        line-height: 1.3;
+      }
+      .comp-featured-stats__mid-title span {
+        color: #a7c9ff; /* Light blue highlight */
+      }
+      .comp-featured-stats__btn {
+        display: inline-block;
+        width: 100%;
+        background-color: #ff9d51;
+        color: #222633;
+        font-weight: 600;
+        font-size: 16px;
+        padding: 16px 24px;
+        border-radius: 50px;
+        text-decoration: none;
+        border: none;
+      }
+      /* Bottom Section: Dark Blue */
+      .comp-featured-stats__bottom {
+        background-color: #1b1763;
+        padding: 48px 20px;
+      }
+      .comp-featured-stats__bottom-title {
+        font-size: 24px;
+        font-weight: 600;
+        color: #ffffff;
+        margin: 0 0 32px 0;
+        text-align: center;
+      }
+      .comp-featured-stats__card {
+        background-color: #ffffff;
+        border-radius: 12px;
+        padding: 32px 24px;
+      }
+      .comp-featured-stats__list {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-bottom: 32px;
+      }
+      .comp-featured-stats__item {
+        padding-left: 16px;
+        border-left: 2px solid #00a759; /* Green accent */
+      }
+      .comp-featured-stats__stat-val {
+        font-size: 20px;
+        font-weight: 600;
+        color: #222633;
+        margin: 0 0 4px 0;
+      }
+      .comp-featured-stats__stat-desc {
+        font-size: 14px;
+        color: #646776;
+        margin: 0;
+      }
+      .comp-featured-stats__disclaimer {
+        font-size: 12px;
+        color: #646776;
+        margin-bottom: 24px;
+        line-height: 1.4;
+      }
+      .comp-featured-stats__link {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #2e46b9;
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+      }
+      .comp-featured-stats__link svg {
+        width: 20px;
+        height: 20px;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+    </style>
+    <div class="comp-featured-stats__top">
+      <h2 class="comp-featured-stats__title-dark">As featured in</h2>
+      <div class="comp-featured-stats__logos">
+        <div class="comp-featured-stats__logo-box"></div>
+        <div class="comp-featured-stats__logo-box"></div>
+      </div>
+    </div>
+    <div class="comp-featured-stats__mid">
+      <h2 class="comp-featured-stats__mid-title">Over <span>60,000</span> homeowners have electrified their homes with [Company Name]</h2>
+      <a href="#" class="comp-featured-stats__btn">Get started</a>
+    </div>
+    <div class="comp-featured-stats__bottom">
+      <h2 class="comp-featured-stats__bottom-title">Building our clean energy future</h2>
+      <div class="comp-featured-stats__card">
+        <div class="comp-featured-stats__list">
+          <div class="comp-featured-stats__item">
+            <h3 class="comp-featured-stats__stat-val">763 GWh</h3>
+            <p class="
+  ---
+  ## Page: Mobile-Light.Png
+-->
+
+<div class="comp-location-search-input">
+  <style>
+    .comp-location-search-input {
+      /* Design Tokens & Visual Approximations */
+      --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --text-color: #2e46b9; /* Matches --color-primary token */
+      --bg-color: #c6c6c6; /* Visual match for the specific gray background */
+      --border-color: #000000; /* Visual match for the distinct right edge */
+      
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--bg-color);
+      border-radius: 4px 0 0 4px; /* Slight rounding on the left side */
+      border-right: 2px solid var(--border-color); /* Distinct dark edge indicating connection to another element */
+      overflow: hidden;
+    }
+
+    .comp-location-search-input input {
+      background: transparent;
+      border: none;
+      padding: 14px 16px;
+      font-family: var(--font-family);
+      font-size: 16px;
+      color: var(--text-color);
+      outline: none;
+      width: 220px; /* Approximate width based on the visible text */
+    }
+
+    .comp-location-search-input input::placeholder {
+      color: var(--text-color);
+      opacity: 0.9; /* Keeps the placeholder text relatively solid as seen in the image */
+    }
+    
+    /* Basic responsive handling if it were to be placed in a smaller container */
+    @media (max-width: 400px) {
+      .comp-location-search-input input {
+        width: 100%;
+      }
+    }
+  </style>
+  
+  <input type="text" placeholder="Enter ZIP or address" aria-label="Enter ZIP or address">
+</div>

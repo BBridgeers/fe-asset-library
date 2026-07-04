@@ -1,0 +1,420 @@
+<!--
+  Asset ID: navigation-1370
+  Name: Main Navigation Bar
+  Category: Navigation
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: navigation
+  Tags: desktop-nav, dropdown-menu, horizontal-list
+  Reusability: high
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text-main: #555555`, `--color-text-hover: #23527c`, `--color-arrow: #808080`, `--bg-color: #ffffff`
+  - Spacing: `gap: 25px`, `padding: 15px 20px`
+  - Typography: `font-family: 'Open Sans', sans-serif`, `font-size: 14px`, `font-weight: 400`
+  ---
+  ## Page: Other
+  ```html
+  <div class="comp-header">
+    <style>
+      .comp-header {
+        --text-color: #4c4c4c;
+        --border-color: #e7e7e7;
+        --text-light: #808080;
+        font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+        background: #ffffff;
+        border-bottom: 1px solid var(--border-color);
+        width: 100%;
+      }
+      .comp-header-inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .comp-header-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 20px;
+      }
+      .comp-header-logo {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+      .comp-header-logo svg {
+        height: 45px;
+        width: auto;
+      }
+      .comp-header-tagline {
+        font-style: italic;
+        color: var(--text-light);
+        font-size: 14px;
+        font-weight: 300;
+      }
+      .comp-header-actions {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      .comp-header-search {
+        display: flex;
+        align-items: center;
+        border: 1px solid var(--border-color);
+        padding: 6px 12px;
+        width: 200px;
+      }
+      .comp-header-search input {
+        border: none;
+        outline: none;
+        font-size: 13px;
+        width: 100%;
+        color: var(--text-color);
+      }
+      .comp-header-search input::placeholder {
+        color: var(--text-color);
+        font-weight: 600;
+      }
+      .comp-header-search svg {
+        width: 14px;
+        height: 14px;
+        fill: var(--text-color);
+        margin-left: 5px;
+      }
+      .comp-header-login {
+        font-size: 13px;
+        color: var(--text-color);
+        text-decoration: none;
+      }
+      .comp-header-nav {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .comp-header-nav a {
+        text-decoration: none;
+        color: var(--text-color);
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .comp-header-nav a:hover {
+        color: #000000;
+      }
+      .comp-header-nav .has-dropdown::after {
+        content: '▾';
+        font-size: 10px;
+        margin-top: 2px;
+      }
+      @media (max-width: 992px) {
+        .comp-header-top {
+          flex-direction: column;
+          align-items: center;
+          gap: 20px;
+        }
+        .comp-header-nav {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 15px;
+        }
+      }
+      @media (max-width: 600px) {
+        .comp-header-logo {
+          flex-direction: column;
+          text-align: center;
+        }
+      }
+    </style>
+    <div class="comp-header-inner">
+      <div class="comp-header-top">
+        <div class="comp-header-logo">
+          <svg viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="200" height="50" fill="#3b3a3a"/>
+            <text x="15" y="32" fill="white" font-family="sans-serif" font-size="24" font-weight="bold">CompanyLogo</text>
+          </svg>
+          <span class="comp-header-tagline">Realize the possibilities</span>
+        </div>
+        <div class="comp-header-actions">
+          <div class="comp-header-search">
+            <input type="text" placeholder="Search">
+            <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          </div>
+          <a href="#" class="comp-header-login">Login</a>
+        </div>
+      </div>
+      <ul class="comp-header-nav">
+        <li><a href="#">Colors</a></li>
+        <li><a href="#">Showroom</a></li>
+        <li><a href="#" class="has-dropdown">Systems</a></li>
+        <li><a href="#" class="has-dropdown">Resources</a></li>
+        <li><a href="#">Find Licensed Contractors</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#" class="has-dropdown">Licensing Opportunities</a></li>
+      </ul>
+    </div>
+  </div>
+  ```
+  ```html
+  <div class="comp-hero-slider">
+    <style>
+      .comp-hero-slider {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        background: #f0f0f0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .comp-hero-slider img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+        max-height: 600px;
+      }
+      .comp-hero-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 20px;
+        opacity: 0.6;
+        transition: opacity 0.3s ease;
+        z-index: 10;
+      }
+      .comp-hero-arrow:hover {
+        opacity: 1;
+      }
+      .comp-hero-arrow.left {
+        left: 20px;
+      }
+      .comp-hero-arrow.right {
+        right: 20px;
+      }
+      .comp-hero-arrow svg {
+        width: 60px;
+        height: 80px;
+        fill: rgba(255, 255, 255, 0.8);
+        filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.3));
+      }
+      @media (max-width: 768px) {
+        .comp-hero-arrow svg {
+          width: 40px;
+          height: 60px;
+        }
+        .comp-hero-arrow {
+          padding: 10px;
+        }
+      }
+    </style>
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80" alt="Modern interior with concrete flooring and stairs">
+    <button class="comp-hero-arrow left" aria-label="Previous slide">
+      <svg viewBox="0 0 24 24"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z"/></svg>
+    </button>
+    <button class="comp-hero-arrow right" aria-label="Next slide">
+      <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 
+  ---
+  ## Page: Tablet-Dark.Png
+  ```html
+  <div class="comp-header">
+    <style>
+      .comp-header {
+        --text-main: #3b3a3a;
+        --text-light: #808080;
+        --border-color: #e7e7e7;
+        font-family: 'Open Sans', sans-serif;
+        background: #fff;
+        padding-top: 10px;
+      }
+      .comp-header-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 0 20px 15px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .comp-header-logo {
+        flex: 1;
+      }
+      .comp-header-logo img {
+        height: 40px;
+        max-width: 100%;
+      }
+      .comp-header-center {
+        flex: 2;
+        text-align: center;
+        padding-top: 5px;
+      }
+      .comp-header-tagline {
+        font-style: italic;
+        color: var(--text-light);
+        font-size: 14px;
+      }
+      .comp-header-right {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 15px;
+      }
+      .comp-header-search {
+        display: flex;
+        align-items: center;
+        border: 1px solid var(--border-color);
+        padding: 5px 10px;
+      }
+      .comp-header-search input {
+        border: none;
+        outline: none;
+        font-size: 13px;
+        width: 80px;
+        color: var(--text-main);
+      }
+      .comp-header-search svg {
+        width: 14px;
+        height: 14px;
+        stroke: var(--text-main);
+      }
+      .comp-header-login {
+        font-size: 13px;
+        color: var(--text-main);
+        text-decoration: none;
+      }
+      .comp-header-nav {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        padding: 15px 20px;
+        border-top: 1px solid var(--border-color);
+        border-bottom: 1px solid var(--border-color);
+        flex-wrap: wrap;
+        max-width: 1200px;
+  ---
+  ## Page: Tablet-Light.Png
+-->
+
+<div class="comp-main-navigation">
+  <style>
+    .comp-main-navigation {
+      /* Design Tokens */
+      --font-sans: 'Open Sans', sans-serif;
+      --color-text-main: #555555; /* n900 */
+      --color-text-hover: #23527c; /* brand secondary */
+      --color-arrow: #808080; /* n500 */
+      --bg-color: #ffffff; /* bg0 */
+      
+      --font-size-nav: 14px;
+      --spacing-gap: 25px; /* s2 */
+      
+      background-color: var(--bg-color);
+      font-family: var(--font-sans);
+      padding: 15px 20px;
+      display: flex;
+      justify-content: flex-start; /* Aligning left as per typical container flow, though image is a crop */
+      border-bottom: 1px solid #e7e7e7; /* Subtle separator often found on navs */
+    }
+
+    .comp-main-navigation ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-gap);
+      flex-wrap: wrap;
+    }
+
+    .comp-main-navigation li {
+      position: relative;
+    }
+
+    .comp-main-navigation a {
+      text-decoration: none;
+      color: var(--color-text-main);
+      font-size: var(--font-size-nav);
+      font-weight: 400;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .comp-main-navigation a:hover,
+    .comp-main-navigation a:focus {
+      color: var(--color-text-hover);
+      outline: none;
+    }
+
+    .comp-main-navigation .dropdown-icon {
+      width: 10px;
+      height: 10px;
+      fill: var(--color-arrow);
+      transition: fill 0.2s ease;
+      margin-top: 2px; /* Slight optical adjustment */
+    }
+
+    .comp-main-navigation a:hover .dropdown-icon,
+    .comp-main-navigation a:focus .dropdown-icon {
+      fill: var(--color-text-hover);
+    }
+
+    /* Mobile Fallback - Hiding desktop nav for mobile view */
+    @media (max-width: 768px) {
+      .comp-main-navigation ul {
+        display: none;
+      }
+      .comp-main-navigation::after {
+        content: '☰ Menu';
+        color: var(--color-text-main);
+        font-size: 16px;
+        cursor: pointer;
+        padding: 10px 0;
+      }
+    }
+  </style>
+
+  <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="#">Colors</a></li>
+      <li><a href="#">Showroom</a></li>
+      <li>
+        <a href="#" aria-haspopup="true" aria-expanded="false">
+          Systems
+          <svg class="dropdown-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M7 10l5 5 5-5z"/>
+          </svg>
+        </a>
+      </li>
+      <li>
+        <a href="#" aria-haspopup="true" aria-expanded="false">
+          Resources
+          <svg class="dropdown-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M7 10l5 5 5-5z"/>
+          </svg>
+        </a>
+      </li>
+      <li><a href="#">Find Licensed Contractors</a></li>
+      <li><a href="#">About Us</a></li>
+      <li>
+        <a href="#" aria-haspopup="true" aria-expanded="false">
+          Licensing Opportunities
+          <svg class="dropdown-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M7 10l5 5 5-5z"/>
+          </svg>
+        </a>
+      </li>
+    </ul>
+  </nav>
+</div>

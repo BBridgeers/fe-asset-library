@@ -1,0 +1,119 @@
+<!--
+  Asset ID: button-1468
+  Name: Contact Us Arrow Button
+  Category: Button
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: direct-response, lead-gen
+  Tags: button, cta, arrow-icon, uppercase, letter-spacing, dark-theme-compatible
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-text: #ffffff` (from `primitive.color.neutral.n200`)
+  - Typography: `--font-sans: 'Montserrat'`, `--font-size: 30px` (from `font-size-30`), `--font-weight: 400`
+  - Spacing: `margin-right: 18px` for gap between text and icon.
+  ---
+  ## Page: Button-Default-2.Png
+-->
+
+<div class="comp-contact-button-arrow">
+  <style>
+    /* Scoped CSS for this component */
+    .comp-contact-button-arrow-container {
+      /* Container to simulate the dark background context from the screenshot */
+      background-color: #1a1a1a;
+      background-image: linear-gradient(135deg, #0a0a0a 0%, #2a2a2a 100%);
+      padding: 40px 60px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .comp-contact-button-arrow {
+      --color-text: #ffffff;
+      --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+      --font-size: 30px; /* From typography tokens */
+      --font-weight: 400;
+      --letter-spacing: 0.18em;
+      --transition-speed: 0.3s;
+      
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      cursor: pointer;
+      group: hover;
+    }
+
+    .comp-contact-button-arrow .btn-text {
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      text-transform: uppercase;
+      letter-spacing: var(--letter-spacing);
+      margin-right: 18px;
+      line-height: 1;
+      transition: opacity var(--transition-speed) ease;
+    }
+
+    .comp-contact-button-arrow .btn-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform var(--transition-speed) ease;
+    }
+
+    .comp-contact-button-arrow .btn-icon svg {
+      width: 42px;
+      height: 24px;
+      stroke: currentColor;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+
+    /* Hover Effects */
+    .comp-contact-button-arrow:hover .btn-text {
+      opacity: 0.85;
+    }
+
+    .comp-contact-button-arrow:hover .btn-icon {
+      transform: translateX(6px);
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+      .comp-contact-button-arrow-container {
+        padding: 30px 20px;
+        justify-content: center;
+      }
+      
+      .comp-contact-button-arrow {
+        --font-size: 24px; /* Scale down for mobile */
+      }
+      
+      .comp-contact-button-arrow .btn-icon svg {
+        width: 34px;
+        height: 20px;
+      }
+    }
+  </style>
+  
+  <div class="comp-contact-button-arrow-container">
+    <a href="#contact" class="comp-contact-button-arrow" aria-label="Contact Us">
+      <span class="btn-text">Contact Us</span>
+      <span class="btn-icon">
+        <!-- Custom SVG matching the specific arrow style in the screenshot -->
+        <svg viewBox="0 0 44 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M2 12H41M31 2L41 12L31 22" />
+        </svg>
+      </span>
+    </a>
+  </div>
+</div>

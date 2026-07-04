@@ -1,0 +1,68 @@
+<!--
+  Asset ID: feature-grid-2054
+  Name: Feature Highlight with Vertical Slider
+  Category: Feature Grid
+  Vertical: Deck & Patio Builders
+  Position: mid page
+  Conversion: education, product-discovery
+  Tags: image-slider, vertical-pagination, feature-showcase
+  Reusability: medium
+  Source Donor: trex-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<section class="w-full bg-[#f7f5f2] py-16 md:py-24 px-6 md:px-16">
+  <div class="max-w-7xl mx-auto">
+    <div class="mb-12">
+      <h2 class="text-4xl md:text-[48px] font-light text-[#333333] mb-4 leading-tight">
+        Performance-Engineered For Your Life Outdoors™
+      </h2>
+      <p class="text-lg md:text-xl text-[#555555]">
+        Discover the innovations that are setting a new standard:
+      </p>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center gap-12 relative">
+      <!-- Image -->
+      <div class="w-full md:w-2/3">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Hand resting on a black composite deck railing" class="w-full h-auto object-cover rounded-sm shadow-md" />
+      </div>
+
+      <!-- Vertical Controls (Desktop) -->
+      <div class="hidden md:flex flex-col items-center gap-4 absolute right-0 top-1/2 transform -translate-y-1/2">
+        <button class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-300 bg-white text-gray-600 hover:bg-gray-50 shadow-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" /></svg>
+        </button>
+        
+        <div class="flex flex-col gap-3 my-2">
+          <button class="w-2.5 h-2.5 rounded-full bg-gray-300"></button>
+          <button class="w-2.5 h-2.5 rounded-full bg-gray-300"></button>
+          <button class="w-2.5 h-2.5 rounded-full bg-gray-300"></button>
+          <button class="w-2.5 h-2.5 rounded-full bg-[#8dc63f]"></button>
+          <button class="w-2.5 h-2.5 rounded-full bg-gray-300"></button>
+        </div>
+
+        <button class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-300 bg-white text-gray-600 hover:bg-gray-50 shadow-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+        </button>
+        
+        <button class="mt-4 w-8 h-8 flex items-center justify-center rounded-full bg-[#8dc63f] text-white hover:bg-opacity-90">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+        </button>
+      </div>
+      
+      <!-- Mobile Controls -->
+      <div class="flex md:hidden items-center justify-center gap-3 w-full mt-6">
+         <button class="w-2.5 h-2.5 rounded-full bg-gray-300"></button>
+         <button class="w-2.5 h-2.5 rounded-full bg-[#8dc63f]"></button>
+         <button class="w-2.5 h-2.5 rounded-full bg-gray-300"></button>
+         <button class="w-2.5 h-2.5 rounded-full bg-gray-300"></button>
+      </div>
+    </div>
+  </div>
+</section>

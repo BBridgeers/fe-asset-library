@@ -1,0 +1,102 @@
+<!--
+  Asset ID: promotional-banner-1951
+  Name: App Download Banner
+  Category: Promotional Banner
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: direct-response
+  Tags: app-promo, sticky-top, mobile-responsive
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-app-banner">
+  <style>
+    .comp-app-banner {
+      --bg-color: #eceef6;
+      --text-color: #212529;
+      --border-color: #dee2e6;
+      --btn-border: #2a1768;
+      --btn-text: #2a1768;
+      
+      background-color: var(--bg-color);
+      border-bottom: 1px solid var(--border-color);
+      padding: 8px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'Acumin Pro', system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      color: var(--text-color);
+    }
+    .comp-app-banner .left-content {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .comp-app-banner .close-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-color);
+    }
+    .comp-app-banner .logo-icon {
+      width: 24px;
+      height: 24px;
+      background-color: #2a1768;
+      color: white;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 10px;
+    }
+    .comp-app-banner .text {
+      font-weight: 500;
+    }
+    .comp-app-banner .download-btn {
+      background: transparent;
+      border: 1px solid var(--btn-border);
+      color: var(--btn-text);
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 2px;
+      transition: all 0.2s ease;
+    }
+    .comp-app-banner .download-btn:hover {
+      background: var(--btn-border);
+      color: white;
+    }
+    @media (max-width: 768px) {
+      .comp-app-banner .text {
+        font-size: 12px;
+      }
+      .comp-app-banner .download-btn {
+        padding: 4px 10px;
+        font-size: 10px;
+      }
+    }
+  </style>
+  <div class="left-content">
+    <button class="close-btn" aria-label="Close">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <div class="logo-icon">RR</div>
+    <span class="text">Get the Roto-Rooter App</span>
+  </div>
+  <button class="download-btn">DOWNLOAD</button>
+</div>

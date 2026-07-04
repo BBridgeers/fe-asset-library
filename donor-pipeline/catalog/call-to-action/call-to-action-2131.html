@@ -1,0 +1,116 @@
+<!--
+  Asset ID: call-to-action-2131
+  Name: Join Our Team CTA
+  Category: Call to Action
+  Vertical: Window & Door Replacement
+  Position: below fold
+  Conversion: lead-gen
+  Tags: cta-banner, background-image, careers
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-join-team-cta">
+  <style>
+    .comp-join-team-cta {
+      --text-color: #ffffff;
+      --btn-bg: #ffffff;
+      --btn-text: #000000;
+      --font-family: 'futura-pt', system-ui, sans-serif;
+      position: relative;
+      width: 100%;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 0 5%;
+      overflow: hidden;
+      background-color: #333;
+    }
+    .comp-join-team-cta img.bg-image {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+    .comp-join-team-cta .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 100%);
+      z-index: 2;
+    }
+    .comp-join-team-cta .content {
+      position: relative;
+      z-index: 3;
+      font-family: var(--font-family);
+      color: var(--text-color);
+      max-width: 600px;
+    }
+    .comp-join-team-cta h2 {
+      font-size: 36px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+    }
+    .comp-join-team-cta p {
+      font-size: 18px;
+      margin: 0 0 32px 0;
+    }
+    .comp-join-team-cta .btn-solid {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 32px;
+      background-color: var(--btn-bg);
+      color: var(--btn-text);
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+    .comp-join-team-cta .btn-solid:hover {
+      background-color: #f0f0f0;
+    }
+    .comp-join-team-cta .btn-solid svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-join-team-cta {
+        justify-content: center;
+        text-align: center;
+        padding: 40px 24px;
+        height: auto;
+      }
+      .comp-join-team-cta .overlay {
+        background: rgba(0,0,0,0.6);
+      }
+    }
+  </style>
+  
+  <img src="/images/careers-smiling-woman.jpg" alt="Smiling woman looking at camera" class="bg-image" />
+  <div class="overlay"></div>
+  <div class="content">
+    <h2>Join our team</h2>
+    <p>Ready to make a difference? We're excited to meet you.</p>
+    <a href="#" class="btn-solid">
+      Explore career opportunities
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</div>

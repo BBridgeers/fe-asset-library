@@ -1,0 +1,91 @@
+<!--
+  Asset ID: utility-bar-2076
+  Name: Top Utility Navigation
+  Category: Utility Bar
+  Vertical: Window & Door Replacement
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: utility-nav, dark-theme, contact-info
+  Reusability: high
+  Source Donor: andersencorporation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-utility-nav">
+  <style>
+    .comp-utility-nav {
+      --bg: #000000;
+      --text: #ffffff;
+      --font-sans: 'futura-pt', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      padding: 8px 24px;
+    }
+    .comp-utility-nav .inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .comp-utility-nav a {
+      color: var(--text);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 0.2s;
+    }
+    .comp-utility-nav a:hover {
+      opacity: 0.8;
+    }
+    .comp-utility-nav .separator {
+      color: #686869;
+    }
+    .comp-utility-nav svg {
+      width: 12px;
+      height: 12px;
+      fill: currentColor;
+    }
+    .comp-utility-nav .phone {
+      font-weight: 600;
+    }
+    @media (max-width: 768px) {
+      .comp-utility-nav .inner {
+        justify-content: center;
+        gap: 12px;
+      }
+      .comp-utility-nav .hide-mobile {
+        display: none;
+      }
+    }
+  </style>
+  <div class="inner">
+    <a href="#" class="hide-mobile">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      Where to Buy
+    </a>
+    <span class="separator hide-mobile">|</span>
+    <a href="#" class="hide-mobile">Find A Contractor</a>
+    <span class="separator hide-mobile">|</span>
+    <a href="#" class="hide-mobile">Installed Product Service</a>
+    <span class="separator hide-mobile">|</span>
+    <a href="#" class="hide-mobile">Become A Certified Contractor</a>
+    <span class="separator hide-mobile">|</span>
+    <a href="#">
+      <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      My Favorites (0)
+    </a>
+    <span class="separator">|</span>
+    <a href="tel:1-800-555-0199" class="phone">1-800-555-0199</a>
+  </div>
+</div>

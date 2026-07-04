@@ -1,0 +1,109 @@
+<!--
+  Asset ID: content-section-1381
+  Name: About & Pros Section
+  Category: Content Section
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: trust-building, lead-gen
+  Tags: split-layout, cta-buttons
+  Reusability: high
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-about-pros">
+  <style>
+    .comp-about-pros {
+      --primary: #6e2405;
+      --text-dark: #3b3a3a;
+      --text-light: #808080;
+      --border: #e7e7e7;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 50px 20px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+    }
+    .comp-about-pros-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .comp-about-pros h3 {
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin: 0 0 15px 0;
+      line-height: 1.3;
+    }
+    .comp-about-pros p {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--text-light);
+      line-height: 1.6;
+      margin: 0 0 25px 0;
+    }
+    .comp-about-pros .btn {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 10px 25px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 2px;
+      border: none;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .comp-about-pros-split {
+      display: flex;
+      gap: 25px;
+    }
+    .comp-about-pros-split img {
+      width: 220px;
+      height: 180px;
+      object-fit: cover;
+    }
+    .comp-about-pros-split-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    @media (max-width: 900px) {
+      .comp-about-pros {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .comp-about-pros-split {
+        flex-direction: column;
+      }
+      .comp-about-pros-split img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+  <div class="comp-about-pros-col">
+    <h3>Since the mid 1950's, Bomanite has remained the most recognized decorative concrete systems brand.</h3>
+    <p>Learn more about the ongoing legacy, the history, and the brand that started it all. With our network of thousands of licensed professionals, Bomanite is the only brand in the United States and Canada with the products, systems, technology, training and tools to get the job done...</p>
+    <a href="#" class="btn">Learn More</a>
+  </div>
+  <div class="comp-about-pros-split">
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=400&q=80" alt="Professionals reviewing blueprints">
+    <div class="comp-about-pros-split-content">
+      <h3>The Pros Know to Never Compromise on Quality</h3>
+      <p>When it comes to concrete, from commercial, residential or municipal projects, Bomanite has got you covered, and only Bomanite licensed professionals can offer..</p>
+      <a href="#" class="btn">Find Contractors</a>
+    </div>
+  </div>
+</div>

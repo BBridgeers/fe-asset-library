@@ -1,0 +1,89 @@
+<!--
+  Asset ID: promotional-banner-1981
+  Name: App Download Banner
+  Category: Promotional Banner
+  Vertical: Plumbing
+  Position: Above fold (Top)
+  Conversion: Direct-response (App Download)
+  Tags: mobile-responsive, app-promo, sticky-top
+  Reusability: High
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-app-banner">
+  <style>
+    .comp-app-banner {
+      --bg-color: #eceef6;
+      --text-color: #212529;
+      --border-color: #2a1768;
+      --font-family: system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 10px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-family);
+      border-bottom: 1px solid #dee2e6;
+    }
+    .comp-app-banner .close-btn {
+      background: none;
+      border: none;
+      font-size: 18px;
+      color: var(--text-color);
+      cursor: pointer;
+      padding: 0 10px 0 0;
+    }
+    .comp-app-banner .app-info {
+      display: flex;
+      align-items: center;
+      flex: 1;
+      gap: 10px;
+    }
+    .comp-app-banner .app-icon {
+      width: 30px;
+      height: 30px;
+      background-color: #2a1768;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      font-size: 10px;
+      text-align: center;
+      line-height: 1;
+    }
+    .comp-app-banner .app-text {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-color);
+      line-height: 1.2;
+    }
+    .comp-app-banner .download-btn {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      color: var(--border-color);
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+    }
+  </style>
+  
+  <button class="close-btn" aria-label="Close">✕</button>
+  <div class="app-info">
+    <div class="app-icon">APP</div>
+    <div class="app-text">Get the ROTO-ROOTER<br>App</div>
+  </div>
+  <a href="#" class="download-btn">DOWNLOAD</a>
+</div>

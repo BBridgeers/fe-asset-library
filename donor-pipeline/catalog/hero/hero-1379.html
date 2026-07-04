@@ -1,0 +1,79 @@
+<!--
+  Asset ID: hero-1379
+  Name: Hero Image Carousel
+  Category: Hero
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: visual-engagement
+  Tags: carousel, full-width-image
+  Reusability: medium
+  Source Donor: bomanite-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero">
+  <style>
+    .comp-hero {
+      position: relative;
+      width: 100%;
+      height: 450px;
+      overflow: hidden;
+      background-color: #f0f0f0;
+    }
+    .comp-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .comp-hero-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.3);
+      border: none;
+      width: 60px;
+      height: 120px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.3s;
+    }
+    .comp-hero-arrow:hover {
+      background: rgba(255, 255, 255, 0.6);
+    }
+    .comp-hero-arrow.left {
+      left: 0;
+    }
+    .comp-hero-arrow.right {
+      right: 0;
+    }
+    .comp-hero-arrow svg {
+      width: 40px;
+      height: 40px;
+      fill: #ffffff;
+      filter: drop-shadow(0px 0px 2px rgba(0,0,0,0.5));
+    }
+    @media (max-width: 768px) {
+      .comp-hero {
+        height: 250px;
+      }
+      .comp-hero-arrow {
+        width: 40px;
+        height: 80px;
+      }
+    }
+  </style>
+  <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&q=80" alt="Architectural concrete plaza with decorative spheres">
+  <button class="comp-hero-arrow left" aria-label="Previous image">
+    <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+  </button>
+  <button class="comp-hero-arrow right" aria-label="Next image">
+    <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+  </button>
+</div>

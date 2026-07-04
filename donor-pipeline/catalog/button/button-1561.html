@@ -1,0 +1,100 @@
+<!--
+  Asset ID: button-1561
+  Name: Browse Rentals Button
+  Category: Button
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: direct-response
+  Tags: primary-action, search-trigger, dark-theme
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-bg: #262522`, `--color-text: #ffffff`
+  - Typography: `--font-sans: 'Roboto'`, `--font-size: 24px`, `--font-weight: 700`
+  - Spacing: `margin-right: 14px` (gap between icon and text)
+  - Border Radius: `--radius-md: 6px` (applied to wrapper for context)
+  ---
+  ## Page: Button-Default-2.Png
+-->
+
+<div class="comp-browse-rentals-btn-wrapper">
+  <style>
+    .comp-browse-rentals-btn-wrapper {
+      /* Design Tokens */
+      --color-bg: #262522;
+      --color-text: #ffffff;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+      --font-size: 24px;
+      --font-weight: 700;
+      --radius-md: 6px;
+      
+      /* Container styling for presentation */
+      display: inline-block;
+      background-color: var(--color-bg);
+      padding: 16px 24px;
+      border-radius: var(--radius-md);
+    }
+
+    .comp-browse-rentals-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin: 0;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .comp-browse-rentals-btn:hover {
+      opacity: 0.85;
+    }
+
+    .comp-browse-rentals-btn .icon {
+      width: 28px;
+      height: 28px;
+      margin-right: 14px;
+      color: var(--color-text);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-browse-rentals-btn .icon svg {
+      width: 100%;
+      height: 100%;
+      stroke: currentColor;
+      stroke-width: 2.5px;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+
+    .comp-browse-rentals-btn .text {
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      font-size: var(--font-size);
+      font-weight: var(--font-weight);
+      line-height: 1.2;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+    }
+  </style>
+
+  <button class="comp-browse-rentals-btn" type="button" aria-label="Browse Rentals">
+    <span class="icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="10.5" cy="10.5" r="7.5" />
+        <path d="M21 21L16 16" />
+      </svg>
+    </span>
+    <span class="text">Browse Rentals</span>
+  </button>
+</div>

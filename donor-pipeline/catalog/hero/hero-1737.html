@@ -1,0 +1,203 @@
+<!--
+  Asset ID: hero-1737
+  Name: Hero Section
+  Category: Hero
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: lead-gen
+  Tags: zip-code-form, value-prop, trust-markers
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --primary: #2e46b9;
+      --text-dark: #222633;
+      --text-light: #646776;
+      --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+      --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-family);
+      background: var(--bg-gradient);
+      display: flex;
+      min-height: 600px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .comp-hero-section .content-wrapper {
+      flex: 1;
+      padding: 80px 40px 80px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 600px;
+      z-index: 2;
+    }
+    
+    .comp-hero-section h1 {
+      font-size: 54px;
+      line-height: 1.1;
+      color: var(--text-dark);
+      margin: 0 0 24px 0;
+      font-weight: 400;
+    }
+    
+    .comp-hero-section h1 strong {
+      font-weight: 700;
+      display: block;
+    }
+    
+    .comp-hero-section p.subtitle {
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--text-light);
+      margin: 0 0 40px 0;
+    }
+    
+    .comp-hero-section .form-group {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    
+    .comp-hero-section input[type="text"] {
+      flex: 1;
+      padding: 16px 20px;
+      border: 1px solid #dfe1eb;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+    }
+    
+    .comp-hero-section button {
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 16px 32px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    
+    .comp-hero-section button:hover {
+      background-color: #1d3297;
+    }
+    
+    .comp-hero-section .trust-markers {
+      display: flex;
+      gap: 24px;
+      font-size: 14px;
+      color: var(--text-light);
+    }
+    
+    .comp-hero-section .trust-marker {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    .comp-hero-section .trust-marker svg {
+      width: 16px;
+      height: 16px;
+      color: #00a759;
+    }
+    
+    .comp-hero-section .image-wrapper {
+      flex: 1;
+      position: relative;
+    }
+    
+    .comp-hero-section .image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: left center;
+      clip-path: polygon(10% 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .comp-hero-section .price-tag {
+      position: absolute;
+      top: 40px;
+      left: 20%;
+      background-color: #ff9d51;
+      color: #222633;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    
+    .comp-hero-section .price-tag span {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+    }
+
+    @media (max-width: 992px) {
+      .comp-hero-section {
+        flex-direction: column;
+      }
+      .comp-hero-section .content-wrapper {
+        padding: 60px 20px;
+        max-width: 100%;
+      }
+      .comp-hero-section .image-wrapper {
+        min-height: 400px;
+      }
+      .comp-hero-section .image-wrapper img {
+        clip-path: none;
+      }
+      .comp-hero-section h1 {
+        font-size: 40px;
+      }
+      .comp-hero-section .form-group {
+        flex-direction: column;
+      }
+    }
+  </style>
+  
+  <div class="content-wrapper">
+    <h1>Power your home.<br><strong>Save more doing it.</strong></h1>
+    <p class="subtitle">Solar, EV charging, batteries, electricity plans, and heat pumps all in one place. Compare quotes, get expert installation, and start saving.</p>
+    
+    <div class="form-group">
+      <input type="text" placeholder="Enter ZIP or address">
+      <button>Get your free estimate</button>
+    </div>
+    
+    <div class="trust-markers">
+      <div class="trust-marker">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        No commitment
+      </div>
+      <div class="trust-marker">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        No spam
+      </div>
+      <div class="trust-marker">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        Takes 2 minutes
+      </div>
+    </div>
+  </div>
+  
+  <div class="image-wrapper">
+    <div class="price-tag">
+      SOLAR
+      <div style="font-size: 24px;">$2,419</div>
+      <span>est. savings per year</span>
+    </div>
+    <img src="https://images.unsplash.com/photo-1508514177221-188b1c77eca2?auto=format&fit=crop&q=80&w=1200" alt="House with solar panels">
+  </div>
+</div>

@@ -1,0 +1,199 @@
+<!--
+  Asset ID: hero-1611
+  Name: [Hero Search Section]
+  Category: Hero
+  Vertical: Concrete Contractors
+  Position: above fold
+  Conversion: lead-gen
+  Tags: search-bar, background-image, direct-response
+  Reusability: medium
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-search">
+  <style>
+    .comp-hero-search {
+      --accent: #9a7d32;
+      --text-light: #ffffff;
+      --text-dark: #383733;
+      --bg-white: #ffffff;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      position: relative;
+      padding: 80px 24px;
+      font-family: var(--font-sans);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 400px;
+      background-color: #4f4e4a; /* Fallback */
+    }
+
+    .comp-hero-search__bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+      opacity: 0.6; /* Simulate dark overlay */
+    }
+
+    .comp-hero-search__overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.3) 100%);
+      z-index: 2;
+    }
+
+    .comp-hero-search__content {
+      position: relative;
+      z-index: 3;
+      max-width: 800px;
+      width: 100%;
+    }
+
+    .comp-hero-search__title {
+      color: var(--text-light);
+      font-size: 36px;
+      font-weight: 700;
+      margin: 0 0 16px 0;
+      line-height: 1.2;
+    }
+
+    .comp-hero-search__subtitle {
+      color: var(--text-light);
+      font-size: 16px;
+      font-weight: 400;
+      margin: 0 0 40px 0;
+    }
+
+    .comp-hero-search__form {
+      display: flex;
+      gap: 8px;
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .comp-hero-search__input-group {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      background: var(--bg-white);
+      border-radius: 6px;
+      padding: 0 16px;
+      height: 56px;
+      cursor: pointer;
+    }
+
+    .comp-hero-search__icon {
+      width: 20px;
+      height: 20px;
+      fill: #7d7c78;
+      margin-right: 12px;
+      flex-shrink: 0;
+    }
+
+    .comp-hero-search__input-text {
+      flex: 1;
+      color: var(--text-dark);
+      font-size: 16px;
+      text-align: left;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .comp-hero-search__chevron {
+      width: 24px;
+      height: 24px;
+      fill: #7d7c78;
+      flex-shrink: 0;
+    }
+
+    .comp-hero-search__submit {
+      background-color: var(--accent);
+      border: none;
+      border-radius: 6px;
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color 0.2s;
+    }
+
+    .comp-hero-search__submit:hover {
+      background-color: #856b2a;
+    }
+
+    .comp-hero-search__submit-icon {
+      width: 24px;
+      height: 24px;
+      fill: var(--text-light);
+    }
+
+    @media (max-width: 768px) {
+      .comp-hero-search__form {
+        flex-direction: column;
+      }
+      .comp-hero-search__submit {
+        width: 100%;
+      }
+      .comp-hero-search__title {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&q=80&w=2000" alt="Construction Equipment" class="comp-hero-search__bg" />
+  <div class="comp-hero-search__overlay"></div>
+
+  <div class="comp-hero-search__content">
+    <h1 class="comp-hero-search__title">Rent the Equipment You Need, When You Need it</h1>
+    <p class="comp-hero-search__subtitle">Search construction equipment rental companies and book heavy equipment online.</p>
+    
+    <div class="comp-hero-search__form">
+      <div class="comp-hero-search__input-group">
+        <svg class="comp-hero-search__icon" viewBox="0 0 24 24">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+        </svg>
+        <span class="comp-hero-search__input-text">Set your Location</span>
+        <svg class="comp-hero-search__chevron" viewBox="0 0 24 24">
+          <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+        </svg>
+      </div>
+      
+      <div class="comp-hero-search__input-group">
+        <svg class="comp-hero-search__icon" viewBox="0 0 24 24">
+          <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7v-5z"/>
+        </svg>
+        <span class="comp-hero-search__input-text">Tue, Jun 30 – Wed, Jul 1</span>
+        <svg class="comp-hero-search__chevron" viewBox="0 0 24 24">
+          <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+        </svg>
+      </div>
+
+      <button class="comp-hero-search__submit" aria-label="Search">
+        <svg class="comp-hero-search__submit-icon" viewBox="0 0 24 24">
+          <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,48 @@
+<!--
+  Asset ID: navigation-1353
+  Name: Header Navigation
+  Category: Navigation
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: mobile-responsive, tap-to-call, sticky-bar
+  Reusability: high
+  Source Donor: aspenmtnplumbing-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<header class="bg-white py-4 px-6 shadow-sm relative z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <!-- Logo -->
+    <a href="#" class="flex items-center">
+      <img src="https://picsum.photos/200/80" alt="ASPENMTNPLUMBING COM Logo" class="h-10 md:h-12 object-contain" />
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden md:flex space-x-8 items-center font-bold text-sm text-black">
+      <a href="#" class="flex items-center hover:text-gray-600 transition-colors">Services <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+      <a href="#" class="flex items-center hover:text-gray-600 transition-colors">Locations <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+      <a href="#" class="flex items-center hover:text-gray-600 transition-colors">ASPENMTNPLUMBING COM <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+      <a href="#" class="flex items-center hover:text-gray-600 transition-colors">Contact <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></a>
+    </nav>
+
+    <!-- Desktop CTA -->
+    <div class="hidden md:block">
+      <a href="tel:8332697794" class="bg-[#ffde00] text-black font-bold py-2 px-6 rounded border border-black hover:bg-yellow-400 transition-colors inline-block">
+        (833) 269-7794
+      </a>
+    </div>
+
+    <!-- Mobile Hamburger -->
+    <button class="md:hidden flex flex-col justify-center items-center w-8 h-8 space-y-1.5 focus:outline-none">
+      <span class="block w-6 h-0.5 bg-black"></span>
+      <span class="block w-6 h-0.5 bg-black"></span>
+      <span class="block w-6 h-0.5 bg-black"></span>
+    </button>
+  </div>
+</header>

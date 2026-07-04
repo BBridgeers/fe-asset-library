@@ -1,0 +1,107 @@
+<!--
+  Asset ID: hero-1484
+  Name: Hero Section
+  Category: Hero
+  Vertical: Law Firms / Legal Services
+  Position: above fold
+  Conversion: direct-response, branding
+  Tags: hero, background-image, cta, split-text
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --primary: #c22c24;
+      --secondary: #081421;
+      --accent: #b99476;
+      --text-light: #ffffff;
+      --font-sans: 'Montserrat', system-ui, sans-serif;
+      --font-serif: 'Cinzel', 'Times New Roman', serif;
+      
+      position: relative;
+      width: 100%;
+      height: 80vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      background-color: #1a1a1a;
+      background-image: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 100%), url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=2000');
+      background-size: cover;
+      background-position: center;
+      font-family: var(--font-sans);
+    }
+    .comp-hero-section * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    .comp-hero-section .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+    .comp-hero-section .hero-content {
+      max-width: 600px;
+    }
+    .comp-hero-section h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(40px, 5vw, 64px);
+      line-height: 1.1;
+      font-weight: 400;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+    .comp-hero-section h1 .line-1 {
+      color: var(--accent);
+      display: block;
+    }
+    .comp-hero-section h1 .line-2 {
+      color: var(--text-light);
+      display: block;
+    }
+    .comp-hero-section .btn {
+      display: inline-flex;
+      align-items: center;
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--text-light);
+      padding-bottom: 4px;
+      transition: color 0.3s, border-color 0.3s;
+    }
+    .comp-hero-section .btn:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .comp-hero-section .btn svg {
+      margin-left: 8px;
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+  </style>
+  <div class="container">
+    <div class="hero-content">
+      <h1>
+        <span class="line-1">OUR FIGHT.</span>
+        <span class="line-2">YOUR VICTORY.</span>
+      </h1>
+      <a href="#" class="btn">
+        CONTACT US 
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      </a>
+    </div>
+  </div>
+</div>

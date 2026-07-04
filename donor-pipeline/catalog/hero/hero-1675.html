@@ -1,0 +1,230 @@
+<!--
+  Asset ID: hero-1675
+  Name: Hero Section
+  Category: Hero
+  Vertical: Solar Panel Installation
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: grid-layout, image-cards, carousel
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero">
+  <style>
+    .comp-hero {
+      --primary: #2e46b9;
+      --text-main: #222633;
+      --text-light: #ffffff;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      padding: 64px 40px;
+      max-width: 1400px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .comp-hero__title {
+      font-size: 48px;
+      font-weight: 500;
+      color: var(--text-main);
+      margin-bottom: 40px;
+      line-height: 1.2;
+    }
+    .comp-hero__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr) 2.5fr;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .comp-hero__card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      height: 400px;
+      text-align: left;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 24px;
+      color: var(--text-light);
+    }
+    .comp-hero__card img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+    .comp-hero__card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 60%);
+      z-index: 2;
+    }
+    .comp-hero__card-content {
+      position: relative;
+      z-index: 3;
+    }
+    .comp-hero__card-title {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+    .comp-hero__card-subtitle {
+      font-size: 16px;
+      margin-bottom: 16px;
+      opacity: 0.9;
+    }
+    .comp-hero__card-link {
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .comp-hero__card-link svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    .comp-hero__card--large .comp-hero__card-title {
+      font-size: 32px;
+    }
+    .comp-hero__card--large .comp-hero__btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      margin-top: 16px;
+      transition: background-color 0.2s;
+    }
+    .comp-hero__card--large .comp-hero__btn:hover {
+      background-color: #1d3297;
+    }
+    .comp-hero__controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+    }
+    .comp-hero__arrow {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid #dfe1eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: white;
+      cursor: pointer;
+      color: var(--primary);
+    }
+    .comp-hero__arrow svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+    .comp-hero__dots {
+      display: flex;
+      gap: 8px;
+    }
+    .comp-hero__dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: #dfe1eb;
+    }
+    .comp-hero__dot--active {
+      background-color: var(--primary);
+    }
+    @media (max-width: 1024px) {
+      .comp-hero__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .comp-hero__card--large {
+        grid-column: span 2;
+      }
+    }
+    @media (max-width: 768px) {
+      .comp-hero__grid {
+        grid-template-columns: 1fr;
+      }
+      .comp-hero__card--large {
+        grid-column: span 1;
+      }
+      .comp-hero__title {
+        font-size: 32px;
+      }
+    }
+  </style>
+  <h1 class="comp-hero__title">Power your home, your way</h1>
+  <div class="comp-hero__grid">
+    <a href="#" class="comp-hero__card">
+      <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=400&q=80" alt="Heating and cooling">
+      <div class="comp-hero__card-content">
+        <h3 class="comp-hero__card-title">Heating +<br>cooling</h3>
+        <div class="comp-hero__card-link">Get started <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+      </div>
+    </a>
+    <a href="#" class="comp-hero__card">
+      <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=400&q=80" alt="Electricity plans">
+      <div class="comp-hero__card-content">
+        <h3 class="comp-hero__card-title">Electricity<br>plans</h3>
+        <div class="comp-hero__card-link">Get started <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+      </div>
+    </a>
+    <a href="#" class="comp-hero__card">
+      <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=400&q=80" alt="Solar">
+      <div class="comp-hero__card-content">
+        <h3 class="comp-hero__card-title">Solar</h3>
+        <div class="comp-hero__card-link">Get started <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+      </div>
+    </a>
+    <a href="#" class="comp-hero__card">
+      <img src="https://images.unsplash.com/photo-1620283085439-39620a1e21c4?auto=format&fit=crop&w=400&q=80" alt="Home battery">
+      <div class="comp-hero__card-content">
+        <h3 class="comp-hero__card-title">Home<br>battery</h3>
+        <div class="comp-hero__card-link">Get started <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+      </div>
+    </a>
+    <div class="comp-hero__card comp-hero__card--large">
+      <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=80" alt="EV Charging">
+      <div class="comp-hero__card-content">
+        <h3 class="comp-hero__card-title">Charge at home.<br>Skip the hassle.</h3>
+        <p class="comp-hero__card-subtitle">Install a safe, reliable EV charger—handled end to end.</p>
+        <a href="#" class="comp-hero__btn">Get started <svg viewBox="0 0 24 24" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-left:4px;"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="comp-hero__controls">
+    <button class="comp-hero__arrow">
+      <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    </button>
+    <div class="comp-hero__dots">
+      <div class="comp-hero__dot comp-hero__dot--active"></div>
+      <div class="comp-hero__dot"></div>
+      <div class="comp-hero__dot"></div>
+      <div class="comp-hero__dot"></div>
+    </div>
+    <button class="comp-hero__arrow">
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    </button>
+  </div>
+</div>

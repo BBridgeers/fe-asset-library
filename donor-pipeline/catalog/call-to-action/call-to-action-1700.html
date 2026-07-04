@@ -1,0 +1,85 @@
+<!--
+  Asset ID: call-to-action-1700
+  Name: CTA Banner Section
+  Category: Call to Action
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: direct-response
+  Tags: dark-theme, banner
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cta-banner">
+  <style>
+    .comp-cta-banner {
+      --bg-color: #1b1763;
+      --text-color: #ffffff;
+      --border-color: #ffffff;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      padding: 48px 20px;
+    }
+    .comp-cta-banner__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 24px;
+    }
+    .comp-cta-banner__content {
+      flex: 1;
+    }
+    .comp-cta-banner__title {
+      font-size: 30px;
+      font-weight: 600;
+      color: var(--text-color);
+      margin-bottom: 12px;
+    }
+    .comp-cta-banner__desc {
+      font-size: 16px;
+      color: var(--text-color);
+      line-height: 1.5;
+    }
+    .comp-cta-banner__button {
+      display: inline-block;
+      padding: 12px 32px;
+      border: 1px solid var(--border-color);
+      color: var(--text-color);
+      background: transparent;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.2s, color 0.2s;
+      white-space: nowrap;
+    }
+    .comp-cta-banner__button:hover {
+      background-color: var(--text-color);
+      color: var(--bg-color);
+    }
+
+    @media (min-width: 768px) {
+      .comp-cta-banner__container {
+        flex-direction: row;
+        text-align: left;
+        justify-content: space-between;
+      }
+    }
+  </style>
+  <div class="comp-cta-banner__container">
+    <div class="comp-cta-banner__content">
+      <h2 class="comp-cta-banner__title">Want to share your story?</h2>
+      <p class="comp-cta-banner__desc">We love to hear from our customers. Simply contact us and we'll get in touch!</p>
+    </div>
+    <a href="#" class="comp-cta-banner__button">Contact us</a>
+  </div>
+</div>

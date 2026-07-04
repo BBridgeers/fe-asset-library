@@ -1,0 +1,159 @@
+<!--
+  Asset ID: case-study-1698
+  Name: Story Feature Section
+  Category: Case Study
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: education, social-proof
+  Tags: alternating-layout, image-text
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-story-feature">
+  <style>
+    .comp-story-feature {
+      --primary: #2e46b9;
+      --text-main: #222633;
+      --text-muted: #646776;
+      --bg-color: #ffffff;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      padding: 80px 20px;
+    }
+    .comp-story-feature--alt-bg {
+      background-color: #f8f9fa;
+    }
+    .comp-story-feature__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+      align-items: center;
+    }
+    .comp-story-feature__image-wrapper {
+      flex: 1;
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .comp-story-feature__image {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      aspect-ratio: 4/3;
+    }
+    .comp-story-feature__content {
+      flex: 1;
+    }
+    .comp-story-feature__label {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+    .comp-story-feature__title {
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-main);
+      margin-bottom: 24px;
+    }
+    .comp-story-feature__desc {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-main);
+      margin-bottom: 24px;
+    }
+    .comp-story-feature__list-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+    .comp-story-feature__list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 32px 0;
+    }
+    .comp-story-feature__list li {
+      position: relative;
+      padding-left: 24px;
+      margin-bottom: 12px;
+      font-size: 16px;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+    .comp-story-feature__list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 6px;
+      height: 6px;
+      background-color: var(--text-main);
+      border-radius: 50%;
+    }
+    .comp-story-feature__button {
+      display: inline-block;
+      padding: 12px 24px;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      background: transparent;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .comp-story-feature__button:hover {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    @media (min-width: 992px) {
+      .comp-story-feature__container {
+        flex-direction: row;
+        gap: 80px;
+      }
+      .comp-story-feature--reverse .comp-story-feature__container {
+        flex-direction: row-reverse;
+      }
+      .comp-story-feature__title {
+        font-size: 38px;
+      }
+    }
+  </style>
+  
+  <!-- Instance 1 -->
+  <div class="comp-story-feature__container">
+    <div class="comp-story-feature__image-wrapper">
+      <img src="https://images.unsplash.com/photo-1506869640319-fe1a24fd76dc?auto=format&fit=crop&q=80&w=800" alt="Homeowner with solar panels" class="comp-story-feature__image">
+    </div>
+    <div class="comp-story-feature__content">
+      <div class="comp-story-feature__label">SOLAR</div>
+      <h2 class="comp-story-feature__title">The local difference: How this installer turned Devin's high energy use into lower energy bills</h2>
+      <p class="comp-story-feature__desc">After watching family members get burned by a solar ENERGYSAGE that went under, Devin turned to EnergySage to find a local team he could trust.</p>
+      <div class="comp-story-feature__list-title">Project spotlight:</div>
+      <ul class="comp-story-feature__list">
+        <li><strong>Installation:</strong> November 2025</li>
+        <li><strong>Location:</strong> San Diego, CA</li>
+        <li><strong>Property type:</strong> Residential, single-family</li>
+        <li><strong>Gross cost:</strong> $33,000</li>
+        <li><strong>System coverage:</strong> 90-100% of electricity usage</li>
+        <li><strong>Own or lease:</strong> Own</li>
+      </ul>
+      <a href="#" class="comp-story-feature__button">Read Devin's story</a>
+    </div>
+  </div>
+</div>

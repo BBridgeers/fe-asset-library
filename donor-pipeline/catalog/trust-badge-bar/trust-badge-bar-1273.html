@@ -1,0 +1,68 @@
+<!--
+  Asset ID: trust-badge-bar-1273
+  Name: Partner Logos Grid
+  Category: Trust Badge Bar
+  Vertical: Locksmith Services
+  Position: mid page
+  Conversion: credibility, social-proof
+  Tags: logo-grid, sponsors
+  Reusability: high
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-partner-logos">
+  <style>
+    .comp-partner-logos {
+      --bg-white: #ffffff;
+      background-color: var(--bg-white);
+      padding: 40px 20px;
+    }
+    .logos-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      align-items: center;
+      justify-items: center;
+    }
+    .logo-item {
+      max-width: 180px;
+      height: auto;
+      opacity: 0.8;
+      transition: opacity 0.2s;
+    }
+    .logo-item:hover {
+      opacity: 1;
+    }
+    /* Placeholder styling for SVGs */
+    .logo-placeholder {
+      width: 100%;
+      height: 60px;
+      background: #f4f4f4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #999;
+      font-family: sans-serif;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+  </style>
+
+  <div class="logos-container">
+    <div class="logo-placeholder">McGrath SmartLocks</div>
+    <div class="logo-placeholder">TURN 10</div>
+    <div class="logo-placeholder">SECLOCK</div>
+    <div class="logo-placeholder">SDC</div>
+    <div class="logo-placeholder">medeco ASSA ABLOY</div>
+    <div class="logo-placeholder">SCHLAGE</div>
+    <div class="logo-placeholder">DESLOC</div>
+  </div>
+</div>

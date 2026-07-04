@@ -1,0 +1,66 @@
+<!--
+  Asset ID: call-to-action-1285
+  Name: Bottom Action Buttons
+  Category: Call to Action
+  Vertical: Locksmith Services
+  Position: mid page
+  Conversion: direct-response
+  Tags: button-group, centered
+  Reusability: medium
+  Source Donor: aloa-org
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-bottom-cta">
+  <style>
+    .comp-bottom-cta {
+      --primary-red: #da2b15;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .comp-bottom-cta .btn {
+      background-color: var(--primary-red);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 24px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      border-radius: 4px;
+      text-align: center;
+      transition: background-color 0.2s;
+      min-width: 180px;
+    }
+
+    .comp-bottom-cta .btn:hover {
+      background-color: #b82210;
+    }
+
+    @media (max-width: 768px) {
+      .comp-bottom-cta {
+        flex-direction: column;
+        padding: 30px 15px;
+        gap: 15px;
+      }
+      .comp-bottom-cta .btn {
+        width: 100%;
+      }
+    }
+  </style>
+
+  <a href="#" class="btn">JOIN ASSOCIATION</a>
+  <a href="#" class="btn">UPCOMING EVENTS</a>
+  <a href="#" class="btn">WRITE FOR MAGAZINE</a>
+</div>

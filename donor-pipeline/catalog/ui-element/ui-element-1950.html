@@ -1,0 +1,145 @@
+<!--
+  Asset ID: ui-element-1950
+  Name: Download Button
+  Category: UI Element
+  Vertical: Plumbing
+  Position: inline
+  Conversion: direct-response
+  Tags: button, download, micro-copy, action
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-bg: #eceef6`, `--color-border: #2a1768`, `--color-text: #2a1768`, `--color-text-artifact: #da291c`
+  - Spacing: `padding: 3px 8px`
+  - Typography: `font-size: 11px`, `font-weight: 700`, `font-family: acumin-pro-condensed`
+  - Borders: `border-radius: 4px`, `border: 1px solid`
+  ---
+  ## Page: Desktop-Dark.Png
+  ```html
+  <div class="comp-app-banner">
+    <style>
+      .comp-app-banner {
+        --bg: #eceef6;
+        --text: #212529;
+        --border: #dee2e6;
+        --primary: #2a1768;
+        background-color: var(--bg);
+        color: var(--text);
+        font-family: system-ui, -apple-system, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+        font-size: 14px;
+        border-bottom: 1px solid var(--border);
+      }
+      .comp-app-banner .left {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+      .comp-app-banner .close-btn {
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text);
+      }
+      .comp-app-banner .logo-icon {
+        width: 24px;
+        height: 24px;
+        background-color: var(--primary);
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 10px;
+      }
+      .comp-app-banner .text {
+        font-weight: 700;
+      }
+      .comp-app-banner .download-btn {
+        border: 1px solid var(--primary);
+        background: transparent;
+        color: var(--primary);
+        padding: 5px 15px;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+        border-radius: 3px;
+        text-transform: uppercase;
+      }
+      @media (max-width: 768px) {
+        .comp-app-banner {
+          padding: 10px;
+        }
+        .comp-app-banner .text {
+          font-size: 12px;
+        }
+      }
+    </style>
+    <div class="left">
+      <button class="close-btn" aria-label="Close">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 
+  ---
+  ## Page: Desktop-Light.Png
+-->
+
+<div class="comp-download-button">
+  <style>
+    .comp-download-button {
+      /* Design Tokens */
+      --color-bg: #eceef6;
+      --color-border: #2a1768;
+      --color-text: #2a1768;
+      --color-text-artifact: #da291c; /* Replicating the slight reddish subpixel rendering seen in the screenshot */
+      --font-family: 'acumin-pro-condensed', system-ui, -apple-system, sans-serif;
+      --radius: 4px;
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-download-button .btn-download {
+      appearance: none;
+      background-color: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      color: var(--color-text);
+      font-family: var(--font-family);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      cursor: pointer;
+      letter-spacing: 0.2px;
+      line-height: 1.2;
+      /* Subtle text-shadow to match the exact visual artifacting in the provided image */
+      text-shadow: 0.3px 0px 0px var(--color-text-artifact), -0.3px 0px 0px var(--color-text-artifact);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+      transition: background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .comp-download-button .btn-download:hover {
+      background-color: #dee2e6;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    
+    .comp-download-button .btn-download:active {
+      background-color: #d4d1e1;
+      box-shadow: none;
+    }
+  </style>
+  
+  <button class="btn-download" type="button">DOWNLOAD</button>
+</div>

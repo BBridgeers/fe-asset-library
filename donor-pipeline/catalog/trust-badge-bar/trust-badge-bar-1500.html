@@ -1,0 +1,128 @@
+<!--
+  Asset ID: trust-badge-bar-1500
+  Name: Statistics Grid
+  Category: Trust Badge Bar
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: trust-building, social-proof
+  Tags: mobile-responsive, stats-grid, brand-colors
+  Reusability: high
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-stats-grid">
+  <style>
+    .comp-stats-grid {
+      --bg-color: #c22c24;
+      --text-color: #ffffff;
+      --border-color: rgba(255, 255, 255, 0.3);
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      padding: 40px 20px;
+    }
+
+    .comp-stats-grid .grid-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .comp-stats-grid .stat-item {
+      padding: 30px 15px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-bottom: 1px dotted var(--border-color);
+    }
+
+    .comp-stats-grid .stat-item:nth-child(odd) {
+      border-right: 1px dotted var(--border-color);
+    }
+
+    .comp-stats-grid .stat-item:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+
+    .comp-stats-grid .stat-value {
+      font-family: 'Cinzel', 'Times New Roman', serif;
+      font-size: 36px;
+      font-weight: 400;
+      margin-bottom: 10px;
+      line-height: 1;
+    }
+
+    .comp-stats-grid .stat-label {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      line-height: 1.4;
+    }
+
+    @media (min-width: 768px) {
+      .comp-stats-grid .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .comp-stats-grid .stat-item {
+        border-bottom: 1px dotted var(--border-color);
+        border-right: 1px dotted var(--border-color);
+      }
+      .comp-stats-grid .stat-item:nth-child(3n) {
+        border-right: none;
+      }
+      .comp-stats-grid .stat-item:nth-last-child(-n+3) {
+        border-bottom: none;
+      }
+      .comp-stats-grid .stat-value {
+        font-size: 48px;
+      }
+      .comp-stats-grid .stat-label {
+        font-size: 14px;
+      }
+    }
+  </style>
+
+  <div class="grid-container">
+    <div class="stat-item">
+      <div class="stat-value">$6.7M</div>
+      <div class="stat-label">Wrongful<br>Death</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">$5M</div>
+      <div class="stat-label">Car Accident</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">$3.2M</div>
+      <div class="stat-label">Brain Injury</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">$3.85M</div>
+      <div class="stat-label">Truck Accident</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">400+</div>
+      <div class="stat-label">Settlements<br>That Beat Pre-<br>Trial Offer</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">$400+</div>
+      <div class="stat-label">Million In<br>Settlements</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">40K</div>
+      <div class="stat-label">Thousands Of<br>Clients Helped</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">120+</div>
+      <div class="stat-label">Combined<br>Years<br>Experience</div>
+    </div>
+  </div>
+</div>

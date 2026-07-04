@@ -1,0 +1,106 @@
+<!--
+  Asset ID: input-field-1682
+  Name: ZIP Code Input Field
+  Category: Input Field
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: lead-gen
+  Tags: input, form, location, zip-code, large-input
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-zip-code-input">
+  <style>
+    .comp-zip-code-input {
+      /* Design Tokens */
+      --color-border: #222633; /* Neutral 50 */
+      --color-bg: #ffffff; /* Background 0 */
+      --color-text-placeholder: #646776; /* Neutral 500 */
+      --color-icon: #222633; /* Neutral 50 */
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --radius-md: 8px;
+      
+      /* Component Variables */
+      --input-padding-y: 18px;
+      --input-padding-x: 24px;
+      --icon-size: 32px;
+      --gap: 20px;
+      --border-width: 3px;
+      
+      display: block;
+      width: 100%;
+      max-width: 480px; /* Arbitrary max-width for demonstration */
+    }
+
+    .comp-zip-code-input .input-container {
+      display: flex;
+      align-items: center;
+      background-color: var(--color-bg);
+      border: var(--border-width) solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--input-padding-y) var(--input-padding-x);
+      gap: var(--gap);
+      transition: border-color 0.2s ease;
+    }
+
+    .comp-zip-code-input .icon {
+      width: var(--icon-size);
+      height: var(--icon-size);
+      color: var(--color-icon);
+      flex-shrink: 0;
+    }
+
+    .comp-zip-code-input input {
+      border: none;
+      background: transparent;
+      font-family: var(--font-sans);
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--color-border); /* Text color when typing */
+      width: 100%;
+      outline: none;
+      padding: 0;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    .comp-zip-code-input input::placeholder {
+      color: var(--color-text-placeholder);
+      opacity: 1;
+    }
+
+    /* Optional: Focus state for better usability, though not explicitly in screenshot */
+    .comp-zip-code-input .input-container:focus-within {
+      border-color: #2e46b9; /* Primary brand color */
+    }
+
+    @media (max-width: 768px) {
+      .comp-zip-code-input .input-container {
+        padding: 14px 20px;
+        gap: 16px;
+      }
+      .comp-zip-code-input .icon {
+        width: 28px;
+        height: 28px;
+      }
+      .comp-zip-code-input input {
+        font-size: 20px;
+      }
+    }
+  </style>
+  
+  <div class="input-container">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+      <circle cx="12" cy="10" r="3"></circle>
+    </svg>
+    <input type="text" placeholder="ZIP code" aria-label="Enter your ZIP code" />
+  </div>
+</div>

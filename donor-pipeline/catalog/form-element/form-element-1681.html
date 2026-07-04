@@ -1,0 +1,83 @@
+<!--
+  Asset ID: form-element-1681
+  Name: Location Input Field
+  Category: Form Element
+  Vertical: Solar Panel Installation
+  Position: mid page
+  Conversion: lead-gen, navigation
+  Tags: input-field, location-search, form-element, responsive
+  Reusability: high
+  Source Donor: energysage-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-location-input">
+  <style>
+    .comp-location-input {
+      /* Design Tokens */
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --color-border: #222633; /* Dark gray border */
+      --color-text-placeholder: #323543; /* Dark slate gray text */
+      --color-bg: #ffffff;
+      --color-focus: #2e46b9; /* Primary blue for focus state */
+      
+      --radius-md: 8px;
+      --spacing-y: 16px;
+      --spacing-x: 20px;
+      --font-size-20: 20px;
+      
+      display: block;
+      font-family: var(--font-sans);
+      width: 100%;
+      max-width: 400px; /* Constrain width for typical usage */
+    }
+    
+    .comp-location-input__field {
+      width: 100%;
+      padding: var(--spacing-y) var(--spacing-x);
+      font-size: var(--font-size-20);
+      font-family: inherit;
+      color: var(--color-text-placeholder);
+      background-color: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      box-sizing: border-box;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    
+    .comp-location-input__field::placeholder {
+      color: var(--color-text-placeholder);
+      opacity: 1; /* Ensure placeholder color is solid */
+    }
+    
+    .comp-location-input__field:focus {
+      border-color: var(--color-focus);
+      box-shadow: 0 0 0 1px var(--color-focus);
+    }
+    
+    @media (max-width: 768px) {
+      .comp-location-input {
+        max-width: 100%; /* Full width on mobile */
+      }
+      .comp-location-input__field {
+        font-size: 18px; /* Slightly smaller text on mobile */
+        padding: 14px 16px;
+      }
+    }
+  </style>
+  
+  <input 
+    type="text" 
+    class="comp-location-input__field" 
+    placeholder="Enter ZIP or address" 
+    aria-label="Enter ZIP or address"
+  >
+</div>

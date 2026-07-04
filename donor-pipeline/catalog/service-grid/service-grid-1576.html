@@ -1,0 +1,232 @@
+<!--
+  Asset ID: service-grid-1576
+  Name: [Popular Rental Equipment Grid]
+  Category: Service Grid
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: navigation, education
+  Tags: grid-layout, image-cards, floating-widget
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-popular-equipment">
+  <style>
+    .comp-popular-equipment {
+      --bg-color: #ffffff;
+      --card-bg: #f7f7f7;
+      --text-dark: #383733;
+      --text-muted: #7d7c78;
+      --font-sans: 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 64px 24px;
+      font-family: var(--font-sans);
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .comp-popular-equipment h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin: 0 0 32px 0;
+    }
+
+    .comp-popular-equipment .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .comp-popular-equipment .card {
+      background-color: var(--card-bg);
+      border-radius: 6px;
+      padding: 24px 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 180px;
+      cursor: pointer;
+      transition: transform 0.2s;
+      position: relative;
+    }
+
+    .comp-popular-equipment .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .comp-popular-equipment .card img {
+      max-width: 120px;
+      height: auto;
+      margin-bottom: 16px;
+      object-fit: contain;
+    }
+
+    .comp-popular-equipment .card span {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.4;
+    }
+
+    .comp-popular-equipment .badge-new {
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-color: #9a7d32;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 24px;
+      transform: rotate(-45deg) translate(-20px, -15px);
+      text-transform: uppercase;
+    }
+    
+    .comp-popular-equipment .card-overflow {
+        overflow: hidden;
+    }
+
+    .comp-popular-equipment .see-all {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text-dark);
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .comp-popular-equipment .see-all svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--text-muted);
+      background: #e8e8e8;
+      border-radius: 50%;
+      padding: 4px;
+    }
+
+    /* Floating Widget */
+    .comp-popular-equipment .floating-widget {
+      position: absolute;
+      right: 24px;
+      top: 64px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 16px;
+      z-index: 10;
+    }
+
+    .comp-popular-equipment .widget-bubble {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 30px;
+      max-width: 250px;
+      position: relative;
+      border: 1px solid #e8e8e8;
+    }
+
+    .comp-popular-equipment .widget-bubble p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-dark);
+      line-height: 1.5;
+    }
+
+    .comp-popular-equipment .widget-close {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      cursor: pointer;
+      width: 16px;
+      height: 16px;
+      fill: var(--text-muted);
+    }
+
+    .comp-popular-equipment .widget-btn {
+      width: 56px;
+      height: 56px;
+      background-color: #346fd5;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: rgba(0, 0, 0, 0.2) 0px 4px 12px;
+      cursor: pointer;
+    }
+
+    .comp-popular-equipment .widget-btn svg {
+      width: 28px;
+      height: 28px;
+      fill: #ffffff;
+    }
+
+    @media (max-width: 768px) {
+      .comp-popular-equipment .floating-widget {
+        display: none; /* Hide on mobile for cleaner view, or adjust position */
+      }
+    }
+  </style>
+
+  <h2>Popular Rental Equipment</h2>
+  
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Compact Track Loader">
+      <span>Compact Track Loader</span>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1572204292164-b35ba40e596b?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Excavator">
+      <span>Excavator</span>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605647540924-852290f6b0d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Articulating Boom Lift">
+      <span>Articulating Boom Lift</span>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Scissor Lift">
+      <span>Scissor Lift</span>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356f12?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Forklift">
+      <span>Forklift</span>
+    </div>
+    <div class="card card-overflow">
+      <div class="badge-new">NEW</div>
+      <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Pickup Truck">
+      <span>Pickup Truck</span>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Dozer">
+      <span>Dozer</span>
+    </div>
+  </div>
+
+  <a class="see-all">
+    See all
+    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+  </a>
+
+  <div class="floating-widget">
+    <div class="widget-bubble">
+      <svg class="widget-close" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      <p>Equipment questions? Help on rentals, let us know!</p>
+    </div>
+    <div class="widget-btn">
+      <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg>
+    </div>
+  </div>
+</div>

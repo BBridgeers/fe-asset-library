@@ -1,0 +1,172 @@
+<!--
+  Asset ID: navigation-1818
+  Name: Main Navigation Bar
+  Category: Navigation
+  Vertical: Pest Control
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: desktop-nav, tap-to-call, sticky-potential
+  Reusability: high
+  Source Donor: greenhow-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-main-navigation">
+  <style>
+    .comp-main-navigation {
+      --font-sans: 'open sans', sans-serif;
+      --color-text-link: #808080;
+      --color-text-hover: #4d8c40;
+      --color-icon: #686868;
+      --color-accent: #bd9a57;
+      --color-white: #ffffff;
+      
+      font-family: var(--font-sans);
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 20px 0;
+      background-color: var(--color-white);
+      width: 100%;
+    }
+
+    .comp-main-navigation .nav-list {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 32px;
+    }
+
+    .comp-main-navigation .nav-link {
+      text-decoration: none;
+      color: var(--color-text-link);
+      font-size: 16px;
+      font-weight: 600;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .comp-main-navigation .nav-link:hover {
+      color: var(--color-text-hover);
+    }
+
+    .comp-main-navigation .nav-actions {
+      display: flex;
+      align-items: center;
+      margin-left: 45px;
+      gap: 24px;
+    }
+
+    .comp-main-navigation .icon-button {
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      color: var(--color-icon);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.2s ease;
+    }
+
+    .comp-main-navigation .icon-button:hover {
+      color: var(--color-text-hover);
+    }
+
+    .comp-main-navigation .icon-button svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .comp-main-navigation .phone-cta {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      gap: 12px;
+      margin-left: 16px;
+      transition: opacity 0.2s ease;
+    }
+    
+    .comp-main-navigation .phone-cta:hover {
+      opacity: 0.8;
+    }
+
+    .comp-main-navigation .phone-icon-wrapper {
+      background-color: var(--color-accent);
+      color: var(--color-white);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comp-main-navigation .phone-icon-wrapper svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .comp-main-navigation .phone-number {
+      color: var(--color-accent);
+      font-size: 26px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 1024px) {
+      .comp-main-navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+      }
+      .comp-main-navigation .nav-actions {
+        margin-left: 0;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .comp-main-navigation .nav-list {
+        display: none;
+      }
+    }
+  </style>
+
+  <ul class="nav-list">
+    <li><a href="#" class="nav-link">Our Services</a></li>
+    <li><a href="#" class="nav-link">Service Areas</a></li>
+    <li><a href="#" class="nav-link">About Us</a></li>
+    <li><a href="#" class="nav-link">Resources</a></li>
+    <li><a href="#" class="nav-link">Contact</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <button class="icon-button" aria-label="User Profile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+        <circle cx="12" cy="7" r="4"></circle>
+      </svg>
+    </button>
+    <button class="icon-button" aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+    <a href="tel:(555) 000-0000" class="phone-cta">
+      <span class="phone-icon-wrapper">
+        <svg viewBox="0 0 24 24">
+          <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+        </svg>
+      </span>
+      <span class="phone-number">(555) 000-0000</span>
+    </a>
+  </div>
+</div>

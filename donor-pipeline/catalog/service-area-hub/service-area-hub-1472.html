@@ -1,0 +1,128 @@
+<!--
+  Asset ID: service-area-hub-1472
+  Name: Office Selector
+  Category: Service Area Hub
+  Vertical: Law Firms / Legal Services
+  Position: mid page
+  Conversion: navigation
+  Tags: local-seo
+  Reusability: medium
+  Source Donor: dolmanlaw-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-office-selector">
+  <style>
+    .comp-office-selector {
+      --font-heading: 'Cinzel', serif;
+      --font-body: 'Montserrat', sans-serif;
+      --color-dark: #152738;
+      --color-gray: #f4f4f5;
+      --color-text: #404040;
+      padding: 80px 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+      font-family: var(--font-body);
+      color: var(--color-dark);
+    }
+    .comp-office-selector h2 {
+      font-family: var(--font-heading);
+      font-size: 45px;
+      font-weight: 400;
+      margin: 0 0 40px 0;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #d1d5db;
+      letter-spacing: 1px;
+    }
+    .comp-office-selector-grid {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .comp-office-selector select {
+      width: 100%;
+      padding: 15px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      font-family: var(--font-body);
+      border: none;
+      background-color: var(--color-gray);
+      appearance: none;
+      background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+      background-repeat: no-repeat;
+      background-position: right 20px top 50%;
+      background-size: 10px auto;
+      cursor: pointer;
+      color: var(--color-dark);
+    }
+    .comp-office-selector-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .comp-office-selector-item h3 {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin: 0 0 15px 0;
+      color: var(--color-dark);
+    }
+    .comp-office-selector-item p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 0;
+      color: var(--color-text);
+      font-weight: 300;
+    }
+    
+    @media (max-width: 768px) {
+      .comp-office-selector {
+        padding: 40px 20px;
+      }
+      .comp-office-selector h2 {
+        font-size: 32px;
+      }
+      .comp-office-selector-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .comp-office-selector-details {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+    }
+  </style>
+  
+  <h2>SELECT AN OFFICE</h2>
+  <div class="comp-office-selector-grid">
+    <div>
+      <select>
+        <option>CLEARWATER</option>
+        <option>TAMPA</option>
+        <option>ORLANDO</option>
+      </select>
+    </div>
+    <div class="comp-office-selector-details">
+      <div class="comp-office-selector-item">
+        <h3>ADDRESS</h3>
+        <p>800 N Belcher RD, Clearwater, FL 33765</p>
+      </div>
+      <div class="comp-office-selector-item">
+        <h3>PHONE</h3>
+        <p>(866) 426-1037</p>
+      </div>
+      <div class="comp-office-selector-item">
+        <h3>BUSINESS HOURS</h3>
+        <p>Mon – Fri | 24 Hours</p>
+      </div>
+    </div>
+  </div>
+</div>

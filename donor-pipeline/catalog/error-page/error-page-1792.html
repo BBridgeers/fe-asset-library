@@ -1,0 +1,233 @@
+<!--
+  Asset ID: error-page-1792
+  Name: Cloudflare Error Page
+  Category: Error Page
+  Vertical: Garage Door Repair
+  Position: full page
+  Conversion: education, navigation
+  Tags: error-1001, dns-error, cloudflare-template, standalone-page
+  Reusability: low
+  Source Donor: garagedoornation-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-cloudflare-error-page">
+  <style>
+    .comp-cloudflare-error-page {
+      --primary: #0051c3;
+      --primary-hover-bg: rgb(50, 94, 154);
+      --primary-hover-text: rgb(205, 221, 243);
+      --accent: #0045a6;
+      --text-main: #404040;
+      --text-muted: #999999;
+      --link-hover: rgb(233, 138, 42);
+      --border-light: #ebebeb;
+      
+      font-family: 'Arial', sans-serif;
+      color: var(--text-main);
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      box-sizing: border-box;
+      line-height: 1.5;
+    }
+
+    .comp-cloudflare-error-page * {
+      box-sizing: border-box;
+    }
+
+    .comp-cloudflare-error-page .error-header {
+      margin-bottom: 60px;
+    }
+
+    .comp-cloudflare-error-page .error-title-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 5px;
+    }
+
+    .comp-cloudflare-error-page .error-title-row h1 {
+      font-size: 60px;
+      font-weight: 300;
+      margin: 0;
+      line-height: 1.1;
+      color: var(--text-main);
+    }
+
+    .comp-cloudflare-error-page .error-meta {
+      font-family: 'monaco', monospace;
+      font-size: 13px;
+      color: var(--text-main);
+    }
+
+    .comp-cloudflare-error-page .error-header .subtitle {
+      font-size: 30px;
+      font-weight: 300;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .comp-cloudflare-error-page .error-content {
+      max-width: 650px;
+    }
+
+    .comp-cloudflare-error-page .error-content h2 {
+      font-size: 30px;
+      font-weight: 300;
+      margin: 0 0 20px 0;
+      color: var(--text-main);
+    }
+
+    .comp-cloudflare-error-page .error-content p {
+      font-size: 15px;
+      margin: 0 0 15px 0;
+    }
+
+    .comp-cloudflare-error-page .error-content ul {
+      margin: 0 0 20px 0;
+      padding-left: 20px;
+    }
+
+    .comp-cloudflare-error-page .error-content li {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .comp-cloudflare-error-page .error-content a {
+      color: var(--primary);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .comp-cloudflare-error-page .error-content a:hover {
+      color: var(--link-hover);
+    }
+
+    .comp-cloudflare-error-page .long-link {
+      word-break: break-word;
+    }
+
+    .comp-cloudflare-error-page .error-feedback {
+      margin-top: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .comp-cloudflare-error-page .error-feedback span {
+      font-size: 15px;
+      color: var(--text-main);
+    }
+
+    .comp-cloudflare-error-page .error-feedback button {
+      background-color: #ffffff;
+      color: var(--primary);
+      border: 1px solid var(--accent);
+      border-radius: 4px;
+      padding: 8px 16px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .comp-cloudflare-error-page .error-feedback button:hover {
+      background-color: var(--primary-hover-bg);
+      color: var(--primary-hover-text);
+    }
+
+    .comp-cloudflare-error-page .error-footer {
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-main);
+    }
+
+    .comp-cloudflare-error-page .error-footer a {
+      color: var(--primary);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .comp-cloudflare-error-page .error-footer a:hover {
+      color: var(--link-hover);
+    }
+
+    .comp-cloudflare-error-page .btn-reveal {
+      background: transparent;
+      border: none;
+      color: var(--primary);
+      font-size: 13px;
+      padding: 0;
+      cursor: pointer;
+      font-family: inherit;
+      transition: color 0.15s;
+    }
+
+    .comp-cloudflare-error-page .btn-reveal:hover {
+      color: rgb(220, 112, 24);
+    }
+
+    @media (max-width: 768px) {
+      .comp-cloudflare-error-page {
+        padding: 40px 15px;
+      }
+      .comp-cloudflare-error-page .error-title-row h1 {
+        font-size: 40px;
+      }
+      .comp-cloudflare-error-page .error-header .subtitle,
+      .comp-cloudflare-error-page .error-content h2 {
+        font-size: 24px;
+      }
+    }
+    
+    @media (max-width: 639px) {
+      .comp-cloudflare-error-page .error-title-row h1 {
+        font-size: 30px;
+      }
+      .comp-cloudflare-error-page .error-feedback {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+  </style>
+
+  <div class="error-header">
+    <div class="error-title-row">
+      <h1>Error 1001</h1>
+      <span class="error-meta">Ray ID: a0fa576ea83bde9a &bull; 2026-06-22 09:49:10 UTC</span>
+    </div>
+    <div class="subtitle">DNS resolution error</div>
+  </div>
+
+  <div class="error-content">
+    <h2>What happened?</h2>
+    <p>You've requested a page on a website (www.example-website.com) that is on the <a href="#">Cloudflare</a> network. Cloudflare is currently unable to resolve your requested domain (www.example-website.com). There are two potential causes of this:</p>
+    
+    <ul>
+      <li><strong>Most likely:</strong> if the owner just signed up for Cloudflare it can take a few minutes for the website's information to be distributed to our global network.</li>
+      <li><strong>Less likely:</strong> something is wrong with this site's configuration. Usually this happens when accounts have been signed up with a partner organization (e.g., a hosting provider) and the provider's DNS fails.</li>
+    </ul>
+    
+    <p>Please see <a href="#" class="long-link">https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1001/</a> for more details.</p>
+  </div>
+
+  <div class="error-feedback">
+    <span>Was this page helpful?</span>
+    <button>Yes</button>
+    <button>No</button>
+  </div>
+
+  <div class="error-footer">
+    Cloudflare Ray ID: <strong>a0fa576ea83bde9a</strong> &bull; Your IP: <button class="btn-reveal">Click to reveal</button> &bull; Performance &amp; security by <a href="#">Cloudflare</a>
+  </div>
+</div>

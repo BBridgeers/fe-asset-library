@@ -1,0 +1,71 @@
+<!--
+  Asset ID: accordion-1886
+  Name: Accordion (Single Item)
+  Category: Accordion
+  Vertical: Kitchen & Bath Remodeling
+  Position: mid page
+  Conversion: education
+  Tags: accordion, offers
+  Reusability: high
+  Source Donor: ikea-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-accordion">
+  <style>
+    .comp-accordion {
+      --color-text: #111111;
+      --color-border: #dfdfdf;
+      --font-sans: system-ui, -apple-system, sans-serif;
+      
+      font-family: var(--font-sans);
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 5%;
+    }
+
+    .comp-accordion .accordion-item {
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .comp-accordion .accordion-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--color-text);
+    }
+
+    .comp-accordion .accordion-content {
+      padding-bottom: 24px;
+      font-size: 14px;
+      color: #484848;
+      line-height: 1.5;
+    }
+
+    .comp-accordion .icon {
+      width: 24px;
+      height: 24px;
+      transition: transform 0.3s;
+    }
+  </style>
+
+  <div class="accordion-item">
+    <div class="accordion-header">
+      Kitchen deals and offers
+      <svg class="icon" viewBox="0 0 24 24" fill="currentColor" style="transform: rotate(180deg);"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"></path></svg>
+    </div>
+    <div class="accordion-content">
+      IKEA Kitchen Summer Sale savings, plus offers on custom countertops and dinnerware thru 7/2.
+    </div>
+  </div>
+</div>

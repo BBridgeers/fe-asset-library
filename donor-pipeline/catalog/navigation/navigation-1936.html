@@ -1,0 +1,58 @@
+<!--
+  Asset ID: navigation-1936
+  Name: Top Navigation Bar
+  Category: Navigation
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: header, sticky, tap-to-call, logo
+  Reusability: high
+  Source Donor: mnsplumbing-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+  - Colors: `bg-[#15315b]`, `text-white`, `hover:text-[#14a1d9]`, `bg-[#14a1d9]`
+  - Typography: `text-[14.44px]`, `font-semibold`, `tracking-[0.2888px]`
+  - Spacing: `h-20`, `px-4`, `px-6`, `py-3`, `space-x-8`
+-->
+
+<header class="bg-[#15315b] text-white w-full z-50 sticky top-0">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#" class="text-[14.44px] font-semibold tracking-[0.2888px] hover:text-[#14a1d9] uppercase">Services</a>
+        <a href="#" class="text-[14.44px] font-semibold tracking-[0.2888px] hover:text-[#14a1d9] uppercase">Blog</a>
+        <a href="#" class="text-[14.44px] font-semibold tracking-[0.2888px] hover:text-[#14a1d9] uppercase">Specials</a>
+        <a href="#" class="text-[14.44px] font-semibold tracking-[0.2888px] hover:text-[#14a1d9] uppercase">Reviews</a>
+        <a href="#" class="text-[14.44px] font-semibold tracking-[0.2888px] hover:text-[#14a1d9] uppercase">Schedule Online</a>
+      </nav>
+
+      <!-- Logo -->
+      <div class="flex-shrink-0 flex items-center justify-center flex-1 md:flex-none">
+        <a href="#">
+          <img class="h-12 w-auto" src="https://picsum.photos/200/80" alt="Mnsplumbing Com Logo">
+        </a>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="hidden md:flex items-center">
+        <a href="tel:(555) 000-0000" class="bg-[#14a1d9] text-white px-6 py-3 rounded-full text-[14.44px] font-semibold tracking-[0.2888px] hover:bg-opacity-90 transition duration-300">
+          (555) 000-0000
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <div class="flex items-center md:hidden">
+        <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-white hover:text-[#14a1d9] focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

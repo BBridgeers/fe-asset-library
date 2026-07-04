@@ -1,0 +1,216 @@
+<!--
+  Asset ID: navigation-1809
+  Name: Header Navigation
+  Category: Navigation
+  Vertical: Pest Control
+  Position: above fold
+  Conversion: navigation, direct-response
+  Tags: mobile-responsive, tap-to-call
+  Reusability: high
+  Source Donor: greenhow-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header-nav">
+  <style>
+    .comp-header-nav {
+      --primary: #4d8c40;
+      --secondary: #719430;
+      --text-dark: #333333;
+      --text-gray: #686868;
+      --bg-white: #ffffff;
+      --border-light: #e1e1e1;
+      font-family: "open sans", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-white);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .comp-header-nav .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .comp-header-nav .logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .comp-header-nav .logo-top {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-header-nav .logo-bottom {
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1;
+      letter-spacing: -1px;
+    }
+
+    .comp-header-nav .desktop-nav {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .comp-header-nav .nav-link {
+      text-decoration: none;
+      color: var(--text-gray);
+      font-size: 15px;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .comp-header-nav .nav-link:hover {
+      color: var(--secondary);
+    }
+
+    .comp-header-nav .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .comp-header-nav .icon-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px;
+    }
+
+    .comp-header-nav .icon-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .phone-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #b89047; /* Matching the gold color from screenshot */
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    .comp-header-nav .phone-icon-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #b89047;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .comp-header-nav .phone-icon-circle svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .mobile-actions {
+      display: none;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .comp-header-nav .mobile-menu-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 5px;
+      color: var(--secondary);
+    }
+
+    .comp-header-nav .mobile-menu-btn svg {
+      width: 30px;
+      height: 30px;
+      fill: currentColor;
+    }
+
+    .comp-header-nav .mobile-phone-btn {
+      color: var(--secondary);
+    }
+    
+    .comp-header-nav .mobile-phone-btn svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 992px) {
+      .comp-header-nav .desktop-nav,
+      .comp-header-nav .header-actions {
+        display: none;
+      }
+      .comp-header-nav .mobile-actions {
+        display: flex;
+      }
+      .comp-header-nav .logo-bottom {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+  <header>
+    <div class="header-container">
+      <a href="/" class="logo">
+        <span class="logo-top">More Than Know-How</span>
+        <span class="logo-bottom">GreenHow</span>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#" class="nav-link">Our Services</a>
+        <a href="#" class="nav-link">Service Areas</a>
+        <a href="#" class="nav-link">About Us</a>
+        <a href="#" class="nav-link">Resources</a>
+        <a href="#" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="User Account">
+          <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        </button>
+        <a href="tel:617-964-4733" class="phone-cta">
+          <div class="phone-icon-circle">
+            <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+          </div>
+          617-964-4733
+        </a>
+      </div>
+
+      <div class="mobile-actions">
+        <a href="tel:617-964-4733" class="mobile-phone-btn" aria-label="Call Us">
+          <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+        </a>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <svg viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>

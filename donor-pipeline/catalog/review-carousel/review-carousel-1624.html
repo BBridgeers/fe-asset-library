@@ -1,0 +1,89 @@
+<!--
+  Asset ID: review-carousel-1624
+  Name: Testimonials
+  Category: Review Carousel
+  Vertical: Concrete Contractors
+  Position: mid page
+  Conversion: social-proof
+  Tags: testimonials, cards
+  Reusability: high
+  Source Donor: dozr-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-testimonials">
+  <style>
+    .comp-testimonials {
+      --color-bg: #f7f7f7;
+      --color-card-bg: #ffffff;
+      --color-text-dark: #383733;
+      --color-text-muted: #4f4e4a;
+      --font-sans: 'Roboto', sans-serif;
+      
+      background-color: var(--color-bg);
+      padding: 60px 20px;
+      font-family: var(--font-sans);
+    }
+
+    .comp-testimonials__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .comp-testimonials__title {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--color-text-dark);
+      margin-bottom: 40px;
+    }
+
+    .comp-testimonials__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      text-align: left;
+    }
+
+    .comp-testimonials__card {
+      background-color: var(--color-card-bg);
+      border-radius: 6px;
+      padding: 32px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .comp-testimonials__author {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--color-text-dark);
+      margin-bottom: 16px;
+    }
+
+    .comp-testimonials__quote {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+  </style>
+
+  <div class="comp-testimonials__container">
+    <h2 class="comp-testimonials__title">What contractors are saying about DOZR</h2>
+    
+    <div class="comp-testimonials__grid">
+      <div class="comp-testimonials__card">
+        <div class="comp-testimonials__author">Silverfern Landscaping Group</div>
+        <p class="comp-testimonials__quote">"DOZR shopped the market for me, giving us a broad choice of equipment. This is what differentiates them from a rental house. They are there to help with everything ... fixing things, insurance, all the details. DOZR allowed me to scale up and down without overhead challenges."</p>
+      </div>
+      
+      <div class="comp-testimonials__card">
+        <div class="comp-testimonials__author">UFC Contracting Inc</div>
+        <p class="comp-testimonials__quote">"The way that the DOZR platform is set up - it's risk-free. They take care of the whole process and have an established team behind them. The folks at DOZR are a bunch of friendly, professional people that genuinely want to help you and your business succeed."</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,138 @@
+<!--
+  Asset ID: hero-1973
+  Name: Hero Section
+  Category: Hero
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: lead-gen
+  Tags: hero-image, click-to-call, zip-search
+  Reusability: medium
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero">
+  <style>
+    .comp-hero {
+      --primary: #da291c;
+      --secondary: #2a1768;
+      --bg-light: #eceef6;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: relative;
+      background: linear-gradient(to right, #e6e9f0 0%, #eef1f5 100%);
+      padding: 30px 20px 60px 20px;
+      overflow: hidden;
+    }
+    .comp-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -20%;
+      width: 70%;
+      height: 100%;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300"><rect width="200" height="300" fill="%23d0d5e0"/><text x="100" y="150" fill="%23fff" font-size="20" text-anchor="middle">Plumber Image</text></svg>');
+      background-size: cover;
+      background-position: center;
+      z-index: 0;
+      opacity: 0.8;
+    }
+    .comp-hero .content-wrapper {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+    .comp-hero .headline {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--secondary);
+      line-height: 1.1;
+      text-transform: uppercase;
+      text-align: right;
+      max-width: 70%;
+      margin-bottom: 20px;
+    }
+    .comp-hero .cta-card {
+      background-color: #ffffff;
+      padding: 25px 20px;
+      border-radius: 4px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+      width: 100%;
+      max-width: 400px;
+      margin-top: 20px;
+    }
+    .comp-hero .cta-title {
+      color: var(--primary);
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 5px 0;
+    }
+    .comp-hero .cta-phone {
+      color: var(--secondary);
+      font-size: 36px;
+      font-weight: 700;
+      margin: 0 0 20px 0;
+      line-height: 1;
+    }
+    .comp-hero .cta-subtitle {
+      color: var(--text-dark);
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+    }
+    .comp-hero .search-form {
+      display: flex;
+      width: 100%;
+    }
+    .comp-hero .search-input {
+      flex-grow: 1;
+      padding: 12px 15px;
+      border: 1px solid #2a1768;
+      border-right: none;
+      border-radius: 4px 0 0 4px;
+      font-size: 16px;
+      color: #393939;
+    }
+    .comp-hero .search-input::placeholder {
+      color: #767676;
+    }
+    .comp-hero .search-btn {
+      background-color: var(--secondary);
+      border: 1px solid var(--secondary);
+      color: #ffffff;
+      padding: 0 20px;
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .comp-hero .search-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+  </style>
+  <div class="content-wrapper">
+    <h1 class="headline">THE PLUMBING EXPERTS YOU'VE TRUSTED FOR OVER 90 YEARS</h1>
+    <div class="cta-card">
+      <h2 class="cta-title">Call Us Now!</h2>
+      <p class="cta-phone">(555) 000-0000</p>
+      <h3 class="cta-subtitle">Find Your Local Plumber</h3>
+      <form class="search-form" onsubmit="event.preventDefault();">
+        <input type="text" class="search-input" placeholder="Enter ZIP, City or Postal Code" aria-label="Location Search">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24">
+            <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
