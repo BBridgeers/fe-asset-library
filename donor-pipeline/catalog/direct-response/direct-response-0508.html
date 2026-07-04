@@ -1,0 +1,196 @@
+<!--
+  Asset ID: direct-response-0508
+  Name: Default Button Component
+  Category: Direct-Response
+  Vertical: Plumbing
+  Position: reusable (header, hero, service cards, footer)
+  Conversion: lead-gen, direct-response
+  Tags: button, cta, tap-to-call, primary-action, secondary-action
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #da291c`, `--color-secondary: #2a1768`, `--color-bg-subtle: #eceef6`
+  - Spacing: `padding: 15px 30px` (standard), `20px 40px` (large)
+  - Typography: `font-size: 18px` (standard), `24px` (large), `font-weight: 700`
+  - Border Radius: `border-radius: 6px`
+  ---
+  ## Page: Button-Default-1.Png
+-->
+
+<div class="comp-button-default">
+  <style>
+    .comp-button-default {
+      /* Design Tokens */
+      --color-primary: #da291c;
+      --color-primary-hover: #bb0000;
+      --color-secondary: #2a1768;
+      --color-secondary-hover: #221253;
+      --color-neutral-100: #212529;
+      --color-neutral-200: #ffffff;
+      --color-neutral-500: #dee2e6;
+      --color-bg-subtle: #eceef6;
+      
+      --font-sans: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      --font-size-base: 18px;
+      --font-size-large: 24px;
+      --font-weight-bold: 700;
+      --font-weight-normal: 400;
+      
+      --radius-sm: 3px;
+      --radius-md: 6px;
+      --radius-full: 50px;
+      
+      --shadow-sm: rgba(0, 0, 0, 0.1) 0px 2px 4px 0px;
+      --shadow-hover: rgba(57, 57, 57, 0.2) 0px 3px 6px 0px;
+      
+      --spacing-x: 30px;
+      --spacing-y: 15px;
+      
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 40px;
+      background-color: #ffffff;
+      font-family: var(--font-sans);
+    }
+
+    /* Base Button Styles */
+    .comp-button-default .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-sans);
+      font-size: var(--font-size-base);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      border-radius: var(--radius-md);
+      padding: var(--spacing-y) var(--spacing-x);
+      transition: all 0.2s ease-in-out;
+      box-shadow: var(--shadow-sm);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .comp-button-default .btn:focus-visible {
+      outline: 3px solid rgba(42, 23, 104, 0.5);
+      outline-offset: 2px;
+    }
+
+    .comp-button-default .btn:active {
+      transform: translateY(1px);
+      box-shadow: none;
+    }
+
+    /* Primary Button (Red) */
+    .comp-button-default .btn-primary {
+      background-color: var(--color-primary);
+      color: var(--color-neutral-200);
+      border-color: var(--color-primary);
+    }
+
+    .comp-button-default .btn-primary:hover {
+      background-color: var(--color-primary-hover);
+      border-color: var(--color-primary-hover);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* Secondary Button (Purple) */
+    .comp-button-default .btn-secondary {
+      background-color: var(--color-secondary);
+      color: var(--color-neutral-200);
+      border-color: var(--color-secondary);
+    }
+
+    .comp-button-default .btn-secondary:hover {
+      background-color: var(--color-secondary-hover);
+      border-color: var(--color-secondary-hover);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* Default/Subtle Button (Light Gray) */
+    .comp-button-default .btn-subtle {
+      background-color: var(--color-bg-subtle);
+      color: var(--color-secondary);
+      border-color: var(--color-neutral-500);
+      box-shadow: none;
+      font-weight: var(--font-weight-normal);
+      text-transform: none;
+    }
+
+    .comp-button-default .btn-subtle:hover {
+      background-color: var(--color-neutral-500);
+      color: var(--color-secondary-hover);
+    }
+
+    /* Outline Button */
+    .comp-button-default .btn-outline {
+      background-color: transparent;
+      color: var(--color-secondary);
+      border-color: var(--color-secondary);
+      box-shadow: none;
+    }
+
+    .comp-button-default .btn-outline:hover {
+      background-color: var(--color-secondary);
+      color: var(--color-neutral-200);
+    }
+
+    /* Large Button Modifier */
+    .comp-button-default .btn-lg {
+      font-size: var(--font-size-large);
+      padding: 20px 40px;
+      border-radius: var(--radius-md);
+    }
+
+    /* Icon Support */
+    .comp-button-default .btn svg {
+      margin-right: 10px;
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-button-default {
+        flex-direction: column;
+        padding: 20px;
+      }
+      .comp-button-default .btn {
+        width: 100%;
+        padding: 18px 20px;
+      }
+    }
+  </style>
+
+  <!-- Primary CTA -->
+  <a href="tel:800-768-6911" class="btn btn-primary btn-lg">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+    </svg>
+    Schedule Call 800-768-6911
+  </a>
+
+  <!-- Secondary CTA -->
+  <button class="btn btn-secondary">
+    Find Your Local Plumber
+  </button>
+
+  <!-- Outline CTA -->
+  <button class="btn btn-outline">
+    Explore This Service
+  </button>
+
+  <!-- Subtle/Default CTA -->
+  <button class="btn btn-subtle">
+    Cookies Settings
+  </button>
+
+</div>

@@ -1,0 +1,132 @@
+<!--
+  Asset ID: value-proposition-0528
+  Name: Value Proposition Section
+  Category: Value Proposition
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: trust-building, credibility
+  Tags: guarantees, list, text-heavy
+  Reusability: medium
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg: #ffffff`, `--text-blue: #2a1768`, `--primary-red: #da291c`
+  - Typography: `font-size: 53px`, `font-weight: 500`
+  ---
+-->
+
+<div class="comp-value-prop">
+  <style>
+    .comp-value-prop {
+      --bg: #ffffff;
+      --text-blue: #2a1768;
+      --text-dark: #212529;
+      --primary-red: #da291c;
+      background-color: var(--bg);
+      padding: 80px 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+      /* Negative margin to pull it up under the angled section above */
+      margin-top: -50px;
+      position: relative;
+      z-index: 1;
+    }
+    .comp-value-prop .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      gap: 60px;
+    }
+    .comp-value-prop .left-col {
+      flex: 1;
+    }
+    .comp-value-prop .right-col {
+      flex: 1;
+    }
+    .comp-value-prop h2 {
+      color: var(--text-blue);
+      font-size: 53px;
+      font-weight: 500;
+      line-height: 1.1;
+      margin: 0 0 20px 0;
+      text-transform: uppercase;
+    }
+    .comp-value-prop .subhead {
+      color: var(--text-dark);
+      font-size: 17px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 0;
+    }
+    .comp-value-prop .list-item {
+      margin-bottom: 30px;
+    }
+    .comp-value-prop .list-item h3 {
+      color: var(--text-blue);
+      font-size: 17px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 0 0 10px 0;
+      display: inline-block;
+      border-bottom: 2px solid var(--primary-red);
+      padding-bottom: 2px;
+    }
+    .comp-value-prop .list-item p {
+      color: var(--text-dark);
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .comp-value-prop .list-item a {
+      color: var(--text-blue);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .comp-value-prop .list-item a svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+    @media (max-width: 900px) {
+      .comp-value-prop .container {
+        flex-direction: column;
+        gap: 40px;
+      }
+      .comp-value-prop h2 {
+        font-size: 40px;
+      }
+    }
+  </style>
+  <div class="container">
+    <div class="left-col">
+      <h2>LEAVE PLUMBING TO THE PROS</h2>
+      <p class="subhead">BECAUSE WITH Roto-Rooter, YOU GET MORE THAN A GUARANTEE.</p>
+    </div>
+    <div class="right-col">
+      <div class="list-item">
+        <h3>REPUTATION</h3>
+        <p>Highly-trained professionals since 1935. A job done right by the original experts.</p>
+      </div>
+      <div class="list-item">
+        <h3>TRANSPARENCY</h3>
+        <p>Free onsite estimates. No hidden or extra charges for plumbing or drain service on holidays, nights, and weekends.</p>
+      </div>
+      <div class="list-item">
+        <h3>EFFICIENCY</h3>
+        <p>Same-day and emergency service 365 days a year.</p>
+      </div>
+      <div class="list-item">
+        <h3>QUALITY</h3>
+        <p>Full-service plumbing, drain cleaning, and water cleanup – using state-of-the-art diagnostics and equipment.</p>
+      </div>
+      <div class="list-item">
+        <h3><a href="#">FINANCING <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></a></h3>
+        <p>Get it fixed today and take time to pay. Special financing options available.</p>
+      </div>
+    </div>
+  </div>
+</div>

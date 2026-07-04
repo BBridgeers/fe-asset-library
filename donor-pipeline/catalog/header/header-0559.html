@@ -1,0 +1,105 @@
+<!--
+  Asset ID: header-0559
+  Name: Header
+  Category: Header
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: navigation
+  Tags: logo, search, hamburger-menu, mobile-responsive
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header">
+  <style>
+    .comp-header {
+      --bg-color: #ffffff;
+      --text-color: #212529;
+      --border-color: #dee2e6;
+      --font-family: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-family);
+      border-bottom: 1px solid var(--border-color);
+    }
+    .comp-header .logo {
+      height: 40px;
+      display: flex;
+      align-items: center;
+    }
+    .comp-header .logo img {
+      height: 100%;
+      width: auto;
+    }
+    .comp-header .search-container {
+      flex: 1;
+      max-width: 400px;
+      margin: 0 20px;
+      position: relative;
+    }
+    .comp-header .search-input {
+      width: 100%;
+      padding: 10px 40px 10px 15px;
+      border: 1px solid var(--border-color);
+      border-radius: 3px;
+      font-size: 14px;
+      color: var(--text-color);
+      box-sizing: border-box;
+    }
+    .comp-header .search-icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 5px;
+    }
+    .comp-header .menu-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 5px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .comp-header .menu-btn span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--text-color);
+    }
+  </style>
+  
+  <div class="logo">
+    <img src="https://picsum.photos/80/80" alt="ROTO-ROOTER Logo" />
+  </div>
+  
+  <div class="search-container">
+    <input type="text" class="search-input" placeholder="How can we help you today?" />
+    <button class="search-icon" aria-label="Search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#212529" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+  </div>
+  
+  <button class="menu-btn" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</div>

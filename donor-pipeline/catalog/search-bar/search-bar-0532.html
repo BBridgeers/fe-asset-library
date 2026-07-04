@@ -1,0 +1,112 @@
+<!--
+  Asset ID: search-bar-0532
+  Name: [Search Input Bar]
+  Category: Search Bar
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: navigation, direct-response
+  Tags: search-input, icon-button, rounded-corners, utility
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-search-input-bar">
+  <style>
+    .comp-search-input-bar {
+      /* Design Tokens */
+      --primary-icon-color: #2a1768;
+      --text-color: #393939;
+      --placeholder-color: #495057;
+      --border-color: #dee2e6;
+      --bg-color: #ffffff;
+      --separator-color: #f8f9fa;
+      --font-family: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      
+      display: flex;
+      align-items: stretch;
+      width: 100%;
+      max-width: 800px;
+      background-color: var(--bg-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    .comp-search-input-bar input {
+      flex-grow: 1;
+      border: none;
+      padding: 18px 24px;
+      font-family: var(--font-family);
+      font-size: 22px;
+      color: var(--text-color);
+      background: transparent;
+      outline: none;
+      min-width: 0; /* Ensures input doesn't break flex layout on small screens */
+    }
+
+    .comp-search-input-bar input::placeholder {
+      color: var(--placeholder-color);
+      opacity: 1;
+    }
+
+    .comp-search-input-bar .search-submit {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 24px;
+      background: transparent;
+      border: none;
+      border-left: 1px solid var(--separator-color);
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+    
+    .comp-search-input-bar .search-submit:hover {
+      background-color: #f8f9fa;
+    }
+
+    .comp-search-input-bar .search-submit svg {
+      width: 28px;
+      height: 28px;
+      fill: none;
+      stroke: var(--primary-icon-color);
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+      .comp-search-input-bar {
+        border-radius: 8px;
+      }
+      .comp-search-input-bar input {
+        font-size: 18px;
+        padding: 14px 16px;
+      }
+      .comp-search-input-bar .search-submit {
+        padding: 0 16px;
+      }
+      .comp-search-input-bar .search-submit svg {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  </style>
+  
+  <input type="text" placeholder="How can we help you today?" aria-label="Search query" />
+  <button class="search-submit" aria-label="Submit search">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="11" cy="11" r="8"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+  </button>
+</div>

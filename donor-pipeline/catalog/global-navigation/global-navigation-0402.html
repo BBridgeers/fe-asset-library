@@ -1,0 +1,55 @@
+<!--
+  Asset ID: global-navigation-0402
+  Name: Top Navigation Bar
+  Category: Global Navigation
+  Vertical: Roofing
+  Position: above fold
+  Conversion: navigation
+  Tags: header, desktop, search-bar, language-selector
+  Reusability: high
+  Source Donor: owenscorning-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+  - Colors: `bg-white`, `border-gray-200`, `bg-primary`, `text-white`, `text-neutral-50`, `hover:text-primary`, `border-gray-300`, `text-gray-500`, `border-gray-100`
+  - Spacing: `h-16`, `px-6`, `gap-8`, `gap-6`, `gap-4`, `w-48`, `h-8`, `pl-3`, `pr-8`, `py-2`, `gap-2`
+  - Typography: `text-sm`, `text-xs`, `uppercase`, `font-bold`
+-->
+
+<header class="w-full bg-white border-b border-gray-200">
+  <div class="max-w-container mx-auto px-6 h-16 flex items-center justify-between">
+    <div class="flex items-center gap-8">
+      <a href="#" class="block w-12 h-12 bg-primary rounded-sm flex items-center justify-center text-white font-bold text-xs">
+        LOGO
+      </a>
+      <nav class="hidden lg:flex items-center gap-6">
+        <a href="#" class="text-sm text-neutral-50 hover:text-primary transition-colors">Commercial</a>
+        <a href="#" class="text-sm text-neutral-50 hover:text-primary transition-colors">Industrial</a>
+        <a href="#" class="text-sm text-neutral-50 hover:text-primary transition-colors">Residential</a>
+        <a href="#" class="text-sm text-neutral-50 hover:text-primary transition-colors">Other Applications</a>
+        <a href="#" class="text-sm text-neutral-50 hover:text-primary transition-colors">Get Started</a>
+      </nav>
+    </div>
+    <div class="flex items-center gap-4">
+      <div class="relative hidden md:block">
+        <input type="text" placeholder="SEARCH" class="w-48 h-8 pl-3 pr-8 border border-gray-300 text-xs uppercase focus:outline-none focus:border-primary">
+        <button class="absolute right-2 top-1/2 -translate-y-1/2 text-gray-500">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-container mx-auto px-6 py-2 flex items-center justify-between border-t border-gray-100 text-xs text-gray-500">
+    <div class="flex items-center gap-2">
+      <a href="#" class="hover:text-primary">Insulation</a>
+      <span>></span>
+    </div>
+    <button class="flex items-center gap-2 hover:text-primary font-bold text-neutral-50">
+      <img src="https://picsum.photos/16/12" alt="US Flag" class="w-4 h-3 object-cover border border-gray-200">
+      United States - English
+      <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+    </button>
+  </div>
+</header>

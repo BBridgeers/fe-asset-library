@@ -1,0 +1,47 @@
+<!--
+  Asset ID: footer-0425
+  Name: Footer Simple
+  Category: Footer
+  Vertical: Roofing
+  Position: below fold
+  Conversion: navigation, credibility
+  Tags: footer, minimal, legal-links, powered-by
+  Reusability: high
+  Source Donor: topnotchroofing-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `bg-white`, `border-neutral-500/20`, `text-neutral-400`, `text-neutral-100`, `text-neutral-200`, `text-secondary`, `hover:text-primary`
+  - Spacing: `py-8`, `px-4`, `gap-6`, `gap-2`, `pl-2`, `gap-4`
+  - Typography: `text-13`, `text-11.2373`, `font-bold`
+  ---
+  ## Page: Mobile Light
+  *(Note: The mobile layout uses the same structural components as desktop, but relies on Tailwind's responsive utility classes which are already included in the Desktop HTML above. The primary differences are stacking order and padding, which are handled by `flex-col`, `sm:flex-row`, `px-4`, etc.)*
+-->
+
+<footer class="w-full bg-white border-t border-neutral-500/20 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-container mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+    
+    <!-- Powered By Section -->
+    <div class="flex items-center gap-2 text-13 text-neutral-400">
+      <span>Powered By</span>
+      <div class="flex items-center gap-2">
+        <!-- Afternic Logo Placeholder -->
+        <svg class="h-6 w-auto text-neutral-100" viewBox="0 0 100 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+           <path d="M10 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0zm20 0a5 5 0 1 1-10 0 5 5 0 0 1 10 0z" />
+        </svg>
+        <span class="text-11.2373 text-neutral-200 border-l border-neutral-500/50 pl-2">A <strong>GoDaddy</strong> Brand</span>
+      </div>
+    </div>
+
+    <!-- Legal Links -->
+    <div class="flex flex-wrap items-center justify-center gap-4 text-13 text-secondary hover:text-primary transition-colors">
+      <a href="#" class="hover:underline decoration-1 underline-offset-2">Do not share my personal information</a>
+      <span class="text-neutral-500 hidden sm:inline">|</span>
+      <a href="#" class="hover:underline decoration-1 underline-offset-2">Privacy Settings</a>
+    </div>
+    
+  </div>
+</footer>

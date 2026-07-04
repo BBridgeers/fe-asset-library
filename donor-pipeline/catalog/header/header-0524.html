@@ -1,0 +1,136 @@
+<!--
+  Asset ID: header-0524
+  Name: Main Header Navigation
+  Category: Header
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: navigation
+  Tags: main-nav, search-bar, logo
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--bg: #ffffff`, `--text-dark: #212529`, `--text-blue: #2a1768`, `--border: #dee2e6`
+  - Typography: `font-size: 14px`, `font-weight: 700`
+  ---
+-->
+
+<div class="comp-main-header">
+  <style>
+    .comp-main-header {
+      --bg: #ffffff;
+      --text-dark: #212529;
+      --text-blue: #2a1768;
+      --border: #dee2e6;
+      background-color: var(--bg);
+      font-family: system-ui, -apple-system, sans-serif;
+      border-bottom: 1px solid var(--border);
+    }
+    .comp-main-header .header-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .comp-main-header .logo {
+      display: flex;
+      align-items: center;
+    }
+    .comp-main-header .logo svg {
+      height: 50px;
+      width: auto;
+    }
+    .comp-main-header .nav-section {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 15px;
+    }
+    .comp-main-header .top-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 12px;
+    }
+    .comp-main-header .top-links a {
+      color: var(--text-dark);
+      text-decoration: none;
+    }
+    .comp-main-header .search-box {
+      display: flex;
+      align-items: center;
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 4px 8px;
+      width: 250px;
+    }
+    .comp-main-header .search-box input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 12px;
+      color: var(--text-dark);
+    }
+    .comp-main-header .search-box svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--text-dark);
+    }
+    .comp-main-header .main-nav {
+      display: flex;
+      gap: 25px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .comp-main-header .main-nav a {
+      color: var(--text-blue);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .comp-main-header .main-nav a:hover {
+      color: #da291c;
+    }
+    @media (max-width: 1024px) {
+      .comp-main-header .nav-section {
+        display: none; /* Hide on smaller screens for this reconstruction, assume hamburger menu */
+      }
+    }
+  </style>
+  <div class="header-container">
+    <div class="logo">
+      <!-- Placeholder for complex logo -->
+      <svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="60" fill="#ffffff"/>
+        <text x="10" y="35" font-family="Arial" font-size="24" font-weight="bold" fill="#2a1768">[ROTO-ROOTER LOGO]</text>
+      </svg>
+    </div>
+    <div class="nav-section">
+      <div class="top-links">
+        <a href="#">Careers</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Resources</a>
+        <div class="search-box">
+          <input type="text" placeholder="How can we help you today?">
+          <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </div>
+      </div>
+      <div class="main-nav">
+        <a href="#">LOCATIONS</a>
+        <a href="#">PLUMBING ▾</a>
+        <a href="#">DRAINS ▾</a>
+        <a href="#">COMMERCIAL ▾</a>
+        <a href="#">WATER QUALITY ▾</a>
+        <a href="#">WATER DAMAGE ▾</a>
+        <a href="#">COUPONS</a>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,84 @@
+<!--
+  Asset ID: navigation---utility-0509
+  Name: Search Icon Button
+  Category: Navigation / Utility
+  Vertical: Plumbing
+  Position: Header (implied)
+  Conversion: Navigation
+  Tags: search, icon-button, utility, tap-target
+  Reusability: High
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-icon: #2a1768` (Brand Secondary), `--color-bg: #ffffff` (Neutral 300)
+  - Shadows: `--shadow-btn: rgba(0, 0, 0, 0.1) 0px 2px 4px 0px` (sh4)
+  - Border Radius: Custom squircle radius adapted from standard tokens.
+  ---
+  ## Page: Button-Default-2.Png
+-->
+
+<div class="comp-search-button">
+  <style>
+    .comp-search-button {
+      /* Design Tokens */
+      --color-icon: #2a1768; /* Brand Secondary */
+      --color-bg: #ffffff; /* Neutral 300 / bg0 */
+      --shadow-btn: rgba(0, 0, 0, 0.1) 0px 2px 4px 0px; /* sh4 */
+      --radius-btn: 12px; /* Approximated between md (6px) and xl (16px) for squircle look */
+      --size-btn: 56px; /* Generous touch target size based on proportions */
+      
+      display: inline-block;
+      padding: 10px; /* Padding to show the shadow against a background */
+      background-color: #eceef6; /* bg1 - to contrast the white button for display purposes */
+    }
+
+    .comp-search-button .search-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--size-btn);
+      height: var(--size-btn);
+      background-color: var(--color-bg);
+      border: none;
+      border-radius: var(--radius-btn);
+      box-shadow: var(--shadow-btn);
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .comp-search-button .search-toggle:hover,
+    .comp-search-button .search-toggle:focus {
+      outline: none;
+      transform: translateY(-1px);
+      box-shadow: rgba(44, 33, 124, 0.08) 2px 4px 16px 0px; /* sh5 variant */
+    }
+
+    .comp-search-button .search-toggle:active {
+      transform: translateY(1px);
+      box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+    }
+
+    .comp-search-button .icon-magnifying-glass {
+      width: 28px;
+      height: 28px;
+      stroke: var(--color-icon);
+      stroke-width: 3.5; /* Thick stroke matching the screenshot */
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+  </style>
+
+  <button class="search-toggle" aria-label="Open Search">
+    <svg class="icon-magnifying-glass" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="10.5" cy="10.5" r="6.5"></circle>
+      <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
+    </svg>
+  </button>
+</div>

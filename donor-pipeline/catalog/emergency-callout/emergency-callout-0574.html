@@ -1,0 +1,53 @@
+<!--
+  Asset ID: emergency-callout-0574
+  Name: [Emergency Banner]
+  Category: Emergency Callout
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: urgency
+  Tags: banner, alert, cta
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-emergency-banner">
+  <style>
+    .comp-emergency-banner {
+      --primary: #da291c;
+      --text-white: #ffffff;
+      background-color: var(--primary);
+      padding: 15px 20px;
+      text-align: center;
+      font-family: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .comp-emergency-banner a {
+      color: var(--text-white);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: 0.5px;
+    }
+    .comp-emergency-banner a:hover { text-decoration: underline; }
+    .comp-emergency-banner svg {
+      fill: var(--text-white);
+      width: 18px;
+      height: 18px;
+    }
+  </style>
+  <a href="#">
+    Fast, friendly and professional service. Schedule now!
+    <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+  </a>
+</div>

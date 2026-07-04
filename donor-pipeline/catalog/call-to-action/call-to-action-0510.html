@@ -1,0 +1,94 @@
+<!--
+  Asset ID: call-to-action-0510
+  Name: Location CTA Banner
+  Category: Call to Action
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: navigation, lead-gen
+  Tags: location-search, cta-button, icon-text, local-seo
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `--color-primary: #da291c`, `--color-secondary: #2a1768`, `--color-bg: #ffffff`
+  - Spacing: `16px` gap, `12px` padding
+  - Typography: `34px` font-size, `700` font-weight, `acumin-pro-condensed` font-family
+  ---
+  ## Page: Button-Default-Md-0.Png
+-->
+
+<div class="comp-location-cta-banner">
+  <style>
+    .comp-location-cta-banner {
+      /* Design Tokens */
+      --color-primary: #da291c;
+      --color-secondary: #2a1768;
+      --color-bg: #ffffff;
+      --font-sans-condensed: 'acumin-pro-condensed', 'Arial Narrow', sans-serif;
+      --font-size-text: 34px;
+      --spacing-gap: 16px;
+      
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      background-color: var(--color-bg);
+      padding: 12px 0;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .comp-location-cta-banner:hover {
+      opacity: 0.9;
+    }
+
+    .comp-location-cta-banner__icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: var(--spacing-gap);
+    }
+
+    .comp-location-cta-banner__icon svg {
+      width: 36px;
+      height: 44px;
+      fill: var(--color-primary);
+    }
+
+    .comp-location-cta-banner__text {
+      color: var(--color-secondary);
+      font-family: var(--font-sans-condensed);
+      font-size: var(--font-size-text);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1;
+      letter-spacing: 0.5px;
+      margin: 0;
+      padding-top: 4px; /* Optical alignment with the icon */
+    }
+
+    @media (max-width: 768px) {
+      .comp-location-cta-banner {
+        --font-size-text: 24px;
+        --spacing-gap: 12px;
+      }
+      .comp-location-cta-banner__icon svg {
+        width: 28px;
+        height: 34px;
+      }
+    }
+  </style>
+
+  <a href="#" class="comp-location-cta-banner" aria-label="Find your local plumber">
+    <div class="comp-location-cta-banner__icon" aria-hidden="true">
+      <svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg">
+        <!-- Custom path matching the specific map pin style in the screenshot -->
+        <path d="M192 0C86 0 0 86 0 192c0 149.4 174.1 306.7 182.9 314.5 5 4.5 13.1 4.5 18.2 0 8.8-7.8 182.9-165.1 182.9-314.5C384 86 298 0 192 0zm0 272c-44.2 0-80-35.8-80-80s35.8-80 80-80 80 35.8 80 80-35.8 80-80 80z"/>
+      </svg>
+    </div>
+    <span class="comp-location-cta-banner__text">FIND YOUR LOCAL PLUMBER</span>
+  </a>
+</div>

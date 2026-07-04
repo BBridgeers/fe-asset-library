@@ -1,0 +1,344 @@
+<!--
+  Asset ID: consent-modal-0531
+  Name: Privacy Preference Center Modal
+  Category: Consent Modal
+  Vertical: Plumbing
+  Position: overlay
+  Conversion: compliance, trust-building
+  Tags: modal, cookie-consent, privacy, overlay, responsive
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 2
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-privacy-modal-overlay">
+  <style>
+    .comp-privacy-modal-overlay {
+      --primary: #2a1768;
+      --text-dark: #212529;
+      --text-light: #767676;
+      --bg-white: #ffffff;
+      --bg-sidebar: #f8f9fa;
+      --border-light: #dee2e6;
+      --font-sans: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      --font-serif: 'Times New Roman', serif;
+
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      font-family: var(--font-sans);
+      color: var(--text-dark);
+    }
+
+    .comp-privacy-modal {
+      background-color: var(--bg-white);
+      width: 90%;
+      max-width: 850px;
+      height: 80vh;
+      max-height: 600px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    /* Header */
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 20px;
+      border-bottom: 1px solid var(--border-light);
+      background-color: var(--bg-white);
+    }
+
+    .header-logo {
+      width: 120px;
+      display: flex;
+      align-items: center;
+    }
+
+    .header-logo svg {
+      height: 30px;
+      width: auto;
+    }
+
+    .header-title {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--text-dark);
+      margin: 0;
+      text-align: center;
+      flex-grow: 1;
+    }
+
+    .header-close {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      padding: 6px 12px;
+      color: var(--text-dark);
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s;
+    }
+    
+    .header-close:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* Body */
+    .modal-body {
+      display: flex;
+      flex-direction: row;
+      flex-grow: 1;
+      overflow: hidden;
+    }
+
+    /* Sidebar */
+    .modal-sidebar {
+      width: 30%;
+      background-color: var(--bg-sidebar);
+      border-right: 1px solid var(--border-light);
+      overflow-y: auto;
+    }
+
+    .sidebar-nav {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .sidebar-nav li {
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .sidebar-nav button {
+      width: 100%;
+      text-align: left;
+      padding: 18px 20px;
+      background: none;
+      border: none;
+      font-size: 13px;
+      font-family: var(--font-sans);
+      color: var(--text-dark);
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: background-color 0.2s;
+    }
+
+    .sidebar-nav li.active {
+      background-color: var(--bg-white);
+      border-left: 4px solid var(--primary);
+    }
+
+    .sidebar-nav li.active button {
+      font-weight: 700;
+      color: var(--primary);
+      padding-left: 16px; /* Adjust for border */
+    }
+
+    .sidebar-nav li:not(.active):hover button {
+      background-color: #e9ecef;
+    }
+
+    /* Content Area */
+    .modal-content {
+      width: 70%;
+      padding: 40px;
+      overflow-y: auto;
+      background-color: var(--bg-white);
+    }
+
+    .content-title {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 400;
+      margin-top: 0;
+      margin-bottom: 20px;
+      color: var(--text-dark);
+    }
+
+    .content-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+    }
+
+    .content-link {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: inline-block;
+      margin-top: 10px;
+    }
+    
+    .content-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .modal-footer {
+      padding: 20px 30px;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var(--bg-white);
+    }
+
+    .btn-confirm {
+      background-color: var(--primary);
+      color: var(--bg-white);
+      border: none;
+      padding: 14px 28px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      border-radius: 2px;
+      transition: background-color 0.2s;
+    }
+
+    .btn-confirm:hover {
+      background-color: #1a0e40;
+    }
+
+    .powered-by {
+      display: flex;
+      align-items: center;
+      font-size: 11px;
+      color: var(--text-light);
+    }
+
+    .powered-by svg {
+      height: 18px;
+      margin-left: 6px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 768px) {
+      .comp-privacy-modal {
+        width: 95%;
+        height: 90vh;
+      }
+      
+      .header-title {
+        font-size: 14px;
+      }
+      
+      .header-logo {
+        width: 80px;
+      }
+
+      .modal-body {
+        flex-direction: column;
+      }
+
+      .modal-sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid var(--border-light);
+        max-height: 180px;
+      }
+
+      .sidebar-nav li.active {
+        border-left: none;
+        border-bottom: 3px solid var(--primary);
+      }
+      
+      .sidebar-nav li.active button {
+        padding-left: 20px;
+      }
+
+      .modal-content {
+        width: 100%;
+        padding: 20px;
+      }
+
+      .modal-footer {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        padding: 20px;
+      }
+      
+      .btn-confirm {
+        width: 100%;
+      }
+    }
+  </style>
+
+  <div class="comp-privacy-modal">
+    <!-- Header -->
+    <div class="modal-header">
+      <div class="header-logo">
+        <!-- Placeholder for ROTO-ROOTER Logo -->
+        <svg viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg">
+          <text x="10" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2a1768">Roto-Rooter</text>
+        </svg>
+      </div>
+      <h2 class="header-title">PRIVACY PREFERENCE CENTER</h2>
+      <button class="header-close" aria-label="Close modal">X</button>
+    </div>
+
+    <!-- Body -->
+    <div class="modal-body">
+      <!-- Sidebar -->
+      <div class="modal-sidebar">
+        <ul class="sidebar-nav">
+          <li class="active"><button>YOUR PRIVACY</button></li>
+          <li><button>STRICTLY NECESSARY COOKIES</button></li>
+          <li><button>TARGETING COOKIES</button></li>
+        </ul>
+      </div>
+
+      <!-- Content Area -->
+      <div class="modal-content">
+        <h3 class="content-title">YOUR PRIVACY</h3>
+        <p class="content-text">
+          When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences, or your device, and is mostly used to make the site work as you expect. The information does not usually identify you directly, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to learn more and change our default settings. Blocking some types of cookies may impact your experience of the site and the services we are able to offer.
+        </p>
+        <a href="#" class="content-link">MORE INFORMATION</a>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="modal-footer">
+      <button class="btn-confirm">CONFIRM MY CHOICES</button>
+      <div class="powered-by">
+        Powered by 
+        <!-- Placeholder for OneTrust Logo -->
+        <svg viewBox="0 0 100 24" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="10" fill="none" stroke="#767676" stroke-width="2"/>
+          <path d="M12 6v12M6 12h12" stroke="#767676" stroke-width="2"/>
+          <text x="28" y="17" font-family="sans-serif" font-size="14" font-weight="bold" fill="#767676">OneTrust</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>

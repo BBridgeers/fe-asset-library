@@ -1,0 +1,59 @@
+<!--
+  Asset ID: testimonial-slider-0422
+  Name: Review Carousel
+  Category: Testimonial Slider
+  Vertical: Roofing
+  Position: mid page
+  Conversion: social-proof
+  Tags: background-image, overlay, carousel
+  Reusability: medium
+  Source Donor: stormroofing-com
+  Sanitization Passed: True
+  Text Substitutions: 6
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `bg-neutral-200`, `bg-black`, `bg-blue-800/80`, `text-white`, `bg-white/30`, `hover:bg-white/50`, `bg-primary`, `bg-white`
+  - Spacing: `h-[600px]`, `px-4`, `sm:px-6`, `lg:px-8`, `p-12`, `mb-6`, `left-4`, `top-1/2`, `p-2`, `right-4`, `bottom-6`, `space-x-2`, `w-3`, `h-3`, `w-8`, `h-8`
+  - Typography: `text-xl`, `font-bold`, `leading-relaxed`, `italic`
+  - Effects: `opacity-20`, `backdrop-blur-sm`, `transform`, `-translate-y-1/2`
+-->
+
+<div class="relative h-[600px] bg-neutral-200 flex items-center justify-center">
+  <div class="absolute inset-0">
+    <img class="w-full h-full object-cover" src="https://picsum.photos/1440/600" alt="Completed Roof">
+    <div class="absolute inset-0 bg-black opacity-20" aria-hidden="true"></div>
+  </div>
+  
+  <div class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <div class="bg-blue-800/80 p-12 backdrop-blur-sm">
+      <p class="text-xl font-bold text-white leading-relaxed mb-6">
+        "Five stars for John Smith and Storm Roofing. They did a great job with my roof replacement. John Smith and his team were responsive, completed the work in a timely manner, and cleaned up after they were done. I would recommend Storm Roofing to anyone looking to replace their roof in Local."
+      </p>
+      <p class="text-white italic">
+        — Alex Johnson, July 01, 2026
+      </p>
+    </div>
+  </div>
+
+  <!-- Carousel Controls -->
+  <button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/30 hover:bg-white/50 p-2 text-white">
+    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+  </button>
+  <button class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/30 hover:bg-white/50 p-2 text-white">
+    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+  </button>
+
+  <!-- Carousel Indicators -->
+  <div class="absolute bottom-6 left-0 right-0 flex justify-center space-x-2">
+    <button class="w-3 h-3 bg-primary"></button>
+    <button class="w-3 h-3 bg-white"></button>
+    <button class="w-3 h-3 bg-white"></button>
+    <button class="w-3 h-3 bg-white"></button>
+    <button class="w-3 h-3 bg-white"></button>
+    <button class="w-3 h-3 bg-white"></button>
+    <button class="w-3 h-3 bg-white"></button>
+    <button class="w-3 h-3 bg-white"></button>
+    <button class="w-3 h-3 bg-white"></button>
+  </div>
+</div>

@@ -1,0 +1,246 @@
+<!--
+  Asset ID: header-0572
+  Name: [Main Header & Navigation]
+  Category: Header
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: navigation, lead-gen
+  Tags: logo, nav-menu, search, location, click-to-call, schedule-btn
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-header">
+  <style>
+    .comp-header {
+      --primary: #da291c;
+      --secondary: #2a1768;
+      --text-main: #212529;
+      --text-light: #767676;
+      --bg-white: #ffffff;
+      --border-light: #dee2e6;
+      font-family: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-white);
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .comp-header * { box-sizing: border-box; }
+    .comp-header .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+    
+    /* Top Bar */
+    .comp-header .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 10px 0;
+      gap: 20px;
+      font-size: 12px;
+    }
+    .comp-header .top-links {
+      display: flex;
+      gap: 20px;
+    }
+    .comp-header .top-links a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 400;
+    }
+    .comp-header .top-links a:hover { color: var(--primary); }
+    .comp-header .search-box {
+      display: flex;
+      border: 1px solid var(--border-light);
+      border-radius: 3px;
+      overflow: hidden;
+      width: 250px;
+    }
+    .comp-header .search-box input {
+      border: none;
+      padding: 8px 12px;
+      outline: none;
+      font-size: 12px;
+      flex: 1;
+      color: var(--text-main);
+    }
+    .comp-header .search-box input::placeholder { color: var(--text-light); }
+    .comp-header .search-box button {
+      background: none;
+      border: none;
+      padding: 8px 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .comp-header .search-box button svg { width: 14px; height: 14px; fill: var(--text-main); }
+
+    /* Main Nav */
+    .comp-header .main-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+    }
+    .comp-header .logo-container {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+    .comp-header .logo-main {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--secondary);
+      text-transform: uppercase;
+      font-style: italic;
+      line-height: 1;
+      letter-spacing: -1px;
+    }
+    .comp-header .logo-main span { color: var(--primary); }
+    .comp-header .logo-sub {
+      font-size: 10px;
+      color: var(--secondary);
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      margin-top: 4px;
+    }
+    .comp-header .nav-links {
+      display: flex;
+      gap: 30px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .comp-header .nav-links a {
+      color: var(--secondary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s;
+    }
+    .comp-header .nav-links a:hover { color: var(--primary); }
+    .comp-header .nav-links svg { width: 10px; height: 10px; fill: currentColor; }
+
+    /* Sub Bar */
+    .comp-header .sub-bar-wrapper {
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      background-color: var(--bg-white);
+    }
+    .comp-header .sub-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+    .comp-header .location {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--secondary);
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .comp-header .location svg { fill: var(--primary); width: 18px; height: 18px; }
+    .comp-header .actions {
+      display: flex;
+      gap: 15px;
+    }
+    .comp-header .btn {
+      padding: 12px 24px;
+      border-radius: 3px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      border: none;
+      transition: opacity 0.2s;
+    }
+    .comp-header .btn:hover { opacity: 0.9; }
+    .comp-header .btn-schedule {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+    .comp-header .btn-call {
+      background-color: var(--secondary);
+      color: #ffffff;
+    }
+    .comp-header .btn svg { width: 16px; height: 16px; fill: currentColor; }
+
+    @media (max-width: 1024px) {
+      .comp-header .nav-links { display: none; }
+      .comp-header .top-bar { display: none; }
+    }
+    @media (max-width: 768px) {
+      .comp-header .sub-bar { flex-direction: column; gap: 15px; align-items: flex-start; }
+      .comp-header .actions { width: 100%; justify-content: space-between; }
+      .comp-header .btn { padding: 12px 15px; font-size: 12px; }
+    }
+  </style>
+
+  <div class="container">
+    <div class="top-bar">
+      <div class="top-links">
+        <a href="#">Careers</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Resources</a>
+      </div>
+      <div class="search-box">
+        <input type="text" placeholder="How can we help you today?">
+        <button aria-label="Search">
+          <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="main-nav">
+      <a href="#" class="logo-container">
+        <div class="logo-main">Roto-Rooter<span>-ROOTER</span></div>
+        <div class="logo-sub">PLUMBING & WATER CLEANUP</div>
+      </a>
+      <nav class="nav-links">
+        <a href="#">Locations</a>
+        <a href="#">Plumbing <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">Drains <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">Commercial <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">Water Quality <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">Water Damage <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <a href="#">Coupons</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="sub-bar-wrapper">
+    <div class="container sub-bar">
+      <div class="location">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        Find Your Local Plumber
+      </div>
+      <div class="actions">
+        <a href="#" class="btn btn-schedule">
+          <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+          Schedule
+        </a>
+        <a href="tel:8007686911" class="btn btn-call">
+          <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+          Call 800-768-6911
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

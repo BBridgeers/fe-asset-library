@@ -1,0 +1,75 @@
+<!--
+  Asset ID: contact-form-0421
+  Name: Service Inquiry Form
+  Category: Contact Form
+  Vertical: Roofing
+  Position: lower page
+  Conversion: lead-gen
+  Tags: form, light-background
+  Reusability: high
+  Source Donor: stormroofing-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+  - Colors: `bg-[#f4f4ec]`, `text-neutral-200`, `text-neutral-100`, `border-neutral-300`, `bg-white`, `bg-accent`, `text-white`, `hover:bg-red-700`
+  - Spacing: `py-16`, `px-4`, `sm:px-6`, `lg:px-8`, `mb-4`, `mb-8`, `space-y-6`, `gap-6`, `mb-1`, `p-2`, `px-3`, `ml-1`, `py-3`
+  - Typography: `text-3xl`, `font-medium`, `text-sm`
+  ---
+  ## Page: Portfolio
+-->
+
+<div class="bg-[#f4f4ec] py-16">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-3xl font-medium text-neutral-200 mb-4">Service Inquiry</h2>
+    <p class="text-sm text-neutral-100 mb-8">
+      Fill in the form below to let us know which service you're interested in and how we can help - we'll get back to you as soon as possible.
+    </p>
+
+    <form action="#" method="POST" class="space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label for="first-name" class="block text-sm text-neutral-200 mb-1">First name *</label>
+          <input type="text" name="first-name" id="first-name" class="block w-full border-neutral-300 border p-2 bg-white focus:ring-accent focus:border-accent sm:text-sm">
+        </div>
+        <div>
+          <label for="last-name" class="block text-sm text-neutral-200 mb-1">Last name *</label>
+          <input type="text" name="last-name" id="last-name" class="block w-full border-neutral-300 border p-2 bg-white focus:ring-accent focus:border-accent sm:text-sm">
+        </div>
+      </div>
+
+      <div>
+        <label for="phone" class="block text-sm text-neutral-200 mb-1">Phone number *</label>
+        <div class="flex">
+          <span class="inline-flex items-center px-3 border border-r-0 border-neutral-300 bg-white text-neutral-100 sm:text-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            <svg class="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </span>
+          <input type="tel" name="phone" id="phone" class="flex-1 block w-full border-neutral-300 border p-2 bg-white focus:ring-accent focus:border-accent sm:text-sm">
+        </div>
+      </div>
+
+      <div>
+        <label for="service" class="block text-sm text-neutral-200 mb-1">Which service are you interested in?</label>
+        <select id="service" name="service" class="block w-full border-neutral-300 border p-2 bg-white focus:ring-accent focus:border-accent sm:text-sm">
+          <option></option>
+          <option>Custom Project</option>
+          <option>Personal Solution Planning</option>
+          <option>Expert Guidance Package</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="message" class="block text-sm text-neutral-200 mb-1">Add a message or tell us more about what you need</label>
+        <input type="text" name="message" id="message" class="block w-full border-neutral-300 border p-2 bg-white focus:ring-accent focus:border-accent sm:text-sm">
+      </div>
+
+      <div>
+        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium text-white bg-accent hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent">
+          Send Request
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

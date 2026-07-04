@@ -1,0 +1,87 @@
+<!--
+  Asset ID: content-hub-0387
+  Name: FAQ & Video Section
+  Category: Content Hub
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: education
+  Tags: faq, videos, split-layout, team-photo, video-grid
+  Reusability: high
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 4
+  Warnings: none
+  Design Tokens:
+  - Colors: `bg-neutral-400`, `text-secondary`, `text-neutral-50`, `bg-secondary`, `text-white`, `bg-neutral-500`, `bg-black/50`, `text-primary`, `bg-primary`
+  - Spacing: `py-20`, `px-4`, `mb-20`, `pr-12`, `mb-10`, `mb-6`, `mb-8`, `px-8`, `py-3`, `h-80`, `gap-6`, `mb-12`, `mb-4`, `top-2`, `right-2`, `p-1`
+  - Typography: `font-sans`, `font-bold`, `text-55`, `leading-[59px]`, `uppercase`, `text-24`, `leading-[26.4px]`, `text-sm`, `tracking-wider`
+  - Shadows/Radius: `rounded-sm`
+-->
+
+<section class="bg-neutral-400 py-20">
+  <div class="container mx-auto px-4">
+    <!-- Top Split: Text & Team Image -->
+    <div class="flex flex-col lg:flex-row items-center mb-20">
+      <div class="w-full lg:w-1/2 pr-12 mb-10 lg:mb-0">
+        <h2 class="text-secondary font-sans font-bold text-55 leading-[59px] uppercase mb-6">You Have Questions, We Have Answers.</h2>
+        <p class="text-neutral-50 font-sans text-24 leading-[26.4px] mb-8">Read our most frequently asked questions for your plumbing needs, or watch our latest videos</p>
+        <a href="#" class="inline-block bg-secondary text-white px-8 py-3 rounded-sm font-sans font-bold text-sm uppercase tracking-wider hover:bg-secondary-800 transition-colors">
+          Read Our FAQs
+        </a>
+      </div>
+      <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+        <!-- Team Image Placeholder -->
+        <div class="w-full max-w-lg h-80 bg-transparent relative">
+           <img src="https://picsum.photos/400/400" alt="Plumbing Team" class="w-full h-full object-contain object-bottom">
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Split: Videos -->
+    <div>
+      <h3 class="text-secondary font-sans font-bold text-24 uppercase tracking-wider mb-8 text-center md:text-left">Watch. Learn. Fix. Download Our Mobile App!</h3>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <!-- Video 1 -->
+        <div class="group cursor-pointer">
+          <div class="relative bg-neutral-500 aspect-video rounded-sm overflow-hidden mb-4">
+            <img src="https://picsum.photos/438/301" alt="Video thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute top-2 right-2 bg-black/50 p-1 rounded-sm">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M4 4l12 6-12 6z"></path></svg>
+            </div>
+          </div>
+          <h4 class="text-secondary font-sans font-bold text-sm uppercase tracking-wider group-hover:text-primary transition-colors">Tips On Maintaining A Sump Pump</h4>
+        </div>
+        
+        <!-- Video 2 -->
+        <div class="group cursor-pointer">
+          <div class="relative bg-neutral-500 aspect-video rounded-sm overflow-hidden mb-4">
+            <img src="https://picsum.photos/438/301" alt="Video thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute top-2 right-2 bg-black/50 p-1 rounded-sm">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M4 4l12 6-12 6z"></path></svg>
+            </div>
+          </div>
+          <h4 class="text-secondary font-sans font-bold text-sm uppercase tracking-wider group-hover:text-primary transition-colors">Roto-Rooter | We Do Both Sequel</h4>
+        </div>
+        
+        <!-- Video 3 -->
+        <div class="group cursor-pointer">
+          <div class="relative bg-neutral-500 aspect-video rounded-sm overflow-hidden mb-4">
+            <img src="https://picsum.photos/438/301" alt="Video thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute top-2 right-2 bg-black/50 p-1 rounded-sm">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M4 4l12 6-12 6z"></path></svg>
+            </div>
+          </div>
+          <h4 class="text-secondary font-sans font-bold text-sm uppercase tracking-wider group-hover:text-primary transition-colors">What To Expect When You Schedule Roto-Rooter Service</h4>
+        </div>
+      </div>
+      
+      <div class="text-center">
+        <a href="#" class="inline-block bg-primary text-white px-8 py-3 rounded-sm font-sans font-bold text-sm uppercase tracking-wider hover:bg-primary-600 transition-colors">
+          Explore Videos
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

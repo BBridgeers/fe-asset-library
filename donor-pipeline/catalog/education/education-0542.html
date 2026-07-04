@@ -1,0 +1,98 @@
+<!--
+  Asset ID: education-0542
+  Name: Video Section
+  Category: Education
+  Vertical: Plumbing
+  Position: mid page
+  Conversion: trust-building
+  Tags: video-embed
+  Reusability: medium
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-video-section">
+  <style>
+    .comp-video-section {
+      --primary: #da291c;
+      --secondary: #2a1768;
+      --bg: #f8f8f8;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .comp-video-section .heading {
+      color: var(--secondary);
+      font-size: 20px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 0 0 30px 0;
+      text-align: left;
+      line-height: 1.3;
+    }
+    .comp-video-section .video-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+      background-color: #e0e0e0;
+      margin-bottom: 20px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .comp-video-section .play-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 40px;
+      height: 40px;
+      background-color: rgba(255,255,255,0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .comp-video-section .play-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--primary);
+      margin-left: 4px;
+    }
+    .comp-video-section .video-title {
+      color: var(--secondary);
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin: 0 0 30px 0;
+      text-align: left;
+    }
+    .comp-video-section .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 4px;
+    }
+  </style>
+  <h2 class="heading">WATCH. LEARN. FIX.<br>DOWNLOAD OUR MOBILE APP!</h2>
+  
+  <div class="video-container">
+    <div class="play-icon">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </div>
+  </div>
+  
+  <h3 class="video-title">TIPS ON MAINTAINING A SUMP PUMP</h3>
+  
+  <a href="#" class="btn">EXPLORE VIDEOS</a>
+</div>

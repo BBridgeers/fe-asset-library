@@ -1,0 +1,138 @@
+<!--
+  Asset ID: hero-0548
+  Name: Hero Section with Lead Form
+  Category: Hero
+  Vertical: Plumbing
+  Position: Above fold
+  Conversion: Lead-gen, urgency, trust-building
+  Tags: hero-image, zip-search, click-to-call, trust-headline
+  Reusability: High
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero">
+  <style>
+    .comp-hero {
+      --primary: #da291c;
+      --secondary: #2a1768;
+      --text-dark: #212529;
+      --font-family: system-ui, -apple-system, sans-serif;
+      
+      position: relative;
+      font-family: var(--font-family);
+      background-color: #e6e6e6; /* Fallback */
+      background-image: url('https://images.unsplash.com/photo-1581141849291-1125c7b692b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+      background-size: cover;
+      background-position: top center;
+      padding: 30px 20px 40px 20px;
+      min-height: 450px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .comp-hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(to right, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.2) 100%);
+      z-index: 1;
+    }
+    .comp-hero .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 60%;
+      margin-left: auto;
+      text-align: left;
+    }
+    .comp-hero h1 {
+      color: var(--secondary);
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 20px 0;
+      text-transform: uppercase;
+    }
+    .comp-hero .lead-card {
+      position: relative;
+      z-index: 2;
+      background: white;
+      padding: 25px;
+      border-radius: 4px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      margin-top: 120px;
+    }
+    .comp-hero .lead-card h2 {
+      color: var(--primary);
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 5px 0;
+    }
+    .comp-hero .lead-card .phone {
+      color: var(--secondary);
+      font-size: 32px;
+      font-weight: 700;
+      margin: 0 0 15px 0;
+      display: block;
+      text-decoration: none;
+    }
+    .comp-hero .lead-card p {
+      color: var(--text-dark);
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+    }
+    .comp-hero .search-form {
+      display: flex;
+      width: 100%;
+    }
+    .comp-hero .search-form input {
+      flex: 1;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-right: none;
+      font-size: 16px;
+      border-radius: 4px 0 0 4px;
+      outline: none;
+    }
+    .comp-hero .search-form button {
+      background-color: var(--secondary);
+      color: white;
+      border: none;
+      padding: 0 20px;
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .comp-hero .search-form button svg {
+      width: 24px;
+      height: 24px;
+      fill: white;
+    }
+  </style>
+  
+  <div class="hero-content">
+    <h1>THE PLUMBING EXPERTS YOU'VE TRUSTED FOR OVER 90 YEARS</h1>
+  </div>
+  
+  <div class="lead-card">
+    <h2>Call Us Now!</h2>
+    <a href="tel:8007686911" class="phone">800-768-6911</a>
+    <p>Find Your Local Plumber</p>
+    <form class="search-form">
+      <input type="text" placeholder="Enter ZIP, City or Postal Code" required>
+      <button type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24">
+          <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+        </svg>
+      </button>
+    </form>
+  </div>
+</div>

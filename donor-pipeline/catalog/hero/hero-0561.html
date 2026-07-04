@@ -1,0 +1,161 @@
+<!--
+  Asset ID: hero-0561
+  Name: Hero Section
+  Category: Hero
+  Vertical: Plumbing
+  Position: above fold
+  Conversion: lead-gen
+  Tags: hero-image, local-search, direct-response
+  Reusability: medium
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 0
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-hero-section">
+  <style>
+    .comp-hero-section {
+      --bg-color: #eceef6;
+      --text-primary: #2a1768;
+      --text-accent: #da291c;
+      --font-family: 'acumin-pro', system-ui, -apple-system, sans-serif;
+      
+      background-color: var(--bg-color);
+      padding: 40px 20px 0;
+      display: flex;
+      flex-direction: row;
+      align-items: flex-end;
+      font-family: var(--font-family);
+      position: relative;
+      overflow: hidden;
+    }
+    .comp-hero-section .hero-image {
+      flex: 1;
+      max-width: 45%;
+      display: flex;
+      align-items: flex-end;
+    }
+    .comp-hero-section .hero-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .comp-hero-section .hero-content {
+      flex: 1;
+      padding-bottom: 40px;
+      padding-left: 20px;
+    }
+    .comp-hero-section .headline {
+      color: var(--text-primary);
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 30px 0;
+      text-transform: uppercase;
+      max-width: 400px;
+    }
+    .comp-hero-section .action-card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 3px;
+      box-shadow: 0 4px 16px rgba(42, 23, 104, 0.08);
+      max-width: 400px;
+    }
+    .comp-hero-section .card-title {
+      color: var(--text-accent);
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 5px 0;
+    }
+    .comp-hero-section .phone-number {
+      color: var(--text-primary);
+      font-size: 40px;
+      font-weight: 700;
+      margin: 0 0 20px 0;
+      line-height: 1;
+    }
+    .comp-hero-section .search-label {
+      color: #212529;
+      font-size: 18px;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+      display: block;
+    }
+    .comp-hero-section .search-form {
+      display: flex;
+    }
+    .comp-hero-section .zip-input {
+      flex: 1;
+      padding: 15px;
+      border: 1px solid #dee2e6;
+      border-right: none;
+      border-radius: 3px 0 0 3px;
+      font-size: 16px;
+    }
+    .comp-hero-section .submit-btn {
+      background-color: var(--text-primary);
+      color: #ffffff;
+      border: none;
+      padding: 0 20px;
+      border-radius: 0 3px 3px 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    @media (max-width: 768px) {
+      .comp-hero-section {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 30px;
+      }
+      .comp-hero-section .hero-image {
+        max-width: 80%;
+        order: 2;
+      }
+      .comp-hero-section .hero-content {
+        order: 1;
+        padding-left: 0;
+        padding-bottom: 20px;
+        width: 100%;
+      }
+      .comp-hero-section .headline {
+        font-size: 28px;
+        text-align: center;
+        margin: 0 auto 20px auto;
+      }
+      .comp-hero-section .action-card {
+        margin: 0 auto;
+        width: 100%;
+      }
+    }
+  </style>
+  
+  <div class="hero-image">
+    <img src="https://picsum.photos/1440/600" alt="Professional Plumber" />
+  </div>
+  
+  <div class="hero-content">
+    <h1 class="headline">THE PLUMBING EXPERTS YOU'VE TRUSTED FOR OVER 90 YEARS</h1>
+    
+    <div class="action-card">
+      <h2 class="card-title">Call Us Now!</h2>
+      <div class="phone-number">800-768-6911</div>
+      
+      <label class="search-label">Find Your Local Plumber</label>
+      <div class="search-form">
+        <input type="text" class="zip-input" placeholder="Enter ZIP, City or Postal Code" />
+        <button class="submit-btn" aria-label="Search">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

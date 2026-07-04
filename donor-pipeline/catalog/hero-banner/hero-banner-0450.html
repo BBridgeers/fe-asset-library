@@ -1,0 +1,55 @@
+<!--
+  Asset ID: hero-banner-0450
+  Name: Hero Carousel
+  Category: Hero Banner
+  Vertical: Locksmith Services
+  Position: above fold
+  Conversion: direct-response, education
+  Tags: carousel, image-background, cta-button
+  Reusability: medium
+  Source Donor: schlage-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 1
+  Warnings: none
+  Design Tokens:
+  - Colors: `bg-neutral-100`, `bg-primary-600/90`, `text-white`, `border-white`, `hover:bg-white`, `hover:text-primary-600`, `bg-white/50`, `text-neutral-800`, `bg-neutral-800`, `bg-neutral-400`
+  - Spacing: `h-[500px]`, `md:h-[600px]`, `p-8`, `md:p-12`, `mb-4`, `mb-8`, `px-8`, `py-3`, `p-2`, `space-x-2`, `w-2.5`, `h-2.5`
+  - Typography: `text-40`, `font-bold`, `leading-tight`, `font-normal`, `italic`, `text-18`, `font-medium`
+-->
+
+<div class="relative bg-neutral-100 overflow-hidden h-[500px] md:h-[600px]">
+  <div class="absolute inset-0">
+    <img src="https://picsum.photos/1440/600" alt="Smart Lock on Door" class="w-full h-full object-cover" />
+  </div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
+    <div class="bg-primary-600/90 backdrop-blur-sm p-8 md:p-12 max-w-lg text-white">
+      <h1 class="text-40 font-bold leading-tight mb-4">
+        Simplicity <span class="font-normal italic">has arrived.</span>
+      </h1>
+      <p class="text-18 mb-8">
+        Schlage upgrades your door with advanced security and smart access.
+      </p>
+      <a href="#" class="inline-block border border-white text-white px-8 py-3 rounded-full font-medium hover:bg-white hover:text-primary-600 transition-colors">
+        Learn More
+      </a>
+    </div>
+  </div>
+  
+  <!-- Carousel Controls -->
+  <button class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/50 hover:bg-white p-2 rounded-full text-neutral-800 transition-colors">
+    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+  </button>
+  <button class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/50 hover:bg-white p-2 rounded-full text-neutral-800 transition-colors">
+    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+  </button>
+  
+  <!-- Indicators -->
+  <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex space-x-2">
+    <button class="w-2.5 h-2.5 rounded-full bg-neutral-800"></button>
+    <button class="w-2.5 h-2.5 rounded-full bg-neutral-400"></button>
+    <button class="w-2.5 h-2.5 rounded-full bg-neutral-400"></button>
+    <button class="w-2.5 h-2.5 rounded-full bg-neutral-400"></button>
+    <button class="w-2.5 h-2.5 rounded-full bg-neutral-400"></button>
+  </div>
+</div>

@@ -1,0 +1,162 @@
+<!--
+  Asset ID: service-grid-0550
+  Name: Services Grid
+  Category: Service Grid
+  Vertical: Plumbing
+  Position: Mid page
+  Conversion: Navigation, Education
+  Tags: service-cards, dark-theme-container, icon-grid
+  Reusability: High
+  Source Donor: roto-rooter-com
+  Sanitization Passed: True
+  Text Substitutions: 1
+  Image Replacements: 0
+  Warnings: none
+  Design Tokens:
+
+-->
+
+<div class="comp-services">
+  <style>
+    .comp-services {
+      --bg-dark: #2a1768;
+      --bg-light: #eceef6;
+      --text-dark: #212529;
+      --text-light: #ffffff;
+      --font-family: system-ui, -apple-system, sans-serif;
+      
+      position: relative;
+      background-color: var(--bg-dark);
+      padding: 60px 20px 40px 20px;
+      font-family: var(--font-family);
+    }
+    /* Angled top left */
+    .comp-services::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 60px;
+      background-color: #ffffff;
+      clip-path: polygon(0 0, 100% 0, 0 100%);
+    }
+    /* Angled bottom left */
+    .comp-services::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 100%; height: 60px;
+      background-color: #ffffff;
+      clip-path: polygon(0 100%, 100% 100%, 0 0);
+    }
+    
+    .comp-services h2 {
+      color: var(--text-light);
+      font-size: 34px;
+      font-weight: 700;
+      margin: 0 0 30px 0;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .comp-services .service-card {
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+    }
+    .comp-services .card-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .comp-services .icon-circle {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid var(--bg-dark);
+      flex-shrink: 0;
+    }
+    .comp-services .card-text {
+      flex: 1;
+    }
+    .comp-services h3 {
+      color: var(--text-dark);
+      font-size: 20px;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+    }
+    .comp-services p {
+      color: var(--text-dark);
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .comp-services .explore-link {
+      color: var(--bg-dark);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      text-transform: uppercase;
+      margin-top: 10px;
+    }
+    .comp-services .explore-link svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--bg-dark);
+      margin-left: 5px;
+    }
+  </style>
+  
+  <h2>OUR SERVICES</h2>
+  
+  <div class="service-card">
+    <div class="card-header">
+      <div class="icon-circle"></div>
+      <div class="card-text">
+        <h3>Water Damage</h3>
+        <p>Our teams are equipped with state-of-the-art water extraction and cleanup equipment.</p>
+      </div>
+    </div>
+    <a href="#" class="explore-link">EXPLORE THIS SERVICE <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></a>
+  </div>
+
+  <div class="service-card">
+    <div class="card-header">
+      <div class="icon-circle"></div>
+      <div class="card-text">
+        <h3>Water Heaters</h3>
+        <p>Trust ROTO-ROOTER for repair and replacement of gas, electric and tankless water heaters.</p>
+      </div>
+    </div>
+    <a href="#" class="explore-link">EXPLORE THIS SERVICE <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></a>
+  </div>
+
+  <div class="service-card">
+    <div class="card-header">
+      <div class="icon-circle"></div>
+      <div class="card-text">
+        <h3>Emergency Plumber</h3>
+        <p>Our plumbers are ready to go for emergencies</p>
+      </div>
+    </div>
+    <a href="#" class="explore-link">EMERGENCY PLUMBER <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></a>
+  </div>
+
+  <div class="service-card">
+    <div class="card-header">
+      <div class="icon-circle"></div>
+      <div class="card-text">
+        <h3>Drain Cleaning</h3>
+        <p>Powerful drain cleaning to clear clogs and restore flow</p>
+      </div>
+    </div>
+    <a href="#" class="explore-link">DRAIN CLEANING <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></a>
+  </div>
+</div>
