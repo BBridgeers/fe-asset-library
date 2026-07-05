@@ -1,0 +1,95 @@
+{
+  "materialLanguage": {
+    "label": "flat",
+    "confidence": 0,
+    "signals": [],
+    "metrics": {
+      "saturation": 0.449,
+      "shadowProfile": "soft",
+      "avgShadowBlur": 0,
+      "maxShadowBlur": 0,
+      "insetShadows": 0,
+      "avgRadius": 50.3,
+      "maxRadius": 160,
+      "hasPill": false,
+      "hasBackdropBlur": false,
+      "gradientCount": 4
+    },
+    "alternates": []
+  },
+  "imageryStyle": {
+    "label": "photography",
+    "confidence": 0.037,
+    "counts": {
+      "total": 95,
+      "svg": 6,
+      "icon": 16,
+      "hero": 0,
+      "screenshot": 0,
+      "photoLike": 7
+    },
+    "dominantAspect": "ultra-wide",
+    "radiusProfile": "square",
+    "alternates": [
+      {
+        "label": "flat-illustration",
+        "score": 0.3
+      }
+    ],
+    "signals": [
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext"
+    ]
+  },
+  "backgroundPatterns": {
+    "labels": [
+      "svg-pattern"
+    ],
+    "counts": {
+      "noise": 0,
+      "dotGrid": 0,
+      "lineGrid": 0,
+      "meshCount": 0,
+      "svgPattern": 7
+    },
+    "gradientTotals": {
+      "radial": 0,
+      "linear": 57
+    },
+    "samples": [
+      {
+        "tag": "svg-pattern",
+        "value": "url(\"data:image/svg+xml,<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" xml:space=\\\"preserve\\\" width=\\\"800\\\" height=\\\"800\\\" viewBox=\\\"0 0 503.021 503.021\\\"><path d=\\\"m491.613 75.643-64.235-64.235c-15.202-15"
+      },
+      {
+        "tag": "svg-pattern",
+        "value": "url(\"data:image/svg+xml,<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" xml:space=\\\"preserve\\\" width=\\\"800\\\" height=\\\"800\\\" viewBox=\\\"0 0 503.021 503.021\\\"><path d=\\\"m491.613 75.643-64.235-64.235c-15.202-15"
+      },
+      {
+        "tag": "svg-pattern",
+        "value": "url(\"data:image/svg+xml,<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" xml:space=\\\"preserve\\\" width=\\\"800\\\" height=\\\"800\\\" viewBox=\\\"0 0 503.021 503.021\\\"><path d=\\\"m491.613 75.643-64.235-64.235c-15.202-15"
+      },
+      {
+        "tag": "svg-pattern",
+        "value": "url(\"data:image/svg+xml,<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" xml:space=\\\"preserve\\\" width=\\\"800\\\" height=\\\"800\\\" viewBox=\\\"0 0 503.021 503.021\\\"><path d=\\\"m491.613 75.643-64.235-64.235c-15.202-15"
+      },
+      {
+        "tag": "svg-pattern",
+        "value": "url(\"data:image/svg+xml,<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" xml:space=\\\"preserve\\\" width=\\\"800\\\" height=\\\"800\\\" viewBox=\\\"0 0 503.021 503.021\\\"><path d=\\\"m491.613 75.643-64.235-64.235c-15.202-15"
+      },
+      {
+        "tag": "svg-pattern",
+        "value": "url(\"data:image/svg+xml,<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" xml:space=\\\"preserve\\\" width=\\\"800\\\" height=\\\"800\\\" viewBox=\\\"0 0 503.021 503.021\\\"><path d=\\\"m491.613 75.643-64.235-64.235c-15.202-15"
+      },
+      {
+        "tag": "svg-pattern",
+        "value": "url(\"data:image/svg+xml,<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" xml:space=\\\"preserve\\\" width=\\\"800\\\" height=\\\"800\\\" viewBox=\\\"0 0 503.021 503.021\\\"><path d=\\\"m491.613 75.643-64.235-64.235c-15.202-15"
+      }
+    ]
+  }
+}

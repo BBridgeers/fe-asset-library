@@ -1,0 +1,98 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "build",
+      "count": 4
+    },
+    {
+      "value": "solutions",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "log",
+      "count": 1
+    },
+    {
+      "value": "get",
+      "count": 1
+    },
+    {
+      "value": "start",
+      "count": 1
+    },
+    {
+      "value": "watch",
+      "count": 1
+    },
+    {
+      "value": "ship",
+      "count": 1
+    },
+    {
+      "value": "en",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "build",
+      "count": 4
+    },
+    {
+      "value": "solutions",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "log in",
+      "count": 1
+    },
+    {
+      "value": "get started",
+      "count": 1
+    },
+    {
+      "value": "start with an idea\n\ndescribe the app or website you want to create or drop in screenshots and docs",
+      "count": 1
+    },
+    {
+      "value": "watch it come to life\n\nsee your vision transform into a working prototype in real-time as ai builds it for you",
+      "count": 1
+    },
+    {
+      "value": "refine and ship\n\niterate on your creation with simple feedback and deploy it to the world with one click",
+      "count": 1
+    },
+    {
+      "value": "en",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Build something Lovable",
+    "Meet Lovable",
+    "Start with an idea",
+    "Watch it come to life",
+    "Refine and ship",
+    "Build something Lovable",
+    "Meet Lovable",
+    "Start with an idea",
+    "Watch it come to life",
+    "Refine and ship"
+  ],
+  "stats": {
+    "buttons": 12,
+    "headings": 22
+  }
+}

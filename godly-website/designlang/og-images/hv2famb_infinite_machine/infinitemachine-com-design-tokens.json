@@ -1,0 +1,302 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://www.infinitemachine.com/olto/eclectic-vehicle",
+    "generatedAt": "2026-07-05T06:42:49.130Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#cc3732",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "#00ff38",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#0d0d0d",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#9ca3b0",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#e5e7eb",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#3c3e44",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#6b7280",
+          "$type": "color"
+        },
+        "n800": {
+          "$value": "#6a6a6a",
+          "$type": "color"
+        },
+        "n900": {
+          "$value": "#1a1a1a",
+          "$type": "color"
+        },
+        "n1000": {
+          "$value": "#959699",
+          "$type": "color"
+        },
+        "n1100": {
+          "$value": "#616161",
+          "$type": "color"
+        },
+        "n1200": {
+          "$value": "#333333",
+          "$type": "color"
+        },
+        "n1300": {
+          "$value": "#e5e5e5",
+          "$type": "color"
+        },
+        "n1400": {
+          "$value": "#d0d0d0",
+          "$type": "color"
+        },
+        "n1500": {
+          "$value": "#555555",
+          "$type": "color"
+        },
+        "n1600": {
+          "$value": "#767676",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#f8f8f8",
+          "$type": "color"
+        },
+        "bg2": {
+          "$value": "#ededed",
+          "$type": "color"
+        },
+        "bg3": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "bg4": {
+          "$value": "#131313",
+          "$type": "color"
+        },
+        "bg5": {
+          "$value": "#f20007",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#0a0a0a",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#959699",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#616161",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "text5": {
+          "$value": "#6a6a6a",
+          "$type": "color"
+        },
+        "text6": {
+          "$value": "#cc3732",
+          "$type": "color"
+        },
+        "text7": {
+          "$value": "#111111",
+          "$type": "color"
+        },
+        "text8": {
+          "$value": "#555555",
+          "$type": "color"
+        },
+        "text9": {
+          "$value": "#333333",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "1px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "37px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "40px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "44px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "52px",
+        "$type": "dimension"
+      },
+      "s5": {
+        "$value": "56px",
+        "$type": "dimension"
+      },
+      "s6": {
+        "$value": "59px",
+        "$type": "dimension"
+      },
+      "s7": {
+        "$value": "72px",
+        "$type": "dimension"
+      },
+      "s8": {
+        "$value": "80px",
+        "$type": "dimension"
+      },
+      "s9": {
+        "$value": "89px",
+        "$type": "dimension"
+      },
+      "s10": {
+        "$value": "100px",
+        "$type": "dimension"
+      },
+      "s11": {
+        "$value": "115px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "1px",
+        "$type": "dimension"
+      },
+      "r1": {
+        "$value": "6px",
+        "$type": "dimension"
+      },
+      "r2": {
+        "$value": "19px",
+        "$type": "dimension"
+      },
+      "r3": {
+        "$value": "50px",
+        "$type": "dimension"
+      },
+      "r4": {
+        "$value": "999px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "sh0": {
+        "$value": "rgba(229, 229, 229, 0) 0px 0px 0px 0px",
+        "$type": "shadow"
+      },
+      "sh1": {
+        "$value": "rgba(229, 229, 229, 0) 0px 1px 0px 0px",
+        "$type": "shadow"
+      },
+      "sh2": {
+        "$value": "rgba(0, 0, 0, 0.08) 0px 2px 12px 0px",
+        "$type": "shadow"
+      }
+    },
+    "fontFamily": {
+      "f0": {
+        "$value": "Helvetica Now Display",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "Cal Sans",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{primitive.color.brand.secondary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "Helvetica Now Display",
+          "fontSize": "58px",
+          "fontWeight": "500",
+          "lineHeight": "58px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

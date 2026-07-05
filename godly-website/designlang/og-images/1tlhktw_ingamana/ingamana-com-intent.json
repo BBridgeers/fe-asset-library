@@ -1,0 +1,217 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "Ingamana | Web development",
+    "description": "Development partner for brands, agencies &  designers.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 982,
+          "y": 752,
+          "w": 278,
+          "h": 48
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": ""
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 982,
+          "y": 800,
+          "w": 176,
+          "h": 16
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": ""
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "ABOUT",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 4713.546875
+        },
+        "buttonCount": 129,
+        "cardCount": 57,
+        "slots": {
+          "heading": "ABOUT",
+          "subheadings": [
+            "SERVICES",
+            "FRONTEND DEVELOPMENT",
+            "BACKEND DEVELOPMENT",
+            "MOTION & INTERACTIONS"
+          ],
+          "ctaCount": 129
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "ABOUT",
+        "bounds": {
+          "x": 0,
+          "y": 3178.1875,
+          "w": 1280,
+          "h": 180
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "ABOUT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": 3358.1875,
+          "w": 1280,
+          "h": 255
+        },
+        "buttonCount": 0,
+        "cardCount": 8,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "FRONTEND DEVELOPMENT",
+            "BACKEND DEVELOPMENT",
+            "MOTION & INTERACTIONS",
+            "E-COMMERCE"
+          ],
+          "lede": "SERVICES\nFRONTEND DEVELOPMENT\nBACKEND DEVELOPMENT\nMOTION & INTERACTIONS\nE-COMMERCE\nACCESSIBILITY\nWEB PERFORMANCE OPTIMIZATION\nSEO, AEO, GEO\nAI, LLM & AGENT INTEGRATIONS"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "CLIENTS",
+        "bounds": {
+          "x": 0,
+          "y": 3613.1875,
+          "w": 1280,
+          "h": 520
+        },
+        "buttonCount": 0,
+        "cardCount": 44,
+        "slots": {
+          "heading": "CLIENTS",
+          "subheadings": [
+            "AWARDS",
+            "NOMINATIONS"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 4133.1875,
+          "w": 1280,
+          "h": 197
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "CONTACT\nI\nN\nF\nO\n@\nI\nN\nG\nA\nM\nA\nN\nA\n.\nC\nO\nM\n+\n5\n4\n.\n0\n1\n1\n.\n5\n6\n7\n8\n.\n3\n2\n4\nT\nW\nI\nT\nT\nE\nR\n \n↗\nL\nI\nN\nK\nE\nD\nI\nN\n \n↗"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 4346.1875,
+          "w": 1280,
+          "h": 367.359375
+        },
+        "buttonCount": 1,
+        "cardCount": 5,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "WEBSITE CREDITS\nFIX STUDIO (WEB & MOTION DESIGN)\nTHAO DELEFORTRIE (WEB & MOTION DEVELOPMENT)\nBRYAN JAMES (MOTION/RIVE)\nELAN MILLER (COPYWRITING)\nINGAMANA (DESIGN & DEVELOPMENT)"
+        },
+        "needsSmart": true
+      }
+    ],
+    "counts": {
+      "content": 6,
+      "nav": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "content",
+      "content",
+      "nav",
+      "content",
+      "content",
+      "content",
+      "footer",
+      "content"
+    ]
+  }
+}

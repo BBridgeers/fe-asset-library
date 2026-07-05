@@ -1,0 +1,54 @@
+{
+  "openGraph": {
+    "type": "website",
+    "title": "New Genre — Global Design & Technology Studio",
+    "description": "We are a global design & technology studio creating strategies, brand systems, digital products, and experiences with the world's most disruptive thinkers.",
+    "image": "https://framerusercontent.com/assets/Gc9Lu7r77iiy3MUMFGWc0getwU.jpg",
+    "url": "https://newgenre.studio/",
+    "site_name": "New Genre",
+    "image:alt": "New Genre with a navy gradient and bright flower behind logo",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "New Genre — Global Design & Technology Studio",
+    "description": "We are a global design & technology studio creating strategies, brand systems, digital products, and experiences with the world's most disruptive thinkers.",
+    "image": "https://framerusercontent.com/assets/Gc9Lu7r77iiy3MUMFGWc0getwU.jpg"
+  },
+  "description": "We are a global design & technology studio creating strategies, brand systems, digital products, and experiences with the world's most disruptive thinkers.",
+  "canonical": null,
+  "themeColor": "#fff",
+  "viewport": "width=device-width",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://framerusercontent.com/images/RlgXDTZALAVMb02t5nZfJM8qo.svg",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://framerusercontent.com/images/9OGV5F3XvpfcYfDRNcB2dJmvI.svg",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://framerusercontent.com/images/oSsw9J8M8UyjhpTUjU1BzCP9CBg.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

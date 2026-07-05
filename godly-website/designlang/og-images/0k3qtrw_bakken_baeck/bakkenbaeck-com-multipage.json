@@ -1,0 +1,37 @@
+{
+  "targets": [
+    {
+      "type": "about",
+      "url": "https://bakkenbaeck.com/about",
+      "anchor": "About"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://bakkenbaeck.com/about",
+      "type": "about",
+      "intent": {
+        "type": "about",
+        "confidence": 0.85,
+        "path": "/about",
+        "title": "About – Bakken & Baeck",
+        "description": "",
+        "signals": [
+          {
+            "kind": "url",
+            "type": "about",
+            "weight": 0.85
+          }
+        ],
+        "alternates": [],
+        "needsSmart": false
+      },
+      "error": null
+    }
+  ],
+  "consistency": {
+    "pairwise": [],
+    "drift": {},
+    "shared": {}
+  }
+}

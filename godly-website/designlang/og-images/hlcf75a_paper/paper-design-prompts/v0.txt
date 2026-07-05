@@ -1,0 +1,17 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #ffffff
+  #000000
+  #222222
+  #0fa821
+  #f8f8f2
+FONTS: [object Object], [object Object], [object Object]
+SPACING: 2, 24, 30, 36, 40, 60, 64, 80
+RADIUS: 1, 4, 8, 12, 18, 24
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px | rgba(128, 128, 128, 0.15) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 93px 26px 0px, rgba(0, 0, 0, 0.01) 0px 59px 24px 0px, rgba(0, 0, 0, 0.05) 0px 33px 20px 0px, rgba(0, 0, 0, 0.09) 0px 15px 15px 0px, rgba(0, 0, 0, 0.1) 0px 4px 8px 0px | rgba(255, 255, 255, 0.12) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.12) 0px -1px 0px 0px inset
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: all-lowercase · CTA verbs: [object Object]
+LIBRARY: Use shadcn/ui components (Button, Card, Dialog, Input, Sheet, Tabs). Pair with Tailwind.
+SECTIONS (in order):
+- footer
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

@@ -1,0 +1,50 @@
+{
+  "count": 5,
+  "shots": [
+    {
+      "breakpoint": "mobile",
+      "scheme": "light",
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+    },
+    {
+      "breakpoint": "mobile",
+      "scheme": "dark",
+      "width": 375,
+      "path": "screenshots/responsive/mobile-dark.png"
+    },
+    {
+      "breakpoint": "tablet",
+      "scheme": "light",
+      "width": 768,
+      "path": "screenshots/responsive/tablet-light.png"
+    },
+    {
+      "breakpoint": "tablet",
+      "scheme": "dark",
+      "width": 768,
+      "path": "screenshots/responsive/tablet-dark.png"
+    },
+    {
+      "breakpoint": "desktop",
+      "scheme": "light",
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+    },
+    {
+      "breakpoint": "desktop",
+      "scheme": "dark",
+      "width": 1280,
+      "path": "screenshots/responsive/desktop-dark.png"
+    },
+    {
+      "breakpoint": "wide",
+      "scheme": "light",
+      "width": 1920,
+      "path": "screenshots/responsive/wide-light.png"
+    },
+    {
+      "breakpoint": "wide",
+      "scheme": "dark",
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+    }
+  ]
+}

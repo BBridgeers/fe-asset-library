@@ -1,0 +1,201 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 81,
+    "strokeOnly": 0,
+    "fillOnly": 76,
+    "mixed": 5,
+    "avgStrokeWidth": 1.5,
+    "gridDistribution": {
+      "24": 4
+    },
+    "roundedCapsFraction": 0.21
+  },
+  "signals": [
+    "fillDominant"
+  ],
+  "icons": [
+    {
+      "class": "main-nav__link__icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "main-nav__link__icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "main-nav__link__icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "main-nav__link__icon",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "fill"
+    },
+    {
+      "class": "mobile-nav__close-icon",
+      "grid": 24,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "main-nav__item__action main-nav__item__action--icon",
+      "grid": null,
+      "strokeWidth": 1.5,
+      "style": "mixed"
+    },
+    {
+      "class": "page-nav__action__icon",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__quote-marks",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__award__leaves mt",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__quote-marks",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__quote-marks",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__award__leaves mt",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__quote-marks",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__quote-marks",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__award__leaves mt",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "testimonial__quote-marks",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": 1.5,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": 1.5,
+      "style": "fill"
+    },
+    {
+      "class": "customer-logo__asset",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "customer-logo__asset",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "customer-logo__asset",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "customer-logo__asset",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "customer-logo__asset",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "customer-logo__asset",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "customer-logo__asset",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    }
+  ]
+}

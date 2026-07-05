@@ -1,0 +1,45 @@
+{
+  "openGraph": {
+    "type": "website",
+    "url": "https://we-are.mx/",
+    "title": "We. A collab between humans & A.I.",
+    "description": "We are a full digital agency that combines the objectivity of AI and the intuition of the human to find new creative solutions.",
+    "image": "https://we-are.mx/images/metas/WE_Share.jpg"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "url": "https://we-are.mx/",
+    "title": "We. A collab between humans & A.I.",
+    "description": "We are a full digital agency that combines the objectivity of AI and the intuition of the human to find new creative solutions.",
+    "image": "https://we-are.mx/images/metas/WE_Share.jpg"
+  },
+  "description": "We are a full digital agency that combines the objectivity of AI and the intuition of the human to find new creative solutions.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0",
+  "favicons": [
+    {
+      "rel": "shortcut icon",
+      "href": "data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGQCAAJiIOAn90QyCRg0tXlIVJeYV7QHNtfERSgoA/GnkAAAB0TAsAAAAAAAAAAAAAAAAAAAAAAN/JuQDGuH8Az7+JFsa2dX/PvnnX2ciG+NjIi//IvYX+wLZ59ryvac2pmVJvfm4yEqOQRwAEAwEAAAAAAA0UFwD04Z0AvrGAJN/PkLTm1ZH+7uCp//Dlvf/x58L/9OvH/+3kv//h2av/08WG/LelYLSDdDgloY9IABUTCgB6g1kAbXZRGMzBhbrg1aP/8ea9/+/kv//Qyqj/urqi/8rDqf/q37n/8OnG/+vjvv/dz5D/r55ZuWteKxZ7bTgA////AKmhbH7b0p7/8+vL/97cwP9vl47/KHqI/xlzkP8nZI//Y22M/8vBqv/27s3/7uK0/8u7eP6ThEZ3//+zAGNaMh3Gu4TT6uPB/+/r1P9rqqz/DpOp/wyTnf8PjZX/D4Cf/w9cpf9PXJb/3NK7//fw0//i1qP/s6Rjy2lfMheWildI286a8/Hnyf+/0cj/JJ+y/xCepv8UW1L/EC4m/xNITf8QZ53/G1ap/52XpP/58tX/6+O+/8K0c++FeEFBt6l0X+fes/r17tP/lbi+/xaitv8WiIP/DRQM/wwIAv8ODQr/E0xt/xVlrv9+hab/9u7T/+vjxf/CtHP6jH9FX8S2f1jn4br59vHY/529wv8Vo7r/GZKK/xAaEP8MCQH/EBIN/yRthf8vh7//uLzC//jx1f/y68z/vrRz+o2ARmC6uHk449uq6vbu0v/L2s//KqK3/xKytf8afG7/FEY4/0d6b//F2tv/j63G/7q6s//48tf/8OjF/6+rbu57dkE/e3tEDNXMlrXw58T/9e/X/5TFxP8kqrX/ELm0/w27rP9u08X/+fbw//Hs5//w69P/9e/X/+fes/+gpGbLMmhGGO/hpAC/s4BV6N629vbv0//08Nn/vdrP/2u8t/9Is6b/d7yt/+Xo3f/28uP/9/HZ//fv0v/azJH4qJtXYP/pcACCelQAY1s2Ccq/kZzw5r7/+PDT//ry2f/079b/7OrR/+/r0v/18Nf/9/HY//fx2f/t5b/+yLh1m4ByNguWiU4AAAAAAKyidQCRiGAXz8OVoOvgtvny6MX/8+rK//Xszf/07dH/9+/U//Xv2f/x69L15dmnkbuqXhLOvHIAAAAKAAAAAAAAAAAAmY5nAH10Ugy8sINf1smXvdvNnufazqDx49uy9ePcs+ri27qx29KrUsu6ewjQwosAAAAAAAAAAAAAAAAAAAAAAAAAAAANDAUA////AIN7VQ6ckWYwnZRmQKKmdEuVo3U7jINYCdjTogAOBwAAAAAAAAAAAAAAAAAA8A8AAOAHAADAAwAAgAEAAIABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQAAgAEAAMADAADgBwAA+B8AAA==",
+      "sizes": "",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://we-are.mx/assets/favicon-f2c49d8d.png",
+      "sizes": "",
+      "type": "image/png"
+    }
+  ],
+  "manifest": "data:application/json;base64,ewogICJuYW1lIjogImdydXBvdyIsCiAgInNob3J0X25hbWUiOiAiR3J1cG8gVyIsCiAgInN0YXJ0X3VybCI6ICJodHRwczovL3dlLWFyZS5teCIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogImZhdmljb24ucG5nIiwKICAgICAgInNpemVzIjogIjUxMng1MTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9wbmciCiAgICB9CiAgXQp9",
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

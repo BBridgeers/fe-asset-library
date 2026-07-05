@@ -1,0 +1,115 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #b074ce;
+  --color-secondary: #0000ee;
+  --color-accent: #ff3716;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #262626;
+  --color-neutral-200: #ffffff;
+  --color-neutral-300: #616161;
+  --color-neutral-400: #d7d5d0;
+  --color-neutral-500: #ededed;
+
+  /* Colors — Backgrounds */
+  --color-bg: #faf9f5;
+  --color-bg-1: #ffffff;
+  --color-bg-2: #000000;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #0000ee;
+  --color-text-2: #ffffff;
+  --color-text-3: #ff3716;
+  --color-text-4: #262626;
+
+  /* Typography — Families */
+  --font-body: 'Unica77', sans-serif;
+  --font-body: 'Lato', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-font-3: 'Serrif Condensed', sans-serif;
+  --font-body: 'Aeonik Fono', sans-serif;
+  --font-body: 'Arial', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-110: 110px;
+  --font-size-48: 48px;
+  --font-size-24: 24px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-13.3333: 13.3333px;
+  --font-size-13: 13px;
+  --font-size-12: 12px;
+  --font-size-11: 11px;
+  --font-size-8: 8px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-28: 28px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-56: 56px;
+  --spacing-60: 60px;
+  --spacing-64: 64px;
+  --spacing-80: 80px;
+  --spacing-108: 108px;
+  --spacing-128: 128px;
+  --spacing-150: 150px;
+  --spacing-160: 160px;
+  --spacing-180: 180px;
+
+  /* Border Radius */
+  --radius-xs: 2px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+  --radius-lg: 16px;
+  --radius-full: 30px;
+  --radius-full: 50px;
+  --radius-full: 60px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) 0px 2px 8px -2px, rgba(0, 0, 0, 0.15) 0px 8px 24px -4px;
+  --shadow-sm: rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.05) 0px 2px 8px -2px, rgba(0, 0, 0, 0.14) 0px 2px 10px -4px;
+  --shadow-sm: rgba(0, 0, 0, 0.18) 0px 0px 0px 0.5px;
+  --shadow-sm: rgba(38, 38, 38, 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.2) 0px 2px 8px -4px;
+  --shadow-md: rgba(0, 0, 0, 0.2) 0px 2px 8px -4px;
+
+  /* Original Site Variables */
+  /* — typography — */
+  --font-sans-serif: "Aeonik Pro",sans-serif;
+  --font-serif-condensed: "Serrif Condensed",serif;
+  --font-unica: "Unica77",sans-serif;
+  --font-fono: "Aeonik Fono",sans-serif;
+  --font-lato: "Lato",sans-serif;
+  --font-hubspot: "HubSpot Sans",sans-serif;
+  /* — other — */
+  --brand-black: #000000;
+  --brand-white: #ffffff;
+  --brand-grey-1: #FAF9F5;
+  --brand-grey-2: rgba(0, 0, 0, 0.05);
+  --brand-grey-3: rgba(0, 0, 0, 0.08);
+  --brand-grey-4: rgba(0, 0, 0, 0.15);
+  --brand-grey-5: rgba(0, 0, 0, 0.6);
+  --brand-orchid: #B074CE;
+  --brand-green: #20A277;
+  --brand-glacier: #2DCBDC;
+  --brand-purple: #611848;
+  --brand-blue: #00B;
+  --brand-amber: #FF3716;
+  --brand-peach: #FFCC91;
+  --brand-yellow: #FFCC00;
+  --brand-aquamarine: #85FAC1;
+  --brand-sky: #C4F2F7;
+  --scale-factor: calc(min(100vw - 40px, 1266px) / 1266);
+  --mobile-scale-factor: calc(min(100vw, 1100px) / 1100);
+  --header-height: 52px;
+  --banner-height: 0px;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

@@ -1,0 +1,29 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #000000
+  #ffffff
+  #0d0d0d
+  #9ca3b0
+  #e5e7eb
+  #3c3e44
+  #6b7280
+  #6a6a6a
+  #cc3732
+  #1a1a1a
+  #959699
+  #616161
+  #333333
+  #e5e5e5
+FONTS: [object Object], [object Object]
+SPACING: 1, 37, 40, 44, 52, 56, 59, 72
+RADIUS: 1, 6, 19, 50, 999
+SHADOWS: rgba(229, 229, 229, 0) 0px 0px 0px 0px | rgba(229, 229, 229, 0) 0px 1px 0px 0px | rgba(0, 0, 0, 0.08) 0px 2px 12px 0px
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object]
+SECTIONS (in order):
+- pricing-table
+- hero
+- cta
+- logo-wall
+- footer — heading: "Want us to reach out?"
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

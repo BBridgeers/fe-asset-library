@@ -1,0 +1,836 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Norgram — Design Studio",
+    "description": "Norgram® is a design studio based in Denmark—working internationally to design iconic brands and digital experiences with focus on what’s essential.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 21,
+        "cardCount": 450,
+        "slots": {
+          "ctaCount": 21,
+          "lede": "Even Realities"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -3868,
+          "w": 500,
+          "h": 625
+        },
+        "buttonCount": 18,
+        "cardCount": 434,
+        "slots": {
+          "ctaCount": 18,
+          "lede": "Even Realities"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -3868,
+          "w": 500,
+          "h": 571.3134765625
+        },
+        "buttonCount": 1,
+        "cardCount": 38,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Even Realities"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -3288.69091796875,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 40,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Mitte®"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -2808.6005859375,
+          "w": 500,
+          "h": 582.2509765625
+        },
+        "buttonCount": 1,
+        "cardCount": 34,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Reown®"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -2218.35400390625,
+          "w": 500,
+          "h": 483.0322265625
+        },
+        "buttonCount": 1,
+        "cardCount": 34,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Watts®"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -1727.326171875,
+          "w": 500,
+          "h": 560.3759765625
+        },
+        "buttonCount": 1,
+        "cardCount": 40,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Copenhagen Half Marathon®"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -1158.95458984375,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Robot.com"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -678.8642578125,
+          "w": 500,
+          "h": 483.0322265625
+        },
+        "buttonCount": 1,
+        "cardCount": 34,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "World Athletics"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": -187.83642578125,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Document Drafter©"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 292.25390625,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 16,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Stamen®"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 772.34423828125,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 34,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Muuto"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 1252.4345703125,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "YouSee"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 1732.52490234375,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 34,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Nuro"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 2212.615234375,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 30,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Google Soli"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 2692.70556640625,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 18,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Nike"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 3172.7958984375,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 34,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Copenhagen Marathon®"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 3652.88623046875,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 20,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "IKEA Place"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 18,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 4132.9765625,
+          "w": 500,
+          "h": 472.0947265625
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "SPACE10"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 19,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 8,
+          "y": 4613.06640625,
+          "w": 500,
+          "h": 472.095703125
+        },
+        "buttonCount": 1,
+        "cardCount": 28,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Setio®"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 20,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -3868,
+          "w": 756,
+          "h": 945
+        },
+        "buttonCount": 3,
+        "cardCount": 16,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "2 months ago"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 21,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -3868,
+          "w": 756,
+          "h": 756
+        },
+        "buttonCount": 3,
+        "cardCount": 3,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "2 months ago"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 22,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -3104.008056640625,
+          "w": 756,
+          "h": 512.99462890625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 23,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -2583.021484375,
+          "w": 756,
+          "h": 2390.05615234375
+        },
+        "buttonCount": 0,
+        "cardCount": 13,
+        "slots": {
+          "lede": "N"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 24,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -2583.021484375,
+          "w": 756,
+          "h": 42.52490234375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "N"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 25,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -2500.333984375,
+          "w": 748.9124755859375,
+          "h": 748.32177734375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 26,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -1692.94970703125,
+          "w": 756,
+          "h": 28.35009765625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "N"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 27,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -1687.04345703125,
+          "w": 756,
+          "h": 585.807861328125
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Co-founded by Danish designers Mathias Høst Normark and Sebastian Gram. Recognised for an unwavering commitment to detail and essential aesthetics."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 28,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -1101.235595703125,
+          "w": 756,
+          "h": 28.349853515625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "N"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 29,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -1074.06689453125,
+          "w": 756,
+          "h": 415.689208984375
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "lede": "Being real"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 30,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -658.377685546875,
+          "w": 756,
+          "h": 28.35009765625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "N"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 31,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -631.208984375,
+          "w": 756,
+          "h": 438.24365234375
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {
+          "lede": "Brand design"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 32,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -184.973388671875,
+          "w": 756,
+          "h": 1456.222900390625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "N"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 33,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -184.973388671875,
+          "w": 756,
+          "h": 42.525146484375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "N"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 34,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": -102.285888671875,
+          "w": 653.231201171875,
+          "h": 140.310302734375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "We collaborate closely with brands and teams to shape their future business through design."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 35,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": 309.7119140625,
+          "w": 756,
+          "h": 99.22509765625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Norgram®\nCopenhagen \nAarhus"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 36,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 516,
+          "y": 489.26220703125,
+          "w": 756,
+          "h": 16.537109375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "LinkedIn\nInstagram"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "content": 30,
+      "testimonial": 6,
+      "footer": 1
+    },
+    "readingOrder": [
+      "content",
+      "content",
+      "testimonial",
+      "content",
+      "content",
+      "content",
+      "content",
+      "testimonial",
+      "content",
+      "content",
+      "content",
+      "content",
+      "testimonial",
+      "content",
+      "content",
+      "content",
+      "testimonial",
+      "content",
+      "content",
+      "content",
+      "content",
+      "testimonial",
+      "content",
+      "content",
+      "content",
+      "content",
+      "testimonial",
+      "footer",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content"
+    ]
+  }
+}

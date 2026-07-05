@@ -1,0 +1,82 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "the",
+      "count": 2
+    },
+    {
+      "value": "agency",
+      "count": 2
+    },
+    {
+      "value": "careers",
+      "count": 2
+    },
+    {
+      "value": "close",
+      "count": 2
+    },
+    {
+      "value": "subscribe",
+      "count": 2
+    },
+    {
+      "value": "cookie",
+      "count": 1
+    },
+    {
+      "value": "newsletter",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "the dynasty",
+      "count": 2
+    },
+    {
+      "value": "agency",
+      "count": 2
+    },
+    {
+      "value": "careers",
+      "count": 2
+    },
+    {
+      "value": "close",
+      "count": 2
+    },
+    {
+      "value": "subscribe",
+      "count": 2
+    },
+    {
+      "value": "cookie preferences",
+      "count": 1
+    },
+    {
+      "value": "newsletter ↓",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "🔶 Locomotive®\nDigital-first Design Agency🍺🔞",
+    "Featured work",
+    "Lightship",
+    "Wolverine Worldwide",
+    "The Drake Hotel",
+    "Lightship",
+    "Wolverine Worldwide",
+    "The Drake Hotel",
+    "Dulcedo",
+    "Scout Motors"
+  ],
+  "stats": {
+    "buttons": 12,
+    "headings": 21
+  }
+}

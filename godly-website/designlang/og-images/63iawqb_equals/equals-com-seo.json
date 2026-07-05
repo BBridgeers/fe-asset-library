@@ -1,0 +1,47 @@
+{
+  "openGraph": {
+    "site_name": "Equals",
+    "type": "website",
+    "title": "Trusted AI analytics | Equals",
+    "description": "AI for the numbers that can't be wrong. Build expert workbooks, trust every answer, and deploy them across your company.",
+    "image": "https://main--affectionate-borg-319c7a.netlify.app/images/social/home-7ea5e4d4a5.png",
+    "image:width": "2400",
+    "image:height": "1260"
+  },
+  "twitter": {},
+  "description": "AI for the numbers that can't be wrong. Build expert workbooks, trust every answer, and deploy them across your company.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1.0",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://equals.com/images/favicon-32-e7320124a4.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://equals.com/images/favicon-64-996baeaae6.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Equals",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Equals\",\"url\":\"https://equals.com\",\"logo\":\"https://equals.com/images/favicon-64-996baeaae6.png\"}"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": false,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

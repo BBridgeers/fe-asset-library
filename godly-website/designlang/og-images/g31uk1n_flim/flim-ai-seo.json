@@ -1,0 +1,42 @@
+{
+  "openGraph": {
+    "title": "Flim | The search engine for creative people",
+    "description": "Movie & Video Database — Flim is the leading image research website, delivering handpicked HD stills and Video Cuts. AI search engine helps you to quickly find the ideal visual for your creative needs.",
+    "image": "https://cdn.prod.website-files.com/68ad8a274502a69dfd5cd0aa/68addd0efd519a39b013fed8_og.png",
+    "type": "website"
+  },
+  "twitter": {
+    "title": "Flim | The search engine for creative people",
+    "description": "Movie & Video Database — Flim is the leading image research website, delivering handpicked HD stills and Video Cuts. AI search engine helps you to quickly find the ideal visual for your creative needs.",
+    "card": "summary_large_image"
+  },
+  "description": "Movie & Video Database — Flim is the leading image research website, delivering handpicked HD stills and Video Cuts. AI search engine helps you to quickly find the ideal visual for your creative needs.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "shortcut icon",
+      "href": "https://cdn.prod.website-files.com/68ad8a274502a69dfd5cd0aa/68b6aa9a2496064745e2d031_favicon%20(1).png",
+      "sizes": "",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://cdn.prod.website-files.com/68ad8a274502a69dfd5cd0aa/68addcc7e348fbdd322f691f_icon.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

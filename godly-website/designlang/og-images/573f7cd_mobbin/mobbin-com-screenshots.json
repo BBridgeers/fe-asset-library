@@ -1,0 +1,20 @@
+{
+  "components": [
+    {
+      "cluster": "nav",
+      "variant": 0,
+      "path": "screenshots/nav-0.png",
+      "bounds": {
+        "w": 584,
+        "h": 60
+      },
+      "retina": true,
+      "fallback": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 1
+}

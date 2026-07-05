@@ -1,0 +1,976 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://chutes.ai/",
+  "generated": "2026-07-04T23:02:39.172Z",
+  "count": 53,
+  "gradients": [
+    {
+      "raw": "linear-gradient(rgb(18, 18, 18) 0%, rgb(0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(18, 18, 18)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(90deg, rgb(196, 181, 253) 0%, rgb(249, 168, 212) 25%, rgb(253, 164, 175) 50%, rgb(253, 186, 116) 75%, rgb(252, 211, 77) 100%)",
+      "type": "linear",
+      "direction": "90deg",
+      "stops": [
+        {
+          "color": "rgb(196, 181, 253)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(249, 168, 212)",
+          "position": "25%"
+        },
+        {
+          "color": "rgb(253, 164, 175)",
+          "position": "50%"
+        },
+        {
+          "color": "rgb(253, 186, 116)",
+          "position": "75%"
+        },
+        {
+          "color": "rgb(252, 211, 77)",
+          "position": "100%"
+        }
+      ],
+      "classification": "complex"
+    },
+    {
+      "raw": "linear-gradient(rgb(0, 0, 0) 0%, rgb(18, 18, 18) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(0, 0, 0)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(18, 18, 18)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(80% 80% at 50% -20%, rgba(99, 210, 151, 0.15) 0%, rgba(0, 0, 0, 0) 50%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "80% 80% at 50% -",
+          "position": "20%"
+        },
+        {
+          "color": "rgba(99, 210, 151, 0.15)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "50%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(60% 60% at 100% 100%, rgba(96, 165, 250, 0.1) 0%, rgba(0, 0, 0, 0) 50%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "60% 60% at",
+          "position": "100%"
+        },
+        {
+          "color": "rgba(96, 165, 250, 0.1)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "50%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(rgb(11, 15, 20) 0%, rgba(11, 15, 20, 0.95) 30%, rgba(11, 15, 20, 0.9) 70%, rgb(11, 15, 20) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(11, 15, 20)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(11, 15, 20, 0.95)",
+          "position": "30%"
+        },
+        {
+          "color": "rgba(11, 15, 20, 0.9)",
+          "position": "70%"
+        },
+        {
+          "color": "rgb(11, 15, 20)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(circle, rgba(99, 210, 151, 0.4) 0%, rgba(0, 0, 0, 0) 70%)",
+      "type": "radial",
+      "direction": "circle",
+      "stops": [
+        {
+          "color": "rgba(99, 210, 151, 0.4)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "70%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(circle, rgba(96, 165, 250, 0.35) 0%, rgba(0, 0, 0, 0) 70%)",
+      "type": "radial",
+      "direction": "circle",
+      "stops": [
+        {
+          "color": "rgba(96, 165, 250, 0.35)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "70%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(circle, rgba(168, 85, 247, 0.3) 0%, rgba(0, 0, 0, 0) 70%)",
+      "type": "radial",
+      "direction": "circle",
+      "stops": [
+        {
+          "color": "rgba(168, 85, 247, 0.3)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "70%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(circle, rgba(236, 72, 153, 0.25) 0%, rgba(0, 0, 0, 0) 70%)",
+      "type": "radial",
+      "direction": "circle",
+      "stops": [
+        {
+          "color": "rgba(236, 72, 153, 0.25)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "70%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(rgba(99, 210, 151, 0.5) 1px, rgba(0, 0, 0, 0) 1px)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(99, 210, 151, 0.5)",
+          "position": "1px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "1px"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(90deg, rgba(99, 210, 151, 0.5) 1px, rgba(0, 0, 0, 0) 1px)",
+      "type": "linear",
+      "direction": "90deg",
+      "stops": [
+        {
+          "color": "rgba(99, 210, 151, 0.5)",
+          "position": "1px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "1px"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(76.5905 -43.4885 19.263 / 0.6) 0%, lab(76.5905 -43.4885 19.263 / 0.4) 50%, oklab(0.776995 -0.151912 -0.00505525 / 0.3) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(76.5905 -43.4885 19.263 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(76.5905 -43.4885 19.263 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.776995 -0.151912 -0.00505525 / 0.3)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.622989 -0.0378531 -0.210606 / 0.6) 0%, oklab(0.706992 -0.043759 -0.159072 / 0.4) 50%, oklab(0.788992 -0.131265 -0.0805134 / 0.3) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.622989 -0.0378531 -0.210606 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.706992 -0.043759 -0.159072 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.788992 -0.131265 -0.0805134 / 0.3)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.626994 0.147781 -0.219928 / 0.6) 0%, oklab(0.713996 0.117875 -0.165232 / 0.4) 50%, oklab(0.701994 0.0730754 -0.167745 / 0.3) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.626994 0.147781 -0.219928 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.713996 0.117875 -0.165232 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.701994 0.0730754 -0.167745 / 0.3)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.656006 0.239783 -0.0238809 / 0.6) 0%, oklab(0.718003 0.198758 -0.035884 / 0.4) 50%, oklab(0.712006 0.188672 0.0450689 / 0.3) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.656006 0.239783 -0.0238809 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.718003 0.198758 -0.035884 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.712006 0.188672 0.0450689 / 0.3)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(2px 2px at 20% 30%, rgba(99, 210, 151, 0.4) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "2px 2px at 20%",
+          "position": "30%"
+        },
+        {
+          "color": "rgba(99, 210, 151, 0.4)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(2px 2px at 40% 70%, rgba(96, 165, 250, 0.3) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "2px 2px at 40%",
+          "position": "70%"
+        },
+        {
+          "color": "rgba(96, 165, 250, 0.3)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(1px 1px at 60% 20%, rgba(255, 255, 255, 0.3) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "1px 1px at 60%",
+          "position": "20%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.3)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(2px 2px at 80% 60%, rgba(168, 85, 247, 0.35) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "2px 2px at 80%",
+          "position": "60%"
+        },
+        {
+          "color": "rgba(168, 85, 247, 0.35)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(1px 1px at 10% 80%, rgba(255, 255, 255, 0.25) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "1px 1px at 10%",
+          "position": "80%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.25)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(1.5px 1.5px at 90% 40%, rgba(99, 210, 151, 0.3) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "1.5px 1.5px at 90%",
+          "position": "40%"
+        },
+        {
+          "color": "rgba(99, 210, 151, 0.3)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(lab(7.73625 1.04513 -11.371 / 0.8) 0%, lab(7.73625 1.04513 -11.371 / 0.4) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "lab(7.73625 1.04513 -11.371 / 0.8)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(7.73625 1.04513 -11.371 / 0.4)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(rgba(0, 0, 0, 0) 0%, lab(7.73625 1.04513 -11.371 / 0.3) 50%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(7.73625 1.04513 -11.371 / 0.3)",
+          "position": "50%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.622989 -0.0378531 -0.210606 / 0.6) 0%, oklab(0.626994 0.147781 -0.219928 / 0.4) 50%, oklab(0.656006 0.239783 -0.0238809 / 0.6) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.622989 -0.0378531 -0.210606 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.626994 0.147781 -0.219928 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.656006 0.239783 -0.0238809 / 0.6)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.999994 0.0000455678 0.0000200868 / 0.2) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to top, oklab(0 0 0 / 0.8) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "oklab(0 0 0 / 0.8)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right, rgba(0, 0, 0, 0) 0%, oklab(0.999994 0.0000455678 0.0000200868 / 0.2) 50%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to right",
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+          "position": "50%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.626994 0.147781 -0.219928 / 0.6) 0%, oklab(0.656006 0.239783 -0.0238809 / 0.4) 50%, oklab(0.637009 0.214185 0.101411 / 0.6) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.626994 0.147781 -0.219928 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.656006 0.239783 -0.0238809 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.637009 0.214185 0.101411 / 0.6)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.722997 -0.18884 0.110898 / 0.6) 0%, oklab(0.703995 -0.139863 -0.00609946 / 0.4) 50%, oklab(0.622989 -0.0378531 -0.210606 / 0.6) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.722997 -0.18884 0.110898 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.703995 -0.139863 -0.00609946 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.622989 -0.0378531 -0.210606 / 0.6)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.705008 0.143597 0.157306 / 0.6) 0%, oklab(0.637009 0.214185 0.101411 / 0.4) 50%, oklab(0.656006 0.239783 -0.0238809 / 0.6) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.705008 0.143597 0.157306 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.637009 0.214185 0.101411 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.656006 0.239783 -0.0238809 / 0.6)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(rgba(147, 51, 234, 0.3) 0%, rgba(0, 0, 0, 0) 70%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(147, 51, 234, 0.3)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "70%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(lab(7.73625 1.04513 -11.371 / 0.85) 0%, lab(5.46392 -0.00000745058 -0.00000298023 / 0.4) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "lab(7.73625 1.04513 -11.371 / 0.85)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(5.46392 -0.00000745058 -0.00000298023 / 0.4)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(420px at 50% calc(50% + 140px), rgba(255, 255, 255, 0.08) 0%, rgba(0, 0, 0, 0) 75%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "420px at 50% calc(50% + 140px)",
+          "position": null
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.08)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "75%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(52.0183 66.11 -78.2316) 0%, lab(49.5493 79.8381 2.31768) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(52.0183 66.11 -78.2316)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(49.5493 79.8381 2.31768)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.999994 0.0000455678 0.0000200868 / 0.06) 0%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.06)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "50%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(11.7584 -1.13059 -12.434 / 0.4) 0%, lab(5.46392 -0.00000745058 -0.00000298023 / 0.4) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(11.7584 -1.13059 -12.434 / 0.4)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(5.46392 -0.00000745058 -0.00000298023 / 0.4)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(56.9303 76.8162 -8.07021) 0%, lab(48.4493 77.4328 61.5452) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(56.9303 76.8162 -8.07021)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(48.4493 77.4328 61.5452)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(54.1736 13.3369 -74.6839) 0%, lab(43.0295 75.21 -86.5669) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(54.1736 13.3369 -74.6839)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(43.0295 75.21 -86.5669)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(64.272 57.1788 90.3583) 0%, lab(62.7799 22.4197 86.1544) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(64.272 57.1788 90.3583)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(62.7799 22.4197 86.1544)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right in oklab, rgb(99, 210, 151) 0%, rgb(78, 184, 127) 100%)",
+      "type": "linear",
+      "direction": "to right in oklab",
+      "stops": [
+        {
+          "color": "rgb(99, 210, 151)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(78, 184, 127)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(76.5905 -43.4885 19.263 / 0.6) 0%, oklab(0.695996 -0.162107 0.0511875 / 0.4) 50%, oklab(0.703995 -0.139863 -0.00609946 / 0.6) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(76.5905 -43.4885 19.263 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.695996 -0.162107 0.0511875 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.703995 -0.139863 -0.00609946 / 0.6)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.3) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.3)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to top, oklab(0 0 0 / 0.8) 0%, oklab(0 0 0 / 0.4) 50%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "oklab(0 0 0 / 0.8)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0 0 0 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.626994 0.147781 -0.219928 / 0.6) 0%, oklab(0.656006 0.239783 -0.0238809 / 0.4) 50%, oklab(0.645008 0.235914 0.0696316 / 0.6) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.626994 0.147781 -0.219928 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.656006 0.239783 -0.0238809 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.645008 0.235914 0.0696316 / 0.6)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, oklab(0.622989 -0.0378531 -0.210606 / 0.6) 0%, oklab(0.714993 -0.116823 -0.0824538 / 0.4) 50%, oklab(0.703995 -0.139863 -0.00609946 / 0.6) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "oklab(0.622989 -0.0378531 -0.210606 / 0.6)",
+          "position": "0%"
+        },
+        {
+          "color": "oklab(0.714993 -0.116823 -0.0824538 / 0.4)",
+          "position": "50%"
+        },
+        {
+          "color": "oklab(0.703995 -0.139863 -0.00609946 / 0.6)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(rgb(18, 18, 18) 0%, lab(5.46392 -0.00000745058 -0.00000298023 / 0.8) 50%, rgb(18, 18, 18) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(18, 18, 18)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(5.46392 -0.00000745058 -0.00000298023 / 0.8)",
+          "position": "50%"
+        },
+        {
+          "color": "rgb(18, 18, 18)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(48.295 38.3129 -81.9673) 0%, lab(43.0295 75.21 -86.5669) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(48.295 38.3129 -81.9673)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(43.0295 75.21 -86.5669)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right bottom, lab(67.3859 -49.0983 -2.63511) 0%, lab(44.0605 29.0279 -86.0352) 100%)",
+      "type": "linear",
+      "direction": "to right bottom",
+      "stops": [
+        {
+          "color": "lab(67.3859 -49.0983 -2.63511)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(44.0605 29.0279 -86.0352)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(135deg, rgba(8, 12, 18, 0.95), rgba(9, 14, 24, 0.98))",
+      "type": "linear",
+      "direction": "135deg",
+      "stops": [
+        {
+          "color": "rgba(8, 12, 18, 0.95)",
+          "position": null
+        },
+        {
+          "color": "rgba(9, 14, 24, 0.98)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(circle at 0px 0px, rgba(99, 210, 151, 0.18), rgba(0, 0, 0, 0) 35%)",
+      "type": "radial",
+      "direction": "circle at 0px 0px",
+      "stops": [
+        {
+          "color": "rgba(99, 210, 151, 0.18)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "35%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(circle at 100% 100%, rgba(96, 165, 250, 0.12), rgba(0, 0, 0, 0) 30%)",
+      "type": "radial",
+      "direction": "circle at 100% 100%",
+      "stops": [
+        {
+          "color": "rgba(96, 165, 250, 0.12)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "30%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(233.63deg, rgb(17, 17, 17) -7.06%, rgb(17, 17, 17) 102.8%)",
+      "type": "linear",
+      "direction": "233.63deg",
+      "stops": [
+        {
+          "color": "rgb(17, 17, 17) -",
+          "position": "7.06%"
+        },
+        {
+          "color": "rgb(17, 17, 17)",
+          "position": "102.8%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

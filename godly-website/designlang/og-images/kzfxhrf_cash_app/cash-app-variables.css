@@ -1,0 +1,60 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #00e013;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #ffffff;
+  --color-neutral-200: #efefef;
+
+  /* Colors — Backgrounds */
+  --color-bg: #00e013;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #ffffff;
+
+  /* Typography — Families */
+  --font-body: 'Cash Sans', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-body: 'Arial', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-60: 60px;
+  --font-size-28: 28px;
+  --font-size-20: 20px;
+  --font-size-16: 16px;
+  --font-size-15: 15px;
+  --font-size-13.3333: 13.3333px;
+  --font-size-13: 13px;
+  --font-size-12: 12px;
+  --font-size-10: 10px;
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-30: 30px;
+  --spacing-36: 36px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-53: 53px;
+  --spacing-58: 58px;
+  --spacing-70: 70px;
+  --spacing-80: 80px;
+  --spacing-133: 133px;
+
+  /* Border Radius */
+  --radius-lg: 12px;
+  --radius-full: 40px;
+  --radius-full: 50px;
+
+  /* Original Site Variables */
+  /* — other — */
+  --page-width-breakpoint: 1280px;
+  --cf-show: 1;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

@@ -1,0 +1,907 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "Magma",
+    "description": "Award-Winning International Music Agency\n",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 96.671875
+        },
+        "buttonCount": 1,
+        "cardCount": 8,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Award-Winning International Music Agency\nSELECTED WORK\nARCHIVE\nABOUT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 902,
+          "y": 29.328125,
+          "w": 358,
+          "h": 34
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "lede": "SELECTED WORK\nARCHIVE\nABOUT"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "lede": "Selected WorkArchiveAbout"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": -5050,
+          "w": 1280,
+          "h": 5588.59375
+        },
+        "buttonCount": 14,
+        "cardCount": 25,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "AGENCY",
+            "YEAR",
+            "SERVICES",
+            "AGENCY"
+          ],
+          "ctaCount": 14,
+          "lede": "Rayban & Disney\nCLIENT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": -5050,
+          "w": 1280,
+          "h": 795.25
+        },
+        "buttonCount": 2,
+        "cardCount": 3,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "AGENCY",
+            "YEAR"
+          ],
+          "ctaCount": 2,
+          "lede": "Rayban & Disney\nCLIENT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 453,
+          "y": -4271.14990234375,
+          "w": 186,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "SERVICES"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "AGENCY",
+        "bounds": {
+          "x": 645,
+          "y": -4271.14990234375,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "AGENCY"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "YEAR",
+        "bounds": {
+          "x": 754.328125,
+          "y": -4271.14990234375,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "YEAR"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": -4214.75,
+          "w": 1280,
+          "h": 795.25
+        },
+        "buttonCount": 2,
+        "cardCount": 2,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "AGENCY",
+            "YEAR"
+          ],
+          "ctaCount": 2,
+          "lede": "Montblanc\nCLIENT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 325,
+          "y": -3435.89990234375,
+          "w": 186,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "SERVICES"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "AGENCY",
+        "bounds": {
+          "x": 517,
+          "y": -3435.89990234375,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "AGENCY"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 13,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "YEAR",
+        "bounds": {
+          "x": 626.328125,
+          "y": -3435.89990234375,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "YEAR"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": -3379.5,
+          "w": 1280,
+          "h": 795.25
+        },
+        "buttonCount": 2,
+        "cardCount": 3,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "AGENCY",
+            "YEAR"
+          ],
+          "ctaCount": 2,
+          "lede": "Rogers\nCLIENT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 16,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 248,
+          "y": -2600.64990234375,
+          "w": 186,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "SERVICES"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "AGENCY",
+        "bounds": {
+          "x": 440,
+          "y": -2600.64990234375,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "AGENCY"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 18,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "YEAR",
+        "bounds": {
+          "x": 549.328125,
+          "y": -2600.64990234375,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "YEAR"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 19,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": -2544.25,
+          "w": 1280,
+          "h": 795.25
+        },
+        "buttonCount": 2,
+        "cardCount": 3,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "AGENCY",
+            "YEAR"
+          ],
+          "ctaCount": 2,
+          "lede": "Abu Dhabi Retail\nCLIENT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 20,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 21,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 446,
+          "y": -1765.4000244140625,
+          "w": 186,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "SERVICES"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 22,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "AGENCY",
+        "bounds": {
+          "x": 638,
+          "y": -1765.4000244140625,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "AGENCY"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 23,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "YEAR",
+        "bounds": {
+          "x": 747.328125,
+          "y": -1765.4000244140625,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "YEAR"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 24,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": -1709,
+          "w": 1280,
+          "h": 795.25
+        },
+        "buttonCount": 2,
+        "cardCount": 2,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "AGENCY",
+            "YEAR"
+          ],
+          "ctaCount": 2,
+          "lede": "Heineken\nCLIENT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 25,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 26,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 300,
+          "y": -930.1500244140625,
+          "w": 186,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "SERVICES"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 27,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "AGENCY",
+        "bounds": {
+          "x": 492,
+          "y": -930.1500244140625,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "AGENCY"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 28,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "YEAR",
+        "bounds": {
+          "x": 601.328125,
+          "y": -930.1500244140625,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "YEAR"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 29,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": -873.75,
+          "w": 1280,
+          "h": 626.171875
+        },
+        "buttonCount": 2,
+        "cardCount": 3,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "AGENCY",
+            "YEAR"
+          ],
+          "ctaCount": 2,
+          "lede": "Tiger Beer\nCLIENT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 30,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 31,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 306,
+          "y": -263.9781188964844,
+          "w": 186,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "SERVICES"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 32,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "AGENCY",
+        "bounds": {
+          "x": 498,
+          "y": -263.9781188964844,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "AGENCY"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 33,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "YEAR",
+        "bounds": {
+          "x": 607.328125,
+          "y": -263.9781188964844,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "YEAR"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 34,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 0,
+          "y": -207.578125,
+          "w": 1280,
+          "h": 626.171875
+        },
+        "buttonCount": 2,
+        "cardCount": 2,
+        "slots": {
+          "heading": "SERVICES",
+          "subheadings": [
+            "AGENCY",
+            "YEAR"
+          ],
+          "ctaCount": 2,
+          "lede": "Barilla\nCLIENT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 35,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 36,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "SERVICES",
+        "bounds": {
+          "x": 237,
+          "y": 402.1937561035156,
+          "w": 186,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "SERVICES"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 37,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "AGENCY",
+        "bounds": {
+          "x": 429,
+          "y": 402.1937561035156,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "AGENCY"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 38,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "YEAR",
+        "bounds": {
+          "x": 538.328125,
+          "y": 402.1937561035156,
+          "w": 103.328125,
+          "h": 10
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "YEAR"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 39,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 538.59375,
+          "w": 1280,
+          "h": 261
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Magma Music Agency\nVAT #NL863898737B01\nCopyright © 2025"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 31,
+      "content": 8,
+      "footer": 1
+    },
+    "readingOrder": [
+      "content",
+      "content",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "footer"
+    ]
+  }
+}

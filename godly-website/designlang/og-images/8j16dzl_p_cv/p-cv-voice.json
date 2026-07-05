@@ -1,0 +1,99 @@
+{
+  "tone": "neutral",
+  "pronoun": "third-person",
+  "headingStyle": "unknown",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "twitter",
+      "count": 4
+    },
+    {
+      "value": "linear",
+      "count": 2
+    },
+    {
+      "value": "tumblr",
+      "count": 2
+    },
+    {
+      "value": "portfolio",
+      "count": 2
+    },
+    {
+      "value": "email",
+      "count": 2
+    },
+    {
+      "value": "bluesky",
+      "count": 2
+    },
+    {
+      "value": "instagram",
+      "count": 2
+    },
+    {
+      "value": "linkedin",
+      "count": 2
+    },
+    {
+      "value": "theme",
+      "count": 2
+    },
+    {
+      "value": "misc",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "linear   2024 → ····",
+      "count": 2
+    },
+    {
+      "value": "tumblr   2023 → 2024",
+      "count": 2
+    },
+    {
+      "value": "twitter  2018 → 2023",
+      "count": 2
+    },
+    {
+      "value": "portfolio",
+      "count": 2
+    },
+    {
+      "value": "email",
+      "count": 2
+    },
+    {
+      "value": "bluesky",
+      "count": 2
+    },
+    {
+      "value": "instagram",
+      "count": 2
+    },
+    {
+      "value": "linkedin",
+      "count": 2
+    },
+    {
+      "value": "twitter",
+      "count": 2
+    },
+    {
+      "value": "theme",
+      "count": 2
+    },
+    {
+      "value": "misc     2010 → 2018",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [],
+  "stats": {
+    "buttons": 21,
+    "headings": 0
+  }
+}

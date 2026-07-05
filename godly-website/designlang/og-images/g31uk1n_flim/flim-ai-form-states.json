@@ -1,0 +1,27 @@
+{
+  "flags": [
+    "spinner-loading",
+    "forms"
+  ],
+  "forms": {
+    "count": 3,
+    "families": [
+      3
+    ]
+  },
+  "inputTypesSeen": {
+    "input": 4
+  },
+  "modals": [],
+  "toastLibraries": [],
+  "loading": {
+    "skeleton": 0,
+    "spinner": 2
+  },
+  "empty": {
+    "count": 0
+  },
+  "error": {
+    "count": 0
+  }
+}

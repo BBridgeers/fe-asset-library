@@ -1,0 +1,24 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://we-are.mx/",
+  "generated": "2026-07-05T05:54:37.049Z",
+  "count": 1,
+  "gradients": [
+    {
+      "raw": "radial-gradient(circle, rgba(255, 255, 255, 0.25), rgba(0, 0, 0, 0) 50%)",
+      "type": "radial",
+      "direction": "circle",
+      "stops": [
+        {
+          "color": "rgba(255, 255, 255, 0.25)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "50%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

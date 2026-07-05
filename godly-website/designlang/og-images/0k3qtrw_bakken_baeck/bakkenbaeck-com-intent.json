@@ -1,0 +1,253 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "Bakken & Bæck is a design and technology studio. We build digital products, from zero to launch.",
+    "description": "Since 2011, we have built products with some of the most ambitious companies out there. From defining the future of conversational AI with Sierra to building decentralised platforms with Coinbase.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "logo-wall",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "()",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 2,
+        "cardCount": 31,
+        "slots": {
+          "heading": "()",
+          "ctaCount": 2,
+          "lede": "Work\nAbout\nJournal\nClients\nJoin us\n()\nGet in touch\nhello@bakkenbaeck.com"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 16,
+          "y": 16,
+          "w": 355.078125,
+          "h": 48
+        },
+        "buttonCount": 1,
+        "cardCount": 27,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Work\nAbout\nJournal\nClients\nJoin us"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Bakken & Bæck is a design and technology studio. We build digital products, from zero to launch.",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 3297.25
+        },
+        "buttonCount": 6,
+        "cardCount": 124,
+        "slots": {
+          "heading": "Bakken & Bæck is a design and technology studio. We build digital products, from zero to launch.",
+          "subheadings": [
+            "Our Work",
+            "Want to work with us?\nWe’d love to hear from you!"
+          ],
+          "ctaCount": 6,
+          "lede": "Bakken & Bæck is a design and technology studio. We build digital products, from zero to launch.\nOur Work\nSee all"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 837,
+          "w": 1280,
+          "h": 226
+        },
+        "buttonCount": 0,
+        "cardCount": 88,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Our Work",
+        "bounds": {
+          "x": 0,
+          "y": 1063,
+          "w": 1280,
+          "h": 1463.125
+        },
+        "buttonCount": 4,
+        "cardCount": 30,
+        "slots": {
+          "heading": "Our Work",
+          "ctaCount": 4,
+          "lede": "Our Work\nSee all"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Our Work",
+        "bounds": {
+          "x": 16,
+          "y": 1119,
+          "w": 1248,
+          "h": 88
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Our Work",
+          "lede": "Our Work\nSee all"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 2526.125,
+          "w": 1280,
+          "h": 389.625
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "lede": "“The challenge we gave to BB was: how do we express the power of conversational AI for sophisticated enterprises? BB nailed it.”\n— Clay Bavor, co-founder of Sierra\nMore clients"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Want to work with us?\nWe’d love to hear from you!",
+        "bounds": {
+          "x": 0,
+          "y": 2915.75,
+          "w": 1280,
+          "h": 269.5
+        },
+        "buttonCount": 1,
+        "cardCount": 4,
+        "slots": {
+          "heading": "Want to work with us?\nWe’d love to hear from you!",
+          "ctaCount": 1,
+          "lede": "Want to work with us?\nWe’d love to hear from you!\nGet in touch\nhello@bakkenbaeck.com"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 3185.25,
+          "w": 1280,
+          "h": 112
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 3297.25,
+          "w": 1280,
+          "h": 390.375
+        },
+        "buttonCount": 0,
+        "cardCount": 30,
+        "slots": {
+          "lede": "General\nhello@bakkenbaeck.com\nNew Business\npartnerships@bakkenbaeck.com\nPress & Media\npress@bakkenbaeck.com"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "logo-wall": 1,
+      "nav": 2,
+      "testimonial": 2,
+      "content": 3,
+      "hero": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "logo-wall",
+      "testimonial",
+      "nav",
+      "content",
+      "hero",
+      "nav",
+      "testimonial",
+      "content",
+      "content",
+      "footer"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "components": [
+    {
+      "cluster": "button--outline--sm",
+      "variant": 0,
+      "path": "screenshots/button-outline-sm-0.png",
+      "bounds": {
+        "w": 111,
+        "h": 40
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "sm",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--sm",
+      "variant": 1,
+      "path": "screenshots/button-outline-sm-1.png",
+      "bounds": {
+        "w": 175,
+        "h": 72
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "sm",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 2
+}

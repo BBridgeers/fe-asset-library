@@ -1,0 +1,15 @@
+/* shadcn/ui Theme — extracted from https://cash.app/tags/wand */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 125 100% 44%;
+    --foreground: 0 0% 0%;
+    --primary: 125 100% 44%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 0%;
+    --border: 0 0% 94%;
+    --radius: 12px;
+  }
+}

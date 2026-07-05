@@ -1,0 +1,9 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: unknown · CTA verbs: [object Object]
+Primary palette: #eeeeee, #000000, #0000ee, #5c5c5c, #ffffff.
+Typography: [object Object], [object Object], [object Object], [object Object].
+Corner radius vocabulary: 4, 10, 20, 48, 9999.
+Shadow vocabulary: rgba(0, 0, 0, 0) 1px 1px 1px 0px | rgba(0, 0, 0, 0.2) 0px 0px 4px 0px.
+Use: Use Vuetify 3 components with a custom theme object.
+Page structure:
+- footer

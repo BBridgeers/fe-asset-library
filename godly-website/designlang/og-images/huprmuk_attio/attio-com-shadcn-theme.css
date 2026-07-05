@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://attio.com/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 1%;
+    --primary: 220 100% 86%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 46 100% 90%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 27 94% 94%;
+    --accent-foreground: 0 0% 0%;
+    --muted: 343 90% 96%;
+    --muted-foreground: 220 10% 94%;
+    --border: 216 6% 15%;
+    --radius: 7px;
+  }
+}

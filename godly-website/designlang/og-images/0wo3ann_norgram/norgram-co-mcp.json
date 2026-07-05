@@ -1,0 +1,867 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 3492,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#777777",
+        "rgb": {
+          "r": 119,
+          "g": 119,
+          "b": 119,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 47
+        },
+        "count": 167,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#efefef",
+        "rgb": {
+          "r": 239,
+          "g": 239,
+          "b": 239,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 94
+        },
+        "count": 107,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#1a1a1a",
+        "rgb": {
+          "r": 26,
+          "g": 26,
+          "b": 26,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 10
+        },
+        "count": 71,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#cecece",
+        "rgb": {
+          "r": 206,
+          "g": 206,
+          "b": 206,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 81
+        },
+        "count": 12,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f3f3f3",
+        "rgb": {
+          "r": 243,
+          "g": 243,
+          "b": 243,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 95
+        },
+        "count": 12,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#232323",
+        "rgb": {
+          "r": 35,
+          "g": 35,
+          "b": 35,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 14
+        },
+        "count": 10,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 8,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#555555",
+        "rgb": {
+          "r": 85,
+          "g": 85,
+          "b": 85,
+          "a": 0.6
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 33
+        },
+        "count": 6,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#5e5e5e",
+        "rgb": {
+          "r": 94,
+          "g": 94,
+          "b": 94,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 37
+        },
+        "count": 4,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ff4000",
+        "rgb": {
+          "r": 255,
+          "g": 64,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 15,
+          "s": 100,
+          "l": 50
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#3f3f3f",
+        "rgb": {
+          "r": 63,
+          "g": 63,
+          "b": 63,
+          "a": 0.4
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 25
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": null,
+      "buttonCount": 21,
+      "cardCount": 450,
+      "className": "svelte-1djmthy"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -3868,
+        "w": 500,
+        "h": 625
+      },
+      "heading": null,
+      "buttonCount": 18,
+      "cardCount": 434,
+      "className": "svelte-wr10l6"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -3868,
+        "w": 500,
+        "h": 571.3134765625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 38,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -3288.69091796875,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 40,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -2808.6005859375,
+        "w": 500,
+        "h": 582.2509765625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 34,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -2218.35400390625,
+        "w": 500,
+        "h": 483.0322265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 34,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -1727.326171875,
+        "w": 500,
+        "h": 560.3759765625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 40,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -1158.95458984375,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -678.8642578125,
+        "w": 500,
+        "h": 483.0322265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 34,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": -187.83642578125,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 292.25390625,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 16,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 772.34423828125,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 34,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 1252.4345703125,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 1732.52490234375,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 34,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 2212.615234375,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 30,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 2692.70556640625,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 18,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 3172.7958984375,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 34,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 3652.88623046875,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 20,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 4132.9765625,
+        "w": 500,
+        "h": 472.0947265625
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 8,
+        "y": 4613.06640625,
+        "w": 500,
+        "h": 472.095703125
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 28,
+      "className": "text-case svelte-6wtx2y"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -3868,
+        "w": 756,
+        "h": 945
+      },
+      "heading": null,
+      "buttonCount": 3,
+      "cardCount": 16,
+      "className": "svelte-wr10l6"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -3868,
+        "w": 756,
+        "h": 756
+      },
+      "heading": null,
+      "buttonCount": 3,
+      "cardCount": 3,
+      "className": "container bg svelte-13pu5i7"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -3104.008056640625,
+        "w": 756,
+        "h": 512.99462890625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "container  svelte-13pu5i7"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -2583.021484375,
+        "w": 756,
+        "h": 2390.05615234375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 13,
+      "className": "container bg svelte-13pu5i7"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -2583.021484375,
+        "w": 756,
+        "h": 42.52490234375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "svelte-19pq4wb"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -2500.333984375,
+        "w": 748.9124755859375,
+        "h": 748.32177734375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "side-padding false svelte-cqyrw4"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -1692.94970703125,
+        "w": 756,
+        "h": 28.35009765625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "svelte-19pq4wb"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -1687.04345703125,
+        "w": 756,
+        "h": 585.807861328125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "grid-studio svelte-1a3lzwt"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -1101.235595703125,
+        "w": 756,
+        "h": 28.349853515625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "svelte-19pq4wb"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -1074.06689453125,
+        "w": 756,
+        "h": 415.689208984375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 1,
+      "className": "side-padding svelte-1hczasz"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -658.377685546875,
+        "w": 756,
+        "h": 28.35009765625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "svelte-19pq4wb"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -631.208984375,
+        "w": 756,
+        "h": 438.24365234375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 12,
+      "className": "svelte-16o46f6"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -184.973388671875,
+        "w": 756,
+        "h": 1456.222900390625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "container bg svelte-13pu5i7"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -184.973388671875,
+        "w": 756,
+        "h": 42.525146484375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "svelte-19pq4wb"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": -102.285888671875,
+        "w": 653.231201171875,
+        "h": 140.310302734375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "side-padding max-width svelte-cqyrw4"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 516,
+        "y": 309.7119140625,
+        "w": 756,
+        "h": 99.22509765625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "grid-studio svelte-1g0rpfa"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 516,
+        "y": 489.26220703125,
+        "w": 756,
+        "h": 16.537109375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "grid-studio footer svelte-1g0rpfa"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>div",
+      "instanceCount": 18,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 18
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>p",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(63, 63, 63, 0.4)",
+            "color": "rgb(243, 243, 243)",
+            "padding": "5px 7px 5px 7px",
+            "borderRadius": "7px",
+            "border": "0px none rgb(243, 243, 243)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.norgram.co/",
+        "totalBytes": 637,
+        "usedBytes": 0,
+        "unusedBytes": 637,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.norgram.co/_app/immutable/assets/canvas-logo.u5oeJMHw.css",
+        "totalBytes": 1314,
+        "usedBytes": 44,
+        "unusedBytes": 1270,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://www.norgram.co/_app/immutable/assets/0.x39Z5BJD.css",
+        "totalBytes": 21665,
+        "usedBytes": 18539,
+        "unusedBytes": 3126,
+        "unusedPercent": 14
+      },
+      {
+        "url": "https://www.norgram.co/_app/immutable/assets/logo-debug.BVeKrupp.css",
+        "totalBytes": 1312,
+        "usedBytes": 0,
+        "unusedBytes": 1312,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.norgram.co/_app/immutable/assets/1.nHjIQuu3.css",
+        "totalBytes": 377,
+        "usedBytes": 0,
+        "unusedBytes": 377,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 25305,
+    "usedBytes": 18583,
+    "unusedBytes": 6722,
+    "unusedPercent": 27,
+    "importantCount": 5,
+    "duplicates": 519,
+    "vendorPrefixes": {
+      "webkit": 16,
+      "moz": 1,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        2
+      ],
+      "average": [
+        0.01,
+        1.53,
+        0.46
+      ],
+      "count": 236
+    },
+    "issues": [
+      "5 !important rules",
+      "519 duplicate declarations"
+    ]
+  }
+}

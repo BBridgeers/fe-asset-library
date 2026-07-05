@@ -1,0 +1,11 @@
+{
+  "cms": [
+    "sanity"
+  ],
+  "analytics": [],
+  "experimentation": [],
+  "signals": {
+    "scriptCount": 11,
+    "metaCount": 21
+  }
+}

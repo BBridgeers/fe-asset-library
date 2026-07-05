@@ -1,0 +1,50 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "We. A collab between humans & A.I.",
+    "description": "We are a full digital agency that combines the objectivity of AI and the intuition of the human to find new creative solutions.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "WhyteInktrap-Regular\nCirka-Medium\nCirka-Bold\nENTER\nENTER"
+        },
+        "needsSmart": true
+      }
+    ],
+    "counts": {
+      "content": 1
+    },
+    "readingOrder": [
+      "content"
+    ]
+  }
+}

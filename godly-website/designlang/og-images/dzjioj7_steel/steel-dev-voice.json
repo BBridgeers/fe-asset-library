@@ -1,0 +1,23 @@
+{
+  "tone": "neutral",
+  "pronoun": "third-person",
+  "headingStyle": "unknown",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "copy",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "copy agent prompt\ncopied prompt\ncopy agent prompt",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [],
+  "stats": {
+    "buttons": 1,
+    "headings": 0
+  }
+}

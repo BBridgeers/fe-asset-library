@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://steel.dev/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 6%;
+    --foreground: 0 0% 0%;
+    --primary: 53 92% 50%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 206 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 53 96% 58%;
+    --accent-foreground: 0 0% 0%;
+    --muted: 47 4% 42%;
+    --muted-foreground: 0 0% 0%;
+    --border: 0 0% 31%;
+    --radius: 1px;
+  }
+}

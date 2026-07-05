@@ -1,0 +1,22 @@
+{
+  "library": "tailwindcss",
+  "confidence": 0.775,
+  "evidence": [
+    "tailwind-like class density 75%"
+  ],
+  "alternates": [
+    {
+      "id": "tailwind-ui",
+      "score": 0.54,
+      "evidence": [
+        "tailwind density=0.75, pattern hits=2"
+      ]
+    }
+  ],
+  "signals": {
+    "tailwindLike": 0.746,
+    "radixAttrCount": 0,
+    "classSampleSize": 465
+  },
+  "needsSmart": false
+}

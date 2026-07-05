@@ -1,0 +1,16 @@
+{
+  "cms": [
+    "webflow",
+    "shopify"
+  ],
+  "analytics": [
+    "google-analytics",
+    "segment",
+    "posthog"
+  ],
+  "experimentation": [],
+  "signals": {
+    "scriptCount": 50,
+    "metaCount": 9
+  }
+}

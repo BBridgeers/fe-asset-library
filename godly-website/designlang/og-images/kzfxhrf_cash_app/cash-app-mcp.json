@@ -1,0 +1,320 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 532,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 22,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#00e013",
+        "rgb": {
+          "r": 0,
+          "g": 224,
+          "b": 19,
+          "a": 1
+        },
+        "hsl": {
+          "h": 125,
+          "s": 100,
+          "l": 44
+        },
+        "count": 4,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#efefef",
+        "rgb": {
+          "r": 239,
+          "g": 239,
+          "b": 239,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 94
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 18960.75
+      },
+      "heading": null,
+      "buttonCount": 10,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 63
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "tags-nav-module-sass-module__RXP5GG__stickyNav"
+    },
+    {
+      "role": "sidebar",
+      "tag": "aside",
+      "bounds": {
+        "x": 428.5,
+        "y": 0,
+        "w": 408,
+        "h": 800
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "tags-nav-module-sass-module__RXP5GG__menuPanel"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 5,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        },
+        {
+          "css": {
+            "background": "rgb(239, 239, 239)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "50%",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(0, 224, 19)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "50%",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "50%",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "structuralHash": "svg>path",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "30px 30px 30px 30px",
+            "borderRadius": "50%",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        },
+        {
+          "css": {
+            "background": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 30px 30px 30px",
+            "borderRadius": "50%",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://cash-f.squarecdn.com/web/marketing/989120bcfd051444d0099cec247dee4d29d3fcfd/_next/static/chunks/d7bf85e35b552eb8.css",
+        "totalBytes": 7709,
+        "usedBytes": 1125,
+        "unusedBytes": 6584,
+        "unusedPercent": 85
+      },
+      {
+        "url": "https://cash-f.squarecdn.com/web/marketing/989120bcfd051444d0099cec247dee4d29d3fcfd/_next/static/chunks/41dc7cb88a0376b9.css",
+        "totalBytes": 24901,
+        "usedBytes": 0,
+        "unusedBytes": 24901,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cash-f.squarecdn.com/web/marketing/989120bcfd051444d0099cec247dee4d29d3fcfd/_next/static/chunks/3bfc30b6c7e42116.css",
+        "totalBytes": 103433,
+        "usedBytes": 0,
+        "unusedBytes": 103433,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cash-f.squarecdn.com/web/marketing/989120bcfd051444d0099cec247dee4d29d3fcfd/_next/static/chunks/ba47f78971610bfd.css",
+        "totalBytes": 124943,
+        "usedBytes": 0,
+        "unusedBytes": 124943,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cash-f.squarecdn.com/web/marketing/989120bcfd051444d0099cec247dee4d29d3fcfd/_next/static/chunks/163e7d6f5098036a.css",
+        "totalBytes": 33470,
+        "usedBytes": 11688,
+        "unusedBytes": 21782,
+        "unusedPercent": 65
+      },
+      {
+        "url": "https://cash-f.squarecdn.com/web/marketing/989120bcfd051444d0099cec247dee4d29d3fcfd/_next/static/chunks/218d009a210f7fb7.css",
+        "totalBytes": 121380,
+        "usedBytes": 0,
+        "unusedBytes": 121380,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cash-f.squarecdn.com/web/marketing/989120bcfd051444d0099cec247dee4d29d3fcfd/_next/static/chunks/ada49aeb11927038.css",
+        "totalBytes": 112812,
+        "usedBytes": 363,
+        "unusedBytes": 112449,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 528648,
+    "usedBytes": 13176,
+    "unusedBytes": 515472,
+    "unusedPercent": 98,
+    "importantCount": 2,
+    "duplicates": 7854,
+    "vendorPrefixes": {
+      "webkit": 47,
+      "moz": 2,
+      "ms": 1,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        0,
+        7,
+        3
+      ],
+      "average": [
+        0,
+        1.67,
+        0.46
+      ],
+      "count": 2213
+    },
+    "issues": [
+      "2 !important rules",
+      "7854 duplicate declarations",
+      "98% unused CSS"
+    ]
+  }
+}

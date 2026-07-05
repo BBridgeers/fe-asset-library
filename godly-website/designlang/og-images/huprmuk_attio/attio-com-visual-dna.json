@@ -1,0 +1,69 @@
+{
+  "materialLanguage": {
+    "label": "flat",
+    "confidence": 0,
+    "signals": [],
+    "metrics": {
+      "saturation": 0.332,
+      "shadowProfile": "soft",
+      "avgShadowBlur": 0,
+      "maxShadowBlur": 0,
+      "insetShadows": 0,
+      "avgRadius": 10,
+      "maxRadius": 16,
+      "hasPill": false,
+      "hasBackdropBlur": false,
+      "gradientCount": 10
+    },
+    "alternates": []
+  },
+  "imageryStyle": {
+    "label": "screenshot",
+    "confidence": 0.074,
+    "counts": {
+      "total": 308,
+      "svg": 6,
+      "icon": 314,
+      "hero": 0,
+      "screenshot": 17,
+      "photoLike": 0
+    },
+    "dominantAspect": "square-ish",
+    "radiusProfile": "full",
+    "alternates": [
+      {
+        "label": "flat-illustration",
+        "score": 0.9
+      },
+      {
+        "label": "icon-only",
+        "score": 0.6
+      }
+    ],
+    "signals": [
+      "17 screenshot-like"
+    ]
+  },
+  "backgroundPatterns": {
+    "labels": [
+      "plain"
+    ],
+    "counts": {
+      "noise": 0,
+      "dotGrid": 0,
+      "lineGrid": 1,
+      "meshCount": 0,
+      "svgPattern": 0
+    },
+    "gradientTotals": {
+      "radial": 3,
+      "linear": 39
+    },
+    "samples": [
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(125deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0) 6px, lab(96.1596 -0.0828803 -1.13571) 6px, lab(96.1596 -0.0828803 -1.13571) 7px)"
+      }
+    ]
+  }
+}

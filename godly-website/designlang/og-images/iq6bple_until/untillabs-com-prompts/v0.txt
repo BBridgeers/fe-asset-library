@@ -1,0 +1,23 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #121212
+  #f7f3ec
+  #000000
+  #ffffff
+  #6c853b
+  #bebebe
+  #ede5d6
+FONTS: [object Object], [object Object], [object Object]
+SPACING: 4, 80, 96, 122, 226, 371
+RADIUS: 6, 18, 24, 32, 50, 64
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.1) 0px -1px 2px 0px inset, rgba(255, 255, 255, 0.1) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 2px 0px, rgba(0, 0, 0, 0.05) 0px 3px 17px 0px | rgba(255, 255, 255, 0.1) 0px 0.887px 1.773px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.887px 1.773px 0px inset | rgba(0, 0, 0, 0.043) 0px 7.5px 30px 0px, rgba(255, 255, 255, 0.3) 0px 1px 1px 0px inset
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Title Case
+LIBRARY: Use plain Tailwind CSS without a component library.
+SECTIONS (in order):
+- faq
+- pricing-table — heading: "What looks like a peaceful afternoon,"
+- testimonials — heading: "Join our team. We are looking for ambitious physicists, chemists, biologists, da"
+- pricing
+- footer
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

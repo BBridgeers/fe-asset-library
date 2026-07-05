@@ -1,0 +1,58 @@
+{
+  "openGraph": {
+    "type": "website",
+    "site_name": "Ribbit",
+    "locale": "en_US",
+    "image": "https://images.prismic.io/ribbit/aK1hXGGNHVfTOThw_ribbit_share2.png?auto=format,compress&rect=0,0,2401,1261&w=1200&h=630",
+    "url": "https://ribbit.dk/",
+    "description": "Ribbit is a creative motion agency based in Copenhagen founded to create memorable and engaging animations and motion graphics for your strategy and branding.",
+    "title": "Ribbit"
+  },
+  "twitter": {
+    "card": "summary",
+    "image": "https://images.prismic.io/ribbit/aK1hXGGNHVfTOThw_ribbit_share2.png?auto=format,compress&rect=0,0,2401,1261&w=1200&h=630",
+    "description": "Ribbit is a creative motion agency based in Copenhagen founded to create memorable and engaging animations and motion graphics for your strategy and branding.",
+    "title": "Ribbit"
+  },
+  "description": "Ribbit is a creative motion agency based in Copenhagen founded to create memorable and engaging animations and motion graphics for your strategy and branding.",
+  "canonical": null,
+  "themeColor": "#FAFAFA",
+  "viewport": "width=device-width,initial-scale=1.0,minimum-scale=1.0,user-scalable=yes",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://ribbit.dk/Assets/Grx/favicon_light.svg",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://ribbit.dk/Assets/Grx/favicon.svg",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "shortcut icon",
+      "href": "https://ribbit.dk/Assets/Grx/favicon.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Thing",
+      "name": null,
+      "sample": "{\"@context\":\"http://schema.org\",\"@graph\":[{\"@id\":\"https://ribbit.dk/#organization\",\"@type\":\"Organization\",\"name\":\"Ribbit\",\"url\":\"https://ribbit.dk/\",\"logo\":\"https://ribbit.dk/Assets/Grx/logo.svg\",\"contactPoint\":[{\"@type\":\"ContactPoint\",\"telephone\":\"+45-26228198\",\"email\":\"newbiz@ribbit.dk\",\"areaServed\":\"Worldwide\",\"contactType\":\"Sales\"}],\"sameAs\":[\"https://www.instagram.com/ribbit_studio\",\"https://"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

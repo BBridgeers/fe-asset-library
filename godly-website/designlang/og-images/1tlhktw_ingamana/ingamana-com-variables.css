@@ -1,0 +1,55 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #ffffff;
+  --color-neutral-200: #a8a8a8;
+  --color-neutral-300: #dfdfdf;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #ffffff;
+
+  /* Typography — Families */
+  --font-sans: 'ABCMonumentGrotesk', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-26: 26px;
+  --font-size-16: 16px;
+  --font-size-15: 15px;
+  --font-size-14: 14px;
+  --font-size-12: 12px;
+  --font-size-11: 11px;
+  --font-size-10: 10px;
+
+  /* Spacing */
+  --spacing-3: 3px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-60: 60px;
+  --spacing-101: 101px;
+  --spacing-152: 152px;
+  --spacing-160: 160px;
+  --spacing-441: 441px;
+
+  /* Border Radius */
+  --radius-full: 50px;
+
+  /* Original Site Variables */
+  /* — spacing — */
+  --size: 768;
+  /* — other — */
+  --lvh: 1vh;
+  --svh: 1vh;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

@@ -1,0 +1,31 @@
+{
+  "components": [
+    {
+      "cluster": "button",
+      "variant": 0,
+      "path": "screenshots/button-0.png",
+      "bounds": {
+        "w": 81,
+        "h": 30
+      },
+      "retina": true,
+      "fallback": true
+    },
+    {
+      "cluster": "button",
+      "variant": 1,
+      "path": "screenshots/button-1.png",
+      "bounds": {
+        "w": 81,
+        "h": 30
+      },
+      "retina": true,
+      "fallback": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 2
+}

@@ -1,0 +1,77 @@
+{
+  "openGraph": {
+    "title": "Clay | Build systems to grow revenue",
+    "description": "Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+    "image": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3ab15061812432ead96f56_Clay_Homepage_og-image%201000.png",
+    "type": "website"
+  },
+  "twitter": {
+    "title": "Clay | Build systems to grow revenue",
+    "description": "Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+    "card": "summary_large_image"
+  },
+  "description": "Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab841a6313dc068fb8_dot-com_favicon_2026_512.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab841a6313dc068fb8_dot-com_favicon_2026_512.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab03ef81bab42cb009_dot-com_favicon_2026_512.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab3c92c9caa6245619_dot-com_favicon_2026_512.png",
+      "sizes": "180x180",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92abeec5075ebf511920_dot-com_favicon_2026_512.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab2ebcb50096cbd51a_dot-com_favicon_2026_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "SoftwareApplication",
+      "name": "Clay",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"Clay\",\"url\":\"/\",\"applicationCategory\":\"BusinessApplication\",\"description\":\"Access 150+ premium data sources and AI research agents in one platform, then automate growth workflows to turn insights into revenue.\",\"operatingSystem\":\"Web\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org"
+    },
+    {
+      "type": "WebSite",
+      "name": "Clay",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Clay\",\"alternateName\":\"Clay\",\"url\":\"https://clay.com/\"}"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

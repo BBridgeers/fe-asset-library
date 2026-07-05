@@ -1,0 +1,184 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://attio.com/",
+  "generated": "2026-07-05T06:42:30.581Z",
+  "count": 10,
+  "gradients": [
+    {
+      "raw": "linear-gradient(lab(99.9987 0.0337958 0.000309944), lab(99.9987 0.0337958 0.000309944))",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "lab(99.9987 0.0337958 0.000309944)",
+          "position": null
+        },
+        {
+          "color": "lab(99.9987 0.0337958 0.000309944)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(at 50% -10%, lab(12.7212 0.103362 -2.22102) 0%, lab(12.7212 0.103362 -2.22102) 100%)",
+      "type": "radial",
+      "direction": "at 50% -10%",
+      "stops": [
+        {
+          "color": "lab(12.7212 0.103362 -2.22102)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(12.7212 0.103362 -2.22102)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(in oklab, rgb(250, 250, 251) 0%, rgb(255, 255, 255) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "in oklab",
+          "position": null
+        },
+        {
+          "color": "rgb(250, 250, 251)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(rgb(253, 253, 253) 0%, lab(99.9987 0.0337958 0.000309944) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(253, 253, 253)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(99.9987 0.0337958 0.000309944)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(113.96deg, rgba(220, 143, 165, 0.08) -25%, rgba(112, 161, 240, 0.08) 125%)",
+      "type": "linear",
+      "direction": "113.96deg",
+      "stops": [
+        {
+          "color": "rgba(220, 143, 165, 0.08) -",
+          "position": "25%"
+        },
+        {
+          "color": "rgba(112, 161, 240, 0.08)",
+          "position": "125%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(113.96deg, rgb(208, 103, 133) -45.59%, rgb(66, 131, 235) 100%)",
+      "type": "linear",
+      "direction": "113.96deg",
+      "stops": [
+        {
+          "color": "rgb(208, 103, 133) -",
+          "position": "45.59%"
+        },
+        {
+          "color": "rgb(66, 131, 235)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(131.88deg, rgb(220, 143, 165) 0%, rgb(112, 161, 240) 50%, rgb(220, 143, 165) 100%)",
+      "type": "linear",
+      "direction": "131.88deg",
+      "stops": [
+        {
+          "color": "rgb(220, 143, 165)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(112, 161, 240)",
+          "position": "50%"
+        },
+        {
+          "color": "rgb(220, 143, 165)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "repeating-linear-gradient(125deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0) 6px, lab(96.1596 -0.0828803 -1.13571) 6px, lab(96.1596 -0.0828803 -1.13571) 7px)",
+      "type": "repeating-linear",
+      "direction": "125deg",
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "6px"
+        },
+        {
+          "color": "lab(96.1596 -0.0828803 -1.13571)",
+          "position": "6px"
+        },
+        {
+          "color": "lab(96.1596 -0.0828803 -1.13571)",
+          "position": "7px"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(131.88deg, rgb(220, 143, 165) 7.36%, rgb(112, 161, 240) 81.74%)",
+      "type": "linear",
+      "direction": "131.88deg",
+      "stops": [
+        {
+          "color": "rgb(220, 143, 165)",
+          "position": "7.36%"
+        },
+        {
+          "color": "rgb(112, 161, 240)",
+          "position": "81.74%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(rgb(112, 159, 245) 0%, rgb(163, 236, 233) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(112, 159, 245)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(163, 236, 233)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

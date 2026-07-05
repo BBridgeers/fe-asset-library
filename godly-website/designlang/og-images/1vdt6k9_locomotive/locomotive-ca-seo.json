@@ -1,0 +1,51 @@
+{
+  "openGraph": {
+    "url": "https://locomotive.ca/en",
+    "title": "Locomotive | Montreal web agency",
+    "site_name": "Locomotive",
+    "description": "Locomotive® offers a wide range of creative and strategic services for remarkable brands, companies and organizations. Over the 15 years, Locomotive® has become a go-to for meaningful, innovative, results-driven digital experiences, web design and branding. Freshness guaranteed.",
+    "image": "https://locomotive.ca/uploads/metadata/Open_Graph_Loco_%281%29.png"
+  },
+  "twitter": {
+    "title": "Locomotive | Montreal web agency",
+    "description": "Locomotive® offers a wide range of creative and strategic services for remarkable brands, companies and organizations. Over the 15 years, Locomotive® has become a go-to for meaningful, innovative, results-driven digital experiences, web design and branding. Freshness guaranteed.",
+    "image": "https://locomotive.ca/uploads/metadata/Open_Graph_Loco_%281%29.png",
+    "card": "summary_large_image",
+    "site": "@LocomotiveMTL"
+  },
+  "description": "Locomotive® offers a wide range of creative and strategic services for remarkable brands, companies and organizations. Over the 15 years, Locomotive® has become a go-to for meaningful, innovative, results-driven digital experiences, web design and branding. Freshness guaranteed.",
+  "canonical": null,
+  "themeColor": "#ffffff",
+  "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+  "favicons": [
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://locomotive.ca/assets/images/favicons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://locomotive.ca/assets/images/favicons/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://locomotive.ca/assets/images/favicons/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    }
+  ],
+  "manifest": "https://locomotive.ca/site.webmanifest",
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

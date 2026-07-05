@@ -1,0 +1,199 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 92,
+    "strokeOnly": 22,
+    "fillOnly": 16,
+    "mixed": 0,
+    "avgStrokeWidth": 1.24,
+    "gridDistribution": {
+      "24": 26
+    },
+    "roundedCapsFraction": 0.24
+  },
+  "signals": [],
+  "icons": [
+    {
+      "class": "shrink-0",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "pointer-events-none absolute inset-0 z-10",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "h-3.5 w-3.5",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "h-3.5 w-3.5",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "h-3.5 w-3.5 shrink-0",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "h-3.5 w-3.5 shrink-0",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "h-4 w-4",
+      "grid": 24,
+      "strokeWidth": 1.5,
+      "style": "stroke"
+    },
+    {
+      "class": "h-4 w-4 shrink-0",
+      "grid": 24,
+      "strokeWidth": 1.5,
+      "style": "stroke"
+    },
+    {
+      "class": "h-3.5 w-3.5",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "h-3.5 w-3.5",
+      "grid": 24,
+      "strokeWidth": 2.5,
+      "style": "stroke"
+    },
+    {
+      "class": "size-6",
+      "grid": 24,
+      "strokeWidth": 1.5,
+      "style": "stroke"
+    },
+    {
+      "class": "absolute inset-0 pointer-events-none",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    }
+  ]
+}

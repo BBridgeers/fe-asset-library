@@ -1,0 +1,107 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #a88bfa;
+  --color-secondary: #5b21b6;
+  --color-accent: #502b1a;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #2f2f2f;
+  --color-neutral-100: #ffffff;
+  --color-neutral-200: #000000;
+  --color-neutral-300: #b9aaa3;
+  --color-neutral-400: #a7958c;
+
+  /* Colors — Backgrounds */
+  --color-bg: #fafafa;
+  --color-bg-1: #2f2f2f;
+  --color-bg-2: #502b1a;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #2f2f2f;
+  --color-text-2: #fafafa;
+  --color-text-3: #ffffff;
+  --color-text-4: #a7958c;
+
+  /* Typography — Families */
+  --font-body: 'FKGroteskNeue', sans-serif;
+  --font-heading: 'FKTEcho', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-249.6: 249.6px;
+  --font-size-240: 240px;
+  --font-size-120: 120px;
+  --font-size-62: 62px;
+  --font-size-36: 36px;
+  --font-size-32: 32px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-12: 12px;
+  --font-size-10: 10px;
+  --font-size-0: 0px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-24: 24px;
+  --spacing-34: 34px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-72: 72px;
+  --spacing-81: 81px;
+  --spacing-85: 85px;
+  --spacing-96: 96px;
+  --spacing-100: 100px;
+  --spacing-105: 105px;
+  --spacing-117: 117px;
+  --spacing-120: 120px;
+  --spacing-129: 129px;
+  --spacing-160: 160px;
+  --spacing-228: 228px;
+  --spacing-260: 260px;
+
+  /* Border Radius */
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 21px;
+  --radius-xl: 24px;
+  --radius-full: 113px;
+
+  /* Original Site Variables */
+  /* — other — */
+  --sine: cubic-bezier(0.39, 0.575, 0.565, 1);
+  --quad: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --quad-in-out: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+  --cubic: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --cubic-in-out: cubic-bezier(0.645, 0.045, 0.355, 1);
+  --quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --quart-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --quint: cubic-bezier(0.23, 1, 0.32, 1);
+  --expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --expo-in-out: cubic-bezier(0.87, 0, 0.13, 1);
+  --back: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --delay: 0s;
+  --lightgrey: #FAFAFA;
+  --lightpurple: #A88BFA;
+  --midpurple: #5B21B6;
+  --darkpurple: #23234A;
+  --lightgreen: #95C154;
+  --darkgreen: #004B1E;
+  --yellow: #FFD948;
+  --orange: #FF9C00;
+  --lightbrown: #FFE3C9;
+  --darkbrown: #502B1A;
+  --darkink: #2F2F2F;
+  --gutter: 24px;
+  --column: calc((100vw - (var(--gutter) * 13)) / 12);
+  /* — dependencies — */
+  --column: --gutter;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

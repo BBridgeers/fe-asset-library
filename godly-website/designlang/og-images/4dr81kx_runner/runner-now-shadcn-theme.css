@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://runner.now/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 0 0% 0%;
+    --primary: 204 25% 56%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 25 49% 51%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 18 40% 47%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 80%;
+    --muted-foreground: 0 0% 0%;
+    --border: 0 3% 27%;
+    --radius: 6px;
+  }
+}

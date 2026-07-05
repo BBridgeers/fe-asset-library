@@ -1,0 +1,103 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 14,
+    "strokeOnly": 0,
+    "fillOnly": 14,
+    "mixed": 0,
+    "avgStrokeWidth": 0,
+    "gridDistribution": {},
+    "roundedCapsFraction": 0
+  },
+  "signals": [
+    "fillDominant"
+  ],
+  "icons": [
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-[10px] sm:w-[12px] xl:w-[14px] xxl:w-[15px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-2.5 sm:w-3 xl:w-4 xxl:w-[22px] flex-shrink-0 transition-colors duration-300",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-2.5 sm:w-3 xl:w-4 xxl:w-[22px] flex-shrink-0 transition-colors duration-300",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-2.5 sm:w-3 xl:w-4 xxl:w-[22px] flex-shrink-0 transition-colors duration-300",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "flex-shrink-0 w-2.5f h-2.5",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    }
+  ]
+}

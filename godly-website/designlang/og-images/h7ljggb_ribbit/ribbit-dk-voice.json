@@ -1,0 +1,34 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "book",
+      "count": 2
+    },
+    {
+      "value": "play",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "book a meeting",
+      "count": 2
+    },
+    {
+      "value": "play",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Ribbit is a creative motion agency based in Copenhagen",
+    "From Idea to Done."
+  ],
+  "stats": {
+    "buttons": 3,
+    "headings": 2
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 602,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 95,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#312dfb",
+        "rgb": {
+          "r": 49,
+          "g": 45,
+          "b": 251,
+          "a": 1
+        },
+        "hsl": {
+          "h": 241,
+          "s": 96,
+          "l": 58
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 9,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 650,
+        "y": 14.40625,
+        "w": 386.65625,
+        "h": 31.1875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "c-header_menu || c-header-menu"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": "c-menu"
+    },
+    {
+      "role": "features",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 6217.0625
+      },
+      "heading": "🔶 Locomotive®\nDigital-first Design Agency🍺🔞",
+      "buttonCount": 11,
+      "cardCount": 62,
+      "className": null
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": 1687.34375,
+        "w": 1200,
+        "h": 840.6875
+      },
+      "heading": "Lightship",
+      "buttonCount": 0,
+      "cardCount": 6,
+      "className": "c-featured-links  "
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": 3751.28125,
+        "w": 1200,
+        "h": 1662.609375
+      },
+      "heading": "Extras\n(13)",
+      "buttonCount": 0,
+      "cardCount": 33,
+      "className": "c-home-extras || u-margin -big-top -big-bottom"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 5573.890625,
+        "w": 1280,
+        "h": 643.171875
+      },
+      "heading": "Menu",
+      "buttonCount": 5,
+      "cardCount": 21,
+      "className": "c-footer"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 40,
+        "y": 5573.890625,
+        "w": 1199.984375,
+        "h": 392
+      },
+      "heading": "Menu",
+      "buttonCount": 2,
+      "cardCount": 18,
+      "className": "c-footer_nav"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "a>span",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "10px 0px 10px 0px",
+            "borderRadius": "0px",
+            "border": "2px 0px 0px solid none none rgb(0, 0, 0)",
+            "fontSize": "26px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "span",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "26px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "26px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "26px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "26px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "70px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://locomotive.ca/",
+        "totalBytes": 6197,
+        "usedBytes": 2654,
+        "unusedBytes": 3543,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://locomotive.ca/assets/styles/main.css?v=1773158732955",
+        "totalBytes": 199909,
+        "usedBytes": 21131,
+        "unusedBytes": 178778,
+        "unusedPercent": 89
+      }
+    ],
+    "totalBytes": 206106,
+    "usedBytes": 23785,
+    "unusedBytes": 182321,
+    "unusedPercent": 88,
+    "importantCount": 111,
+    "duplicates": 3220,
+    "vendorPrefixes": {
+      "webkit": 54,
+      "moz": 51,
+      "ms": 4,
+      "o": 9
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        7,
+        6
+      ],
+      "average": [
+        0.19,
+        1.72,
+        0.3
+      ],
+      "count": 2081
+    },
+    "issues": [
+      "111 !important rules",
+      "3220 duplicate declarations",
+      "88% unused CSS"
+    ]
+  }
+}

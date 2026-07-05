@@ -1,0 +1,66 @@
+{
+  "openGraph": {
+    "title": "Norgram",
+    "description": "Norgram® is a design studio based in Denmark—working internationally to design iconic brands and digital experiences with focus on what’s essential.",
+    "image": "https://www.datocms-assets.com/151165/1762157734-norgram.png?auto=format&fit=max&w=1200",
+    "image:width": "1200",
+    "image:height": "1200",
+    "locale": "da",
+    "type": "website",
+    "site_name": "Norgram — Design Studio"
+  },
+  "twitter": {
+    "title": "Norgram",
+    "description": "Norgram® is a design studio based in Denmark—working internationally to design iconic brands and digital experiences with focus on what’s essential.",
+    "image": "https://www.datocms-assets.com/151165/1762157734-norgram.png?auto=format&fit=max&w=1200",
+    "card": "summary_large_image",
+    "site": "@norgramstudio"
+  },
+  "description": "Norgram® is a design studio based in Denmark—working internationally to design iconic brands and digital experiences with focus on what’s essential.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.norgram.co/favicon.png",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.datocms-assets.com/151165/1739796328-1598866255-norgramfavicon.png?auto=format&h=16&w=16",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.datocms-assets.com/151165/1739796328-1598866255-norgramfavicon.png?auto=format&h=32&w=32",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.datocms-assets.com/151165/1739796328-1598866255-norgramfavicon.png?auto=format&h=96&w=96",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.datocms-assets.com/151165/1739796328-1598866255-norgramfavicon.png?auto=format&h=192&w=192",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

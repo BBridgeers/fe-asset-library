@@ -1,0 +1,31 @@
+{
+  "tone": "friendly",
+  "pronoun": "we→you",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "get",
+      "count": 2
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "get in touch\nhello@bakkenbaeck.com",
+      "count": 2
+    }
+  ],
+  "sampleHeadings": [
+    "()",
+    "Bakken & Bæck is a design and technology studio. We build digital products, from zero to launch.",
+    "Our Work",
+    "Want to work with us?\nWe’d love to hear from you!",
+    "Our Work",
+    "Our Work",
+    "Want to work with us?\nWe’d love to hear from you!"
+  ],
+  "stats": {
+    "buttons": 2,
+    "headings": 7
+  }
+}

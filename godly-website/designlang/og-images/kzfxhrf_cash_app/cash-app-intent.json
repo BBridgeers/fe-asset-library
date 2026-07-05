@@ -1,0 +1,96 @@
+{
+  "pageIntent": {
+    "type": "blog-post",
+    "confidence": 0.35,
+    "path": "/tags/wand",
+    "title": "Cash App Tags - Wand",
+    "description": "Tap to pay anywhere with the Cash App Wand.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1265,
+          "h": 18960.75
+        },
+        "buttonCount": 10,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 10,
+          "lede": "Tags\nSold out · Notify me\nClose"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1265,
+          "h": 63
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Tags\nSold out · Notify me\nClose"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 2,
+        "tag": "aside",
+        "role": "sidebar",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 428.5,
+          "y": 0,
+          "w": 408,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Introducing Cash App Tags\nLinked to your card. Just tap to pay where Visa contactless payments are accepted. Style your way, lock anytime for security. Exclusive to Cash App Card holders."
+        },
+        "needsSmart": true
+      }
+    ],
+    "counts": {
+      "content": 1,
+      "nav": 1,
+      "sidebar": 1
+    },
+    "readingOrder": [
+      "content",
+      "nav",
+      "sidebar"
+    ]
+  }
+}

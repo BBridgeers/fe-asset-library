@@ -1,0 +1,63 @@
+{
+  "openGraph": {
+    "title": "Bakken & Bæck is a design and technology studio. We build digital products, from zero to launch.",
+    "description": "Since 2011, we have built products with some of the most ambitious companies out there. From defining the future of conversational AI with Sierra to building decentralised platforms with Coinbase.",
+    "url": "https://bakkenbaeck.com",
+    "site_name": "Bakken & Baeck",
+    "locale": "en_US",
+    "image": "https://cdn.sanity.io/images/pwab4i5g/v6/9ee3fad6bb5f5bc016f63e53127a9f3891d86013-1200x675.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "creator": "@bakkenbaeck",
+    "title": "Bakken & Bæck is a design and technology studio. We build digital products, from zero to launch.",
+    "description": "Since 2011, we have built products with some of the most ambitious companies out there. From defining the future of conversational AI with Sierra to building decentralised platforms with Coinbase.",
+    "image": "https://cdn.sanity.io/images/pwab4i5g/v6/9ee3fad6bb5f5bc016f63e53127a9f3891d86013-1200x675.jpg",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "description": "Since 2011, we have built products with some of the most ambitious companies out there. From defining the future of conversational AI with Sierra to building decentralised platforms with Coinbase.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://bakkenbaeck.com/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://bakkenbaeck.com/icon.svg?8070df5a907c89b1",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://bakkenbaeck.com/apple-icon.png?1393b61e1304b6df",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Bakken & Bæck",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Bakken & Bæck\",\"description\":\"A technology-driven design studio\",\"url\":\"https://bakkenbaeck.com\",\"logo\":\"https://bakkenbaeck.com/bb-logo.png\"}"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

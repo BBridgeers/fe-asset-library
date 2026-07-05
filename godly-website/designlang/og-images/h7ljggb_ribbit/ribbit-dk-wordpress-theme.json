@@ -1,0 +1,187 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#a88bfa",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#5b21b6",
+          "name": "Secondary"
+        },
+        {
+          "slug": "accent",
+          "color": "#502b1a",
+          "name": "Accent"
+        },
+        {
+          "slug": "neutral-1",
+          "color": "#2f2f2f",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#ffffff",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#000000",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#b9aaa3",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#a7958c",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-fafafa",
+          "color": "#fafafa",
+          "name": "Background #fafafa"
+        },
+        {
+          "slug": "bg-2f2f2f",
+          "color": "#2f2f2f",
+          "name": "Background #2f2f2f"
+        },
+        {
+          "slug": "bg-502b1a",
+          "color": "#502b1a",
+          "name": "Background #502b1a"
+        }
+      ],
+      "gradients": []
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "FKGroteskNeue",
+          "slug": "fkgroteskneue",
+          "name": "FKGroteskNeue"
+        },
+        {
+          "fontFamily": "FKTEcho",
+          "slug": "fktecho",
+          "name": "FKTEcho"
+        },
+        {
+          "fontFamily": "Times New Roman",
+          "slug": "times-new-roman",
+          "name": "Times New Roman"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "249.6px",
+          "slug": "size-249.6",
+          "name": "249.6px"
+        },
+        {
+          "size": "240px",
+          "slug": "size-240",
+          "name": "240px"
+        },
+        {
+          "size": "120px",
+          "slug": "size-120",
+          "name": "120px"
+        },
+        {
+          "size": "62px",
+          "slug": "size-62",
+          "name": "62px"
+        },
+        {
+          "size": "36px",
+          "slug": "size-36",
+          "name": "36px"
+        },
+        {
+          "size": "32px",
+          "slug": "size-32",
+          "name": "32px"
+        },
+        {
+          "size": "18px",
+          "slug": "size-18",
+          "name": "18px"
+        },
+        {
+          "size": "16px",
+          "slug": "size-16",
+          "name": "16px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "1px",
+          "slug": "spacing-1",
+          "name": "1px"
+        },
+        {
+          "size": "24px",
+          "slug": "spacing-24",
+          "name": "24px"
+        },
+        {
+          "size": "34px",
+          "slug": "spacing-34",
+          "name": "34px"
+        },
+        {
+          "size": "40px",
+          "slug": "spacing-40",
+          "name": "40px"
+        },
+        {
+          "size": "48px",
+          "slug": "spacing-48",
+          "name": "48px"
+        },
+        {
+          "size": "72px",
+          "slug": "spacing-72",
+          "name": "72px"
+        },
+        {
+          "size": "81px",
+          "slug": "spacing-81",
+          "name": "81px"
+        },
+        {
+          "size": "85px",
+          "slug": "spacing-85",
+          "name": "85px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#fafafa",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "12px",
+      "lineHeight": "12px",
+      "fontFamily": "FKGroteskNeue"
+    },
+    "spacing": {}
+  }
+}

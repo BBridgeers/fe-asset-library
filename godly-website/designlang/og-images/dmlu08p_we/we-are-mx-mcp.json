@@ -1,0 +1,128 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 112,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 6,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "_1dp4arc0"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>div>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://we-are.mx/assets/index-7f9cc5e2.css",
+        "totalBytes": 65820,
+        "usedBytes": 3732,
+        "unusedBytes": 62088,
+        "unusedPercent": 94
+      }
+    ],
+    "totalBytes": 65820,
+    "usedBytes": 3732,
+    "unusedBytes": 62088,
+    "unusedPercent": 94,
+    "importantCount": 23,
+    "duplicates": 1426,
+    "vendorPrefixes": {
+      "webkit": 17,
+      "moz": 3,
+      "ms": 4,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        19
+      ],
+      "average": [
+        0,
+        1.33,
+        0.12
+      ],
+      "count": 752
+    },
+    "issues": [
+      "23 !important rules",
+      "1426 duplicate declarations",
+      "94% unused CSS"
+    ]
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#121212",
+        "rgb": {
+          "r": 18,
+          "g": 18,
+          "b": 18,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 7
+        },
+        "count": 1521,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#f7f3ec",
+        "rgb": {
+          "r": 247,
+          "g": 243,
+          "b": 236,
+          "a": 1
+        },
+        "hsl": {
+          "h": 38,
+          "s": 41,
+          "l": 95
+        },
+        "count": 380,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 260,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 19,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#6c853b",
+        "rgb": {
+          "r": 108,
+          "g": 133,
+          "b": 59,
+          "a": 1
+        },
+        "hsl": {
+          "h": 80,
+          "s": 39,
+          "l": 38
+        },
+        "count": 9,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#bebebe",
+        "rgb": {
+          "r": 190,
+          "g": 190,
+          "b": 190,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 75
+        },
+        "count": 8,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ede5d6",
+        "rgb": {
+          "r": 237,
+          "g": 229,
+          "b": 214,
+          "a": 0.9
+        },
+        "hsl": {
+          "h": 39,
+          "s": 39,
+          "l": 88
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 63.25,
+        "y": 16,
+        "w": 1138.5,
+        "h": 54
+      },
+      "heading": null,
+      "buttonCount": 2,
+      "cardCount": 5,
+      "className": "fixed top-4 z-450 right-0 left-0 mx-auto container flex items-start justify-between rounded-[24px] px-3! py-2 pr-2.5! lg:items-center lg:rounded-[50px] bg-[rgba(255,255,255,0.25)] shadow-[0_3px_15px_0_rgba(0,0,0,0.05)] hero-fade-in text-off-white"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 231.390625,
+        "y": 35,
+        "w": 818.234375,
+        "h": 16
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "hidden items-center gap-4 md:gap-4 lg:flex xl:gap-12"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 7,
+      "className": "mb-4 flex h-full w-full flex-col items-center justify-center gap-7"
+    },
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 31779
+      },
+      "heading": "What looks like a peaceful afternoon,",
+      "buttonCount": 0,
+      "cardCount": 247,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 25600
+      },
+      "heading": "What looks like a peaceful afternoon,",
+      "buttonCount": 0,
+      "cardCount": 19,
+      "className": "text-off-black until-section px-x-section relative z-100! h-[3200vh]"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 25600,
+        "w": 1265,
+        "h": 800
+      },
+      "heading": "Reversible cryopreservation has one core principle: Pause molecular motion and resume it, without ice formation.",
+      "buttonCount": 0,
+      "cardCount": 1,
+      "className": "bg-off-white/90 pointer-events-none relative z-100! flex h-screen w-full flex-col items-center justify-center gap-y-12 py-24 backdrop-blur-xs"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 26400,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "From Principle to Protocol",
+      "buttonCount": 0,
+      "cardCount": 1,
+      "className": "bg-off-white! z-100! w-full items-center md:mt-10 md:mb-10 md:h-dvh md:min-h-[650px] md:pt-32"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 1280,
+        "y": 26400,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "Inside the Science",
+      "buttonCount": 0,
+      "cardCount": 6,
+      "className": "bg-off-white! z-100! mt-0 w-full items-center md:mt-10 md:mb-10 md:h-dvh md:min-h-[650px] md:pt-32"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 28800,
+        "w": 1280,
+        "h": 495.375
+      },
+      "heading": "The Until Path",
+      "buttonCount": 0,
+      "cardCount": 2,
+      "className": "bg-off-white flex h-full max-h-[592px] w-screen flex-row items-center gap-x-8 py-8 pt-24 md:pb-24 2xl:gap-x-18"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 29295.375,
+        "w": 1265,
+        "h": 809.546875
+      },
+      "heading": "Join our team. We are looking for ambitious physicists, chemists, biologists, data scientists, engineers and surgeons.",
+      "buttonCount": 0,
+      "cardCount": 8,
+      "className": "bg-off-white 3xl:px-24 flex h-full w-full flex-col items-center justify-center px-8 py-24 md:px-10"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 30979,
+        "w": 1265,
+        "h": 800
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 8,
+      "className": "bg-green-dark relative z-10 flex h-full w-full items-center justify-center bg-off-white!"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 31779,
+        "w": 1265,
+        "h": 383.796875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": "relative z-100! overflow-x-hidden bg-white text-black"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>svg>div>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(247, 243, 236)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(247, 243, 236)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>article",
+      "instanceCount": 48,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(18, 18, 18)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(18, 18, 18)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 48
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.untillabs.com/_next/static/chunks/587ed5efb10bbf95.css?dpl=dpl_6cSQgohDtRZr14uNJktncgPGggv7",
+        "totalBytes": 1358,
+        "usedBytes": 1109,
+        "unusedBytes": 249,
+        "unusedPercent": 18
+      },
+      {
+        "url": "https://www.untillabs.com/_next/static/chunks/aa9304a394d1be19.css?dpl=dpl_6cSQgohDtRZr14uNJktncgPGggv7",
+        "totalBytes": 848,
+        "usedBytes": 109,
+        "unusedBytes": 739,
+        "unusedPercent": 87
+      },
+      {
+        "url": "https://www.untillabs.com/_next/static/chunks/d31d635a561af044.css?dpl=dpl_6cSQgohDtRZr14uNJktncgPGggv7",
+        "totalBytes": 120617,
+        "usedBytes": 96193,
+        "unusedBytes": 24424,
+        "unusedPercent": 20
+      }
+    ],
+    "totalBytes": 122823,
+    "usedBytes": 97411,
+    "unusedBytes": 25412,
+    "unusedPercent": 21,
+    "importantCount": 136,
+    "duplicates": 1190,
+    "vendorPrefixes": {
+      "webkit": 110,
+      "moz": 4,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        2
+      ],
+      "average": [
+        0.01,
+        1.36,
+        0.1
+      ],
+      "count": 1721
+    },
+    "issues": [
+      "136 !important rules",
+      "1190 duplicate declarations"
+    ]
+  }
+}

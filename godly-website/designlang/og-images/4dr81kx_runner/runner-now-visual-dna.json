@@ -1,0 +1,97 @@
+{
+  "materialLanguage": {
+    "label": "flat",
+    "confidence": 0,
+    "signals": [],
+    "metrics": {
+      "saturation": 0.228,
+      "shadowProfile": "soft",
+      "avgShadowBlur": 0,
+      "maxShadowBlur": 0,
+      "insetShadows": 0,
+      "avgRadius": 12.8,
+      "maxRadius": 30,
+      "hasPill": false,
+      "hasBackdropBlur": false,
+      "gradientCount": 3
+    },
+    "alternates": []
+  },
+  "imageryStyle": {
+    "label": "photography",
+    "confidence": 0.023,
+    "counts": {
+      "total": 149,
+      "svg": 103,
+      "icon": 127,
+      "hero": 0,
+      "screenshot": 0,
+      "photoLike": 0
+    },
+    "dominantAspect": "square-ish",
+    "radiusProfile": "square",
+    "alternates": [
+      {
+        "label": "icon-only",
+        "score": 0.6
+      },
+      {
+        "label": "flat-illustration",
+        "score": 0.4
+      }
+    ],
+    "signals": [
+      "svg-heavy"
+    ]
+  },
+  "backgroundPatterns": {
+    "labels": [
+      "gradient-mesh"
+    ],
+    "counts": {
+      "noise": 0,
+      "dotGrid": 0,
+      "lineGrid": 0,
+      "meshCount": 29,
+      "svgPattern": 0
+    },
+    "gradientTotals": {
+      "radial": 58,
+      "linear": 1
+    },
+    "samples": [
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px), radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px)"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px), radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px)"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px), radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px)"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px), radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px)"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px), radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px)"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px), radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px)"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px), radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px)"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px), radial-gradient(circle, rgba(0, 0, 0, 0.1) 0.75px, rgba(0, 0, 0, 0) 0.75px)"
+      }
+    ]
+  }
+}

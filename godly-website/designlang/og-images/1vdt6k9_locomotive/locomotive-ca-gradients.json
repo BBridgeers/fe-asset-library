@@ -1,0 +1,24 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://locomotive.ca/en",
+  "generated": "2026-07-04T22:04:40.252Z",
+  "count": 1,
+  "gradients": [
+    {
+      "raw": "linear-gradient(0deg, rgba(255, 255, 255, 0) 0%, rgb(255, 255, 255) 50%)",
+      "type": "linear",
+      "direction": "0deg",
+      "stops": [
+        {
+          "color": "rgba(255, 255, 255, 0)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": "50%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

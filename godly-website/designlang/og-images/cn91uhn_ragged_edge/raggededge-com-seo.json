@@ -1,0 +1,76 @@
+{
+  "openGraph": {
+    "locale": "en_GB",
+    "site_name": "Ragged Edge",
+    "type": "website",
+    "url": "https://raggededge.com/",
+    "title": "Ragged Edge. A global branding agency proudly based in London.",
+    "description": "Average is easy. We're not interested in average. Ragged Edge helps the world’s most ambitious brands commit to a different reality.",
+    "image": "https://ragged-edge.transforms.svdcdn.com/production/uploads/Homepage/01_Logo_On_Edge_Spectrum_Still.jpg?w=3840&h=2160&auto=compress%2Cformat&fit=crop&dm=1750177972&s=45b671b28cd562bb9965b191da297e25",
+    "image:width": "1200",
+    "image:height": "630",
+    "see_also": "https://www.instagram.com/ragged_edge/"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "creator": "@",
+    "title": "Ragged Edge. A global branding agency proudly based in London.",
+    "description": "Average is easy. We're not interested in average. Ragged Edge helps the world’s most ambitious brands commit to a different reality.",
+    "image": "https://ragged-edge.transforms.svdcdn.com/production/uploads/Homepage/01_Logo_On_Edge_Spectrum_Still.jpg?w=3840&h=2160&auto=compress%2Cformat&fit=crop&dm=1750177972&s=45b671b28cd562bb9965b191da297e25",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "description": "Average is easy. We're not interested in average. Ragged Edge helps the world’s most ambitious brands commit to a different reality.",
+  "canonical": null,
+  "themeColor": "#ffffff",
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://raggededge.com/dist/favicon/favicon.ico",
+      "sizes": "16x16 32x32 48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://raggededge.com/dist/favicon/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://raggededge.com/dist/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://raggededge.com/dist/favicon/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://raggededge.com/dist/favicon/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Thing",
+      "name": null,
+      "sample": "{\"@context\":\"http://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"description\":\"Average is easy. We're not interested in average. Ragged Edge helps the world’s most ambitious brands commit to a different reality.\",\"image\":{\"@type\":\"ImageObject\",\"url\":\"https://ragged-edge.transforms.svdcdn.com/production/uploads/Homepage/01_Logo_On_Edge_Spectrum_Still.jpg?w=3840&h=2160&auto=compress%2Cformat&fit=c"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

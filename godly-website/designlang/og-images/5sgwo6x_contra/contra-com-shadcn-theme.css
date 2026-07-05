@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://contra.com/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --primary: 220 21% 17%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 218 96% 43%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 248 71% 62%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 46%;
+    --muted-foreground: 224 22% 10%;
+    --border: 0 0% 0%;
+    --radius: 8px;
+  }
+}

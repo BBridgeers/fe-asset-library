@@ -1,0 +1,104 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://paper.design/",
+  "generated": "2026-07-05T06:29:37.912Z",
+  "count": 6,
+  "gradients": [
+    {
+      "raw": "linear-gradient(rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.5) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0.05)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.5)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(lab(69.4211 -2.70009 -36.744), lab(57.417 0.637561 -44.0241))",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "lab(69.4211 -2.70009 -36.744)",
+          "position": null
+        },
+        {
+          "color": "lab(57.417 0.637561 -44.0241)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right, lab(0 0 0) 1px, rgba(0, 0, 0, 0) 1px)",
+      "type": "linear",
+      "direction": "to right",
+      "stops": [
+        {
+          "color": "lab(0 0 0)",
+          "position": "1px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "1px"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(lab(0 0 0) 1px, rgba(0, 0, 0, 0) 1px)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "lab(0 0 0)",
+          "position": "1px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "1px"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right, lab(94.2188 -1.42306 5.34524) 1px, rgba(0, 0, 0, 0) 1px)",
+      "type": "linear",
+      "direction": "to right",
+      "stops": [
+        {
+          "color": "lab(94.2188 -1.42306 5.34524)",
+          "position": "1px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "1px"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(lab(94.2188 -1.42306 5.34524) 1px, rgba(0, 0, 0, 0) 1px)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "lab(94.2188 -1.42306 5.34524)",
+          "position": "1px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "1px"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

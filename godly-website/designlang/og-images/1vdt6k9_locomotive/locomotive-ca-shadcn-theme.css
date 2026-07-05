@@ -1,0 +1,14 @@
+/* shadcn/ui Theme — extracted from https://locomotive.ca/en */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --primary: 241 96% 58%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 0 0% 100%;
+    --muted-foreground: 0 0% 0%;
+    --border: 0 0% 100%;
+  }
+}

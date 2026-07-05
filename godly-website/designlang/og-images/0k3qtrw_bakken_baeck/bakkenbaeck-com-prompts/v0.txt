@@ -1,0 +1,25 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #fafafa
+  #121212
+  #000000
+  #2d2d2d
+  #d8d8d8
+  #c9daf0
+  #43385b
+  #a6a6a6
+  #fff9d7
+FONTS: [object Object], [object Object]
+SPACING: 4, 24, 48, 56
+RADIUS: 4
+SHADOWS: (none)
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Title Case · CTA verbs: [object Object]
+LIBRARY: Use plain Tailwind CSS without a component library.
+SECTIONS (in order):
+- logo-wall — heading: "()"
+- testimonial — heading: "Bakken & Bæck is a design and technology studio. We build digital products, from"
+- hero — heading: "Our Work"
+- testimonial
+- footer
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

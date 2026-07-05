@@ -1,0 +1,107 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #fff9d7;
+  --color-secondary: #c9daf0;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #fafafa;
+  --color-neutral-100: #121212;
+  --color-neutral-200: #000000;
+  --color-neutral-300: #2d2d2d;
+  --color-neutral-400: #d8d8d8;
+  --color-neutral-500: #43385b;
+  --color-neutral-600: #a6a6a6;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-1: #43385b;
+  --color-bg-2: #a6a6a6;
+  --color-bg-3: #fff9d7;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #121212;
+  --color-text-2: #ffffff;
+  --color-text-3: #020202;
+
+  /* Typography — Families */
+  --font-sans: 'bbSans', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-50: 50px;
+  --font-size-32: 32px;
+  --font-size-20: 20px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-12: 12px;
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-24: 24px;
+  --spacing-48: 48px;
+  --spacing-56: 56px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --color-white: #fff;
+  --color-gray-400: #ededed;
+  --color-gray-800: #2d2d2d;
+  --tw-border-style: solid;
+  --color-burnt: #e08c5c;
+  --color-sand: #fff9d7;
+  --color-primary: #ecff31;
+  --color-gray-200: #fafafa;
+  --color-red: #d1692f;
+  --color-green: #41bd62;
+  --color-blue: #33a0f9;
+  --color-sky: #c9daf0;
+  --color-gray-500: #aeaeae;
+  --color-gray-900: #121212;
+  /* — spacing — */
+  --spacing: .25rem;
+  /* — typography — */
+  --default-font-feature-settings: ;
+  --default-font-variation-settings: ;
+  --default-mono-font-variation-settings: ;
+  --font-sans: "bbSans","bbSans Fallback";
+  --tracking-normal: 0em;
+  --font-jetbrainsmono: "jetBrainsMono","jetBrainsMono Fallback";
+  --font-bbsans: "bbSans","bbSans Fallback";
+  --default-font-family: "bbSans","bbSans Fallback";
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --default-mono-font-feature-settings: ;
+  --font-mono: "jetBrainsMono","jetBrainsMono Fallback";
+  --default-mono-font-family: "jetBrainsMono","jetBrainsMono Fallback";
+  /* — radii — */
+  --radius-sm: .25rem;
+  --radius-3xl: 1.5rem;
+  --radius-xl: .75rem;
+  /* — other — */
+  --tw-divide-x-reverse: 0;
+  --tw-content: "";
+  --tw-rotate-y: rotateY(0);
+  --aspect-video: 16/9;
+  --tw-skew-x: skewX(0);
+  --default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+  --tw-translate-x: 0;
+  --tw-outline-style: solid;
+  --page-offset-top: 45vh;
+  --tw-rotate-x: rotateX(0);
+  --tw-translate-z: 0;
+  --tw-rotate-z: rotateZ(0);
+  --default-transition-duration: .3s;
+  --tw-skew-y: skewY(0);
+  --tw-translate-y: 0;
+  --blur-xl: 24px;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

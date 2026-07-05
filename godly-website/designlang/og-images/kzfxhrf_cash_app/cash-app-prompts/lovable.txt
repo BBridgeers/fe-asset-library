@@ -1,0 +1,8 @@
+Clone the design language of this blog-post page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: unknown · CTA verbs: [object Object]
+Primary palette: #000000, #ffffff, #00e013, #efefef.
+Typography: [object Object], [object Object], [object Object].
+Corner radius vocabulary: 12, 40, 50.
+Shadow vocabulary: (none).
+Page structure:
+- sidebar

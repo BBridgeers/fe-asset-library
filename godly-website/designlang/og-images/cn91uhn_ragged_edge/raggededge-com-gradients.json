@@ -1,0 +1,36 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://raggededge.com/",
+  "generated": "2026-07-05T05:53:49.561Z",
+  "count": 1,
+  "gradients": [
+    {
+      "raw": "linear-gradient(0deg, rgba(255, 194, 64, 0), rgb(255, 194, 64), rgb(255, 196, 244), rgb(150, 235, 235), rgba(150, 235, 235, 0))",
+      "type": "linear",
+      "direction": "0deg",
+      "stops": [
+        {
+          "color": "rgba(255, 194, 64, 0)",
+          "position": null
+        },
+        {
+          "color": "rgb(255, 194, 64)",
+          "position": null
+        },
+        {
+          "color": "rgb(255, 196, 244)",
+          "position": null
+        },
+        {
+          "color": "rgb(150, 235, 235)",
+          "position": null
+        },
+        {
+          "color": "rgba(150, 235, 235, 0)",
+          "position": null
+        }
+      ],
+      "classification": "complex"
+    }
+  ]
+}

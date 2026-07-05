@@ -1,0 +1,122 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "New Genre — Global Design & Technology Studio",
+    "description": "We are a global design & technology studio creating strategies, brand systems, digital products, and experiences with the world's most disruptive thinkers.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -16,
+          "w": 1280,
+          "h": 90
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Work"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 661.515625,
+          "y": 16,
+          "w": 554.484375,
+          "h": 26
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Work"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "We create strategies, brand systems, digital products, and experiences for the world's most disruptive thinkers.",
+        "bounds": {
+          "x": 0,
+          "y": -1372,
+          "w": 1280,
+          "h": 12169.875
+        },
+        "buttonCount": 5,
+        "cardCount": 0,
+        "slots": {
+          "heading": "We create strategies, brand systems, digital products, and experiences for the world's most disruptive thinkers.",
+          "subheadings": [
+            "Our trusted partners, from bold startups to global icons",
+            "Our work, from petal to planet",
+            "Overmind",
+            "Sylvera"
+          ],
+          "ctaCount": 5
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 8376.171875,
+          "w": 1280,
+          "h": 2421.703125
+        },
+        "buttonCount": 4,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 4,
+          "lede": "Work with us"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 2,
+      "testimonial": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "testimonial",
+      "nav",
+      "nav",
+      "footer"
+    ]
+  }
+}

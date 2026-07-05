@@ -1,0 +1,531 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.51,
+    "path": "/",
+    "title": "Clay | Build systems to grow revenue",
+    "description": "Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "pricing",
+        "weight": 0.6,
+        "detail": "currency+card-grid"
+      },
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+footer"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "pricing",
+        "score": 0.6
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Build systems to grow revenue",
+        "bounds": {
+          "x": 0,
+          "y": -744,
+          "w": 1280,
+          "h": 9639.421875
+        },
+        "buttonCount": 95,
+        "cardCount": 333,
+        "slots": {
+          "heading": "Build systems to grow revenue",
+          "subheadings": [
+            "GTM engineers build on Clay",
+            "What do you want to build?",
+            "Build, test, and scale any GTM play you can imagine.",
+            "Get data from the most complete data marketplace"
+          ],
+          "ctaCount": 95,
+          "lede": "Back"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 58.765625
+        },
+        "buttonCount": 4,
+        "cardCount": 89,
+        "slots": {
+          "ctaCount": 4,
+          "lede": "Back"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 33,
+          "y": 1,
+          "w": 1214,
+          "h": 462.75
+        },
+        "buttonCount": 0,
+        "cardCount": 18,
+        "slots": {
+          "lede": "FEATURES"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 33,
+          "y": 1,
+          "w": 1214,
+          "h": 328
+        },
+        "buttonCount": 0,
+        "cardCount": 15,
+        "slots": {
+          "lede": "CRM enrichment"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 33,
+          "y": 1,
+          "w": 1214,
+          "h": 328
+        },
+        "buttonCount": 0,
+        "cardCount": 16,
+        "slots": {
+          "lede": "BY TEAM"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 33,
+          "y": 1,
+          "w": 1214,
+          "h": 335.53125
+        },
+        "buttonCount": 0,
+        "cardCount": 20,
+        "slots": {
+          "lede": "START GROWING"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 33,
+          "y": 1,
+          "w": 1214,
+          "h": 328
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {
+          "lede": "OUR COMPANY"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 18,
+        "slots": {},
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 15,
+        "slots": {},
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 16,
+        "slots": {},
+        "needsSmart": false
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 20,
+        "slots": {},
+        "needsSmart": false
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {},
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Build systems to grow revenue",
+        "bounds": {
+          "x": 0,
+          "y": -744,
+          "w": 1280,
+          "h": 960
+        },
+        "buttonCount": 3,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Build systems to grow revenue",
+          "ctaCount": 3,
+          "lede": "LATEST LAUNCH: \nAUDIENCES IN CLAY\nBuild systems to grow revenue"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 8,
+          "w": 1280,
+          "h": 506.359375
+        },
+        "buttonCount": 30,
+        "cardCount": 60,
+        "slots": {
+          "ctaCount": 30,
+          "lede": "Trusted by more than 500,000+ leading GTM teams of all sizes. Inspired by our customers. Built with love."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "GTM engineers build on Clay",
+        "bounds": {
+          "x": 0,
+          "y": 514.359375,
+          "w": 1280,
+          "h": 917.390625
+        },
+        "buttonCount": 35,
+        "cardCount": 7,
+        "slots": {
+          "heading": "GTM engineers build on Clay",
+          "ctaCount": 35
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "What do you want to build?",
+        "bounds": {
+          "x": 0,
+          "y": 1431.75,
+          "w": 1280,
+          "h": 518.5625
+        },
+        "buttonCount": 7,
+        "cardCount": 0,
+        "slots": {
+          "heading": "What do you want to build?",
+          "ctaCount": 7,
+          "lede": "What do you want to build?\nFind people data\nFind company data\nFind jobs data\nSubmit"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Build, test, and scale any GTM play you can imagine.",
+        "bounds": {
+          "x": 0,
+          "y": 1950.3125,
+          "w": 1280,
+          "h": 2704
+        },
+        "buttonCount": 12,
+        "cardCount": 24,
+        "slots": {
+          "heading": "Build, test, and scale any GTM play you can imagine.",
+          "subheadings": [
+            "Get data from the most complete data marketplace",
+            "Create agents who mimic your best reps",
+            "Orchestrate workflows across tools in real time",
+            "Launch new plays as fast as you have ideas"
+          ],
+          "ctaCount": 12,
+          "lede": "DATA\nGet data from the most complete data marketplace"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Build systems that make reps more productive",
+        "bounds": {
+          "x": 0,
+          "y": 4654.3125,
+          "w": 1280,
+          "h": 920.5625
+        },
+        "buttonCount": 0,
+        "cardCount": 3,
+        "slots": {
+          "heading": "Build systems that make reps more productive",
+          "lede": "GTM INFRASTRUCTURE\nBuild systems that make reps more productive\nStart free trial"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 18,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Hear from the teams that grow with Clay",
+        "bounds": {
+          "x": 0,
+          "y": 5574.875,
+          "w": 1280,
+          "h": 775.109375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Hear from the teams that grow with Clay",
+          "lede": "Hear from the teams that grow with Clay\nHow Hex increased inbound win-rate 50% using Clay\nRead case study\n0:00\n/\n3:30\n00:00\nStart free trial\nHow Verkada GTM team expanded in 28 European countries using Clay\nRead case study"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 19,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Learn more about GTM engineering",
+        "bounds": {
+          "x": 0,
+          "y": 6349.984375,
+          "w": 1280,
+          "h": 1011.390625
+        },
+        "buttonCount": 0,
+        "cardCount": 8,
+        "slots": {
+          "heading": "Learn more about GTM engineering",
+          "subheadings": [
+            "Sculpt: The go-to-market conference returns in 2026",
+            "Get started with Clay",
+            "How Clay Uses Clay: ABM campaigns to break into Tier 1 accounts",
+            "Sandra has built the Clay community in Lagos"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 20,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Turn your growth ideas into reality today",
+        "bounds": {
+          "x": 0,
+          "y": 7361.375,
+          "w": 1280,
+          "h": 1534.046875
+        },
+        "buttonCount": 2,
+        "cardCount": 60,
+        "slots": {
+          "heading": "Turn your growth ideas into reality today",
+          "subheadings": [
+            "USE CASES",
+            "Customers",
+            "PRODUCT",
+            "BLOG"
+          ],
+          "ctaCount": 2
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "pricing-table": 1,
+      "nav": 11,
+      "hero": 3,
+      "testimonials": 1,
+      "feature-grid": 1,
+      "pricing": 2,
+      "content": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "pricing-table",
+      "hero",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "testimonials",
+      "hero",
+      "hero",
+      "feature-grid",
+      "pricing",
+      "pricing",
+      "content",
+      "footer"
+    ]
+  }
+}

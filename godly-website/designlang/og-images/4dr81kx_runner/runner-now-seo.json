@@ -1,0 +1,95 @@
+{
+  "openGraph": {
+    "title": "Runner | Start Finishing with AI Workflow Automation",
+    "description": "Stop asking. Start finishing. Runner connects Gmail, Calendar, Drive, Slack, and local files so you can prep meetings, draft follow-through, and get work done.",
+    "url": "https://runner.now/",
+    "site_name": "Runner",
+    "locale": "en_US",
+    "image": "https://runner.now/og-image-v2.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "image:alt": "Runner social preview",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Runner | Start Finishing with AI Workflow Automation",
+    "description": "Stop asking. Start finishing. Runner connects Gmail, Calendar, Drive, Slack, and local files so you can prep meetings, draft follow-through, and get work done.",
+    "image": "https://runner.now/og-image-v2.png"
+  },
+  "description": "Stop asking. Start finishing. Runner connects Gmail, Calendar, Drive, Slack, and local files so you can prep meetings, draft follow-through, and get work done.",
+  "canonical": null,
+  "themeColor": "#fdfdfd",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "favicons": [
+    {
+      "rel": "shortcut icon",
+      "href": "https://runner.now/favicon.ico",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://runner.now/favicon.ico",
+      "sizes": "any",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://runner.now/favicon/favicon-light-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://runner.now/favicon/favicon-light-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://runner.now/favicon/favicon-dark-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://runner.now/favicon/favicon-dark-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://runner.now/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "manifest": "https://runner.now/manifest.webmanifest",
+  "structuredData": [
+    {
+      "type": "Thing",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://runner.now/#organization\",\"name\":\"Runner\",\"url\":\"https://runner.now\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://runner.now/assets/runner-logo-v3.png\",\"width\":512,\"height\":512},\"description\":\"Stop asking. Start finishing. Runner connects Gmail, Calendar, Drive, Slack, and local files so you can prep meetings, draft "
+    },
+    {
+      "type": "Thing",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"name\":\"Runner | Start Finishing with AI Workflow Automation\",\"description\":\"Stop asking. Start finishing. Runner connects Gmail, Calendar, Drive, Slack, and local files so you can prep meetings, draft follow-through, and get work done.\",\"url\":\"https://runner.now\"}]}"
+    },
+    {
+      "type": "FAQPage",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is the best way to evaluate Runner first?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Start with one high-friction workflow on your own machine, connect the apps and files it depends on, and prove the time savings before you expand the rollout.\"}},{\"@type\":\"Question\",\"name\":\"Can my whole team use the "
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

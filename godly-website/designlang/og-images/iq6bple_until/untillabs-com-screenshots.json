@@ -1,0 +1,22 @@
+{
+  "components": [
+    {
+      "cluster": "button--default--lg",
+      "variant": 0,
+      "path": "screenshots/button-default-lg-0.png",
+      "bounds": {
+        "w": 120,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "lg",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 1
+}

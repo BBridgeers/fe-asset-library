@@ -1,0 +1,29 @@
+{
+  "openGraph": {
+    "url": "https://cash.app/tags/wand",
+    "title": "Cash App Tags - Wand",
+    "description": "Tap to pay anywhere with the Cash App Wand.",
+    "image": "https://cash-f.squarecdn.com/web/marketing/989120bcfd051444d0099cec247dee4d29d3fcfd/assets/tags/images/og-live-202653554511e776fb1389d7128dc7ea.png"
+  },
+  "twitter": {
+    "site": "@cashapp",
+    "url": "https://cash.app/tags/wand",
+    "title": "Cash App Tags - Wand"
+  },
+  "description": "Tap to pay anywhere with the Cash App Wand.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover",
+  "favicons": [],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": false,
+    "hasThemeColor": false
+  }
+}

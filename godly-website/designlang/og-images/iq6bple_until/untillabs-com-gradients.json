@@ -1,0 +1,148 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://www.untillabs.com/",
+  "generated": "2026-07-05T07:06:29.694Z",
+  "count": 8,
+  "gradients": [
+    {
+      "raw": "radial-gradient(50% 100% at 50% 100%, rgba(190, 190, 190, 0.3) 0%, rgba(190, 190, 190, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "50%",
+          "position": "100%"
+        },
+        {
+          "color": "rgba(190, 190, 190, 0.3)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(190, 190, 190, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(45deg, rgba(255, 255, 255, 0.24) 0%, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.16) 100%)",
+      "type": "linear",
+      "direction": "45deg",
+      "stops": [
+        {
+          "color": "rgba(255, 255, 255, 0.24)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "50%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.16)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(rgba(247, 243, 236, 0.15) 0%, rgba(247, 243, 236, 0.5) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(247, 243, 236, 0.15)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(247, 243, 236, 0.5)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(90deg, rgba(247, 243, 236, 0) 34.99%, rgba(247, 243, 236, 0.75) 100%)",
+      "type": "linear",
+      "direction": "90deg",
+      "stops": [
+        {
+          "color": "rgba(247, 243, 236, 0)",
+          "position": "34.99%"
+        },
+        {
+          "color": "rgba(247, 243, 236, 0.75)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(90deg, rgb(203, 53, 15) 0%, rgb(244, 224, 153) 50%, rgb(171, 193, 227) 100%)",
+      "type": "linear",
+      "direction": "90deg",
+      "stops": [
+        {
+          "color": "rgb(203, 53, 15)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(244, 224, 153)",
+          "position": "50%"
+        },
+        {
+          "color": "rgb(171, 193, 227)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(270deg, rgba(247, 243, 236, 0) 34.99%, rgba(247, 243, 236, 0.75) 100%)",
+      "type": "linear",
+      "direction": "270deg",
+      "stops": [
+        {
+          "color": "rgba(247, 243, 236, 0)",
+          "position": "34.99%"
+        },
+        {
+          "color": "rgba(247, 243, 236, 0.75)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right in oklab, rgb(247, 243, 236) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to right in oklab",
+      "stops": [
+        {
+          "color": "rgb(247, 243, 236)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to left in oklab, rgb(247, 243, 236) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to left in oklab",
+      "stops": [
+        {
+          "color": "rgb(247, 243, 236)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

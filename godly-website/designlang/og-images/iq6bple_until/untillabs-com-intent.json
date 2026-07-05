@@ -1,0 +1,312 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.75,
+    "path": "/",
+    "title": "until",
+    "description": "Until is building a pause button for biology, so every single transplantable organ finds a recipient and saves a life.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "hero+features+footer"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": false
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "faq",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 63.25,
+          "y": 16,
+          "w": 1138.5,
+          "h": 54
+        },
+        "buttonCount": 2,
+        "cardCount": 5,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Our Team\nScience & Technology\nRoadmap\nBlog\nCareers\nFAQ\nContact\nJoin Us"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 231.390625,
+          "y": 35,
+          "w": 818.234375,
+          "h": 16
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Our Team\nScience & Technology\nRoadmap\nBlog\nCareers\nFAQ\nContact"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 7,
+        "slots": {
+          "lede": "Our TeamScience & TechnologyRoadmapBlogCareersFAQContact"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "main",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "What looks like a peaceful afternoon,",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1265,
+          "h": 31779
+        },
+        "buttonCount": 0,
+        "cardCount": 247,
+        "slots": {
+          "heading": "What looks like a peaceful afternoon,",
+          "subheadings": [
+            "",
+            "     ",
+            "",
+            ""
+          ],
+          "lede": "What looks like a peaceful afternoon,\n     \nReversible cryopreservation has one core principle: Pause molecular motion and resume it, without ice formation.\nWe are scaling this principle to create a fundamentally new way to prevent donor organs from timing out.\nFrom Principle to Protocol"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "What looks like a peaceful afternoon,",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1265,
+          "h": 25600
+        },
+        "buttonCount": 0,
+        "cardCount": 19,
+        "slots": {
+          "heading": "What looks like a peaceful afternoon,",
+          "subheadings": [
+            "",
+            "     ",
+            "",
+            ""
+          ],
+          "lede": "What looks like a peaceful afternoon,"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Reversible cryopreservation has one core principle: Pause molecular motion and resume it, without ice formation.",
+        "bounds": {
+          "x": 0,
+          "y": 25600,
+          "w": 1265,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Reversible cryopreservation has one core principle: Pause molecular motion and resume it, without ice formation.",
+          "subheadings": [
+            "We are scaling this principle to create a fundamentally new way to prevent donor organs from timing out."
+          ],
+          "lede": "Reversible cryopreservation has one core principle: Pause molecular motion and resume it, without ice formation.\nWe are scaling this principle to create a fundamentally new way to prevent donor organs from timing out."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "From Principle to Protocol",
+        "bounds": {
+          "x": 0,
+          "y": 26400,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "From Principle to Protocol"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Inside the Science",
+        "bounds": {
+          "x": 1280,
+          "y": 26400,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Inside the Science",
+          "lede": "37.0°C\n-130.0°C\nInside the Science"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "The Until Path",
+        "bounds": {
+          "x": 0,
+          "y": 28800,
+          "w": 1280,
+          "h": 495.375
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "heading": "The Until Path"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Join our team. We are looking for ambitious physicists, chemists, biologists, data scientists, engineers and surgeons.",
+        "bounds": {
+          "x": 0,
+          "y": 29295.375,
+          "w": 1265,
+          "h": 809.546875
+        },
+        "buttonCount": 0,
+        "cardCount": 8,
+        "slots": {
+          "heading": "Join our team. We are looking for ambitious physicists, chemists, biologists, data scientists, engineers and surgeons."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 30979,
+          "w": 1265,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 8,
+        "slots": {
+          "lede": "Curious about...\nour culture, goals, or focus?\nFeel free to reach out!\nClick here to contact us!"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 31779,
+          "w": 1265,
+          "h": 383.796875
+        },
+        "buttonCount": 0,
+        "cardCount": 10,
+        "slots": {
+          "lede": "COMPANY\nRoadmap\nFAQ\nContact\nKNOWLEDGE\nBlog\nScience &\nTechnology\nTEAM & WORK\nOur Team\nCareers\nCONTACT\nhi@untillabs.com\n2026 Until Labs - All Rights Reserved\nLinkedIn\nTwitter/X\nLever"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "faq": 1,
+      "nav": 2,
+      "pricing-table": 1,
+      "content": 5,
+      "testimonials": 1,
+      "pricing": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "pricing-table",
+      "content",
+      "faq",
+      "nav",
+      "content",
+      "content",
+      "content",
+      "content",
+      "testimonials",
+      "pricing",
+      "footer"
+    ]
+  }
+}

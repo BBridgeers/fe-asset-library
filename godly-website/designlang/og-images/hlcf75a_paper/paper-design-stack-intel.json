@@ -1,0 +1,11 @@
+{
+  "cms": [],
+  "analytics": [
+    "vercel-analytics"
+  ],
+  "experimentation": [],
+  "signals": {
+    "scriptCount": 28,
+    "metaCount": 19
+  }
+}

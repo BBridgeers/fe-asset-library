@@ -1,0 +1,126 @@
+{
+  "tone": "friendly",
+  "pronoun": "we→you",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "message",
+      "count": 36
+    },
+    {
+      "value": "follow",
+      "count": 6
+    },
+    {
+      "value": "top",
+      "count": 6
+    },
+    {
+      "value": "k",
+      "count": 2
+    },
+    {
+      "value": "artemii",
+      "count": 2
+    },
+    {
+      "value": "sign",
+      "count": 1
+    },
+    {
+      "value": "log",
+      "count": 1
+    },
+    {
+      "value": "let's",
+      "count": 1
+    },
+    {
+      "value": "find",
+      "count": 1
+    },
+    {
+      "value": "get",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "message",
+      "count": 36
+    },
+    {
+      "value": "3",
+      "count": 7
+    },
+    {
+      "value": "73",
+      "count": 7
+    },
+    {
+      "value": "29",
+      "count": 6
+    },
+    {
+      "value": "34",
+      "count": 6
+    },
+    {
+      "value": "follow",
+      "count": 6
+    },
+    {
+      "value": "top independent",
+      "count": 6
+    },
+    {
+      "value": "+4",
+      "count": 6
+    },
+    {
+      "value": "+3",
+      "count": 6
+    },
+    {
+      "value": "+2",
+      "count": 6
+    },
+    {
+      "value": "28",
+      "count": 3
+    },
+    {
+      "value": "20",
+      "count": 2
+    },
+    {
+      "value": "artemii lebedev",
+      "count": 2
+    },
+    {
+      "value": "2",
+      "count": 1
+    },
+    {
+      "value": "4",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Get more creative",
+    "TRENDING TOPICS",
+    "Verified studios",
+    "Projects we love",
+    "Projects we love",
+    "Get more creative",
+    "Verified studios",
+    "FOR INDEPENDENTS",
+    "FOR COMPANIES",
+    "USE CASES"
+  ],
+  "stats": {
+    "buttons": 162,
+    "headings": 22
+  }
+}

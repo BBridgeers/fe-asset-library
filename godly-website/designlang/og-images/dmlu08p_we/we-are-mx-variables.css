@@ -1,0 +1,59 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #ffffff;
+
+  /* Colors — Backgrounds */
+  --color-bg: #000000;
+  --color-bg-1: #ffffff;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #ffffff;
+
+  /* Typography — Families */
+  --font-body: 'Times New Roman', sans-serif;
+  --font-body: 'WhyteInktrap', sans-serif;
+  --font-body: 'Arial', sans-serif;
+  --font-body: 'Cirka', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-13.3333: 13.3333px;
+
+  /* Spacing */
+  --spacing-6: 6px;
+  --spacing-8: 8px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --swiper-theme-color: #007aff;
+  /* — spacing — */
+  --swiper-navigation-size: 44px;
+  /* — other — */
+  --_1bnhknb0: Cirka, sans-serif;
+  --_1bnhknb1: WhyteInktrap, times, serif;
+  --_1bnhknb2: #000000;
+  --_1bnhknb3: #ffffff;
+  --_1bnhknb4: #eff6ff;
+  --_1bnhknb5: #dbeafe;
+  --_1bnhknb6: #bfdbfe;
+  --_1bnhknb7: #374151;
+  --_1bnhknb8: #1f2937;
+  --_1bnhknb9: #111827;
+  --_1bnhknba: #ff32f5;
+  --_1bnhknbb: #f3fc47;
+  --_1bnhknbc: #f21d28;
+  --_1bnhknbd: #d711ed;
+  --_1bnhknbe: #62fa3c;
+  --vh: 8px;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

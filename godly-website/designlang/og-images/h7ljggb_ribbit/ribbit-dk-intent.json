@@ -1,0 +1,130 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Ribbit",
+    "description": "Ribbit is a creative motion agency based in Copenhagen founded to create memorable and engaging animations and motion graphics for your strategy and branding.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "HOME PROJECTSABOUTPROCESSCONTACT"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 40,
+          "y": 30,
+          "w": 80,
+          "h": 42
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "HOME PROJECTSABOUTPROCESSCONTACT"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Ribbit is a creative motion agency based in Copenhagen",
+        "bounds": {
+          "x": 0,
+          "y": -3859,
+          "w": 1280,
+          "h": 4019.296875
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Ribbit is a creative motion agency based in Copenhagen",
+          "subheadings": [
+            "From Idea to Done."
+          ],
+          "ctaCount": 1,
+          "lede": "PLAY\nCurious\nFullservice\nMotion \nAgency\nRIBBIT WHO?"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 160.296875,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "We are gone for today.\nLeave us a message:"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 2,
+      "testimonials": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "testimonials",
+      "nav",
+      "nav",
+      "footer"
+    ]
+  }
+}

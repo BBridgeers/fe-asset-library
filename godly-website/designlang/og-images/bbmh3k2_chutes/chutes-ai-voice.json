@@ -1,0 +1,126 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "page",
+      "count": 3
+    },
+    {
+      "value": "view",
+      "count": 2
+    },
+    {
+      "value": "search",
+      "count": 1
+    },
+    {
+      "value": "sign",
+      "count": 1
+    },
+    {
+      "value": "copy",
+      "count": 1
+    },
+    {
+      "value": "image",
+      "count": 1
+    },
+    {
+      "value": "video",
+      "count": 1
+    },
+    {
+      "value": "speech",
+      "count": 1
+    },
+    {
+      "value": "music",
+      "count": 1
+    },
+    {
+      "value": "get",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "view limits",
+      "count": 2
+    },
+    {
+      "value": "search\nctrl\nk",
+      "count": 1
+    },
+    {
+      "value": "sign in",
+      "count": 1
+    },
+    {
+      "value": "copy",
+      "count": 1
+    },
+    {
+      "value": "image",
+      "count": 1
+    },
+    {
+      "value": "video",
+      "count": 1
+    },
+    {
+      "value": "speech",
+      "count": 1
+    },
+    {
+      "value": "music",
+      "count": 1
+    },
+    {
+      "value": "docs\nquickstart\nget started with chutes in minutes",
+      "count": 1
+    },
+    {
+      "value": "page\nchutes chat\nchat with ai models",
+      "count": 1
+    },
+    {
+      "value": "page\nmodel catalog\nbrowse available models",
+      "count": 1
+    },
+    {
+      "value": "docs\napi reference\ncomplete api documentation",
+      "count": 1
+    },
+    {
+      "value": "page\npricing\nplans and billing",
+      "count": 1
+    },
+    {
+      "value": "reject",
+      "count": 1
+    },
+    {
+      "value": "accept",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Breakthrough Serverless Compute for AI, at Scale.",
+    "SOTA Open-Source LLMs, Available here first.",
+    "There's a Chute for Everything",
+    "Sam3",
+    "Z image turbo",
+    "Breakthrough Serverless Compute for AI, at Scale.",
+    "SOTA Open-Source LLMs, Available here first.",
+    "There's a Chute for Everything",
+    "Sam3",
+    "Z image turbo"
+  ],
+  "stats": {
+    "buttons": 16,
+    "headings": 43
+  }
+}

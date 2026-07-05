@@ -1,0 +1,37 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #000000
+  #1d1b1b
+  #e7e7e7
+  #888888
+  #464242
+  #ffffff
+  #a86448
+  #a1a1a1
+  #282828
+  #a0553a
+  #100e0e
+  #bf7743
+  #6e6e6e
+  #7f7973
+FONTS: [object Object], [object Object], [object Object], [object Object]
+SPACING: 1, 20, 24, 30, 40, 48, 56, 60
+RADIUS: 2, 6, 10, 16, 30
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(37, 33, 22, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.06) 0px 1px 1px -0.5px, rgba(0, 0, 0, 0.06) 0px 3px 3px -1.5px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(37, 33, 22, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.06) 0px 1px 1px -0.5px, rgba(0, 0, 0, 0.06) 0px 3px 3px -1.5px, rgba(0, 0, 0, 0.06) 0px 6px 6px -3px
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+LIBRARY: Use plain Tailwind CSS without a component library.
+SECTIONS (in order):
+- faq
+- steps — heading: "The AI app that saves
+you 14+ hours a week"
+- cta — heading: "The AI app that saves
+you 14+ hours a week"
+- steps — heading: "Today"
+- testimonial — heading: "Buy back your time with these popular workflows"
+- comparison — heading: "What makes Runner different?"
+- testimonial — heading: "You’re in good company with Runner"
+- pricing-table — heading: "Pricing"
+- faq — heading: "FAQ"
+- footer — heading: "Use AI to buy back your time"
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

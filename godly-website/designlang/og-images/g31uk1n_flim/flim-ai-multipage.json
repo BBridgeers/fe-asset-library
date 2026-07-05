@@ -1,0 +1,37 @@
+{
+  "targets": [
+    {
+      "type": "pricing",
+      "url": "https://flim.ai/old-pricing",
+      "anchor": "Pricing"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://flim.ai/old-pricing",
+      "type": "pricing",
+      "intent": {
+        "type": "pricing",
+        "confidence": 0.4,
+        "path": "/old-pricing",
+        "title": "Pricing | Flim",
+        "description": "",
+        "signals": [
+          {
+            "kind": "title",
+            "type": "pricing",
+            "weight": 0.4
+          }
+        ],
+        "alternates": [],
+        "needsSmart": true
+      },
+      "error": null
+    }
+  ],
+  "consistency": {
+    "pairwise": [],
+    "drift": {},
+    "shared": {}
+  }
+}

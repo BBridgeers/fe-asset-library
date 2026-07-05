@@ -1,0 +1,304 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.59,
+    "path": "/",
+    "title": "Flim | The search engine for creative people",
+    "description": "Movie & Video Database — Flim is the leading image research website, delivering handpicked HD stills and Video Cuts. AI search engine helps you to quickly find the ideal visual for your creative needs",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+footer"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -9658,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 33,
+        "cardCount": 21,
+        "slots": {
+          "ctaCount": 33,
+          "lede": "HOME\nPRICING\nLOG-IN\nSIGN-UP"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "lede": "HomePricing"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 24,
+          "y": 0,
+          "w": 1062.453125,
+          "h": 58
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "lede": "HOME\nPRICING"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Flim",
+        "bounds": {
+          "x": 0,
+          "y": -9658,
+          "w": 1280,
+          "h": 1058.78125
+        },
+        "buttonCount": 23,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Flim",
+          "ctaCount": 23,
+          "lede": "Flim\nThe Creative Sidekick\nMade for \nDesigners."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "TRUSTED BY THE BRANDS SHAPING CULTURE",
+        "bounds": {
+          "x": 0,
+          "y": -8419.21875,
+          "w": 1280,
+          "h": 103.59375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "TRUSTED BY THE BRANDS SHAPING CULTURE"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Find your influences",
+        "bounds": {
+          "x": 0,
+          "y": -8135.625,
+          "w": 1280,
+          "h": 3354.078125
+        },
+        "buttonCount": 4,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Find your influences",
+          "subheadings": [
+            "Search \n\nBeautifully.\n\n Create\nPurposefully."
+          ],
+          "ctaCount": 4,
+          "lede": "WHAT IS FLIM\nA new \n language of visual expression.\nBuilt \n on the most complete platform for storytelling.\n400K videos\n5.8K movies\n150K animations\n1.5M stills\n5.5K music videos\n2K TV series\n15K ads\nDATABASE"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Tools to Unlock Creativity.",
+        "bounds": {
+          "x": 0,
+          "y": -4781.546875,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Tools to Unlock Creativity.",
+          "lede": "AI TOOLS\nTools to Unlock Creativity."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Generate\n\n & Edit",
+        "bounds": {
+          "x": 0,
+          "y": -3801.546875,
+          "w": 1280,
+          "h": 1153.15625
+        },
+        "buttonCount": 3,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Generate\n\n & Edit",
+          "ctaCount": 3,
+          "lede": "Generate"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Shape Ideas Together",
+        "bounds": {
+          "x": 0,
+          "y": -2468.390625,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Shape Ideas Together",
+          "lede": "WORKFLOW\nShape Ideas Together"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Save \n\nCollaborate\n\n & Share",
+        "bounds": {
+          "x": 0,
+          "y": -1488.390625,
+          "w": 1280,
+          "h": 1304.71875
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Save \n\nCollaborate\n\n & Share",
+          "ctaCount": 1,
+          "lede": "Save"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 10,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -3.671875,
+          "w": 1280,
+          "h": 988.03125
+        },
+        "buttonCount": 4,
+        "cardCount": 9,
+        "slots": {
+          "ctaCount": 4,
+          "lede": "Made for \nDesigners."
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 3,
+      "hero": 3,
+      "content": 3,
+      "pricing": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "hero",
+      "content",
+      "pricing",
+      "content",
+      "hero",
+      "content",
+      "hero",
+      "footer",
+      "nav",
+      "nav"
+    ]
+  }
+}

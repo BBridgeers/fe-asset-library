@@ -1,0 +1,383 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.3
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 42,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.08
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 39,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#222222",
+        "rgb": {
+          "r": 34,
+          "g": 34,
+          "b": 34,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 13
+        },
+        "count": 6,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#0fa821",
+        "rgb": {
+          "r": 15,
+          "g": 168,
+          "b": 33,
+          "a": 1
+        },
+        "hsl": {
+          "h": 127,
+          "s": 84,
+          "l": 36
+        },
+        "count": 6,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f8f8f2",
+        "rgb": {
+          "r": 248,
+          "g": 248,
+          "b": 242,
+          "a": 0.89
+        },
+        "hsl": {
+          "h": 60,
+          "s": 30,
+          "l": 96
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 61
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 6,
+      "className": "fixed top-0 left-1/2 z-50 h-61 w-full -translate-x-1/2 bg-paper dark:bg-black min-[880px]:bg-paper-50 min-[880px]:dark:bg-black ease-out duration-100 max-[799px]:transition-shadow min-[880px]:transition-[background-color,box-shadow] max-[799px]:shadow-[0_1px_0_0_transparent] max-[799px]:data-[scrolled=true]:shadow-[0_1px_0_0_rgba(0,0,0,0.08)] min-[880px]:shadow-[0_1px_0_0_transparent] min-[880px]:data-[scrolled=true]:shadow-[0_1px_0_0_rgba(0,0,0,0.08)]  "
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 8583.609375
+      },
+      "heading": "design incredible",
+      "buttonCount": 16,
+      "cardCount": 124,
+      "className": "main-layer min-h-dvh w-full overflow-clip bg-cream dark:bg-off-black"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 60,
+        "w": 1265,
+        "h": 962.609375
+      },
+      "heading": "design incredible",
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": "flex w-full flex-col items-center"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 8583.609375,
+        "w": 1265,
+        "h": 728
+      },
+      "heading": null,
+      "buttonCount": 2,
+      "cardCount": 0,
+      "className": "footer-module__CJ3Cea__Root"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "card",
+      "structuralHash": "div>div>div>a",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "40px 40px 40px 40px",
+            "borderRadius": "0px",
+            "border": "0px solid lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>p>h2>p",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "40px 40px 40px 40px",
+            "borderRadius": "0px",
+            "border": "0px solid lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>img",
+      "instanceCount": 12,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 12
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div",
+      "instanceCount": 8,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "40px 40px 40px 40px",
+            "borderRadius": "0px",
+            "border": "0px solid lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 8
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>p>h2>p>a",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "40px 40px 40px 40px",
+            "borderRadius": "0px",
+            "border": "0px solid lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>a",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "lab(98.8967 -0.385851 1.42193)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "40px 40px 40px 40px",
+            "borderRadius": "0px",
+            "border": "0px solid lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>a",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "lab(98.8967 -0.385851 1.42193)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(8.244 0 -0.00000298023)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none lab(8.244 0 -0.00000298023)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://paper.design/_next/static/chunks/f241aa1fde1d39a2.css?dpl=dpl_bCsGbgdRtwtbMN3o3yRDd2DtdXj8",
+        "totalBytes": 5485,
+        "usedBytes": 4181,
+        "unusedBytes": 1304,
+        "unusedPercent": 24
+      },
+      {
+        "url": "https://paper.design/_next/static/chunks/9c4b1fb041d6e22f.css?dpl=dpl_bCsGbgdRtwtbMN3o3yRDd2DtdXj8",
+        "totalBytes": 100888,
+        "usedBytes": 83965,
+        "unusedBytes": 16923,
+        "unusedPercent": 17
+      }
+    ],
+    "totalBytes": 106373,
+    "usedBytes": 88146,
+    "unusedBytes": 18227,
+    "unusedPercent": 17,
+    "importantCount": 23,
+    "duplicates": 932,
+    "vendorPrefixes": {
+      "webkit": 54,
+      "moz": 4,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        6
+      ],
+      "average": [
+        0,
+        1.35,
+        0.28
+      ],
+      "count": 1373
+    },
+    "issues": [
+      "23 !important rules",
+      "932 duplicate declarations"
+    ]
+  }
+}

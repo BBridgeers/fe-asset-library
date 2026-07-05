@@ -1,0 +1,82 @@
+{
+  "tone": "friendly",
+  "pronoun": "we-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "copy",
+      "count": 4
+    },
+    {
+      "value": "sign",
+      "count": 1
+    },
+    {
+      "value": "cookies",
+      "count": 1
+    },
+    {
+      "value": "close",
+      "count": 1
+    },
+    {
+      "value": "show",
+      "count": 1
+    },
+    {
+      "value": "reject",
+      "count": 1
+    },
+    {
+      "value": "accept",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "copy",
+      "count": 4
+    },
+    {
+      "value": "sign up",
+      "count": 1
+    },
+    {
+      "value": "cookies",
+      "count": 1
+    },
+    {
+      "value": "close",
+      "count": 1
+    },
+    {
+      "value": "show details",
+      "count": 1
+    },
+    {
+      "value": "reject all",
+      "count": 1
+    },
+    {
+      "value": "accept all",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Never be the same again",
+    "Wise",
+    "Papier",
+    "Palmetto",
+    "Tilt",
+    "Never be the same again",
+    "Wise",
+    "Papier",
+    "Palmetto",
+    "Tilt"
+  ],
+  "stats": {
+    "buttons": 10,
+    "headings": 14
+  }
+}

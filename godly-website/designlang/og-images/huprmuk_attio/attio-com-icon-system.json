@@ -1,0 +1,202 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 252,
+    "strokeOnly": 18,
+    "fillOnly": 10,
+    "mixed": 4,
+    "avgStrokeWidth": 1.08,
+    "gridDistribution": {
+      "16": 37,
+      "20": 6
+    },
+    "roundedCapsFraction": 0.46
+  },
+  "signals": [
+    "roundedCaps"
+  ],
+  "icons": [
+    {
+      "class": "h-6 text-primary-foreground",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "transition-[transform,translate] duration-300 ease-in-out-cubic group-data-[popu",
+      "grid": null,
+      "strokeWidth": 1.2,
+      "style": "mixed"
+    },
+    {
+      "class": "transition-[transform,translate] duration-300 ease-in-out-cubic group-data-[popu",
+      "grid": null,
+      "strokeWidth": 1.2,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.5,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[9px] shrink-0 opacity-55 lg:size-[18px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 0.7,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-[7px] shrink-0 lg:size-[14px]",
+      "grid": null,
+      "strokeWidth": 1.1,
+      "style": "mixed"
+    }
+  ]
+}

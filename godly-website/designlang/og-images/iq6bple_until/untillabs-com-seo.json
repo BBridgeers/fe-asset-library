@@ -1,0 +1,62 @@
+{
+  "openGraph": {
+    "title": "until",
+    "description": "We are optimistic that human whole-body reversible cryopreservation is solvable. We've built a world-class multidisciplinary team and raised $48M to tackle this problem.",
+    "image": "https://www.untillabs.com/opengraph-image.png?opengraph-image.fba1f88c.png",
+    "image:width": "1200",
+    "image:height": "678",
+    "image:type": "image/png"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@untillabs",
+    "creator": "@untillabs",
+    "title": "until",
+    "description": "We are optimistic that human whole-body reversible cryopreservation is solvable. We've built a world-class multidisciplinary team and raised $48M to tackle this problem.",
+    "image": "https://www.untillabs.com/twitter-image.png?twitter-image.fba1f88c.png",
+    "image:width": "1200",
+    "image:height": "678",
+    "image:type": "image/png"
+  },
+  "description": "Until is building a pause button for biology, so every single transplantable organ finds a recipient and saves a life.",
+  "canonical": null,
+  "themeColor": "#121212",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.untillabs.com/favicon.ico?favicon.7824d3a3.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.untillabs.com/icon0.svg?icon0.749d3ee5.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.untillabs.com/icon1.png?icon1.b12e06ed.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.untillabs.com/apple-icon.png?apple-icon.9ceb7e7f.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "manifest": "https://www.untillabs.com/manifest.json",
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

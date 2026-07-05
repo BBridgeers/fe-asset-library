@@ -1,0 +1,56 @@
+{
+  "openGraph": {
+    "title": "Chutes | Serverless AI Compute",
+    "description": "Deploy, run and scale any AI model in seconds. Try directly through our platform, or use our easy-to-use API in seconds.",
+    "url": "https://chutes.ai",
+    "site_name": "Chutes",
+    "image": "https://chutes.ai/cdn/chutes-seo/standard-opengraph-1200x630.jpg",
+    "image:width": "1200",
+    "image:height": "630",
+    "image:alt": "Chutes | Serverless AI Compute",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@chutes_ai",
+    "creator": "@chutes_ai",
+    "title": "Chutes | Serverless AI Compute",
+    "description": "Deploy, run and scale any AI model in seconds. Try directly through our platform, or use our easy-to-use API in seconds.",
+    "image": "https://chutes.ai/cdn/chutes-seo/standard-opengraph-1200x630.jpg"
+  },
+  "description": "Deploy, run and scale any AI model in seconds. Try directly through our platform, or use our easy-to-use API in seconds.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://chutes.ai/favicon.png",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://chutes.ai/favicon.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "WebSite",
+      "name": "Chutes",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Chutes\",\"url\":\"https://chutes.ai\",\"description\":\"Deploy, run and scale any AI model in seconds. Try directly through our platform, or use our easy-to-use API in seconds.\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://chutes.ai/models?q={search_term_string}\"},\"query-input\":\"required name=sea"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

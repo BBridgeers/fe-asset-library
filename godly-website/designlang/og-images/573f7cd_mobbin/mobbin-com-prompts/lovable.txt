@@ -1,0 +1,8 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: unknown
+Primary palette: #000000, #141414, #ffffff, #717171, #adadad.
+Typography: [object Object], [object Object], [object Object], [object Object].
+Corner radius vocabulary: 16, 20, 24, 30, 99, 999.
+Shadow vocabulary: rgb(255, 255, 255) 0px 0px 0px 2px | rgba(0, 0, 0, 0.04) 0px 1px 2px 0px | rgba(0, 0, 0, 0.04) 0px 8px 40px 0px.
+Page structure:
+- footer

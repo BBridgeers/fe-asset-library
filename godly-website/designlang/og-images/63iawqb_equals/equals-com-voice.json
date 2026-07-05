@@ -1,0 +1,57 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "verbose",
+  "ctaVerbs": [
+    {
+      "value": "get",
+      "count": 4
+    },
+    {
+      "value": "build",
+      "count": 2
+    },
+    {
+      "value": "use",
+      "count": 1
+    },
+    {
+      "value": "head",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "get a demo",
+      "count": 4
+    },
+    {
+      "value": "use cases",
+      "count": 1
+    },
+    {
+      "value": "revops analyst at a series c startup\n\nbuild a daily pipeline pacing chart, created vs won across quarters",
+      "count": 1
+    },
+    {
+      "value": "founder at a series a startup\n\nbuild a weekly arr dashboard with the key metrics for our gtm meeting",
+      "count": 1
+    },
+    {
+      "value": "head of revops at an ai company\n\nwhich customers are dragging our ai margin into the red?",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "AI for the numbers\nthat can’t be wrong.",
+    "A single source of truth for the entire team.\nSame question? Same answer.",
+    "Understand your pipeline, ARR, engagement, and more.\nBuild once, iterate for years.",
+    "Wire your numbers into how your company operates.\nA system, not an artifact.",
+    "Equals syncs your team’s tools to a managed warehouse.\nNo data stack or team required."
+  ],
+  "stats": {
+    "buttons": 8,
+    "headings": 5
+  }
+}

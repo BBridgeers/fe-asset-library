@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://flim.ai/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --primary: 45 99% 60%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 13 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 31 100% 50%;
+    --accent-foreground: 0 0% 0%;
+    --muted: 0 0% 85%;
+    --muted-foreground: 0 0% 8%;
+    --border: 0 0% 96%;
+    --radius: 6px;
+  }
+}

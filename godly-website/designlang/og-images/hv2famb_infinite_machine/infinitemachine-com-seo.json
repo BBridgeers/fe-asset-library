@@ -1,0 +1,48 @@
+{
+  "openGraph": {
+    "title": "Olto – Eclectic Vehicle — Infinite Machine",
+    "description": "Something new built for the bike lane.",
+    "image": "https://cdn.prod.website-files.com/66856cd71d6df6db1cada051/69dc3794d235651a3ecefd7a_f6387957838f51f843c78285f47ab632_eclectic-vehicle-og-image.jpg",
+    "type": "website"
+  },
+  "twitter": {
+    "title": "Olto – Eclectic Vehicle — Infinite Machine",
+    "description": "Something new built for the bike lane.",
+    "card": "summary_large_image"
+  },
+  "description": "Something new built for the bike lane.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "shortcut icon",
+      "href": "https://cdn.prod.website-files.com/66856cd71d6df6db1cada051/66856d6895cb60752913bec6_favicon-32.png",
+      "sizes": "",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://cdn.prod.website-files.com/66856cd71d6df6db1cada051/66856d6d5fa75bc74066c6b8_apple-icon-256.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Thing",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"name\":\"Infinite Machine\",\"url\":\"https://www.infinitemachine.com\",\"logo\":\"https://cdn.prod.website-files.com/66856cd71d6df6db1cada051/66958fa9084a0e449274942d_infinite-machine.jpg\",\"description\":\"Electric vehicles for the post-car future. Makers of Olto and P1.\",\"sameAs\":[\"https://www.instagram.com/infinitemachine\",\"https://www.you"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

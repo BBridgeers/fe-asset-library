@@ -1,0 +1,14 @@
+{
+  "cms": [
+    "webflow"
+  ],
+  "analytics": [
+    "google-analytics",
+    "segment"
+  ],
+  "experimentation": [],
+  "signals": {
+    "scriptCount": 43,
+    "metaCount": 9
+  }
+}

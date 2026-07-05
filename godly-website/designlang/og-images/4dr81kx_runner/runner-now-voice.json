@@ -1,0 +1,118 @@
+{
+  "tone": "friendly",
+  "pronoun": "we→you",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "get",
+      "count": 4
+    },
+    {
+      "value": "usecases",
+      "count": 1
+    },
+    {
+      "value": "track",
+      "count": 1
+    },
+    {
+      "value": "run",
+      "count": 1
+    },
+    {
+      "value": "prep",
+      "count": 1
+    },
+    {
+      "value": "clear",
+      "count": 1
+    },
+    {
+      "value": "my",
+      "count": 1
+    },
+    {
+      "value": "create",
+      "count": 1
+    },
+    {
+      "value": "what",
+      "count": 1
+    },
+    {
+      "value": "which",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "get started",
+      "count": 4
+    },
+    {
+      "value": "usecases",
+      "count": 1
+    },
+    {
+      "value": "track open loops",
+      "count": 1
+    },
+    {
+      "value": "run my outreach",
+      "count": 1
+    },
+    {
+      "value": "prep & follow up",
+      "count": 1
+    },
+    {
+      "value": "clear every inbox",
+      "count": 1
+    },
+    {
+      "value": "my project",
+      "count": 1
+    },
+    {
+      "value": "create your own\n\nbuild any workflow in 1 minute, with just your voice.",
+      "count": 1
+    },
+    {
+      "value": "what is runner?",
+      "count": 1
+    },
+    {
+      "value": "which apps and tools does runner work with?",
+      "count": 1
+    },
+    {
+      "value": "does runner run on my computer? which operating systems are supported?",
+      "count": 1
+    },
+    {
+      "value": "how do i stay in control of what runner does on my behalf?",
+      "count": 1
+    },
+    {
+      "value": "where does my data go? is runner safe to use with sensitive work?",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "The AI app that saves\nyou 14+ hours a week",
+    "Talk to, monitor, and automate the apps \n you use everyday",
+    "Today",
+    "Buy back your time with these popular workflows",
+    "Track open loops",
+    "The AI app that saves\nyou 14+ hours a week",
+    "Talk to, monitor, and automate the apps \n you use everyday",
+    "Today",
+    "Buy back your time with these popular workflows",
+    "Track open loops"
+  ],
+  "stats": {
+    "buttons": 16,
+    "headings": 46
+  }
+}

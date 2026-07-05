@@ -1,0 +1,54 @@
+{
+  "openGraph": {
+    "title": "Attio: Ask more from CRM",
+    "description": "Powerful, flexible and data-driven, Attio makes it easy to build the exact CRM your business needs.",
+    "site_name": "Attio",
+    "image": "https://a.storyblok.com/f/234930/1200x630/df480627b4/attio-og-image.jpg"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "creator": "@attio",
+    "title": "Attio: Ask more from CRM",
+    "description": "Powerful, flexible and data-driven, Attio makes it easy to build the exact CRM your business needs.",
+    "image": "https://a.storyblok.com/f/234930/1200x630/df480627b4/attio-og-image.jpg"
+  },
+  "description": "Powerful, flexible and data-driven, Attio makes it easy to build the exact CRM your business needs.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://attio.com/favicon.ico?favicon.17i4ytxwoisgb.ico?dpl=dpl_D55yqYxfUrMCydV9JMPwnKqxACCg",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Attio",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"description\":\"Powerful, flexible and data-driven, Attio makes it easy to build the exact CRM your business needs.\",\"name\":\"Attio\",\"url\":\"https://attio.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://a.storyblok.com/f/234930/18x18/cfb7753a31/attio.svg\"},\"sameAs\":[\"https://linkedin.com/company/attio\",\"https://twitter.com/attio\",\"https://www."
+    },
+    {
+      "type": "WebSite",
+      "name": "Attio",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"description\":\"Powerful, flexible and data-driven, Attio makes it easy to build the exact CRM your business needs.\",\"name\":\"Attio\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Attio\"},\"url\":\"https://attio.com\"}"
+    },
+    {
+      "type": "SoftwareApplication",
+      "name": "Attio",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"applicationCategory\":\"BusinessApplication\",\"description\":\"Powerful, flexible and data-driven, Attio makes it easy to build the exact CRM your business needs.\",\"name\":\"Attio\",\"operatingSystem\":\"Web\",\"url\":\"https://attio.com\",\"offers\":[{\"@type\":\"Offer\",\"description\":\"For individuals getting started\",\"name\":\"Free (annual)\",\"price\":\"0\",\"p"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

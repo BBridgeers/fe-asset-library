@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://www.infinitemachine.com/olto/eclectic-vehicle */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --primary: 2 61% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 133 100% 50%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 0 100% 94%;
+    --accent-foreground: 0 0% 0%;
+    --muted: 0 0% 46%;
+    --muted-foreground: 0 0% 0%;
+    --border: 220 13% 91%;
+    --radius: 6px;
+  }
+}

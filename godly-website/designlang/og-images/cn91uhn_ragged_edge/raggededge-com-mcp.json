@@ -1,0 +1,588 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#181f1f",
+        "rgb": {
+          "r": 24,
+          "g": 31,
+          "b": 31,
+          "a": 1
+        },
+        "hsl": {
+          "h": 180,
+          "s": 13,
+          "l": 11
+        },
+        "count": 858,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 319,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 193,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#374151",
+        "rgb": {
+          "r": 55,
+          "g": 65,
+          "b": 81,
+          "a": 1
+        },
+        "hsl": {
+          "h": 217,
+          "s": 19,
+          "l": 27
+        },
+        "count": 18,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#d1d5db",
+        "rgb": {
+          "r": 209,
+          "g": 213,
+          "b": 219,
+          "a": 1
+        },
+        "hsl": {
+          "h": 216,
+          "s": 12,
+          "l": 84
+        },
+        "count": 17,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#96ebeb",
+        "rgb": {
+          "r": 150,
+          "g": 235,
+          "b": 235,
+          "a": 1
+        },
+        "hsl": {
+          "h": 180,
+          "s": 68,
+          "l": 75
+        },
+        "count": 16,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#dcf2eb",
+        "rgb": {
+          "r": 220,
+          "g": 242,
+          "b": 235,
+          "a": 0.6
+        },
+        "hsl": {
+          "h": 161,
+          "s": 46,
+          "l": 91
+        },
+        "count": 15,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ebf7f3",
+        "rgb": {
+          "r": 235,
+          "g": 247,
+          "b": 243,
+          "a": 1
+        },
+        "hsl": {
+          "h": 160,
+          "s": 43,
+          "l": 95
+        },
+        "count": 5,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#1f3233",
+        "rgb": {
+          "r": 31,
+          "g": 50,
+          "b": 51,
+          "a": 1
+        },
+        "hsl": {
+          "h": 183,
+          "s": 24,
+          "l": 16
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffc7f5",
+        "rgb": {
+          "r": 255,
+          "g": 199,
+          "b": 245,
+          "a": 1
+        },
+        "hsl": {
+          "h": 311,
+          "s": 100,
+          "l": 89
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#f56565",
+        "rgb": {
+          "r": 245,
+          "g": 101,
+          "b": 101,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 88,
+          "l": 68
+        },
+        "count": 1,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#516fea",
+        "rgb": {
+          "r": 81,
+          "g": 111,
+          "b": 234,
+          "a": 1
+        },
+        "hsl": {
+          "h": 228,
+          "s": 78,
+          "l": 62
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": -165.4375,
+        "w": 1280,
+        "h": 82.71875
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 7,
+      "className": "flex fixed top-0 left-0 flex-wrap w-full text-current c-header c-header--primary will-change-transform headroom headroom--not-bottom headroom--top headroom--pinned"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 30,
+        "y": -122.71875,
+        "w": 1220,
+        "h": 40
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 6,
+      "className": "c-nav"
+    },
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -4,
+        "w": 1280,
+        "h": 10691
+      },
+      "heading": "Never be the same again",
+      "buttonCount": 1,
+      "cardCount": 62,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": -4,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 10,
+      "className": "flex h-[calc(50svh+26px)] md:vh-screen overflow-hidden relative w-full c-header c-header--hero"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 30,
+        "y": 708,
+        "w": 1216,
+        "h": 88
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 6,
+      "className": "pt-4 pb-8 w-full c-nav c-nav--home"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 796,
+        "w": 1280,
+        "h": 717.875
+      },
+      "heading": "Never be the same again",
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "relative"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 1833.875,
+        "w": 1280,
+        "h": 8853.125
+      },
+      "heading": "Wise",
+      "buttonCount": 0,
+      "cardCount": 48,
+      "className": null
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 10687,
+        "w": 1280,
+        "h": 1792.21875
+      },
+      "heading": "From the edge to your inbox",
+      "buttonCount": 6,
+      "cardCount": 21,
+      "className": "relative w-full c-footer"
+    },
+    {
+      "role": "cta",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 10687,
+        "w": 1280,
+        "h": 565.734375
+      },
+      "heading": "From the edge to your inbox",
+      "buttonCount": 1,
+      "cardCount": 1,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 11252.734375,
+        "w": 1280,
+        "h": 764.671875
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 10,
+      "className": "has-rendered"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 892,
+        "y": 800,
+        "w": 372,
+        "h": 52
+      },
+      "heading": "We use cookies",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "flex relative justify-between items-start px-4 py-4 w-full"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 892,
+        "y": 852,
+        "w": 372,
+        "h": 63
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 4,
+      "className": "flex items-center w-full border-t border-blue-light/30 pt-3 pb-4 px-[14px]"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(24, 31, 31, 0.4)",
+            "padding": "0px 34px 0px 34px",
+            "borderRadius": "54px",
+            "border": "1px solid rgb(24, 31, 31)",
+            "fontSize": "30px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 8,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(24, 31, 31)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 34px 0px 34px",
+            "borderRadius": "54px",
+            "border": "0px none rgb(81, 111, 234)",
+            "fontSize": "30px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(24, 31, 31, 0.4)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgba(24, 31, 31, 0.4)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 5
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(220, 242, 235, 0.6)",
+            "color": "rgb(24, 31, 31)",
+            "padding": "11px 14px 11px 14px",
+            "borderRadius": "64px",
+            "border": "0px solid rgb(24, 31, 31)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(220, 242, 235, 0.6)",
+            "color": "rgb(24, 31, 31)",
+            "padding": "5px 10px 5px 10px",
+            "borderRadius": "9999px",
+            "border": "0px solid rgb(24, 31, 31)",
+            "fontSize": "20px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://raggededge.com/cpresources/f63577cc/css/formie-theme.css?v=1750250428",
+        "totalBytes": 41151,
+        "usedBytes": 14405,
+        "unusedBytes": 26746,
+        "unusedPercent": 65
+      },
+      {
+        "url": "https://raggededge.com/vite/assets/app-DkMS_uoA.css",
+        "totalBytes": 191741,
+        "usedBytes": 39045,
+        "unusedBytes": 152696,
+        "unusedPercent": 80
+      },
+      {
+        "url": "https://raggededge.com/",
+        "totalBytes": 714,
+        "usedBytes": 0,
+        "unusedBytes": 714,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://raggededge.com/cpresources/f63577cc/css/formie-theme.css?v=1750250428",
+        "totalBytes": 41151,
+        "usedBytes": 0,
+        "unusedBytes": 41151,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://raggededge.com/",
+        "totalBytes": 201,
+        "usedBytes": 0,
+        "unusedBytes": 201,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 274958,
+    "usedBytes": 53450,
+    "unusedBytes": 221508,
+    "unusedPercent": 81,
+    "importantCount": 12,
+    "duplicates": 3901,
+    "vendorPrefixes": {
+      "webkit": 401,
+      "moz": 44,
+      "ms": 128,
+      "o": 7
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        7,
+        3
+      ],
+      "average": [
+        0.01,
+        1.87,
+        0.28
+      ],
+      "count": 1881
+    },
+    "issues": [
+      "12 !important rules",
+      "3901 duplicate declarations",
+      "81% unused CSS"
+    ]
+  }
+}

@@ -1,0 +1,1562 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 6443,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 748,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#7b7974",
+        "rgb": {
+          "r": 123,
+          "g": 121,
+          "b": 116,
+          "a": 1
+        },
+        "hsl": {
+          "h": 43,
+          "s": 3,
+          "l": 47
+        },
+        "count": 413,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f4f3f0",
+        "rgb": {
+          "r": 244,
+          "g": 243,
+          "b": 240,
+          "a": 1
+        },
+        "hsl": {
+          "h": 45,
+          "s": 15,
+          "l": 95
+        },
+        "count": 276,
+        "contexts": [
+          "border",
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#1b1a18",
+        "rgb": {
+          "r": 27,
+          "g": 26,
+          "b": 24,
+          "a": 1
+        },
+        "hsl": {
+          "h": 40,
+          "s": 6,
+          "l": 10
+        },
+        "count": 186,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#55534e",
+        "rgb": {
+          "r": 85,
+          "g": 83,
+          "b": 78,
+          "a": 1
+        },
+        "hsl": {
+          "h": 43,
+          "s": 4,
+          "l": 32
+        },
+        "count": 122,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#001433",
+        "rgb": {
+          "r": 0,
+          "g": 20,
+          "b": 51,
+          "a": 1
+        },
+        "hsl": {
+          "h": 216,
+          "s": 100,
+          "l": 10
+        },
+        "count": 68,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#381005",
+        "rgb": {
+          "r": 56,
+          "g": 16,
+          "b": 5,
+          "a": 1
+        },
+        "hsl": {
+          "h": 13,
+          "s": 84,
+          "l": 12
+        },
+        "count": 66,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#102b03",
+        "rgb": {
+          "r": 16,
+          "g": 43,
+          "b": 3,
+          "a": 1
+        },
+        "hsl": {
+          "h": 101,
+          "s": 87,
+          "l": 9
+        },
+        "count": 66,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#46022f",
+        "rgb": {
+          "r": 70,
+          "g": 2,
+          "b": 47,
+          "a": 1
+        },
+        "hsl": {
+          "h": 320,
+          "s": 94,
+          "l": 14
+        },
+        "count": 62,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#d1cdc7",
+        "rgb": {
+          "r": 209,
+          "g": 205,
+          "b": 199,
+          "a": 0.5
+        },
+        "hsl": {
+          "h": 36,
+          "s": 10,
+          "l": 80
+        },
+        "count": 46,
+        "contexts": [
+          "border",
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#429eff",
+        "rgb": {
+          "r": 66,
+          "g": 158,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 211,
+          "s": 100,
+          "l": 63
+        },
+        "count": 20,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#cbd810",
+        "rgb": {
+          "r": 203,
+          "g": 216,
+          "b": 16,
+          "a": 1
+        },
+        "hsl": {
+          "h": 64,
+          "s": 86,
+          "l": 45
+        },
+        "count": 17,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ff7714",
+        "rgb": {
+          "r": 255,
+          "g": 119,
+          "b": 20,
+          "a": 1
+        },
+        "hsl": {
+          "h": 25,
+          "s": 100,
+          "l": 54
+        },
+        "count": 16,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ff70d2",
+        "rgb": {
+          "r": 255,
+          "g": 112,
+          "b": 210,
+          "a": 1
+        },
+        "hsl": {
+          "h": 319,
+          "s": 100,
+          "l": 72
+        },
+        "count": 16,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f0f8ff",
+        "rgb": {
+          "r": 240,
+          "g": 248,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 208,
+          "s": 100,
+          "l": 97
+        },
+        "count": 10,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#eef773",
+        "rgb": {
+          "r": 238,
+          "g": 247,
+          "b": 115,
+          "a": 1
+        },
+        "hsl": {
+          "h": 64,
+          "s": 89,
+          "l": 71
+        },
+        "count": 9,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#fcfee2",
+        "rgb": {
+          "r": 252,
+          "g": 254,
+          "b": 226,
+          "a": 1
+        },
+        "hsl": {
+          "h": 64,
+          "s": 93,
+          "l": 94
+        },
+        "count": 8,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#fff0fa",
+        "rgb": {
+          "r": 255,
+          "g": 240,
+          "b": 250,
+          "a": 1
+        },
+        "hsl": {
+          "h": 320,
+          "s": 100,
+          "l": 97
+        },
+        "count": 8,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#bedffe",
+        "rgb": {
+          "r": 190,
+          "g": 223,
+          "b": 254,
+          "a": 1
+        },
+        "hsl": {
+          "h": 209,
+          "s": 97,
+          "l": 87
+        },
+        "count": 7,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#395afa",
+        "rgb": {
+          "r": 57,
+          "g": 90,
+          "b": 250,
+          "a": 1
+        },
+        "hsl": {
+          "h": 230,
+          "s": 95,
+          "l": 60
+        },
+        "count": 6,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#a17bf9",
+        "rgb": {
+          "r": 161,
+          "g": 123,
+          "b": 249,
+          "a": 1
+        },
+        "hsl": {
+          "h": 258,
+          "s": 91,
+          "l": 73
+        },
+        "count": 6,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#fcc9ab",
+        "rgb": {
+          "r": 252,
+          "g": 201,
+          "b": 171,
+          "a": 1
+        },
+        "hsl": {
+          "h": 22,
+          "s": 93,
+          "l": 83
+        },
+        "count": 6,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#f8b9e4",
+        "rgb": {
+          "r": 248,
+          "g": 185,
+          "b": 228,
+          "a": 1
+        },
+        "hsl": {
+          "h": 319,
+          "s": 82,
+          "l": 85
+        },
+        "count": 6,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#008bad",
+        "rgb": {
+          "r": 0,
+          "g": 139,
+          "b": 173,
+          "a": 1
+        },
+        "hsl": {
+          "h": 192,
+          "s": 100,
+          "l": 34
+        },
+        "count": 5,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#b53d0a",
+        "rgb": {
+          "r": 181,
+          "g": 61,
+          "b": 10,
+          "a": 1
+        },
+        "hsl": {
+          "h": 18,
+          "s": 90,
+          "l": 37
+        },
+        "count": 4,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#808000",
+        "rgb": {
+          "r": 128,
+          "g": 128,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 100,
+          "l": 25
+        },
+        "count": 4,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#cc089e",
+        "rgb": {
+          "r": 204,
+          "g": 8,
+          "b": 158,
+          "a": 1
+        },
+        "hsl": {
+          "h": 314,
+          "s": 92,
+          "l": 42
+        },
+        "count": 4,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#374151",
+        "rgb": {
+          "r": 55,
+          "g": 65,
+          "b": 81,
+          "a": 1
+        },
+        "hsl": {
+          "h": 217,
+          "s": 19,
+          "l": 27
+        },
+        "count": 3,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#fb4450",
+        "rgb": {
+          "r": 251,
+          "g": 68,
+          "b": 80,
+          "a": 1
+        },
+        "hsl": {
+          "h": 356,
+          "s": 96,
+          "l": 63
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#bfc4cd",
+        "rgb": {
+          "r": 191,
+          "g": 196,
+          "b": 205,
+          "a": 1
+        },
+        "hsl": {
+          "h": 219,
+          "s": 12,
+          "l": 78
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#035d44",
+        "rgb": {
+          "r": 3,
+          "g": 93,
+          "b": 68,
+          "a": 1
+        },
+        "hsl": {
+          "h": 163,
+          "s": 94,
+          "l": 19
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#c8bbfb",
+        "rgb": {
+          "r": 200,
+          "g": 187,
+          "b": 251,
+          "a": 1
+        },
+        "hsl": {
+          "h": 252,
+          "s": 89,
+          "l": 86
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#3bd3fd",
+        "rgb": {
+          "r": 59,
+          "g": 211,
+          "b": 253,
+          "a": 1
+        },
+        "hsl": {
+          "h": 193,
+          "s": 98,
+          "l": 61
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#fcbabe",
+        "rgb": {
+          "r": 252,
+          "g": 186,
+          "b": 190,
+          "a": 1
+        },
+        "hsl": {
+          "h": 356,
+          "s": 92,
+          "l": 86
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -744,
+        "w": 1280,
+        "h": 9639.421875
+      },
+      "heading": "Build systems to grow revenue",
+      "buttonCount": 95,
+      "cardCount": 333,
+      "className": "page-content"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 58.765625
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 89,
+      "className": "nav-c"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 33,
+        "y": 1,
+        "w": 1214,
+        "h": 462.75
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 18,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 33,
+        "y": 1,
+        "w": 1214,
+        "h": 328
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 15,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 33,
+        "y": 1,
+        "w": 1214,
+        "h": 328
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 16,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 33,
+        "y": 1,
+        "w": 1214,
+        "h": 335.53125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 20,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 33,
+        "y": 1,
+        "w": 1214,
+        "h": 328
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 12,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 18,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 15,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 16,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 20,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 12,
+      "className": "nav__section--main"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -744,
+        "w": 1280,
+        "h": 960
+      },
+      "heading": "Build systems to grow revenue",
+      "buttonCount": 3,
+      "cardCount": 0,
+      "className": "section_home-hero"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 8,
+        "w": 1280,
+        "h": 506.359375
+      },
+      "heading": null,
+      "buttonCount": 30,
+      "cardCount": 60,
+      "className": "section_home-logo"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 514.359375,
+        "w": 1280,
+        "h": 917.390625
+      },
+      "heading": "GTM engineers build on Clay",
+      "buttonCount": 35,
+      "cardCount": 7,
+      "className": "section_home-flow"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 1431.75,
+        "w": 1280,
+        "h": 518.5625
+      },
+      "heading": "What do you want to build?",
+      "buttonCount": 7,
+      "cardCount": 0,
+      "className": "section_input-action"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 1950.3125,
+        "w": 1280,
+        "h": 2704
+      },
+      "heading": "Build, test, and scale any GTM play you can imagine.",
+      "buttonCount": 12,
+      "cardCount": 24,
+      "className": "section_home-features"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4654.3125,
+        "w": 1280,
+        "h": 920.5625
+      },
+      "heading": "Build systems that make reps more productive",
+      "buttonCount": 0,
+      "cardCount": 3,
+      "className": "section_home-reps"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5574.875,
+        "w": 1280,
+        "h": 775.109375
+      },
+      "heading": "Hear from the teams that grow with Clay",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_home-customer"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6349.984375,
+        "w": 1280,
+        "h": 1011.390625
+      },
+      "heading": "Learn more about GTM engineering",
+      "buttonCount": 0,
+      "cardCount": 8,
+      "className": "section_home-updates"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 7361.375,
+        "w": 1280,
+        "h": 1534.046875
+      },
+      "heading": "Turn your growth ideas into reality today",
+      "buttonCount": 2,
+      "cardCount": 60,
+      "className": "section_footer"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>div>div>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "6.4px 6.4px 6.4px 6.4px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "12.8px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a>div",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(218, 212, 200)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "13.92px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 5
+        },
+        {
+          "css": {
+            "background": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "13.92px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "structuralHash": "a>div>div",
+      "instanceCount": 7,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "16px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 5
+        },
+        {
+          "css": {
+            "background": "rgb(245, 243, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "24px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>img>div",
+      "instanceCount": 5,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 5
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>a>a",
+      "instanceCount": 5,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(254, 253, 251)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(254, 253, 251)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 20, 51)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 20, 51)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a>div>div",
+      "instanceCount": 8,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "9px 18px 9px 18px",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "18px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 2
+        },
+        {
+          "css": {
+            "background": "rgb(203, 216, 16)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "9px 18px 9px 18px",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "18px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(57, 90, 250)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 2
+        },
+        {
+          "css": {
+            "background": "rgb(181, 61, 10)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "12px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>div>div>div",
+      "instanceCount": 30,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(254, 253, 251)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "16px 20px 16px 20px",
+            "borderRadius": "18px",
+            "border": "1px 0px solid none rgb(255, 255, 255) rgb(0, 0, 0) rgba(123, 121, 116, 0.15)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 30
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>div>div>div>div",
+      "instanceCount": 30,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(254, 253, 251)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "16px 20px 16px 20px",
+            "borderRadius": "18px",
+            "border": "1px 0px solid none rgb(255, 255, 255) rgb(0, 0, 0) rgba(123, 121, 116, 0.15)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 30
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div",
+      "instanceCount": 38,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(244, 243, 240)",
+            "color": "rgb(27, 26, 24)",
+            "padding": "10px 16px 10px 16px",
+            "borderRadius": "12px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 38
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>div>div",
+      "instanceCount": 7,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 7
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "textarea",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(27, 26, 24)",
+            "padding": "11.2px 16px 16px 16px",
+            "borderRadius": "20px",
+            "border": "0px none rgb(209, 205, 199)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>div>button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(244, 243, 240)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "11.2px 11.2px 11.2px 11.2px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(244, 243, 240) rgb(0, 0, 0) rgba(209, 205, 199, 0.3)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>button>button>button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "11.2px 11.2px 11.2px 11.2px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(27, 26, 24)",
+            "color": "rgb(254, 253, 251)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "12px",
+            "border": "0px none rgb(254, 253, 251)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "structuralHash": "a>div",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(244, 243, 240)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "24px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        },
+        {
+          "css": {
+            "background": "rgb(244, 243, 240)",
+            "color": "rgb(254, 253, 251)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "24px",
+            "border": "0px none rgb(254, 253, 251)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "24px 24px 24px 24px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "structuralHash": "a>div>img",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(252, 186, 190)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "24px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/css/fs-clay.shared.6a0496afe097048308f6d1bf.e06102c65.min.css",
+        "totalBytes": 700069,
+        "usedBytes": 143594,
+        "unusedBytes": 556475,
+        "unusedPercent": 79
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 100,
+        "usedBytes": 0,
+        "unusedBytes": 100,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 614,
+        "usedBytes": 351,
+        "unusedBytes": 263,
+        "unusedPercent": 43
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 223,
+        "usedBytes": 66,
+        "unusedBytes": 157,
+        "unusedPercent": 70
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 382,
+        "usedBytes": 0,
+        "unusedBytes": 382,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 86,
+        "usedBytes": 86,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://clay-webflow-dev.vercel.app/app.css",
+        "totalBytes": 0,
+        "usedBytes": 0,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://fonts.googleapis.com/css?family=Space+Mono:300,400,500,600,700",
+        "totalBytes": 2396,
+        "usedBytes": 0,
+        "unusedBytes": 2396,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css",
+        "totalBytes": 78131,
+        "usedBytes": 843,
+        "unusedBytes": 77288,
+        "unusedPercent": 99
+      },
+      {
+        "url": "https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css",
+        "totalBytes": 85821,
+        "usedBytes": 0,
+        "unusedBytes": 85821,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 9139,
+        "usedBytes": 854,
+        "unusedBytes": 8285,
+        "unusedPercent": 91
+      },
+      {
+        "url": "https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css",
+        "totalBytes": 85821,
+        "usedBytes": 0,
+        "unusedBytes": 85821,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 2523,
+        "usedBytes": 753,
+        "unusedBytes": 1770,
+        "unusedPercent": 70
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 515,
+        "usedBytes": 202,
+        "unusedBytes": 313,
+        "unusedPercent": 61
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 170,
+        "usedBytes": 165,
+        "unusedBytes": 5,
+        "unusedPercent": 3
+      },
+      {
+        "url": "https://www.clay.com/",
+        "totalBytes": 925,
+        "usedBytes": 366,
+        "unusedBytes": 559,
+        "unusedPercent": 60
+      },
+      {
+        "url": "https://transcend-cdn.com/cm/e091122d-95d3-4fb5-b663-7121c10f3329/cm.css",
+        "totalBytes": 17902,
+        "usedBytes": 4100,
+        "unusedBytes": 13802,
+        "unusedPercent": 77
+      },
+      {
+        "url": "https://accounts.google.com/gsi/style",
+        "totalBytes": 696,
+        "usedBytes": 0,
+        "unusedBytes": 696,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap",
+        "totalBytes": 14826,
+        "usedBytes": 0,
+        "unusedBytes": 14826,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 1000339,
+    "usedBytes": 151380,
+    "unusedBytes": 848959,
+    "unusedPercent": 85,
+    "importantCount": 78,
+    "duplicates": 14952,
+    "vendorPrefixes": {
+      "webkit": 76,
+      "moz": 17,
+      "ms": 5,
+      "o": 1
+    },
+    "keyframes": [
+      {
+        "name": "load",
+        "steps": 8
+      },
+      {
+        "name": "fadeIn",
+        "steps": 2
+      }
+    ],
+    "specificity": {
+      "max": [
+        1,
+        8,
+        22
+      ],
+      "average": [
+        0.01,
+        2.16,
+        0.12
+      ],
+      "count": 10829
+    },
+    "issues": [
+      "78 !important rules",
+      "14952 duplicate declarations",
+      "85% unused CSS"
+    ]
+  }
+}

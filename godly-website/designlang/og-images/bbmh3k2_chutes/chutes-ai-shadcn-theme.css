@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://chutes.ai/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 0%;
+    --primary: 148 55% 61%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 18 96% 54%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 214 41% 13%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 215 20% 31%;
+    --muted-foreground: 220 14% 96%;
+    --border: 0 0% 100%;
+    --radius: 6px;
+  }
+}

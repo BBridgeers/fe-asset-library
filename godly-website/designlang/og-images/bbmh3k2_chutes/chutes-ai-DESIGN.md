@@ -1,0 +1,136 @@
+---
+site: "Chutes | Serverless AI Compute"
+url: "https://chutes.ai/"
+generated_at: "2026-07-04T23:02:39.208Z"
+generator: "designlang@12.18.0"
+intent: pricing
+material: flat
+library: tailwindcss
+tokens:
+  colors:
+    primary: "#63d297"
+    secondary: "#fa5d19"
+    accent: "#142030"
+    background: "#121212"
+    foreground: "#000000"
+  typography:
+    sans: Tomato Grotesk
+    mono: JetBrains Mono
+    base: 10
+  spacing:
+    base: 2
+    scale: "[2, 30, 36, 40, 48, 52, 64, 96, 120, 160]"
+  radii:
+    xs: 2
+    md: 9
+    lg: 15
+    xl: 24
+  shadows:
+    sm: "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(76.5905 -43.4885 19.263 / 0.5) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+---
+
+# Overview
+
+A **pricing** page (heuristic confidence 0.42), dressed in **flat** material.
+
+Component library appears to be **tailwindcss** (0.775).
+
+> "Breakthrough Serverless Compute for AI, at Scale."
+
+The author writes in a **neutral** voice; headings tend to be **Title Case** case and **tight**.
+
+Reading order detected on the source: `pricing-table → pricing-table → content → content → testimonial → nav → nav → pricing-table → testimonial → nav → cta → content → content → pricing-table → pricing-table → cta → footer → sidebar`.
+
+Source: <https://chutes.ai/>.
+
+# Colors
+
+| role | hex | usage |
+|---|---|---|
+| primary | `#63d297` | 185 |
+| secondary | `#fa5d19` | 60 |
+| accent | `#142030` | 12 |
+| background | `#121212` | — |
+| foreground | `#000000` | — |
+
+**Neutrals:** `#f3f4f6` · `#9ca3af` · `#000000` · `#e5e7eb` · `#ffffff`
+
+**Total unique colors detected:** 18.
+
+# Typography
+
+**Families**
+- `Tomato Grotesk` · 1701 uses
+- `Lato` · 450 uses
+- `JetBrains Mono` · 26 uses
+- `Times New Roman` · 1 uses
+
+**Body size:** `10px` / line-height `10px`.
+
+**Heading scale**
+| level | size | weight | line-height |
+|---|---|---|---|
+| h1 | `60px` | `600` | `66px` |
+| h2 | `48px` | `600` | `48px` |
+| h3 | `36px` | `600` | `40px` |
+| h4 | `24px` | `400` | `normal` |
+
+# Layout
+
+**Spacing base:** `2px` increments.
+**Scale:** `2px` · `30px` · `36px` · `40px` · `48px` · `52px` · `64px` · `96px` · `120px` · `160px`
+
+**Layout primitives:** 12 grid containers · 284 flex containers.
+
+**Breakpoints:** `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px`
+
+# Elevation and Depth
+
+**Shadow scale**
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.782966 -0.123928 0.0503315 / 0.05) 0px 25px 50px -12px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.3) 0px 0px 0px 2px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.07) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, lab(76.5905 -43.4885 19.263 / 0.5) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.999994 0.0000455678 0.0000200868 / 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.95) 0px 28px 60px -20px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.55) 0px 18px 80px 0px`
+
+**Z-index layers:** 11 · ⚠ 1 issue(s)
+
+# Shapes
+
+**Radius scale**
+- `xs` — `2px`
+- `md` — `6px`
+- `md` — `9px`
+- `lg` — `12px`
+- `lg` — `15px`
+- `xl` — `24px`
+
+# Components
+
+**Detected patterns:** `buttons` · `cards` · `inputs` · `links` · `navigation` · `footer` · `modals` · `dropdowns` · `avatars`
+
+**Anatomy**
+| kind | variants | sizes | instances |
+|---|---|---|---|
+| button | secondary, outline, primary | sm, xl, xs, lg | 19 |
+| card | — | xl | 15 |
+
+# Do's and Don'ts
+
+**Do's**
+- Use `page`, `view`, `search` as the primary verbs in CTAs — these dominate the source.
+- Write headings in **Title Case** case, **tight** length.
+- Address the reader with the pronoun posture **you-only**.
+- Stay inside the **flat** material — match shadow and radius habits.
+
+**Don'ts**
+- Don't ship copy on the colors flagged in accessibility — 5 contrast pair(s) fail WCAG AA on the source itself.
+- Don't 4 font families — consider limiting to 2 (heading + body).
+- Don't 5 wcag contrast failures.
+- Don't 68 !important rules — prefer specificity over overrides.
+- Don't 2410 duplicate css declarations.
+
+---
+_Generated by [designlang](https://github.com/Manavarya09/design-extract) v12.18.0 from <https://chutes.ai/>._
+_Compatible with the DESIGN.md convention pioneered by [design-extractor.com](https://www.design-extractor.com) — extended with intent, material, voice, anatomy, and library detection._

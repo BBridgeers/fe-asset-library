@@ -1,0 +1,66 @@
+{
+  "openGraph": {
+    "type": "website",
+    "title": "Steel | Open-source Headless Browser API",
+    "description": "Steel is an open-source browser API purpose-built for AI agents.",
+    "image": "https://framerusercontent.com/images/hzr6B16ZaxRs78SqFtTcvyAaQlQ.png",
+    "url": "https://steel.dev/"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Steel | Open-source Headless Browser API",
+    "description": "Steel is an open-source browser API purpose-built for AI agents.",
+    "image": "https://framerusercontent.com/images/hzr6B16ZaxRs78SqFtTcvyAaQlQ.png"
+  },
+  "description": "Steel is an open-source browser API purpose-built for AI agents.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://framerusercontent.com/images/ul8PLSs8LrMIGu8GNnw9ZapBp0.png",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://framerusercontent.com/images/ul8PLSs8LrMIGu8GNnw9ZapBp0.png",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://framerusercontent.com/images/ul8PLSs8LrMIGu8GNnw9ZapBp0.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "WebSite",
+      "name": "Steel",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Steel\",\"url\":\"https://steel.dev/\",\"description\":\"Cloud browser infrastructure for AI agents. Open-source browser API with managed sessions, anti-bot stealth, and session persistence.\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Steel\",\"url\":\"https://steel.dev/\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://steel.dev/search?q"
+    },
+    {
+      "type": "Organization",
+      "name": "Steel",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Steel\",\"url\":\"https://steel.dev/\",\"logo\":\"https://framerusercontent.com/images/ul8PLSs8LrMIGu8GNnw9ZapBp0.png\",\"description\":\"Open-source browser API purpose-built for AI agents.\",\"sameAs\":[\"https://x.com/steeldotdev\",\"https://github.com/steel-dev\",\"https://discord.gg/steel-dev\"]}"
+    },
+    {
+      "type": "FAQPage",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is Steel.dev and what does it do?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Steel.dev is cloud browser infrastructure for AI agents. It is not a visual collaboration tool, iPaaS, or AI agent itself. Steel.dev gives AI agents isolated cloud browser sessions with built-in anti-bot stealth, CAPTCHA sol"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

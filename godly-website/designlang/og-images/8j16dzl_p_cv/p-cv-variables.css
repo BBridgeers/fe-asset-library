@@ -1,0 +1,43 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #36363e;
+  --color-neutral-100: #cccccf;
+
+  /* Colors — Backgrounds */
+  --color-bg: #cccccf;
+
+  /* Colors — Text */
+  --color-text: #36363e;
+
+  /* Typography — Families */
+  --font-body: 'iaWriter', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-16: 16px;
+
+  /* Spacing */
+  --spacing-3: 3px;
+
+  /* Border Radius */
+  --radius-xs: 2px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --foreground: #2B303B;
+  /* — typography — */
+  --copy-text: " [+]";
+  /* — other — */
+  --container-width: calc(100vw - 74px);
+  --container-height: calc(100vh - 80px);
+  --interval-width: 9.63px;
+  --interval-height: 24px;
+  --background: #95ABC0;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

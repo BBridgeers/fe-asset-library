@@ -1,0 +1,227 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.3,
+    "path": "/olto/eclectic-vehicle",
+    "title": "Olto – Eclectic Vehicle — Infinite Machine",
+    "description": "Something new built for the bike lane.",
+    "signals": [
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+footer"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -4955,
+          "w": 1280,
+          "h": 75.515625
+        },
+        "buttonCount": 6,
+        "cardCount": 3,
+        "slots": {
+          "ctaCount": 6,
+          "lede": "Vehicles"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 948.875,
+          "y": -4932.71875,
+          "w": 293.984375,
+          "h": 30.953125
+        },
+        "buttonCount": 5,
+        "cardCount": 2,
+        "slots": {
+          "ctaCount": 5,
+          "lede": "Vehicles"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -4879.484375,
+          "w": 1280,
+          "h": 597.6875
+        },
+        "buttonCount": 2,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Olto"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "main",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -4955,
+          "w": 1280,
+          "h": 5442.0625
+        },
+        "buttonCount": 8,
+        "cardCount": 97,
+        "slots": {
+          "ctaCount": 8,
+          "lede": "Built for the bike lane.\n20mph / 35 mile range"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -4880.703125,
+          "w": 1280,
+          "h": 825.390625
+        },
+        "buttonCount": 5,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 5,
+          "lede": "Built for the bike lane.\n20mph / 35 mile range"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -4055.3125,
+          "w": 1280,
+          "h": 3456
+        },
+        "buttonCount": 0,
+        "cardCount": 91,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -599.3125,
+          "w": 1280,
+          "h": 822.40625
+        },
+        "buttonCount": 3,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "We designed Olto to be a new kind of vehicle, a better way for everyone to get around. To celebrate its launch, we photographed almost a hundred New Yorkers on Olto in a single day. Friends, neighbors, strangers, NYC Icons. All shot against a white backdrop, each showing how they’ll make Olto their own."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "logo-wall",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 223.09375,
+          "w": 1280,
+          "h": 263.96875
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {},
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Want us to reach out?",
+        "bounds": {
+          "x": 0,
+          "y": 487.0625,
+          "w": 1280,
+          "h": 312.734375
+        },
+        "buttonCount": 1,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Want us to reach out?",
+          "ctaCount": 1,
+          "lede": "© Infinite Machine Technologies, Inc.\nNew York, NY\nConnect\nInstagram\nYouTube\nThreads\nX\niOS App\nGoogle Play\nContact\nExplore\nP1\nOlto\nTest Ride\nPress\nFAQ\nCareers\nNewsroom\nEvents\nSales\nFind us in Stores\nDeploy a Fleet\nBecome a Dealer\nLegal\nTerms\nPrivacy"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 3,
+      "pricing-table": 1,
+      "hero": 1,
+      "content": 1,
+      "cta": 1,
+      "logo-wall": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "pricing-table",
+      "nav",
+      "hero",
+      "nav",
+      "content",
+      "cta",
+      "logo-wall",
+      "footer"
+    ]
+  }
+}

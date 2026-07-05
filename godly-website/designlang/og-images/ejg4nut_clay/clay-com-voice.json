@@ -1,0 +1,126 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "start",
+      "count": 12
+    },
+    {
+      "value": "automated",
+      "count": 10
+    },
+    {
+      "value": "launch",
+      "count": 6
+    },
+    {
+      "value": "crm",
+      "count": 6
+    },
+    {
+      "value": "get",
+      "count": 5
+    },
+    {
+      "value": "tam",
+      "count": 5
+    },
+    {
+      "value": "lead",
+      "count": 5
+    },
+    {
+      "value": "rep",
+      "count": 5
+    },
+    {
+      "value": "find",
+      "count": 5
+    },
+    {
+      "value": "explore",
+      "count": 3
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "start free trial",
+      "count": 7
+    },
+    {
+      "value": "tam sourcing",
+      "count": 5
+    },
+    {
+      "value": "automated inbound",
+      "count": 5
+    },
+    {
+      "value": "lead scoring",
+      "count": 5
+    },
+    {
+      "value": "automated outbound",
+      "count": 5
+    },
+    {
+      "value": "crm enrichment",
+      "count": 5
+    },
+    {
+      "value": "launch ads",
+      "count": 5
+    },
+    {
+      "value": "rep productivity",
+      "count": 5
+    },
+    {
+      "value": "get a demo",
+      "count": 3
+    },
+    {
+      "value": "⌘\nk",
+      "count": 1
+    },
+    {
+      "value": "latest launch: audiences\n\ncentralize your gtm data",
+      "count": 1
+    },
+    {
+      "value": "crm enrichment\n\nkeep your crm clean with the highest quality data",
+      "count": 1
+    },
+    {
+      "value": "intercom\n\ngrew their outbound-sourced pipeline by +140%",
+      "count": 1
+    },
+    {
+      "value": "clay community\n\nin nigeria, she built a life where money wouldn’t decide",
+      "count": 1
+    },
+    {
+      "value": "article – ny times\n\nclay allows employees to sell shares at a $5b valuation.",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Build systems to grow revenue",
+    "GTM engineers build on Clay",
+    "What do you want to build?",
+    "Build, test, and scale any GTM play you can imagine.",
+    "Get data from the most complete data marketplace",
+    "Build systems to grow revenue",
+    "GTM engineers build on Clay",
+    "What do you want to build?",
+    "Build, test, and scale any GTM play you can imagine.",
+    "Get data from the most complete data marketplace"
+  ],
+  "stats": {
+    "buttons": 72,
+    "headings": 25
+  }
+}

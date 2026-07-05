@@ -1,0 +1,47 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "60fps - UI/UX animation inspiration for mobile & web apps",
+    "description": "60fps is a curated collection of UI/UX animation and interaction design details from the world’s best iOS, and web apps.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 96,
+          "y": 0,
+          "w": 1088,
+          "h": 320
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "footer": 1
+    },
+    "readingOrder": [
+      "footer"
+    ]
+  }
+}

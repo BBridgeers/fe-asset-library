@@ -1,0 +1,17 @@
+/* shadcn/ui Theme — extracted from https://bakkenbaeck.com/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --primary: 51 100% 92%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 214 57% 86%;
+    --secondary-foreground: 0 0% 0%;
+    --muted: 0 0% 65%;
+    --muted-foreground: 0 0% 98%;
+    --border: 0 0% 85%;
+    --radius: 4px;
+  }
+}

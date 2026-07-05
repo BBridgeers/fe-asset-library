@@ -1,0 +1,24 @@
+{
+  "tone": "friendly",
+  "pronoun": "we→you",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [],
+  "buttonPatterns": [],
+  "sampleHeadings": [
+    "What looks like a peaceful afternoon,",
+    "     ",
+    "What looks like a peaceful afternoon,",
+    "     ",
+    "Reversible cryopreservation has one core principle: Pause molecular motion and resume it, without ice formation.",
+    "We are scaling this principle to create a fundamentally new way to prevent donor organs from timing out.",
+    "From Principle to Protocol",
+    "Inside the Science",
+    "The Until Path",
+    "Join our team. We are looking for ambitious physicists, chemists, biologists, data scientists, engineers and surgeons."
+  ],
+  "stats": {
+    "buttons": 0,
+    "headings": 10
+  }
+}

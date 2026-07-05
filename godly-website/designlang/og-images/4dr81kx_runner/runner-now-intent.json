@@ -1,0 +1,426 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Runner | Start Finishing with AI Workflow Automation",
+    "description": "Stop asking. Start finishing. Runner connects Gmail, Calendar, Drive, Slack, and local files so you can prep meetings, draft follow-through, and get work done.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "faq",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 60
+        },
+        "buttonCount": 3,
+        "cardCount": 6,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Product\nSecurity\nPricing\nUsecases\nFAQ\nGuides\nChangelog\nAbout\nGet started"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 384.5,
+          "y": 22,
+          "w": 511,
+          "h": 16
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Product\nSecurity\nPricing\nUsecases\nFAQ\nGuides\nChangelog\nAbout"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "steps",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "The AI app that saves\nyou 14+ hours a week",
+        "bounds": {
+          "x": 0,
+          "y": -74,
+          "w": 1280,
+          "h": 9585.78125
+        },
+        "buttonCount": 20,
+        "cardCount": 296,
+        "slots": {
+          "heading": "The AI app that saves\nyou 14+ hours a week",
+          "subheadings": [
+            "Talk to, monitor, and automate the apps \n you use everyday",
+            "Today",
+            "Buy back your time with these popular workflows",
+            "Track open loops"
+          ],
+          "ctaCount": 20
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "The AI app that saves\nyou 14+ hours a week",
+        "bounds": {
+          "x": 0,
+          "y": -74,
+          "w": 1280,
+          "h": 330.390625
+        },
+        "buttonCount": 1,
+        "cardCount": 6,
+        "slots": {
+          "heading": "The AI app that saves\nyou 14+ hours a week",
+          "subheadings": [
+            "Talk to, monitor, and automate the apps \n you use everyday"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "steps",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "Today",
+        "bounds": {
+          "x": 0,
+          "y": 256.390625,
+          "w": 1280,
+          "h": 900
+        },
+        "buttonCount": 14,
+        "cardCount": 43,
+        "slots": {
+          "heading": "Today",
+          "ctaCount": 14
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Buy back your time with these popular workflows",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 24,
+        "slots": {
+          "heading": "Buy back your time with these popular workflows",
+          "subheadings": [
+            "Track open loops",
+            "Run my outreach",
+            "Prep & follow up",
+            "Clear every inbox"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "You talk, Runner runs",
+        "bounds": {
+          "x": 0,
+          "y": 1156.390625,
+          "w": 1280,
+          "h": 1050.90625
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "You talk, Runner runs",
+          "subheadings": [
+            "Runner does the work",
+            "One app, all your tools",
+            "Runner remembers",
+            "Browser automation"
+          ],
+          "lede": "You talk, Runner runs\n01\nRunner does the work"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Buy back your time with these popular workflows",
+        "bounds": {
+          "x": 0,
+          "y": 2247.296875,
+          "w": 1280,
+          "h": 1026.96875
+        },
+        "buttonCount": 0,
+        "cardCount": 42,
+        "slots": {
+          "heading": "Buy back your time with these popular workflows",
+          "subheadings": [
+            "Morning briefing",
+            "Founder intro double opt-in",
+            "Draft a memo from Slack, Notes, and Docs",
+            "Gmail + Calendar + Drive follow-through"
+          ],
+          "lede": "WORKFLOWS"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "What makes Runner different?",
+        "bounds": {
+          "x": 0,
+          "y": 3274.265625,
+          "w": 1280,
+          "h": 1961.40625
+        },
+        "buttonCount": 0,
+        "cardCount": 76,
+        "slots": {
+          "heading": "What makes Runner different?",
+          "subheadings": [
+            "Show me every open loop across work and life",
+            "I am trying to find a place to do my next company offsite",
+            "Can you book a meeting for me and Sally to review marketing?",
+            "Every time a lead fills out our contact form, I want to make sure we follow up fast"
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Your data is kept safe",
+        "bounds": {
+          "x": 0,
+          "y": 5235.671875,
+          "w": 1280,
+          "h": 617.78125
+        },
+        "buttonCount": 0,
+        "cardCount": 5,
+        "slots": {
+          "heading": "Your data is kept safe",
+          "lede": "and of course...\nYour data is kept safe"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Connects to the apps you already use",
+        "bounds": {
+          "x": 0,
+          "y": 5853.453125,
+          "w": 1280,
+          "h": 557.390625
+        },
+        "buttonCount": 0,
+        "cardCount": 48,
+        "slots": {
+          "heading": "Connects to the apps you already use"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "You’re in good company with Runner",
+        "bounds": {
+          "x": 0,
+          "y": 6490.84375,
+          "w": 1280,
+          "h": 1293.296875
+        },
+        "buttonCount": 0,
+        "cardCount": 16,
+        "slots": {
+          "heading": "You’re in good company with Runner",
+          "subheadings": [
+            "Christina",
+            "Mike",
+            "Laura",
+            "Mark"
+          ],
+          "lede": "You’re in good company with Runner\nChristina\nSr. Vice President"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Pricing",
+        "bounds": {
+          "x": 0,
+          "y": 7784.140625,
+          "w": 1280,
+          "h": 818.90625
+        },
+        "buttonCount": 0,
+        "cardCount": 23,
+        "slots": {
+          "heading": "Pricing",
+          "subheadings": [
+            "Standard",
+            "Pro",
+            "Ultra",
+            "Teams & Enterprise\n\nDeploy Runner for your team. Dedicated AI Workspace. Custom onboarding and workshop to add AI to your team's daily workflow. 95% of teams on Runner uses AI daily in their workflow within 3 months."
+          ],
+          "lede": "Pricing\nStandard"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "faq",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "FAQ",
+        "bounds": {
+          "x": 30,
+          "y": 8605.046875,
+          "w": 1220,
+          "h": 906.734375
+        },
+        "buttonCount": 5,
+        "cardCount": 6,
+        "slots": {
+          "heading": "FAQ",
+          "subheadings": [
+            "What is Runner?",
+            "Which apps and tools does Runner work with?",
+            "Does Runner run on my computer? Which operating systems are supported?",
+            "How do I stay in control of what Runner does on my behalf?"
+          ],
+          "ctaCount": 5
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 14,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Use AI to buy back your time",
+        "bounds": {
+          "x": 0,
+          "y": 9511.78125,
+          "w": 1280,
+          "h": 1292.859375
+        },
+        "buttonCount": 2,
+        "cardCount": 33,
+        "slots": {
+          "heading": "Use AI to buy back your time",
+          "ctaCount": 2,
+          "lede": "GET STARTED TODAY FOR FREE AND GET MORE DONE FASTER."
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "faq": 2,
+      "nav": 1,
+      "steps": 2,
+      "cta": 1,
+      "content": 4,
+      "testimonial": 2,
+      "comparison": 1,
+      "pricing-table": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "steps",
+      "cta",
+      "faq",
+      "content",
+      "nav",
+      "steps",
+      "content",
+      "testimonial",
+      "comparison",
+      "content",
+      "content",
+      "testimonial",
+      "pricing-table",
+      "faq",
+      "footer"
+    ]
+  }
+}

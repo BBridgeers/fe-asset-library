@@ -1,0 +1,15 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #181f1f, #ffffff, #000000, #374151, #d1d5db.
+Typography: [object Object], [object Object], [object Object], [object Object].
+Corner radius vocabulary: 4, 40, 54, 64, 9999.
+Shadow vocabulary: (none).
+Use: Use plain Tailwind CSS without a component library.
+Page structure:
+- logo-wall
+- pricing-table — heading: "Never be the same again"
+- logo-wall
+- pricing-table — heading: "Wise"
+- footer — heading: "From the edge to your inbox"
+- cta — heading: "From the edge to your inbox"
+- footer

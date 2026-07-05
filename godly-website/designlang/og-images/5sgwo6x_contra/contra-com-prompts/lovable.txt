@@ -1,0 +1,10 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #14171f, #ffffff, #677084, #373f51, #000000.
+Typography: [object Object], [object Object], [object Object].
+Corner radius vocabulary: 2, 8, 12, 16, 20, 24.
+Shadow vocabulary: rgba(74, 82, 100, 0.498) 0px 0px 0px 0px | rgba(228, 232, 247, 0) 0px 0px 0px 0px | rgba(0, 0, 0, 0.2) 0px 0px 0.594px 0px inset, rgba(0, 0, 0, 0.3) 0px 0px 1.314px 0px inset, rgba(0, 0, 0, 0.15) 0px 0px 2.16px 0px inset.
+Page structure:
+- pricing — heading: "Get more creative"
+- hero — heading: "Verified studios"
+- footer — heading: "FOR INDEPENDENTS"

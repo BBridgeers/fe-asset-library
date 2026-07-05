@@ -1,0 +1,124 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "search",
+      "count": 10
+    },
+    {
+      "value": "sign",
+      "count": 4
+    },
+    {
+      "value": "subscribe",
+      "count": 4
+    },
+    {
+      "value": "log",
+      "count": 3
+    },
+    {
+      "value": "learn",
+      "count": 3
+    },
+    {
+      "value": "create",
+      "count": 3
+    },
+    {
+      "value": "samba",
+      "count": 2
+    },
+    {
+      "value": "noir",
+      "count": 2
+    },
+    {
+      "value": "psychological",
+      "count": 2
+    },
+    {
+      "value": "giallo",
+      "count": 2
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "search ⌘/",
+      "count": 10
+    },
+    {
+      "value": "subscribe",
+      "count": 4
+    },
+    {
+      "value": "learn about pricing",
+      "count": 3
+    },
+    {
+      "value": "create a magic board",
+      "count": 3
+    },
+    {
+      "value": "samba",
+      "count": 2
+    },
+    {
+      "value": "noir",
+      "count": 2
+    },
+    {
+      "value": "psychological",
+      "count": 2
+    },
+    {
+      "value": "giallo",
+      "count": 2
+    },
+    {
+      "value": "sci-fi",
+      "count": 2
+    },
+    {
+      "value": "log-in",
+      "count": 2
+    },
+    {
+      "value": "sign-up",
+      "count": 2
+    },
+    {
+      "value": "do not sell or share my personal information",
+      "count": 1
+    },
+    {
+      "value": "cancel",
+      "count": 1
+    },
+    {
+      "value": "save my preferences",
+      "count": 1
+    },
+    {
+      "value": "log-in\nsign-up",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Flim",
+    "TRUSTED BY THE BRANDS SHAPING CULTURE",
+    "Find your influences",
+    "Search \n\nBeautifully.\n\n Create\nPurposefully.",
+    "Tools to Unlock Creativity.",
+    "Generate\n\n & Edit",
+    "Shape Ideas Together",
+    "Save \n\nCollaborate\n\n & Share"
+  ],
+  "stats": {
+    "buttons": 40,
+    "headings": 8
+  }
+}

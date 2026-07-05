@@ -1,0 +1,31 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #eeeff1
+  #232529
+  #ffffff
+  #75777c
+  #242629
+  #030303
+  #5c5e63
+  #407ff2
+  #b8d0ff
+  #e5eeff
+  #ddf9e4
+  #c7f4d3
+  #d6e5ff
+  #9fa1a7
+FONTS: [object Object], [object Object]
+SPACING: 1, 19, 24, 28, 32, 36, 48, 60
+RADIUS: 4, 7, 10, 13, 16
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 29, 31, 0.1) 0px 0px 0px 1px, rgba(28, 29, 31, 0.05) 0px 1px 2px 0px, rgba(28, 29, 31, 0.02) 0px 2px 4px -1px, rgba(28, 29, 31, 0.03) 0px 4px 8px -2px, rgba(28, 29, 31, 0.04) 0px 8px 16px -4px, rgba(28, 29, 31, 0.05) 0px 16px 32px -8px, rgba(28, 29, 31, 0.06) 0px 32px 64px -8px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 40, 64, 0.06) 0px 2px 6px 0px, rgba(28, 40, 64, 0.08) 0px 6px 20px -2px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 40, 64, 0.18) 0px 0px 2px 0px, rgba(0, 0, 0, 0.04) 0px 1px 3px 0px
+MATERIAL LANGUAGE: flat
+VOICE: Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+LIBRARY: Use plain Tailwind CSS without a component library.
+SECTIONS (in order):
+- logo-wall
+- pricing-table — heading: "The revenue platform engineered for scale."
+- testimonial
+- bento — heading: "[01]
+POWERFUL PLATFORM"
+- footer — heading: "Platform"
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

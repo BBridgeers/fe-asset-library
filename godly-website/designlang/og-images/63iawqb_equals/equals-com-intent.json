@@ -1,0 +1,144 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Trusted AI analytics | Equals",
+    "description": "AI for the numbers that can't be wrong. Build expert workbooks, trust every answer, and deploy them across your company.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 52
+        },
+        "buttonCount": 3,
+        "cardCount": 29,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Use cases"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 52
+        },
+        "buttonCount": 3,
+        "cardCount": 29,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Use cases"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "steps",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "AI for the numbers\nthat can’t be wrong.",
+        "bounds": {
+          "x": 0,
+          "y": -8074,
+          "w": 1280,
+          "h": 8245.78125
+        },
+        "buttonCount": 6,
+        "cardCount": 31,
+        "slots": {
+          "heading": "AI for the numbers\nthat can’t be wrong.",
+          "subheadings": [
+            "A single source of truth for the entire team.\nSame question? Same answer.",
+            "Understand your pipeline, ARR, engagement, and more.\nBuild once, iterate for years.",
+            "Wire your numbers into how your company operates.\nA system, not an artifact.",
+            "Equals syncs your team’s tools to a managed warehouse.\nNo data stack or team required."
+          ],
+          "ctaCount": 6
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 171.78125,
+          "w": 1280,
+          "h": 753.1875
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "GUIDES"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "comparison": 1,
+      "nav": 1,
+      "steps": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "steps",
+      "comparison",
+      "nav",
+      "footer"
+    ]
+  }
+}

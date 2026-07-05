@@ -1,0 +1,82 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #f5d90a;
+  --color-secondary: #0091ff;
+  --color-accent: #fbe32d;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #eeeeec;
+  --color-neutral-200: #b5b3ad;
+  --color-neutral-300: #a0a0a0;
+  --color-neutral-400: #505050;
+  --color-neutral-500: #0f0f0f;
+  --color-neutral-600: #282828;
+  --color-neutral-700: #7c7b74;
+  --color-neutral-800: #191918;
+  --color-neutral-900: #3a3a3a;
+
+  /* Colors — Backgrounds */
+  --color-bg: #0f0f0f;
+  --color-bg-1: #111110;
+  --color-bg-2: #191918;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #0000ee;
+  --color-text-2: #f5d90a;
+  --color-text-3: #6f6d66;
+  --color-text-4: #b5b3ad;
+
+  /* Typography — Families */
+  --font-body: 'Geist Mono', sans-serif;
+  --font-body: 'Geist Regular', sans-serif;
+  --font-font-2: 'Geist', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-font-4: 'Geist Medium', sans-serif;
+  --font-body: 'Kode Mono', sans-serif;
+  --font-body: 'Arial', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-56: 56px;
+  --font-size-40: 40px;
+  --font-size-32: 32px;
+  --font-size-24: 24px;
+  --font-size-22: 22px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-12: 12px;
+
+  /* Spacing */
+  --spacing-3: 3px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --spacing-128: 128px;
+
+  /* Border Radius */
+  --radius-xs: 1px;
+  --radius-sm: 4px;
+  --radius-lg: 12px;
+  --radius-lg: 16px;
+  --radius-full: 100px;
+  --radius-full: 1000px;
+  --radius-full: 5556px;
+  --radius-full: 10000px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(76, 196, 138, 0.12) 0px 0px 0px 0px, rgb(76, 196, 138) 0px 0px 0px 0px;
+
+  /* Original Site Variables */
+  /* — other — */
+  --one-if-corner-shape-supported: 1;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

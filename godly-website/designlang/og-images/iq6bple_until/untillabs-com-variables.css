@@ -1,0 +1,267 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #6c853b;
+  --color-secondary: #ede5d6;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #121212;
+  --color-neutral-100: #f7f3ec;
+  --color-neutral-200: #000000;
+  --color-neutral-300: #ffffff;
+  --color-neutral-400: #bebebe;
+
+  /* Colors — Backgrounds */
+  --color-bg: #f7f3ec;
+  --color-bg-1: #ffffff;
+  --color-bg-2: #121212;
+  --color-bg-3: #121c0f;
+  --color-bg-4: #ede5d6;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #121212;
+  --color-text-2: #f7f3ec;
+  --color-text-3: #6c853b;
+  --color-text-4: #bebebe;
+
+  /* Typography — Families */
+  --font-sans: 'neueHaasText', sans-serif;
+  --font-heading: 'neueHaasDisplay', sans-serif;
+  --font-body: 'Geist Mono', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-66.88: 66.88px;
+  --font-size-56: 56px;
+  --font-size-54.08: 54.08px;
+  --font-size-37.44: 37.44px;
+  --font-size-32: 32px;
+  --font-size-24: 24px;
+  --font-size-20: 20px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-13.76: 13.76px;
+  --font-size-12: 12px;
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-80: 80px;
+  --spacing-96: 96px;
+  --spacing-122: 122px;
+  --spacing-226: 226px;
+  --spacing-371: 371px;
+
+  /* Border Radius */
+  --radius-md: 6px;
+  --radius-xl: 18px;
+  --radius-xl: 24px;
+  --radius-full: 32px;
+  --radius-full: 50px;
+  --radius-full: 64px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.1) 0px -1px 2px 0px inset, rgba(255, 255, 255, 0.1) 0px 1px 2px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 2px 0px, rgba(0, 0, 0, 0.05) 0px 3px 17px 0px;
+  --shadow-xs: rgba(255, 255, 255, 0.1) 0px 0.887px 1.773px 0px inset, rgba(255, 255, 255, 0.1) 0px -0.887px 1.773px 0px inset;
+  --shadow-xl: rgba(0, 0, 0, 0.043) 0px 7.5px 30px 0px, rgba(255, 255, 255, 0.3) 0px 1px 1px 0px inset;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --leva-colors-highlight3: #fefefe;
+  --tw-ring-shadow: 0 0 #0000;
+  --leva-borderWidths-active: 1px;
+  --color-orange-dark: #a32506;
+  --color-blue-dark: #183b71;
+  --leva-colors-elevation2: #181c20;
+  --tw-inset-ring-shadow: 0 0 #0000;
+  --color-yellow-light: #f4e099;
+  --color-gray-300: lab(85.1236% -.612259 -3.7138);
+  --leva-colors-accent2: #007bff;
+  --color-gray-500: lab(47.7841% -.393182 -10.0268);
+  --color-gray-50: lab(98.2596% -.247031 -.706708);
+  --color-orange: #cb350f;
+  --tw-ring-offset-color: #fff;
+  --color-white: #fff;
+  --color-green-dark: #293423;
+  --leva-borderWidths-hover: 1px;
+  --leva-colors-highlight1: #535760;
+  --color-background: #f7f3ec;
+  --tw-ring-offset-width: 0px;
+  --leva-colors-toolTipBackground: #fefefe;
+  --color-orange-light: #ff6a44;
+  --leva-colors-toolTipText: #181c20;
+  --color-green: #465724;
+  --color-light-grey: #bebebe;
+  --color-blue: #5880bd;
+  --color-blue-light: #abc1e3;
+  --color-pink-light: #f2c2e6;
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --leva-colors-elevation1: #292d39;
+  --leva-colors-folderTextColor: #fefefe;
+  --leva-colors-accent1: #0066dc;
+  --color-off-white: #f7f3ec;
+  --color-pink-dark: #a55592;
+  --leva-colors-folderWidgetColor: #8c92a4;
+  --color-yellow: #f2d159;
+  --leva-colors-highlight2: #8c92a4;
+  --leva-sizes-colorPickerWidth: 160px;
+  --color-dark-grey: #1f1f1f;
+  --color-gray-600: lab(35.6337% -1.58697 -10.8425);
+  --color-blue-600: lab(44.0605% 29.0279 -86.0352);
+  --leva-colors-elevation3: #373c4b;
+  --tw-border-style: solid;
+  --color-red-600: lab(48.4493% 77.4328 61.5452);
+  --color-gray-200: lab(91.6229% -.159115 -2.26791);
+  --color-yellow-dark: #b29733;
+  --leva-borderWidths-root: 0px;
+  --color-black: #000;
+  --leva-borderWidths-focus: 1px;
+  --leva-colors-vivid1: #ffcc00;
+  --leva-colors-accent3: #3c93ff;
+  --leva-sizes-colorPickerHeight: 100px;
+  --color-green-light: #6c853b;
+  --leva-borderWidths-input: 1px;
+  --color-pink: #cf9cc3;
+  --leva-borderWidths-folder: 1px;
+  --color-off-black: #121212;
+  /* — spacing — */
+  --leva-sizes-checkboxSize: 16px;
+  --leva-sizes-joystickHeight: 100px;
+  --leva-space-colGap: 7px;
+  --leva-sizes-rootWidth: 280px;
+  --leva-sizes-joystickWidth: 100px;
+  --tw-space-x-reverse: 0;
+  --leva-space-sm: 6px;
+  --leva-sizes-imagePreviewWidth: 160px;
+  --leva-sizes-monitorHeight: 60px;
+  --leva-space-xs: 3px;
+  --leva-sizes-controlWidth: 160px;
+  --leva-sizes-imagePreviewHeight: 100px;
+  --leva-fontSizes-root: 11px;
+  --leva-space-md: 10px;
+  --spacing: .25rem;
+  --leva-sizes-scrubberWidth: 8px;
+  --leva-sizes-folderTitleHeight: 20px;
+  --leva-sizes-titleBarHeight: 39px;
+  --leva-sizes-scrubberHeight: 16px;
+  --leva-sizes-rowHeight: 24px;
+  --leva-fontSizes-toolTip: 11px;
+  --tw-space-y-reverse: 0;
+  --leva-space-rowGap: 7px;
+  --leva-sizes-numberInputMinWidth: 38px;
+  /* — typography — */
+  --text-d1-value: clamp(6rem,5.2rem + 3.4vw,8.75rem);
+  --text-d2-value: clamp(4.5rem,3.9rem + 2.1vw,6rem);
+  --text-h1-value: clamp(3.5rem,2.9rem + 1.6vw,4.5rem);
+  --text-h2-value: clamp(2.5rem,2.1rem + 1.6vw,3.5rem);
+  --text-h3-value: clamp(2rem,1.7rem + .8vw,2.5rem);
+  --text-h4-value: clamp(1.5rem,1.2rem + 1.3vw,2rem);
+  --text-h5-value: clamp(1.25rem,1.1rem + .6vw,1.5rem);
+  --text-h6-value: clamp(1rem,.9rem + .4vw,1.25rem);
+  --text-p-value: 1rem;
+  --text-p-small-value: .875rem;
+  --text-small-value: clamp(.75rem,.7rem + .2vw,.875rem);
+  --text-smaller-value: .75rem;
+  --tracking-tight: -.025em;
+  --leva-fontWeights-folder: normal;
+  --text-2xl: 1.5rem;
+  --text-lg: 1.125rem;
+  --current-text: #121212;
+  --leading-normal: 1.5;
+  --text-base--line-height: calc(1.5/1);
+  --tracking-wider: .05em;
+  --font-mono: ;
+  --leva-fontWeights-button: normal;
+  --text-lg--line-height: calc(1.75/1.125);
+  --font-weight-bold: 700;
+  --default-font-family: ;
+  --text-xs--line-height: calc(1/.75);
+  --leva-fontWeights-label: normal;
+  --text-xl: 1.25rem;
+  --leading-relaxed: 1.625;
+  --text-2xl--line-height: calc(2/1.5);
+  --leva-fonts-mono: ui-monospace, SFMono-Regular, Menlo, 'Roboto Mono', monospace;
+  --tracking-wide: .025em;
+  --text-xl--line-height: calc(1.75/1.25);
+  --font-weight-semibold: 600;
+  --text-sm: .875rem;
+  --tracking-normal: 0em;
+  --text-sm--line-height: calc(1.25/.875);
+  --text-xs: .75rem;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-display: ;
+  --leva-fonts-sans: system-ui, sans-serif;
+  --tw-text-shadow-alpha: 100%;
+  --text-base: 1rem;
+  --default-mono-font-family: ;
+  /* — shadows — */
+  --tw-inset-shadow-alpha: 100%;
+  --tw-drop-shadow-alpha: 100%;
+  --tw-inset-shadow: 0 0 #0000;
+  --tw-shadow-alpha: 100%;
+  --drop-shadow-2xl: 0 25px 25px #00000026;
+  --leva-shadows-level2: 0 4px 14px #00000033;
+  --leva-shadows-level1: 0 0 9px 0 #00000088;
+  --tw-shadow: 0 0 #0000;
+  /* — radii — */
+  --radius-4xl: 2rem;
+  --radius-sm: .25rem;
+  --radius-2xl: 1rem;
+  --radius-md: .375rem;
+  --radius-lg: .5rem;
+  --radius-3xl: 1.5rem;
+  --radius-xl: .75rem;
+  /* — other — */
+  --aspect-video: 16/9;
+  --tw-animation-delay: 0s;
+  --ease-in: cubic-bezier(.4,0,1,1);
+  --tw-animation-direction: normal;
+  --tw-enter-scale: 1;
+  --tw-gradient-from: rgba(0, 0, 0, 0);
+  --tw-gradient-to: rgba(0, 0, 0, 0);
+  --tw-exit-rotate: 0;
+  --tw-scale-z: 1;
+  --blur-2xl: 40px;
+  --tw-exit-translate-y: 0;
+  --tw-gradient-via-position: 50%;
+  --ease-until: cubic-bezier(.4,.25,.2,1);
+  --tw-gradient-to-position: 100%;
+  --default-transition-duration: .15s;
+  --tw-gradient-from-position: 0%;
+  --ease-in-out: cubic-bezier(.4,0,.2,1);
+  --leva-radii-sm: 3px;
+  --leva-radii-lg: 10px;
+  --default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+  --tw-animation-iteration-count: 1;
+  --tw-exit-opacity: 1;
+  --tw-animation-fill-mode: none;
+  --tw-exit-blur: 0;
+  --tw-translate-z: 0;
+  --tw-gradient-via: rgba(0, 0, 0, 0);
+  --tw-scale-y: 1;
+  --leva-radii-xs: 2px;
+  --tw-exit-translate-x: 0;
+  --tw-translate-y: 0;
+  --blur-xs: 4px;
+  --ease-out: cubic-bezier(0,0,.2,1);
+  --animate-spin: spin 1s linear infinite;
+  --container-4xl: 56rem;
+  --tw-enter-translate-x: 0;
+  --duration-until: .382s;
+  --tw-content: "";
+  --current-background: #f7f3ec;
+  --container-2xl: 42rem;
+  --tw-exit-scale: 1;
+  --tw-translate-x: 0;
+  --tw-enter-rotate: 0;
+  --tw-scale-x: 1;
+  --tw-enter-translate-y: 0;
+  --tw-enter-blur: 0;
+  --tw-enter-opacity: 1;
+  --blur-sm: 8px;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

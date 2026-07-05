@@ -1,0 +1,508 @@
+{
+  "pageIntent": {
+    "type": "pricing",
+    "confidence": 0.42,
+    "path": "/",
+    "title": "Chutes | Serverless AI Compute",
+    "description": "Deploy, run and scale any AI model in seconds. Try directly through our platform, or use our easy-to-use API in seconds.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "pricing",
+        "weight": 0.6,
+        "detail": "currency+card-grid"
+      },
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "landing",
+        "score": 0.45
+      },
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 64
+        },
+        "buttonCount": 3,
+        "cardCount": 13,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Chutes\nProduct\nResources\nCompany\nPricing\nSearch\nCtrl\nK\nSign In"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 64
+        },
+        "buttonCount": 3,
+        "cardCount": 13,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Chutes\nProduct\nResources\nCompany\nPricing\nSearch\nCtrl\nK\nSign In"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Breakthrough Serverless Compute for AI, at Scale.",
+        "bounds": {
+          "x": 0,
+          "y": -1397,
+          "w": 1280,
+          "h": 7687.140625
+        },
+        "buttonCount": 9,
+        "cardCount": 175,
+        "slots": {
+          "heading": "Breakthrough Serverless Compute for AI, at Scale.",
+          "subheadings": [
+            "SOTA Open-Source LLMs, Available here first.",
+            "There's a Chute for Everything",
+            "Sam3",
+            "Z image turbo"
+          ],
+          "ctaCount": 9,
+          "lede": "Chutes Chat\nBreakthrough Serverless Compute for AI, at Scale."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Breakthrough Serverless Compute for AI, at Scale.",
+        "bounds": {
+          "x": 0,
+          "y": -1397,
+          "w": 1280,
+          "h": 705.59375
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Breakthrough Serverless Compute for AI, at Scale.",
+          "lede": "Chutes Chat\nBreakthrough Serverless Compute for AI, at Scale."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -691.40625,
+          "w": 1280,
+          "h": 480
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -211.40625,
+          "w": 1280,
+          "h": 114
+        },
+        "buttonCount": 0,
+        "cardCount": 11,
+        "slots": {
+          "lede": "OPENROUTER\nKILO\nFETCHAI\nPHALA\nPAX HISTORIA"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "SOTA Open-Source LLMs, Available here first.",
+        "bounds": {
+          "x": 0,
+          "y": -97.40625,
+          "w": 1280,
+          "h": 676
+        },
+        "buttonCount": 1,
+        "cardCount": 18,
+        "slots": {
+          "heading": "SOTA Open-Source LLMs, Available here first.",
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "There's a Chute for Everything",
+        "bounds": {
+          "x": 0,
+          "y": 578.59375,
+          "w": 1280,
+          "h": 1315.71875
+        },
+        "buttonCount": 4,
+        "cardCount": 47,
+        "slots": {
+          "heading": "There's a Chute for Everything",
+          "subheadings": [
+            "Sam3",
+            "Z image turbo",
+            "Imageclassic",
+            "Qwen Image Edit 2511"
+          ],
+          "ctaCount": 4
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Made for hyperscaling AI powered products",
+        "bounds": {
+          "x": 0,
+          "y": 1894.3125,
+          "w": 1280,
+          "h": 796.265625
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "heading": "Made for hyperscaling AI powered products",
+          "subheadings": [
+            "Purpose-built for AI Developers",
+            "Designed to be flexible, but fast",
+            "Decentralized, Open-source Infrastructure"
+          ],
+          "lede": "CHUTES SERVERLESS COMPUTE\nMade for hyperscaling AI powered products"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "AI capabilities on Chutes",
+        "bounds": {
+          "x": 0,
+          "y": 2690.578125,
+          "w": 1280,
+          "h": 232
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "AI capabilities on Chutes",
+          "subheadings": [
+            "AI Model Inference",
+            "TEE/Secure Compute",
+            "Consumer Apps"
+          ],
+          "lede": "AI capabilities on Chutes\nAI Model Inference"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Model types on Chutes",
+        "bounds": {
+          "x": 0,
+          "y": 2922.578125,
+          "w": 1280,
+          "h": 301
+        },
+        "buttonCount": 0,
+        "cardCount": 3,
+        "slots": {
+          "heading": "Model types on Chutes",
+          "subheadings": [
+            "Embedding Models",
+            "Content Moderation",
+            "Your Model"
+          ],
+          "lede": "Model types on Chutes\nEmbedding Models"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Pricing",
+        "bounds": {
+          "x": 0,
+          "y": 3223.578125,
+          "w": 1280,
+          "h": 853
+        },
+        "buttonCount": 2,
+        "cardCount": 17,
+        "slots": {
+          "heading": "Pricing",
+          "subheadings": [
+            "Plus",
+            "Pro",
+            "Enterprise"
+          ],
+          "ctaCount": 2
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Top Models Available Always On, Ready to Scale.",
+        "bounds": {
+          "x": 0,
+          "y": 4076.578125,
+          "w": 1280,
+          "h": 1883.5625
+        },
+        "buttonCount": 2,
+        "cardCount": 62,
+        "slots": {
+          "heading": "Top Models Available Always On, Ready to Scale.",
+          "subheadings": [
+            "Qwen3 32B",
+            "Qwen3.6 27B",
+            "Gemma 4 31B turbo",
+            "GLM 5.1"
+          ],
+          "ctaCount": 2,
+          "lede": "CHUTES EXPLORE\nTop Models Available Always On, Ready to Scale."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "AI Compute for Everyone.",
+        "bounds": {
+          "x": 0,
+          "y": 5960.140625,
+          "w": 1280,
+          "h": 330
+        },
+        "buttonCount": 0,
+        "cardCount": 3,
+        "slots": {
+          "heading": "AI Compute for Everyone.",
+          "lede": "AI Compute for Everyone.\nTalk to sales\nGet started"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Features",
+        "bounds": {
+          "x": 0,
+          "y": 6290.140625,
+          "w": 1280,
+          "h": 533.15625
+        },
+        "buttonCount": 0,
+        "cardCount": 54,
+        "slots": {
+          "heading": "Features",
+          "subheadings": [
+            "Product",
+            "Company",
+            "Legal",
+            "Connect"
+          ],
+          "lede": "Features\nChutes Search\nChutes Chat\nfictio\nAPI\nModels\nDocumentation\nProduct\nPricing\nCustom Chutes\nIntegrations\nAgents\nOpenClaw\nTEE\nStatus\nCompany\nTeam\nSales\nLegal\nPrivacy\nTerms\nDPA\nLegal contact\nReport vulnerability\nConnect\nGet support\nContact us\nCommunity\nX (Twitter)\nGitHub\nDiscord"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 192,
+          "y": 586,
+          "w": 896,
+          "h": 190
+        },
+        "buttonCount": 2,
+        "cardCount": 1,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "COOKIE PREFERENCES"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 16,
+        "tag": "aside",
+        "role": "sidebar",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Hey there!",
+        "bounds": {
+          "x": 0,
+          "y": 6823.296875,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 5,
+        "cardCount": 10,
+        "slots": {
+          "heading": "Hey there!",
+          "subheadings": [
+            "Knowledge Base",
+            "Most Read Articles"
+          ],
+          "ctaCount": 5,
+          "lede": "Welcome to Chutes Site\nHey there!"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Hey there!",
+        "bounds": {
+          "x": 1260,
+          "y": 700,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 2,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Hey there!",
+          "ctaCount": 2,
+          "lede": "Welcome to Chutes Site\nHey there!"
+        },
+        "needsSmart": true
+      }
+    ],
+    "counts": {
+      "nav": 3,
+      "pricing-table": 5,
+      "content": 4,
+      "testimonial": 2,
+      "cta": 2,
+      "footer": 1,
+      "sidebar": 1
+    },
+    "readingOrder": [
+      "pricing-table",
+      "pricing-table",
+      "content",
+      "content",
+      "testimonial",
+      "nav",
+      "nav",
+      "pricing-table",
+      "testimonial",
+      "nav",
+      "cta",
+      "content",
+      "content",
+      "pricing-table",
+      "pricing-table",
+      "cta",
+      "footer",
+      "sidebar"
+    ]
+  }
+}

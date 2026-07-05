@@ -1,0 +1,126 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "nzero",
+      "count": 9
+    },
+    {
+      "value": "c",
+      "count": 9
+    },
+    {
+      "value": "jitter",
+      "count": 9
+    },
+    {
+      "value": "opal",
+      "count": 9
+    },
+    {
+      "value": "learn",
+      "count": 9
+    },
+    {
+      "value": "kikk",
+      "count": 9
+    },
+    {
+      "value": "fix",
+      "count": 9
+    },
+    {
+      "value": "foam",
+      "count": 9
+    },
+    {
+      "value": "motto",
+      "count": 9
+    },
+    {
+      "value": "atid",
+      "count": 9
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "nzero\n../2023",
+      "count": 9
+    },
+    {
+      "value": "c2mtl\n../2023",
+      "count": 9
+    },
+    {
+      "value": "jitter\n../2025",
+      "count": 9
+    },
+    {
+      "value": "opal tadpole\n../2024",
+      "count": 9
+    },
+    {
+      "value": "metamask learn\n../2023",
+      "count": 9
+    },
+    {
+      "value": "kikk festival 2022\n../2022",
+      "count": 9
+    },
+    {
+      "value": "fix\n../2022",
+      "count": 9
+    },
+    {
+      "value": "foam talent\n../2021",
+      "count": 9
+    },
+    {
+      "value": "motto\n../2023",
+      "count": 9
+    },
+    {
+      "value": "atid\n../2021",
+      "count": 9
+    },
+    {
+      "value": "dayos\n../2024",
+      "count": 9
+    },
+    {
+      "value": "due\n../2023",
+      "count": 9
+    },
+    {
+      "value": "vestwell\n../2025",
+      "count": 9
+    },
+    {
+      "value": "sturdy\n../2023",
+      "count": 9
+    },
+    {
+      "value": "../",
+      "count": 2
+    }
+  ],
+  "sampleHeadings": [
+    "ABOUT",
+    "SERVICES",
+    "FRONTEND DEVELOPMENT",
+    "BACKEND DEVELOPMENT",
+    "MOTION & INTERACTIONS",
+    "ABOUT",
+    "SERVICES",
+    "FRONTEND DEVELOPMENT",
+    "BACKEND DEVELOPMENT",
+    "MOTION & INTERACTIONS"
+  ],
+  "stats": {
+    "buttons": 129,
+    "headings": 14
+  }
+}

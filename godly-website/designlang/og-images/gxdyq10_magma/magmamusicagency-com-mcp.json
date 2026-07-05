@@ -1,0 +1,911 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 1226,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#a6a6a6",
+        "rgb": {
+          "r": 166,
+          "g": 166,
+          "b": 166,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 65
+        },
+        "count": 106,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#505050",
+        "rgb": {
+          "r": 80,
+          "g": 80,
+          "b": 80,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 31
+        },
+        "count": 13,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 96.671875
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 8,
+      "className": "site-container | flex px-20 component site-header"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 902,
+        "y": 29.328125,
+        "w": 358,
+        "h": 34
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "desktop-navigation"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "mobile-navigation"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -5050,
+        "w": 1280,
+        "h": 5588.59375
+      },
+      "heading": "SERVICES",
+      "buttonCount": 14,
+      "cardCount": 25,
+      "className": "pt-120 lg:pt-150"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -5050,
+        "w": 1280,
+        "h": 795.25
+      },
+      "heading": "SERVICES",
+      "buttonCount": 2,
+      "cardCount": 3,
+      "className": "site-container | flex px-20 work-card"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 453,
+        "y": -4271.14990234375,
+        "w": 186,
+        "h": 10
+      },
+      "heading": "SERVICES",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 645,
+        "y": -4271.14990234375,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "AGENCY",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 754.328125,
+        "y": -4271.14990234375,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "YEAR",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -4214.75,
+        "w": 1280,
+        "h": 795.25
+      },
+      "heading": "SERVICES",
+      "buttonCount": 2,
+      "cardCount": 2,
+      "className": "site-container | flex px-20 work-card"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 325,
+        "y": -3435.89990234375,
+        "w": 186,
+        "h": 10
+      },
+      "heading": "SERVICES",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 517,
+        "y": -3435.89990234375,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "AGENCY",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 626.328125,
+        "y": -3435.89990234375,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "YEAR",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -3379.5,
+        "w": 1280,
+        "h": 795.25
+      },
+      "heading": "SERVICES",
+      "buttonCount": 2,
+      "cardCount": 3,
+      "className": "site-container | flex px-20 work-card"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 248,
+        "y": -2600.64990234375,
+        "w": 186,
+        "h": 10
+      },
+      "heading": "SERVICES",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 440,
+        "y": -2600.64990234375,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "AGENCY",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 549.328125,
+        "y": -2600.64990234375,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "YEAR",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -2544.25,
+        "w": 1280,
+        "h": 795.25
+      },
+      "heading": "SERVICES",
+      "buttonCount": 2,
+      "cardCount": 3,
+      "className": "site-container | flex px-20 work-card"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 446,
+        "y": -1765.4000244140625,
+        "w": 186,
+        "h": 10
+      },
+      "heading": "SERVICES",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 638,
+        "y": -1765.4000244140625,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "AGENCY",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 747.328125,
+        "y": -1765.4000244140625,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "YEAR",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -1709,
+        "w": 1280,
+        "h": 795.25
+      },
+      "heading": "SERVICES",
+      "buttonCount": 2,
+      "cardCount": 2,
+      "className": "site-container | flex px-20 work-card"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 300,
+        "y": -930.1500244140625,
+        "w": 186,
+        "h": 10
+      },
+      "heading": "SERVICES",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 492,
+        "y": -930.1500244140625,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "AGENCY",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 601.328125,
+        "y": -930.1500244140625,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "YEAR",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -873.75,
+        "w": 1280,
+        "h": 626.171875
+      },
+      "heading": "SERVICES",
+      "buttonCount": 2,
+      "cardCount": 3,
+      "className": "site-container | flex px-20 work-card"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 306,
+        "y": -263.9781188964844,
+        "w": 186,
+        "h": 10
+      },
+      "heading": "SERVICES",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 498,
+        "y": -263.9781188964844,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "AGENCY",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 607.328125,
+        "y": -263.9781188964844,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "YEAR",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -207.578125,
+        "w": 1280,
+        "h": 626.171875
+      },
+      "heading": "SERVICES",
+      "buttonCount": 2,
+      "cardCount": 2,
+      "className": "site-container | flex px-20 work-card"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 237,
+        "y": 402.1937561035156,
+        "w": 186,
+        "h": 10
+      },
+      "heading": "SERVICES",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 429,
+        "y": 402.1937561035156,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "AGENCY",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 538.328125,
+        "y": 402.1937561035156,
+        "w": 103.328125,
+        "h": 10
+      },
+      "heading": "YEAR",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "info-block-header"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 538.59375,
+        "w": 1280,
+        "h": 261
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "site-container | flex px-20 component"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "card",
+      "structuralHash": "section>div",
+      "instanceCount": 7,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 20px 0px 20px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 7
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 14,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 14
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 3648,
+        "usedBytes": 1241,
+        "unusedBytes": 2407,
+        "unusedPercent": 66
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/Media.BMTj_crF.css",
+        "totalBytes": 718,
+        "usedBytes": 263,
+        "unusedBytes": 455,
+        "unusedPercent": 63
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 682,
+        "usedBytes": 315,
+        "unusedBytes": 367,
+        "unusedPercent": 54
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 178,
+        "usedBytes": 170,
+        "unusedBytes": 8,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://use.typekit.net/jjr7dug.css",
+        "totalBytes": 3530,
+        "usedBytes": 0,
+        "unusedBytes": 3530,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 1216,
+        "usedBytes": 463,
+        "unusedBytes": 753,
+        "unusedPercent": 62
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 88,
+        "usedBytes": 0,
+        "unusedBytes": 88,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 1227,
+        "usedBytes": 1065,
+        "unusedBytes": 162,
+        "unusedPercent": 13
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/WorkCardList.DsVEEi7f.css",
+        "totalBytes": 4945,
+        "usedBytes": 4536,
+        "unusedBytes": 409,
+        "unusedPercent": 8
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 1081,
+        "usedBytes": 960,
+        "unusedBytes": 121,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 4961,
+        "usedBytes": 4553,
+        "unusedBytes": 408,
+        "unusedPercent": 8
+      },
+      {
+        "url": "https://p.typekit.net/p.css?s=1&k=jjr7dug&ht=tk&f=12093.12096.51699.51703&a=233481299&app=typekit&e=css",
+        "totalBytes": 5,
+        "usedBytes": 0,
+        "unusedBytes": 5,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 1899,
+        "usedBytes": 1413,
+        "unusedBytes": 486,
+        "unusedPercent": 26
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 718,
+        "usedBytes": 263,
+        "unusedBytes": 455,
+        "unusedPercent": 63
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 207,
+        "usedBytes": 107,
+        "unusedBytes": 100,
+        "unusedPercent": 48
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 12499,
+        "usedBytes": 3324,
+        "unusedBytes": 9175,
+        "unusedPercent": 73
+      },
+      {
+        "url": "https://www.magmamusicagency.com/",
+        "totalBytes": 307,
+        "usedBytes": 240,
+        "unusedBytes": 67,
+        "unusedPercent": 22
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/Logo.CVo-oYRI.css",
+        "totalBytes": 208,
+        "usedBytes": 107,
+        "unusedBytes": 101,
+        "unusedPercent": 49
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/default.C5izF276.css",
+        "totalBytes": 1138,
+        "usedBytes": 463,
+        "unusedBytes": 675,
+        "unusedPercent": 59
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/Container.CWoSYk1z.css",
+        "totalBytes": 89,
+        "usedBytes": 0,
+        "unusedBytes": 89,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/Pill.BHLPO7We.css",
+        "totalBytes": 1228,
+        "usedBytes": 1065,
+        "unusedBytes": 163,
+        "unusedPercent": 13
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/SiteHeader.QmsTWua_.css",
+        "totalBytes": 1900,
+        "usedBytes": 1413,
+        "unusedBytes": 487,
+        "unusedPercent": 26
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/SiteFooter.BzRkHjSm.css",
+        "totalBytes": 1082,
+        "usedBytes": 960,
+        "unusedBytes": 122,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/Loader.BOBybYOB.css",
+        "totalBytes": 308,
+        "usedBytes": 240,
+        "unusedBytes": 68,
+        "unusedPercent": 22
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/MenuButton.DidTfnkR.css",
+        "totalBytes": 179,
+        "usedBytes": 170,
+        "unusedBytes": 9,
+        "unusedPercent": 5
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/Player.GSZ_N9Ap.css",
+        "totalBytes": 383,
+        "usedBytes": 382,
+        "unusedBytes": 1,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://www.magmamusicagency.com/_nuxt/Spacer.DGyUwlol.css",
+        "totalBytes": 683,
+        "usedBytes": 315,
+        "unusedBytes": 368,
+        "unusedPercent": 54
+      }
+    ],
+    "totalBytes": 45107,
+    "usedBytes": 24028,
+    "unusedBytes": 21079,
+    "unusedPercent": 47,
+    "importantCount": 2,
+    "duplicates": 225,
+    "vendorPrefixes": {
+      "webkit": 31,
+      "moz": 12,
+      "ms": 1,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        0,
+        6,
+        31
+      ],
+      "average": [
+        0,
+        1.47,
+        0.32
+      ],
+      "count": 459
+    },
+    "issues": [
+      "2 !important rules",
+      "225 duplicate declarations"
+    ]
+  }
+}

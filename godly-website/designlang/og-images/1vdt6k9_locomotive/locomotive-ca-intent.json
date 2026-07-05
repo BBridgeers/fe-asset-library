@@ -1,0 +1,223 @@
+{
+  "pageIntent": {
+    "type": "unknown",
+    "confidence": 0,
+    "path": "/en",
+    "title": "Locomotive | Montreal web agency",
+    "description": "Locomotive® offers a wide range of creative and strategic services for remarkable brands, companies and organizations. Over the 15 years, Locomotive® has become a go-to for meaningful, innovative, res",
+    "signals": [],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 1,
+        "cardCount": 9,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Locomotive®\nWork Agency Careers Store\nLet's talk"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 650,
+          "y": 14.40625,
+          "w": 386.65625,
+          "h": 31.1875
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "lede": "Work Agency Careers Store"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 5,
+        "slots": {},
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "main",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "🔶 Locomotive®\nDigital-first Design Agency🍺🔞",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 6217.0625
+        },
+        "buttonCount": 11,
+        "cardCount": 62,
+        "slots": {
+          "heading": "🔶 Locomotive®\nDigital-first Design Agency🍺🔞",
+          "subheadings": [
+            "Featured work",
+            "Lightship",
+            "Wolverine Worldwide",
+            "The Drake Hotel"
+          ],
+          "ctaCount": 11,
+          "lede": "🔶 Locomotive®\nDigital-first Design Agency🍺🔞\n©2008-2026"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Lightship",
+        "bounds": {
+          "x": 40,
+          "y": 1687.34375,
+          "w": 1200,
+          "h": 840.6875
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Lightship",
+          "subheadings": [
+            "Wolverine Worldwide",
+            "The Drake Hotel",
+            "Dulcedo",
+            "Scout Motors"
+          ],
+          "lede": "Lightship\nLightship\nRead more about this project\nWolverine Worldwide\nWolverine\nWorldwide\nRead more about this project\nThe Drake Hotel\nThe\nDrake Hotel\nRead more about this project\nDulcedo\nDulcedo\nRead more about this project\nScout Motors\nScout\nMotors\nRead more about this project\nAll Work\nAll Work\nSee all projects"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Extras\n(13)",
+        "bounds": {
+          "x": 40,
+          "y": 3751.28125,
+          "w": 1200,
+          "h": 1662.609375
+        },
+        "buttonCount": 0,
+        "cardCount": 33,
+        "slots": {
+          "heading": "Extras\n(13)",
+          "subheadings": [
+            "Articles",
+            "Culture",
+            "Store",
+            "Pros de l'internet White T-Shirt"
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Menu",
+        "bounds": {
+          "x": 0,
+          "y": 5573.890625,
+          "w": 1280,
+          "h": 643.171875
+        },
+        "buttonCount": 5,
+        "cardCount": 21,
+        "slots": {
+          "heading": "Menu",
+          "subheadings": [
+            "Social",
+            "External"
+          ],
+          "ctaCount": 5,
+          "lede": "Menu\nWork\nAgency\nCareers\nLet's talk\nPrivacy\nFrançais\nCookie preferences\nNewsletter ↓\nSocial\nInstagram\nTwitter\nLinkedIn\nBehance\nGitHub\nExternal\nStore\nLocomotive Scroll\nAnnual trips\nDynasty\n🟤1211🔠\n \nJean-Talon Est🔚🔞\nMontréal\n \n🛑🚹🚺\n(QC)\n, Canada🦉H2R 1W1\nTelephone \n+1 514 524 5678\n📞 info🔂\n@\nlocomotive.ca\n©2026"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Menu",
+        "bounds": {
+          "x": 40,
+          "y": 5573.890625,
+          "w": 1199.984375,
+          "h": 392
+        },
+        "buttonCount": 2,
+        "cardCount": 18,
+        "slots": {
+          "heading": "Menu",
+          "subheadings": [
+            "Social",
+            "External"
+          ],
+          "ctaCount": 2,
+          "lede": "Menu\nWork\nAgency\nCareers\nLet's talk\nPrivacy\nFrançais\nCookie preferences\nNewsletter ↓\nSocial\nInstagram\nTwitter\nLinkedIn\nBehance\nGitHub\nExternal\nStore\nLocomotive Scroll\nAnnual trips\nDynasty"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 4,
+      "feature-grid": 3,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "nav",
+      "feature-grid",
+      "nav",
+      "feature-grid",
+      "feature-grid",
+      "footer",
+      "nav"
+    ]
+  }
+}

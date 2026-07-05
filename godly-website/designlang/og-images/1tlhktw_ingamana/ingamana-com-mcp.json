@@ -1,0 +1,320 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 3677,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 149,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#a8a8a8",
+        "rgb": {
+          "r": 168,
+          "g": 168,
+          "b": 168,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 66
+        },
+        "count": 128,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#dfdfdf",
+        "rgb": {
+          "r": 223,
+          "g": 223,
+          "b": 223,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 87
+        },
+        "count": 127,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 982,
+        "y": 752,
+        "w": 278,
+        "h": 48
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "JobDetailModalHeadline_content__YxZZt JobDetailModal_headline__gcqr_"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 982,
+        "y": 800,
+        "w": 176,
+        "h": 16
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "JobDetailModalHeadline_header__vJpOt"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 4713.546875
+      },
+      "heading": "ABOUT",
+      "buttonCount": 129,
+      "cardCount": 57,
+      "className": "page_main__ux7yf site-main"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3178.1875,
+        "w": 1280,
+        "h": 180
+      },
+      "heading": "ABOUT",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "page_homeSection__TYpWm"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3358.1875,
+        "w": 1280,
+        "h": 255
+      },
+      "heading": "SERVICES",
+      "buttonCount": 0,
+      "cardCount": 8,
+      "className": "page_homeSection__TYpWm"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3613.1875,
+        "w": 1280,
+        "h": 520
+      },
+      "heading": "CLIENTS",
+      "buttonCount": 0,
+      "cardCount": 44,
+      "className": "page_homeSection__TYpWm"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 4133.1875,
+        "w": 1280,
+        "h": 197
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "page_homeSection__TYpWm"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4346.1875,
+        "w": 1280,
+        "h": 367.359375
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 5,
+      "className": "Footer_contact__rn6Bv Footer_in__oQ9Lp"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>div>div>div",
+      "instanceCount": 128,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(0, 0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgba(0, 0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 127
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "3px 0px 8px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "10px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.ingamana.com/_next/static/css/f29a22b0a5237d18.css",
+        "totalBytes": 216,
+        "usedBytes": 157,
+        "unusedBytes": 59,
+        "unusedPercent": 27
+      },
+      {
+        "url": "https://www.ingamana.com/_next/static/css/fc9594f1ee704434.css",
+        "totalBytes": 5629,
+        "usedBytes": 2502,
+        "unusedBytes": 3127,
+        "unusedPercent": 56
+      },
+      {
+        "url": "https://www.ingamana.com/_next/static/css/857479d024b4c975.css",
+        "totalBytes": 3002,
+        "usedBytes": 1825,
+        "unusedBytes": 1177,
+        "unusedPercent": 39
+      },
+      {
+        "url": "https://www.ingamana.com/_next/static/css/0a50daf43c03f3d8.css",
+        "totalBytes": 26136,
+        "usedBytes": 10941,
+        "unusedBytes": 15195,
+        "unusedPercent": 58
+      },
+      {
+        "url": "https://www.ingamana.com/_next/static/css/6997c1445bea724a.css",
+        "totalBytes": 4073,
+        "usedBytes": 2493,
+        "unusedBytes": 1580,
+        "unusedPercent": 39
+      }
+    ],
+    "totalBytes": 39056,
+    "usedBytes": 17918,
+    "unusedBytes": 21138,
+    "unusedPercent": 54,
+    "importantCount": 22,
+    "duplicates": 523,
+    "vendorPrefixes": {
+      "webkit": 12,
+      "moz": 6,
+      "ms": 1,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        3
+      ],
+      "average": [
+        0,
+        1.05,
+        0.56
+      ],
+      "count": 381
+    },
+    "issues": [
+      "22 !important rules",
+      "523 duplicate declarations",
+      "54% unused CSS"
+    ]
+  }
+}

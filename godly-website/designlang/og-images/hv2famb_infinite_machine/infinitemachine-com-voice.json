@@ -1,0 +1,65 @@
+{
+  "tone": "friendly",
+  "pronoun": "third-person",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "learn",
+      "count": 4
+    },
+    {
+      "value": "book",
+      "count": 2
+    },
+    {
+      "value": "checkout",
+      "count": 1
+    },
+    {
+      "value": "test",
+      "count": 1
+    },
+    {
+      "value": "configure",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "learn more",
+      "count": 4
+    },
+    {
+      "value": "0",
+      "count": 1
+    },
+    {
+      "value": "checkout",
+      "count": 1
+    },
+    {
+      "value": "test ride",
+      "count": 1
+    },
+    {
+      "value": "configure now",
+      "count": 1
+    },
+    {
+      "value": "book test ride\nlearn more",
+      "count": 1
+    },
+    {
+      "value": "book test ride",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Want us to reach out?"
+  ],
+  "stats": {
+    "buttons": 10,
+    "headings": 1
+  }
+}

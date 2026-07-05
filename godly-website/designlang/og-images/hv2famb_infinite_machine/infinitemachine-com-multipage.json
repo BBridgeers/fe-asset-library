@@ -1,0 +1,31 @@
+{
+  "targets": [
+    {
+      "type": "about",
+      "url": "https://www.infinitemachine.com/mission",
+      "anchor": "About"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.infinitemachine.com/mission",
+      "type": "about",
+      "intent": {
+        "type": "unknown",
+        "confidence": 0,
+        "path": "/mission",
+        "title": "About — Infinite Machine",
+        "description": "",
+        "signals": [],
+        "alternates": [],
+        "needsSmart": true
+      },
+      "error": null
+    }
+  ],
+  "consistency": {
+    "pairwise": [],
+    "drift": {},
+    "shared": {}
+  }
+}

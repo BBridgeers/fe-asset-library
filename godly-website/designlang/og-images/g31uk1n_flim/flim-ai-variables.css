@@ -1,0 +1,244 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #fecc33;
+  --color-secondary: #fe3600;
+  --color-accent: #ff8400;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #141414;
+  --color-neutral-100: #ffffff;
+  --color-neutral-200: #000000;
+  --color-neutral-300: #212121;
+  --color-neutral-400: #f5f5f5;
+  --color-neutral-500: #e9e9e9;
+  --color-neutral-600: #4e4b66;
+  --color-neutral-700: #d9d9d9;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-1: #f5f5f5;
+  --color-bg-2: #d9d9d9;
+  --color-bg-3: #141414;
+  --color-bg-4: #30a81d;
+  --color-bg-5: #ff8400;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #141414;
+  --color-text-2: #212121;
+  --color-text-3: #fe3600;
+  --color-text-4: #ffffff;
+
+  /* Typography — Families */
+  --font-sans: 'Arial', sans-serif;
+  --font-heading: 'Swizzy', sans-serif;
+  --font-mono: 'PP Neue Montreal Mono', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-113.569: 113.569px;
+  --font-size-43.6: 43.6px;
+  --font-size-38: 38px;
+  --font-size-32: 32px;
+  --font-size-25.6: 25.6px;
+  --font-size-19.6: 19.6px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-13: 13px;
+  --font-size-12: 12px;
+  --font-size-9: 9px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-30: 30px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-58: 58px;
+  --spacing-64: 64px;
+  --spacing-68: 68px;
+  --spacing-72: 72px;
+  --spacing-77: 77px;
+  --spacing-90: 90px;
+  --spacing-98: 98px;
+  --spacing-112: 112px;
+  --spacing-120: 120px;
+  --spacing-160: 160px;
+  --spacing-170: 170px;
+  --spacing-180: 180px;
+  --spacing-210: 210px;
+  --spacing-220: 220px;
+  --spacing-246: 246px;
+  --spacing-320: 320px;
+
+  /* Border Radius */
+  --radius-xs: 2px;
+  --radius-md: 6px;
+  --radius-lg: 16px;
+  --radius-xl: 23px;
+  --radius-full: 32px;
+  --radius-full: 50px;
+  --radius-full: 64px;
+  --radius-full: 100px;
+  --radius-full: 160px;
+
+  /* Box Shadows */
+  --shadow-md: rgba(172, 171, 171, 0.3) 0px -1px 10px 0px;
+  --shadow-xl: rgba(0, 0, 0, 0.3) 0px 32px 68px 0px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --_theme---foreground: var(--primary--black);
+  --_theme---foreground-inverse: var(--primary--white);
+  --blue-accent-background: #eff6ff;
+  --blue-accent-foreground: #2563eb;
+  --_theme---nav-primary: var(--primary--white);
+  --_theme---nav-secondary: var(--primary--black);
+  --primary--white-transparent-10: #ffffff1a;
+  --primary--black-transparent-10: #1414141a;
+  --_theme---accent-section-background: var(--primary--black);
+  --_theme---accent-section-foreground: var(--primary--white);
+  --primary--white: white;
+  --_theme---tag-foreground: var(--primary--white);
+  --primary--black: #141414;
+  --_theme---pattern-foreground: var(--primary--black-transparent-10);
+  /* — spacing — */
+  --_typography---heading--jumbo--font-size: min(380px,max(164px,calc(164px + 216*( (min(100vw,100vh*(16/9)) - 320px)/1600 ))));
+  --_typography---heading--jumbo--letter-spacing: -.02em;
+  --_typography---heading--h1--font-size: min(160px,max(49px,calc(49px + 111*( (min(100vw,100vh*(16/9)) - 390px)/1530 ))));
+  --_typography---heading--h1--letter-spacing: -.02em;
+  --_typography---body--l--font-size: min(58px,max(22px,calc(22px + 36*( (min(100vw,100vh*(16/9)) - 320px)/1600 ))));
+  --_typography---body--l--letter-spacing: -.02em;
+  --_typography---body--m--font-size: min(32px,max(16px,calc(16px + 16*( (min(100vw,100vh*(16/9)) - 320px)/1600 ))));
+  --_typography---body--m--letter-spacing: -.02em;
+  --_typography---body--s--font-size: min(24px,max(13px,calc(13px + 11*( (min(100vw,100vh*(16/9)) - 320px)/1600 ))));
+  --_typography---body--s--letter-spacing: -.02em;
+  --_typography---ui--mono--s--font-size: .75rem;
+  --_typography---ui--mono--s--letter-spacing: .06em;
+  --_typography---ui--mono--xs--font-size: .5625rem;
+  --_typography---ui--mono--xs--letter-spacing: .06em;
+  --_typography---ui--sans--s--font-size: min(18px,max(13px,calc(13px + 5*( (min(100vw,100vh*(16/9)) - 320px)/1600 ))));
+  --_typography---ui--sans--s--letter-spacing: -.02em;
+  --_typography---ui--sans--xs--font-size: .875rem;
+  --_typography---ui--mono--m--font-size: min(16px,max(11px,calc(11px + 5*( (min(100vw,100vh*(16/9)) - 320px)/1600 ))));
+  --_typography---ui--mono--m--letter-spacing: .06em;
+  --_typography---heading--h2--font-size: min(120px,max(36px,calc(36px + 84*( (min(100vw,100vh*(16/9)) - 390px)/1530 ))));
+  --_typography---heading--h2--letter-spacing: -.02em;
+  --_typography---ui--sans--xs--letter-spacing: 0em;
+  /* — typography — */
+  --_typography---heading--jumbo--font-family: Swizzy,Arial,sans-serif;
+  --_typography---heading--jumbo--line-height: 86%;
+  --_typography---heading--jumbo--font-weight: 500;
+  --_typography---heading--h1--font-family: Swizzy,Arial,sans-serif;
+  --_typography---heading--h1--line-height: 86%;
+  --_typography---heading--h1--font-weight: 500;
+  --_typography---body--l--font-family: Swizzy,Arial,sans-serif;
+  --_typography---body--l--line-height: 110%;
+  --_typography---body--l--font-weight: 500;
+  --_typography---body--m--font-family: Swizzy,Arial,sans-serif;
+  --_typography---body--m--line-height: 100%;
+  --_typography---body--m--font-weight: 500;
+  --_typography---body--s--font-family: Swizzy,Arial,sans-serif;
+  --_typography---body--s--line-height: 110%;
+  --_typography---body--s--font-weight: 500;
+  --_typography---ui--mono--s--font-family: "PP Neue Montreal Mono",Arial,sans-serif;
+  --_typography---ui--mono--s--line-height: 100%;
+  --_typography---ui--sans--xs--font-weight: 500;
+  --_typography---ui--mono--xs--font-family: "PP Neue Montreal Mono",Arial,sans-serif;
+  --_typography---ui--mono--xs--line-height: 100%;
+  --_typography---ui--mono--xs--font-weight: 400;
+  --_typography---ui--sans--s--font-family: Swizzy,Arial,sans-serif;
+  --_typography---ui--sans--s--line-height: 110%;
+  --_typography---ui--sans--s--font-weight: 500;
+  --_typography---ui--sans--xs--font-family: Swizzy,Arial,sans-serif;
+  --_typography---ui--sans--xs--line-height: 100%;
+  --_typography---ui--mono--m--font-family: "PP Neue Montreal Mono",Arial,sans-serif;
+  --_typography---ui--mono--m--line-height: 100%;
+  --_typography---ui--mono--m--font-weight: 400;
+  --_typography---ui--mono--s--font-weight: 400;
+  --_typography---heading--h2--font-family: Swizzy,Arial,sans-serif;
+  --_typography---heading--h2--line-height: 86%;
+  --_typography---heading--h2--font-weight: 500;
+  /* — other — */
+  --_theme---background: var(--primary--white);
+  --_theme---neutral-2: var(--grey--75);
+  --_theme---neutral-3: var(--grey--75);
+  --_theme---brand-4: var(--samba--yellow);
+  --_theme---neutral-4: var(--grey--150);
+  --_theme---brand-1: var(--samba--green);
+  --_theme---dark: var(--primary--black);
+  --grey--150-transparent-10: #d9d9d91a;
+  --_theme---brand-2: var(--samba--light-green);
+  --_theme---brand-3: var(--samba--orange);
+  --_theme---pattern-background: var(--grey--50);
+  --_theme---neutral-1: var(--grey--50);
+  --giallo--blue: #0d70f7;
+  --_theme---tag-background: var(--noir--grey-500);
+  --noir--grey-500: #737373;
+  --noir--grey-300: ;
+  --_variables---number: 0;
+  --grey--50: whitesmoke;
+  --grey--75: #e9e9e9;
+  --grey--150: #d9d9d9;
+  --_theme---inline-lottie-background: var(--primary--white);
+  --samba--green: #21935b;
+  --samba--light-green: #30a81d;
+  --samba--orange: #ff8400;
+  --samba--yellow: #fecc33;
+  --noir--grey-100: #ebebeb;
+  --noir--grey-800: #2d2d2d;
+  --psychological--yellow: #feffb5;
+  --psychological--darker-blue: #060317;
+  --psychological--dark-blue: #200736;
+  --psychological--blue: #656bff;
+  --psychological--red: #a30805;
+  --psychological--blue-50: #f2f0f9;
+  --psychological--blue-300: #9d98b3;
+  --psychological--blue-700: #3d3663;
+  --giallo--dark-red: #540019;
+  --giallo--light-pink: #f7a1e7;
+  --giallo--pink: #ec24c8;
+  --giallo--red: #af0035;
+  --giallo--dark-blue: #00002f;
+  --giallo--red-50: #ffebf1;
+  --giallo--red-300: #d9a6b5;
+  --giallo--red-400: #ca8297;
+  --giallo--red-700: #73263d;
+  --sci-fi--light-teal: #a0f9ec;
+  --sci-fi--teal: #0ec0b1;
+  --sci-fi--red: #b21c1e;
+  --sci-fi--brown: #461e1b;
+  --sci-fi--gold: #e7ab3c;
+  --sci-fi--teal-50: #e2fdf9;
+  --sci-fi--teal-100: #cafcf4;
+  --sci-fi--teal-300: #85e0d3;
+  --vh: 8px;
+  /* — dependencies — */
+  --_theme---background: --primary--white;
+  --_theme---foreground: --primary--black;
+  --_theme---neutral-2: --grey--75;
+  --_theme---foreground-inverse: --primary--white;
+  --_theme---neutral-3: --grey--75;
+  --_theme---brand-4: --samba--yellow;
+  --_theme---nav-primary: --primary--white;
+  --_theme---nav-secondary: --primary--black;
+  --_theme---neutral-4: --grey--150;
+  --_theme---brand-1: --samba--green;
+  --_theme---dark: --primary--black;
+  --_theme---accent-section-background: --primary--black;
+  --_theme---accent-section-foreground: --primary--white;
+  --_theme---brand-2: --samba--light-green;
+  --_theme---brand-3: --samba--orange;
+  --_theme---pattern-background: --grey--50;
+  --_theme---neutral-1: --grey--50;
+  --_theme---tag-background: --noir--grey-500;
+  --_theme---tag-foreground: --primary--white;
+  --_theme---pattern-foreground: --primary--black-transparent-10;
+  --_theme---inline-lottie-background: --primary--white;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

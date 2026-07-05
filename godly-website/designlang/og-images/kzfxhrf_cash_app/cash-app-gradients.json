@@ -1,0 +1,44 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://cash.app/tags/wand",
+  "generated": "2026-07-05T07:22:12.633Z",
+  "count": 2,
+  "gradients": [
+    {
+      "raw": "linear-gradient(to top, rgb(204, 221, 237), rgb(121, 151, 189))",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "rgb(204, 221, 237)",
+          "position": null
+        },
+        {
+          "color": "rgb(121, 151, 189)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(circle, rgba(255, 255, 255, 0.85), rgba(235, 245, 255, 0.5) 32%, rgba(200, 220, 240, 0) 78%)",
+      "type": "radial",
+      "direction": "circle",
+      "stops": [
+        {
+          "color": "rgba(255, 255, 255, 0.85)",
+          "position": null
+        },
+        {
+          "color": "rgba(235, 245, 255, 0.5)",
+          "position": "32%"
+        },
+        {
+          "color": "rgba(200, 220, 240, 0)",
+          "position": "78%"
+        }
+      ],
+      "classification": "bold"
+    }
+  ]
+}

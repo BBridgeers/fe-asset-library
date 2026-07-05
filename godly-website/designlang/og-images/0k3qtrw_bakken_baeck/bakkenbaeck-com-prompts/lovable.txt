@@ -1,0 +1,13 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: Title Case · CTA verbs: [object Object]
+Primary palette: #fafafa, #121212, #000000, #2d2d2d, #d8d8d8.
+Typography: [object Object], [object Object].
+Corner radius vocabulary: 4.
+Shadow vocabulary: (none).
+Use: Use plain Tailwind CSS without a component library.
+Page structure:
+- logo-wall — heading: "()"
+- testimonial — heading: "Bakken & Bæck is a design and technology studio. We build digital products, from"
+- hero — heading: "Our Work"
+- testimonial
+- footer

@@ -1,0 +1,86 @@
+{
+  "materialLanguage": {
+    "label": "flat",
+    "confidence": 0,
+    "signals": [],
+    "metrics": {
+      "saturation": 0.25,
+      "shadowProfile": "soft",
+      "avgShadowBlur": 0,
+      "maxShadowBlur": 0,
+      "insetShadows": 0,
+      "avgRadius": 118.5,
+      "maxRadius": 999,
+      "hasPill": true,
+      "hasBackdropBlur": false,
+      "gradientCount": 18
+    },
+    "alternates": []
+  },
+  "imageryStyle": {
+    "label": "photography",
+    "confidence": 0.073,
+    "counts": {
+      "total": 463,
+      "svg": 279,
+      "icon": 387,
+      "hero": 2,
+      "screenshot": 0,
+      "photoLike": 68
+    },
+    "dominantAspect": "square-ish",
+    "radiusProfile": "soft",
+    "alternates": [
+      {
+        "label": "icon-only",
+        "score": 0.6
+      },
+      {
+        "label": "flat-illustration",
+        "score": 0.55
+      }
+    ],
+    "signals": [
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext",
+      "raster photo-ext"
+    ]
+  },
+  "backgroundPatterns": {
+    "labels": [
+      "gradient-mesh"
+    ],
+    "counts": {
+      "noise": 0,
+      "dotGrid": 0,
+      "lineGrid": 0,
+      "meshCount": 3,
+      "svgPattern": 0
+    },
+    "gradientTotals": {
+      "radial": 27,
+      "linear": 66
+    },
+    "samples": [
+      {
+        "tag": "gradient-mesh",
+        "value": "linear-gradient(90deg, rgb(104, 106, 120), rgb(104, 106, 120)), radial-gradient(circle at 77.1393% 26.5847%, rgb(0, 240, 255) 0%, rgba(0, 0, 0, 0) 47.7402%), radial-gradient(circle at 49.7392% 21.7708"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "linear-gradient(90deg, rgb(104, 106, 120), rgb(104, 106, 120)), radial-gradient(circle at 77.1393% 26.5847%, rgb(0, 240, 255) 0%, rgba(0, 0, 0, 0) 47.7402%), radial-gradient(circle at 49.7392% 21.7708"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "linear-gradient(90deg, rgb(104, 106, 120), rgb(104, 106, 120)), radial-gradient(circle at 77.1393% 26.5847%, rgb(0, 240, 255) 0%, rgba(0, 0, 0, 0) 47.7402%), radial-gradient(circle at 49.7392% 21.7708"
+      }
+    ]
+  }
+}
