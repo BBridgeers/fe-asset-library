@@ -1,0 +1,126 @@
+{
+  "tone": "neutral",
+  "pronoun": "third-person",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "generate",
+      "count": 85
+    },
+    {
+      "value": "try",
+      "count": 24
+    },
+    {
+      "value": "more",
+      "count": 7
+    },
+    {
+      "value": "read",
+      "count": 4
+    },
+    {
+      "value": "previous",
+      "count": 4
+    },
+    {
+      "value": "next",
+      "count": 4
+    },
+    {
+      "value": "continue",
+      "count": 3
+    },
+    {
+      "value": "search",
+      "count": 3
+    },
+    {
+      "value": "sign",
+      "count": 2
+    },
+    {
+      "value": "krea",
+      "count": 2
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "generate video",
+      "count": 48
+    },
+    {
+      "value": "generate image",
+      "count": 37
+    },
+    {
+      "value": "try it",
+      "count": 19
+    },
+    {
+      "value": "more",
+      "count": 7
+    },
+    {
+      "value": "read more",
+      "count": 4
+    },
+    {
+      "value": "previous slide",
+      "count": 4
+    },
+    {
+      "value": "next slide",
+      "count": 4
+    },
+    {
+      "value": "moodboards",
+      "count": 2
+    },
+    {
+      "value": "try krea 2",
+      "count": 2
+    },
+    {
+      "value": "search models",
+      "count": 2
+    },
+    {
+      "value": "continue with google",
+      "count": 1
+    },
+    {
+      "value": "continue with apple",
+      "count": 1
+    },
+    {
+      "value": "single sign-on (sso)",
+      "count": 1
+    },
+    {
+      "value": "continue",
+      "count": 1
+    },
+    {
+      "value": "toggle sidebar",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Start by generating with Krea 2",
+    "Start by generating with Krea 2",
+    "Start by generating with Krea 2",
+    "Start by generating with Krea 2",
+    "Start by generating with Krea 2",
+    "Start by generating with Krea 2",
+    "Krea",
+    "Resources",
+    "Solutions",
+    "About"
+  ],
+  "stats": {
+    "buttons": 157,
+    "headings": 18
+  }
+}

@@ -1,0 +1,756 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 2251,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 644,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#e2e2e2",
+        "rgb": {
+          "r": 226,
+          "g": 226,
+          "b": 226,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 89
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 78.390625
+      },
+      "heading": "What you can do in figma",
+      "buttonCount": 4,
+      "cardCount": 68,
+      "className": "fig-suku18"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 83,
+        "y": 19.59375,
+        "w": 506,
+        "h": 39.1875
+      },
+      "heading": "What you can do in figma",
+      "buttonCount": 4,
+      "cardCount": 65,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "What you can do in figma",
+      "buttonCount": 0,
+      "cardCount": 15,
+      "className": "fig-1fwz4kq"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "Use cases",
+      "buttonCount": 0,
+      "cardCount": 20,
+      "className": "fig-1fwz4kq"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": "fig-1fwz4kq"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 40,
+        "y": 118,
+        "w": 1200,
+        "h": 355.6875
+      },
+      "heading": "GET STARTED",
+      "buttonCount": 0,
+      "cardCount": 16,
+      "className": "fig-1gtd0ao"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 3,
+      "className": "fig-scjrgl"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 78,
+        "w": 1280,
+        "h": 7313.8125
+      },
+      "heading": "The intelligent canvas for infinite creativity",
+      "buttonCount": 13,
+      "cardCount": 75,
+      "className": null
+    },
+    {
+      "role": "cta",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 78,
+        "w": 1280,
+        "h": 860
+      },
+      "heading": "The intelligent canvas for infinite creativity",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "fig-1id9bz1"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 938,
+        "w": 1280,
+        "h": 990.15625
+      },
+      "heading": "One workspace for your entire product development process.",
+      "buttonCount": 1,
+      "cardCount": 4,
+      "className": "fig-1dzlqeg"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 1928.15625,
+        "w": 1280,
+        "h": 1034.984375
+      },
+      "heading": "Move fast in the right direction on an AI-native canvas.",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "fig-1dzlqeg"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2963.140625,
+        "w": 1280,
+        "h": 1459
+      },
+      "heading": "Powerfully expressive. Incredibly precise.",
+      "buttonCount": 6,
+      "cardCount": 12,
+      "className": "fig-1dzlqeg"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4422.140625,
+        "w": 1280,
+        "h": 1023.375
+      },
+      "heading": "Start with design context. Build with consistency.",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "fig-1dzlqeg"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5445.515625,
+        "w": 1280,
+        "h": 708.34375
+      },
+      "heading": "The products you love are designed in Figma",
+      "buttonCount": 1,
+      "cardCount": 49,
+      "className": "fig-1dzlqeg"
+    },
+    {
+      "role": "cta",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6153.859375,
+        "w": 1280,
+        "h": 400.390625
+      },
+      "heading": "Ideas no longer have to wait their turn",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "fig-1id9bz1"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6554.25,
+        "w": 1280,
+        "h": 837.5625
+      },
+      "heading": "Explore what you can do in Figma.",
+      "buttonCount": 2,
+      "cardCount": 10,
+      "className": "fig-1dzlqeg"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 7391.8125,
+        "w": 1280,
+        "h": 1174.78125
+      },
+      "heading": "Figma Socials",
+      "buttonCount": 1,
+      "cardCount": 72,
+      "className": "fig-97erl1"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "4px 4px 4px 4px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>svg",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "8px 8px 8px 8px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "18px",
+            "fontWeight": "330"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 13,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "8px 8px 8px 8px",
+            "borderRadius": "9999px",
+            "border": "1px solid rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 13
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "8px 8px 8px 8px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.figma.com/_netlify/_next/static/css/617e0bc399c83bea.css",
+        "totalBytes": 1032,
+        "usedBytes": 210,
+        "unusedBytes": 822,
+        "unusedPercent": 80
+      },
+      {
+        "url": "https://www.figma.com/",
+        "totalBytes": 138888,
+        "usedBytes": 0,
+        "unusedBytes": 138888,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.figma.com/",
+        "totalBytes": 39,
+        "usedBytes": 0,
+        "unusedBytes": 39,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.figma.com/",
+        "totalBytes": 138888,
+        "usedBytes": 0,
+        "unusedBytes": 138888,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.figma.com/",
+        "totalBytes": 39,
+        "usedBytes": 39,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://www.figma.com/",
+        "totalBytes": 138888,
+        "usedBytes": 59598,
+        "unusedBytes": 79290,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202887330?title=0&byline=0&portrait=0&keyboard=0&muted=1&autoplay=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 747,
+        "usedBytes": 0,
+        "unusedBytes": 747,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202887330?title=0&byline=0&portrait=0&keyboard=0&muted=1&autoplay=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 6824,
+        "unusedBytes": 230340,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189216?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189216?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 747,
+        "usedBytes": 715,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189216?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 7025,
+        "unusedBytes": 230139,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202194414?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202194414?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 747,
+        "usedBytes": 715,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202194414?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202195324?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 749,
+        "usedBytes": 717,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202195324?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202195324?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189218?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189218?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189218?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 747,
+        "usedBytes": 715,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 7025,
+        "unusedBytes": 230139,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 6409,
+        "unusedBytes": 230755,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 7025,
+        "unusedBytes": 230139,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://player.vimeo.com/video/1203604825?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://player.vimeo.com/video/1203604825?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1203604825?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 747,
+        "usedBytes": 715,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189219?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189219?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 747,
+        "usedBytes": 715,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189219?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://player.vimeo.com/video/1204234347?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://player.vimeo.com/video/1204234347?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1204234347?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 749,
+        "usedBytes": 717,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202195955?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 749,
+        "usedBytes": 717,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202195955?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202195955?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 6409,
+        "unusedBytes": 230755,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 7025,
+        "unusedBytes": 230139,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 7025,
+        "unusedBytes": 230139,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 6409,
+        "unusedBytes": 230755,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189217?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 747,
+        "usedBytes": 715,
+        "unusedBytes": 32,
+        "unusedPercent": 4
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189217?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 443,
+        "usedBytes": 189,
+        "unusedBytes": 254,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://player.vimeo.com/video/1202189217?title=0&byline=0&portrait=0&keyboard=0&muted=1&autopause=0&controls=0&dnt=1&loop=1&app_id=122963",
+        "totalBytes": 696,
+        "usedBytes": 648,
+        "unusedBytes": 48,
+        "unusedPercent": 7
+      },
+      {
+        "url": "https://f.vimeocdn.com/p/4.46.67/css/player.css",
+        "totalBytes": 237164,
+        "usedBytes": 7025,
+        "unusedBytes": 230139,
+        "unusedPercent": 97
+      },
+      {
+        "url": "https://accounts.google.com/gsi/style",
+        "totalBytes": 696,
+        "usedBytes": 0,
+        "unusedBytes": 696,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 2808280,
+    "usedBytes": 142211,
+    "unusedBytes": 2666069,
+    "unusedPercent": 95,
+    "importantCount": 260,
+    "duplicates": 47073,
+    "vendorPrefixes": {
+      "webkit": 2346,
+      "moz": 251,
+      "ms": 849,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        6,
+        3
+      ],
+      "average": [
+        0,
+        2.38,
+        0.3
+      ],
+      "count": 24130
+    },
+    "issues": [
+      "260 !important rules",
+      "47073 duplicate declarations",
+      "95% unused CSS"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "products",
+      "count": 1
+    },
+    {
+      "value": "solutions",
+      "count": 1
+    },
+    {
+      "value": "community",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "english",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "products",
+      "count": 1
+    },
+    {
+      "value": "solutions",
+      "count": 1
+    },
+    {
+      "value": "community",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "english",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "What you can do in figma",
+    "Explore all products",
+    "Additional product resources",
+    "Use cases",
+    "Roles",
+    "What you can do in figma",
+    "Explore all products",
+    "Additional product resources",
+    "Use cases",
+    "Roles"
+  ],
+  "stats": {
+    "buttons": 5,
+    "headings": 42
+  }
+}

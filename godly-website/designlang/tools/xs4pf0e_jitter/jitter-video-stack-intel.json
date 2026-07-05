@@ -1,0 +1,13 @@
+{
+  "cms": [],
+  "analytics": [
+    "google-analytics",
+    "segment",
+    "hotjar"
+  ],
+  "experimentation": [],
+  "signals": {
+    "scriptCount": 20,
+    "metaCount": 11
+  }
+}

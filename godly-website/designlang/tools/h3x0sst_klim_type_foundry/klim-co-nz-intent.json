@@ -1,0 +1,114 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Klim Type Foundry",
+    "description": "Klim Type Foundry is an independent typeface design studio led by Kris Sowersby and is based in Wellington, New Zealand. We sell a wide range of fonts online and undertake custom typographic work for ",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "dom",
+        "type": "auth",
+        "weight": 0.35,
+        "detail": "auth-form-shape"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "auth",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 48
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "lede": "Klim\n Type Foundry\nFonts"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 1207.84375,
+          "y": 0,
+          "w": 72.15625,
+          "h": 48
+        },
+        "buttonCount": 1,
+        "cardCount": 1,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "☰"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 306.15625,
+          "w": 1280,
+          "h": 984.578125
+        },
+        "buttonCount": 1,
+        "cardCount": 47,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Get news about our fonts\nEmail address\nEnter an email address\nSubscribe\nFonts\nAmerican Grotesk\nCalibre\nDie Grotesk\nDomaine\nDomaine Sans\nEpicene\nFamily\nFeijoa\nFinancier\nFounders Grotesk\nGeograph\nHeldane\nKarbon\nMaelstrom\nMānuka\nMartina Plantijn\nMetric\nNational\nNational 2\nNewzald\nPitch\nSignifier\nSöhne\nThe Future\nTiempos\nUntitled"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 2,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "nav",
+      "footer"
+    ]
+  }
+}

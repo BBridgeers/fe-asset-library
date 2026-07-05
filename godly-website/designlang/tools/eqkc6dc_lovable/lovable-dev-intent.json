@@ -1,0 +1,313 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "AI App Builder | Vibe Code Apps & Websites with AI, Fast",
+    "description": "Build apps, websites, and digital products faster using Lovable's AI-powered platform, no deep coding skills required.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 241.34375,
+          "y": 16,
+          "w": 537,
+          "h": 32
+        },
+        "buttonCount": 2,
+        "cardCount": 9,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Solutions\nResources\nCommunity\nEnterprise\nPricing\nSecurity"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "main",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Build something Lovable",
+        "bounds": {
+          "x": 0,
+          "y": -16,
+          "w": 1280,
+          "h": 2896.390625
+        },
+        "buttonCount": 20,
+        "cardCount": 39,
+        "slots": {
+          "heading": "Build something Lovable",
+          "subheadings": [
+            "Meet Lovable",
+            "Start with an idea",
+            "Watch it come to life",
+            "Refine and ship"
+          ],
+          "ctaCount": 20
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Build something Lovable",
+        "bounds": {
+          "x": 0,
+          "y": -16,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 16,
+        "cardCount": 13,
+        "slots": {
+          "heading": "Build something Lovable",
+          "ctaCount": 16
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 128,
+          "y": 784,
+          "w": 1024,
+          "h": 287.75
+        },
+        "buttonCount": 0,
+        "cardCount": 3,
+        "slots": {
+          "lede": "Teams from top companies build with Lovable"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Meet Lovable",
+        "bounds": {
+          "x": 80,
+          "y": 1071.75,
+          "w": 1120,
+          "h": 532.796875
+        },
+        "buttonCount": 3,
+        "cardCount": 2,
+        "slots": {
+          "heading": "Meet Lovable",
+          "subheadings": [
+            "Start with an idea",
+            "Watch it come to life",
+            "Refine and ship"
+          ],
+          "ctaCount": 3,
+          "lede": "Meet Lovable\nStart with an idea"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Discover templates",
+        "bounds": {
+          "x": 80,
+          "y": 1764.546875,
+          "w": 1120,
+          "h": 552.296875
+        },
+        "buttonCount": 1,
+        "cardCount": 19,
+        "slots": {
+          "heading": "Discover templates",
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Lovable in numbers",
+        "bounds": {
+          "x": 80,
+          "y": 2476.84375,
+          "w": 1120,
+          "h": 403.546875
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Lovable in numbers"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Company",
+        "bounds": {
+          "x": 80,
+          "y": 3498.390625,
+          "w": 1120,
+          "h": 640
+        },
+        "buttonCount": 1,
+        "cardCount": 104,
+        "slots": {
+          "heading": "Company",
+          "subheadings": [
+            "Product",
+            "Resources",
+            "Legal",
+            "Community"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Company",
+        "bounds": {
+          "x": 137,
+          "y": 3555.390625,
+          "w": 1006,
+          "h": 526
+        },
+        "buttonCount": 1,
+        "cardCount": 104,
+        "slots": {
+          "heading": "Company",
+          "subheadings": [
+            "Product",
+            "Resources",
+            "Legal",
+            "Community"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 4218.390625,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 233.34375,
+          "y": 58,
+          "w": 826,
+          "h": 314
+        },
+        "buttonCount": 0,
+        "cardCount": 18,
+        "slots": {
+          "lede": "Who is it for?\nFounders\nShip before you pitch.\nSales\nBuild the demo live.\nProduct managers\nPrototype, don't spec.\nDesigners\nYour designs, built.\nMarketers\nLaunch pages in minutes.\nOps\nTools that fit your flow.\nPeople\nHR tools your team loves.\nUse cases\nPrototyping\nProof of concept in hours.\nInternal tools\nBuilt for your team."
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 3,
+      "pricing-table": 1,
+      "hero": 1,
+      "content": 3,
+      "pricing": 2,
+      "footer": 1
+    },
+    "readingOrder": [
+      "pricing-table",
+      "hero",
+      "nav",
+      "nav",
+      "content",
+      "content",
+      "pricing",
+      "pricing",
+      "footer",
+      "nav",
+      "content"
+    ]
+  }
+}

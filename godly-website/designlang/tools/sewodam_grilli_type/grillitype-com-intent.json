@@ -1,0 +1,169 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Welcome to Grilli Type – Independent Swiss Type Foundry",
+    "description": "Grilli Type offers original retail and custom typefaces with a contemporary aesthetic in the Swiss tradition.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Grilli Type",
+        "bounds": {
+          "x": 108.796875,
+          "y": -2770.8125,
+          "w": 1062.40625,
+          "h": 69
+        },
+        "buttonCount": 0,
+        "cardCount": 7,
+        "slots": {
+          "heading": "Grilli Type",
+          "lede": "Grilli Type\nTypefaces\nFree Trials\nCommissions\nBlog\nInformation\nAbout\nLogin"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 263.421875,
+          "y": -2745.8125,
+          "w": 907.78125,
+          "h": 28
+        },
+        "buttonCount": 0,
+        "cardCount": 7,
+        "slots": {
+          "lede": "Typefaces\nFree Trials\nCommissions\nBlog\nInformation\nAbout\nLogin"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 108.796875,
+          "y": -2172.921875,
+          "w": 1062.40625,
+          "h": 876.5
+        },
+        "buttonCount": 1,
+        "cardCount": 21,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Retail typefaces\nGT Mechanik\nGT Canon\nGT Era\nGT Standard\nGT Flaire\nGT Pantheon\nGT America Intl\nGT Pressura\nGT Planar\nGT Ultra\nGT Maru\nGT Flexa\nGT Alpina\nGT Zirkon\nGT Super\nGT Walsheim\nGT America\nGT Eesti\nGT Cinetype\nGT Haptik\nGT Sectra"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 108.796875,
+          "y": 233.75,
+          "w": 1062.40625,
+          "h": 332.171875
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Commission Case Studies\nDecathlon\nFigma Sans"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 108.796875,
+          "y": 1588.875,
+          "w": 1062.40625,
+          "h": 249.296875
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "lede": "Recent blog posts\nPavilion of Finland\nGT Zirkon in use\nWes Anderson: Edge Of The Frame\nGT Alpina in use\nLa Nave School\nGT Flexa in use\nWashington Square Park Conservancy\nGT Ultra in use"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Grilli Type",
+        "bounds": {
+          "x": 108.796875,
+          "y": 1868.171875,
+          "w": 1062.40625,
+          "h": 559
+        },
+        "buttonCount": 0,
+        "cardCount": 39,
+        "slots": {
+          "heading": "Grilli Type"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "feature-grid": 3,
+      "nav": 1,
+      "content": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "feature-grid",
+      "nav",
+      "feature-grid",
+      "content",
+      "feature-grid",
+      "footer"
+    ]
+  }
+}

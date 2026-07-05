@@ -1,0 +1,86 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "ios",
+      "count": 2
+    },
+    {
+      "value": "parallax",
+      "count": 1
+    },
+    {
+      "value": "confetti",
+      "count": 1
+    },
+    {
+      "value": "typewriter",
+      "count": 1
+    },
+    {
+      "value": "pokopia",
+      "count": 1
+    },
+    {
+      "value": "run",
+      "count": 1
+    },
+    {
+      "value": "subscribe",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "parallax",
+      "count": 1
+    },
+    {
+      "value": "confetti",
+      "count": 1
+    },
+    {
+      "value": "typewriter",
+      "count": 1
+    },
+    {
+      "value": "ios app folder",
+      "count": 1
+    },
+    {
+      "value": "ios pointer animation",
+      "count": 1
+    },
+    {
+      "value": "pokopia: modal",
+      "count": 1
+    },
+    {
+      "value": "run free audit",
+      "count": 1
+    },
+    {
+      "value": "subscribe",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Motion.\nProduction-grade animation for the web.",
+    "Animations that move.",
+    "Copy, paste, ship.",
+    "Made with Motion.",
+    "Trusted by the world's leading teams.",
+    "Motion.\nProduction-grade animation for the web.",
+    "Animations that move.",
+    "Animations that move.",
+    "Copy, paste, ship.",
+    "Copy, paste, ship."
+  ],
+  "stats": {
+    "buttons": 8,
+    "headings": 25
+  }
+}

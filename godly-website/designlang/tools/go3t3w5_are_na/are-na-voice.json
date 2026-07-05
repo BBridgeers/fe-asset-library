@@ -1,0 +1,23 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [],
+  "buttonPatterns": [],
+  "sampleHeadings": [
+    "Long-term vision",
+    "The Secret",
+    "Downloads",
+    "Extended Are.na",
+    "Editorial",
+    "Downloads",
+    "Extended Are.na",
+    "Editorial",
+    "Info"
+  ],
+  "stats": {
+    "buttons": 0,
+    "headings": 9
+  }
+}

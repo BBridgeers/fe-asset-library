@@ -1,0 +1,318 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://runwayml.com",
+    "generatedAt": "2026-07-05T00:30:20.546Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#9ecbff",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "#f97583",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#e5e7eb",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#404040",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#0c0c0c",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#1a1a1a",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#dcdcdc",
+          "$type": "color"
+        },
+        "n800": {
+          "$value": "#999999",
+          "$type": "color"
+        },
+        "n900": {
+          "$value": "#666e7a",
+          "$type": "color"
+        },
+        "n1000": {
+          "$value": "#303030",
+          "$type": "color"
+        },
+        "n1100": {
+          "$value": "#262626",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#0c0c0c",
+          "$type": "color"
+        },
+        "bg2": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "bg3": {
+          "$value": "#14141e",
+          "$type": "color"
+        },
+        "bg4": {
+          "$value": "#fafafa",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#404040",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#0c0c0c",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#9d968e",
+          "$type": "color"
+        },
+        "text5": {
+          "$value": "#eeeeee",
+          "$type": "color"
+        },
+        "text6": {
+          "$value": "#1a1a1a",
+          "$type": "color"
+        },
+        "text7": {
+          "$value": "#e1e4e8",
+          "$type": "color"
+        },
+        "text8": {
+          "$value": "#f97583",
+          "$type": "color"
+        },
+        "text9": {
+          "$value": "#9ecbff",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "2px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "32px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "40px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "44px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "56px",
+        "$type": "dimension"
+      },
+      "s5": {
+        "$value": "64px",
+        "$type": "dimension"
+      },
+      "s6": {
+        "$value": "72px",
+        "$type": "dimension"
+      },
+      "s7": {
+        "$value": "96px",
+        "$type": "dimension"
+      },
+      "s8": {
+        "$value": "100px",
+        "$type": "dimension"
+      },
+      "s9": {
+        "$value": "108px",
+        "$type": "dimension"
+      },
+      "s10": {
+        "$value": "112px",
+        "$type": "dimension"
+      },
+      "s11": {
+        "$value": "128px",
+        "$type": "dimension"
+      },
+      "s12": {
+        "$value": "149px",
+        "$type": "dimension"
+      },
+      "s13": {
+        "$value": "176px",
+        "$type": "dimension"
+      },
+      "s14": {
+        "$value": "200px",
+        "$type": "dimension"
+      },
+      "s15": {
+        "$value": "208px",
+        "$type": "dimension"
+      },
+      "s16": {
+        "$value": "224px",
+        "$type": "dimension"
+      },
+      "s17": {
+        "$value": "236px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "3px",
+        "$type": "dimension"
+      },
+      "r1": {
+        "$value": "6px",
+        "$type": "dimension"
+      },
+      "r2": {
+        "$value": "10px",
+        "$type": "dimension"
+      },
+      "r3": {
+        "$value": "20px",
+        "$type": "dimension"
+      },
+      "r4": {
+        "$value": "25px",
+        "$type": "dimension"
+      },
+      "r5": {
+        "$value": "9999px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "sh0": {
+        "$value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+        "$type": "shadow"
+      },
+      "sh1": {
+        "$value": "rgba(0, 0, 0, 0) 1px 1px 1px 0px",
+        "$type": "shadow"
+      },
+      "sh2": {
+        "$value": "rgba(0, 0, 0, 0.2) 0px 0px 4px 0px",
+        "$type": "shadow"
+      }
+    },
+    "fontFamily": {
+      "f0": {
+        "$value": "abcNormal",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "Roboto",
+        "$type": "fontFamily"
+      },
+      "f2": {
+        "$value": "Times New Roman",
+        "$type": "fontFamily"
+      },
+      "f3": {
+        "$value": "helvetica neue",
+        "$type": "fontFamily"
+      },
+      "f4": {
+        "$value": "Arial",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{primitive.color.brand.secondary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "abcNormal",
+          "fontSize": "124px",
+          "fontWeight": "400",
+          "lineHeight": "117.8px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

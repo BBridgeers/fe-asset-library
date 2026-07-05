@@ -1,0 +1,508 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.59,
+    "path": "/",
+    "title": "Sketch · Design, prototype, collaborate and handoff",
+    "description": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+cta+footer"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 80
+        },
+        "buttonCount": 3,
+        "cardCount": 56,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Sketch\nProduct\nExplore\nPricing\nSupport\nSign In\nGet started"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 40,
+          "y": 0,
+          "w": 1200,
+          "h": 80
+        },
+        "buttonCount": 2,
+        "cardCount": 28,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Sketch\nProduct\nExplore\nPricing\nSupport\nSign In\nGet started"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "steps",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "Designers, welcome home.",
+        "bounds": {
+          "x": 0,
+          "y": 80,
+          "w": 1280,
+          "h": 7544.359375
+        },
+        "buttonCount": 16,
+        "cardCount": 173,
+        "slots": {
+          "heading": "Designers, welcome home.",
+          "subheadings": [
+            "New in Sketch: Multi-paste, Perceptual and Vibrant gradients, and more",
+            "Design without distractions",
+            "Flexible foundations",
+            "Every point perfect"
+          ],
+          "ctaCount": 16
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Designers, welcome home.",
+        "bounds": {
+          "x": 40,
+          "y": 80,
+          "w": 1200,
+          "h": 447
+        },
+        "buttonCount": 2,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Designers, welcome home.",
+          "ctaCount": 2
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 724.640625,
+          "w": 1280,
+          "h": 845.453125
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "steps",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 1550.09375,
+          "w": 1280,
+          "h": 384
+        },
+        "buttonCount": 3,
+        "cardCount": 9,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Sketch has been constantly improving since I started using it in 2012. Even though I’m using Sketch every day, it still brings me joy and continues to feel powerful and special."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Design without distractions",
+        "bounds": {
+          "x": 0,
+          "y": 2034.09375,
+          "w": 1280,
+          "h": 1449
+        },
+        "buttonCount": 1,
+        "cardCount": 32,
+        "slots": {
+          "heading": "Design without distractions",
+          "subheadings": [
+            "Flexible foundations",
+            "Every point perfect",
+            "Zero to done",
+            "Offline? Any time"
+          ],
+          "ctaCount": 1,
+          "lede": "DESIGN\nDesign without distractions"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Design without distractions",
+        "bounds": {
+          "x": 40,
+          "y": 2066.09375,
+          "w": 1200,
+          "h": 313
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Design without distractions",
+          "ctaCount": 1,
+          "lede": "DESIGN\nDesign without distractions"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Test your ideas faster",
+        "bounds": {
+          "x": 0,
+          "y": 3583.09375,
+          "w": 1280,
+          "h": 985
+        },
+        "buttonCount": 5,
+        "cardCount": 36,
+        "slots": {
+          "heading": "Test your ideas faster",
+          "subheadings": [
+            "Ready, set, done.",
+            "Smart Animate",
+            "Modals and more",
+            "Click, click… zzz"
+          ],
+          "ctaCount": 5,
+          "lede": "PROTOTYPE\nTest your ideas faster"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Test your ideas faster",
+        "bounds": {
+          "x": 40,
+          "y": 3615.09375,
+          "w": 1200,
+          "h": 313
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Test your ideas faster",
+          "ctaCount": 1,
+          "lede": "PROTOTYPE\nTest your ideas faster"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Take your work further",
+        "bounds": {
+          "x": 0,
+          "y": 4668.09375,
+          "w": 1280,
+          "h": 1449
+        },
+        "buttonCount": 2,
+        "cardCount": 35,
+        "slots": {
+          "heading": "Take your work further",
+          "subheadings": [
+            "Easy sharing",
+            "Pain-free feedback",
+            "Space for everyone",
+            "No shady pricing"
+          ],
+          "ctaCount": 2,
+          "lede": "COLLABORATE\nTake your work further"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Take your work further",
+        "bounds": {
+          "x": 40,
+          "y": 4700.09375,
+          "w": 1200,
+          "h": 313
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Take your work further",
+          "ctaCount": 1,
+          "lede": "COLLABORATE\nTake your work further"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Made by a different kind of company",
+        "bounds": {
+          "x": 32,
+          "y": 6217.09375,
+          "w": 1216,
+          "h": 502.265625
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Made by a different kind of company"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Discover a better way to design",
+        "bounds": {
+          "x": 32,
+          "y": 6851.359375,
+          "w": 1216,
+          "h": 617
+        },
+        "buttonCount": 2,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Discover a better way to design",
+          "ctaCount": 2
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "logo-wall",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 32,
+          "y": 7468.359375,
+          "w": 1216,
+          "h": 156
+        },
+        "buttonCount": 0,
+        "cardCount": 54,
+        "slots": {},
+        "needsSmart": false
+      },
+      {
+        "index": 15,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Never miss an update",
+        "bounds": {
+          "x": 0,
+          "y": 7624.359375,
+          "w": 1280,
+          "h": 626
+        },
+        "buttonCount": 1,
+        "cardCount": 74,
+        "slots": {
+          "heading": "Never miss an update",
+          "subheadings": [
+            "Product",
+            "Explore",
+            "Support",
+            "Company"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "Never miss an update",
+        "bounds": {
+          "x": 40,
+          "y": 7624.359375,
+          "w": 1200,
+          "h": 148
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Never miss an update",
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Product",
+        "bounds": {
+          "x": 40,
+          "y": 7772.359375,
+          "w": 1200,
+          "h": 478
+        },
+        "buttonCount": 0,
+        "cardCount": 74,
+        "slots": {
+          "heading": "Product",
+          "subheadings": [
+            "Explore",
+            "Support",
+            "Company"
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 18,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Product",
+        "bounds": {
+          "x": 40,
+          "y": 7773.359375,
+          "w": 1200,
+          "h": 375
+        },
+        "buttonCount": 0,
+        "cardCount": 68,
+        "slots": {
+          "heading": "Product",
+          "subheadings": [
+            "Explore",
+            "Support",
+            "Company"
+          ]
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "cta": 2,
+      "nav": 5,
+      "steps": 2,
+      "hero": 1,
+      "content": 1,
+      "pricing": 3,
+      "testimonial": 2,
+      "logo-wall": 1,
+      "footer": 1,
+      "feature-grid": 1
+    },
+    "readingOrder": [
+      "cta",
+      "nav",
+      "steps",
+      "hero",
+      "content",
+      "steps",
+      "pricing",
+      "nav",
+      "testimonial",
+      "nav",
+      "pricing",
+      "nav",
+      "pricing",
+      "testimonial",
+      "logo-wall",
+      "footer",
+      "cta",
+      "feature-grid",
+      "nav"
+    ]
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#171717",
+        "rgb": {
+          "r": 23,
+          "g": 23,
+          "b": 23,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 9
+        },
+        "count": 7497,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ebebeb",
+        "rgb": {
+          "r": 235,
+          "g": 235,
+          "b": 235,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 92
+        },
+        "count": 1401,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#4d4d4d",
+        "rgb": {
+          "r": 77,
+          "g": 77,
+          "b": 77,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 30
+        },
+        "count": 187,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#666666",
+        "rgb": {
+          "r": 102,
+          "g": 102,
+          "b": 102,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 40
+        },
+        "count": 79,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#8f8f8f",
+        "rgb": {
+          "r": 143,
+          "g": 143,
+          "b": 143,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 56
+        },
+        "count": 67,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 45,
+        "contexts": [
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#a8a8a8",
+        "rgb": {
+          "r": 168,
+          "g": 168,
+          "b": 168,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 66
+        },
+        "count": 14,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.08
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 9,
+        "contexts": [
+          "border",
+          "text"
+        ]
+      },
+      {
+        "hex": "#cb2a2f",
+        "rgb": {
+          "r": 203,
+          "g": 42,
+          "b": 47,
+          "a": 1
+        },
+        "hsl": {
+          "h": 358,
+          "s": 66,
+          "l": 48
+        },
+        "count": 9,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#7d7d7d",
+        "rgb": {
+          "r": 125,
+          "g": 125,
+          "b": 125,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 49
+        },
+        "count": 7,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#0070f3",
+        "rgb": {
+          "r": 0,
+          "g": 112,
+          "b": 243,
+          "a": 1
+        },
+        "hsl": {
+          "h": 212,
+          "s": 100,
+          "l": 48
+        },
+        "count": 2,
+        "contexts": [
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#383838",
+        "rgb": {
+          "r": 56,
+          "g": 56,
+          "b": 56,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 22
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 32,
+        "y": 0,
+        "w": 1201,
+        "h": 120
+      },
+      "heading": null,
+      "buttonCount": 2,
+      "cardCount": 3,
+      "className": "flex flex-col items-center justify-center flex-initial header-module__r9157q__header layout-module__0z91UG__header"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 32,
+        "y": 120,
+        "w": 1201,
+        "h": 7862.734375
+      },
+      "heading": "Geist.",
+      "buttonCount": 7,
+      "cardCount": 74,
+      "className": "page-content-module__qE-VgG__main"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 121,
+        "w": 1215,
+        "h": 607.5
+      },
+      "heading": "Geist.",
+      "buttonCount": 0,
+      "cardCount": 2,
+      "className": "grid-module__AMTIxG__grid hero-module__G2XgCG__hero"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 728.5,
+        "w": 1215,
+        "h": 1360
+      },
+      "heading": "Description",
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": "grid-module__AMTIxG__grid description-module__PQ71aq__description description-module__PQ71aq__sans"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 2088.5,
+        "w": 1215,
+        "h": 16
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "grid-module__AMTIxG__grid"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 2104.5,
+        "w": 1215,
+        "h": 2025
+      },
+      "heading": "Interactive glyph inspector",
+      "buttonCount": 0,
+      "cardCount": 3,
+      "className": "grid-module__AMTIxG__grid glyph-inspector-module__5ToM6G__grid"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 4129.5,
+        "w": 1215,
+        "h": 590.03125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "grid-module__AMTIxG__grid videos-module__X7uD1W__grid"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 4719.53125,
+        "w": 1215,
+        "h": 16
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "grid-module__AMTIxG__grid"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 4735.53125,
+        "w": 1215,
+        "h": 1293.703125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "grid-module__AMTIxG__grid specimen-posters-module__-iw38G__grid"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 6029.234375,
+        "w": 1215,
+        "h": 678
+      },
+      "heading": "Interactive font playground",
+      "buttonCount": 2,
+      "cardCount": 19,
+      "className": "grid-module__AMTIxG__grid"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 25.5,
+        "y": 6707.234375,
+        "w": 1215,
+        "h": 1275.5
+      },
+      "heading": "How to install",
+      "buttonCount": 5,
+      "cardCount": 40,
+      "className": "grid-module__AMTIxG__grid how-to-install-module__jw344q__how-to-install"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 32,
+        "y": 8030.734375,
+        "w": 1201,
+        "h": 846
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 176,
+      "className": "max-w-[var(--ds-page-width-with-margin)] mx-auto px-[var(--geist-page-margin)] py-10 text-[14px]"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 56,
+        "y": 8070.734375,
+        "w": 1153,
+        "h": 700
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 171,
+      "className": null
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "a>span>span",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(56, 56, 56)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 12px 0px 12px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(235, 235, 235)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(235, 235, 235)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(23, 23, 23)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "6px",
+            "border": "0px solid rgb(235, 235, 235)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(23, 23, 23)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "6px",
+            "border": "0px solid rgb(235, 235, 235)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "textarea",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(23, 23, 23)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(23, 23, 23)",
+            "fontSize": "160px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(77, 77, 77)",
+            "padding": "2px 2px 2px 2px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(235, 235, 235)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/chunks/0oeihbd73lpis.css",
+        "totalBytes": 58731,
+        "usedBytes": 16511,
+        "unusedBytes": 42220,
+        "unusedPercent": 72
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/chunks/05foduxk-776_.css",
+        "totalBytes": 93729,
+        "usedBytes": 40608,
+        "unusedBytes": 53121,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/chunks/04e7z2eafx_9l.css",
+        "totalBytes": 301939,
+        "usedBytes": 244809,
+        "unusedBytes": 57130,
+        "unusedPercent": 19
+      }
+    ],
+    "totalBytes": 454399,
+    "usedBytes": 301928,
+    "unusedBytes": 152471,
+    "unusedPercent": 34,
+    "importantCount": 335,
+    "duplicates": 4064,
+    "vendorPrefixes": {
+      "webkit": 168,
+      "moz": 21,
+      "ms": 4,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        14,
+        3
+      ],
+      "average": [
+        0.01,
+        2.04,
+        0.15
+      ],
+      "count": 4058
+    },
+    "issues": [
+      "335 !important rules",
+      "4064 duplicate declarations"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "tone": "technical",
+  "pronoun": "third-person",
+  "headingStyle": "unknown",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "learn",
+      "count": 2
+    },
+    {
+      "value": "features",
+      "count": 1
+    },
+    {
+      "value": "docs",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "learn more",
+      "count": 2
+    },
+    {
+      "value": "features",
+      "count": 1
+    },
+    {
+      "value": "docs",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [],
+  "stats": {
+    "buttons": 4,
+    "headings": 0
+  }
+}

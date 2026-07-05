@@ -1,0 +1,12 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: material-you. Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #ffffff, #e5e7eb, #111114, #f3f0f5, #2ba6ff.
+Typography: [object Object], [object Object].
+Corner radius vocabulary: 4, 7, 12, 16, 24, 50.
+Shadow vocabulary: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px | rgb(255, 255, 255) 0px 0px 0px 0px, rgb(23, 23, 23) 0px 0px 0px 6px, rgba(0, 0, 0, 0) 0px 0px 0px 0px | rgba(17, 114, 226, 0.6) 0px -15px 24.8px 0px.
+Use: Use plain Tailwind CSS without a component library.
+Page structure:
+- cta
+- hero — heading: "Ready to build something amazing?"
+- footer — heading: "Resources"
+- pricing — heading: "Resources"

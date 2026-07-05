@@ -1,0 +1,126 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "read",
+      "count": 14
+    },
+    {
+      "value": "play",
+      "count": 6
+    },
+    {
+      "value": "start",
+      "count": 4
+    },
+    {
+      "value": "get",
+      "count": 3
+    },
+    {
+      "value": "explore",
+      "count": 3
+    },
+    {
+      "value": "view",
+      "count": 3
+    },
+    {
+      "value": "machine",
+      "count": 3
+    },
+    {
+      "value": "select",
+      "count": 3
+    },
+    {
+      "value": "discover",
+      "count": 2
+    },
+    {
+      "value": "platform",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "→",
+      "count": 59
+    },
+    {
+      "value": "read story\n→",
+      "count": 14
+    },
+    {
+      "value": "↗",
+      "count": 14
+    },
+    {
+      "value": "play",
+      "count": 6
+    },
+    {
+      "value": "explore webflow aeo\n→",
+      "count": 3
+    },
+    {
+      "value": "view full schema\n→\nview full schema",
+      "count": 3
+    },
+    {
+      "value": "machine mode",
+      "count": 3
+    },
+    {
+      "value": "←",
+      "count": 3
+    },
+    {
+      "value": "select tab",
+      "count": 3
+    },
+    {
+      "value": "↑",
+      "count": 3
+    },
+    {
+      "value": "↓",
+      "count": 3
+    },
+    {
+      "value": "platform",
+      "count": 1
+    },
+    {
+      "value": "solutions",
+      "count": 1
+    },
+    {
+      "value": "light mode",
+      "count": 1
+    },
+    {
+      "value": "dark mode",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Platform",
+    "Build",
+    "Manage",
+    "Optimize",
+    "Extend",
+    "Platform",
+    "Build",
+    "Manage",
+    "Optimize",
+    "Extend"
+  ],
+  "stats": {
+    "buttons": 131,
+    "headings": 44
+  }
+}

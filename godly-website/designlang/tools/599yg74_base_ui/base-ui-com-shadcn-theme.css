@@ -1,0 +1,13 @@
+/* shadcn/ui Theme — extracted from https://base-ui.com */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 0 0% 0%;
+    --muted: 0 0% 88%;
+    --muted-foreground: 0 0% 18%;
+    --border: 0 0% 95%;
+    --radius: 4px;
+  }
+}

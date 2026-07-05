@@ -1,0 +1,84 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://lovable.dev",
+  "generated": "2026-07-05T00:16:36.049Z",
+  "count": 3,
+  "gradients": [
+    {
+      "raw": "linear-gradient(rgba(0, 0, 0, 0), oklch(0 0 0 / 0.88))",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        },
+        {
+          "color": "oklch(0 0 0 / 0.88)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(rgba(0, 0, 0, 0), oklch(0 0 0 / 0.04))",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        },
+        {
+          "color": "oklch(0 0 0 / 0.04)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(90deg, rgb(28, 28, 28) 0px, rgb(28, 28, 28) 33.33%, rgb(130, 188, 255) 40%, rgb(36, 131, 255) 45%, rgb(255, 102, 244) 50%, rgb(255, 48, 41) 55%, rgb(254, 123, 2) 60%, rgba(0, 0, 0, 0) 66.67%, rgba(0, 0, 0, 0))",
+      "type": "linear",
+      "direction": "90deg",
+      "stops": [
+        {
+          "color": "rgb(28, 28, 28)",
+          "position": "0px"
+        },
+        {
+          "color": "rgb(28, 28, 28)",
+          "position": "33.33%"
+        },
+        {
+          "color": "rgb(130, 188, 255)",
+          "position": "40%"
+        },
+        {
+          "color": "rgb(36, 131, 255)",
+          "position": "45%"
+        },
+        {
+          "color": "rgb(255, 102, 244)",
+          "position": "50%"
+        },
+        {
+          "color": "rgb(255, 48, 41)",
+          "position": "55%"
+        },
+        {
+          "color": "rgb(254, 123, 2)",
+          "position": "60%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "66.67%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        }
+      ],
+      "classification": "complex"
+    }
+  ]
+}

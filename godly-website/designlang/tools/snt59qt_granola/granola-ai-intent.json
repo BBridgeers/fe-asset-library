@@ -1,0 +1,438 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Granola — The AI Notepad for back-to-back meetings",
+    "description": "Granola helps you keep momentum on what matters. You stay present, Granola turns your conversations into a rich, searchable memory.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 8,
+          "w": 1280,
+          "h": 56
+        },
+        "buttonCount": 2,
+        "cardCount": 18,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Features"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 31.5,
+          "y": 8,
+          "w": 1217,
+          "h": 56
+        },
+        "buttonCount": 2,
+        "cardCount": 17,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Features"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "The AI notepad for back-to-back meetings",
+        "bounds": {
+          "x": 0,
+          "y": -12448,
+          "w": 1280,
+          "h": 12965.09375
+        },
+        "buttonCount": 9,
+        "cardCount": 275,
+        "slots": {
+          "heading": "The AI notepad for back-to-back meetings",
+          "subheadings": [
+            "Effortless notes, enhanced instantly.",
+            "Effortless notes, enhanced instantly.",
+            "For the doers",
+            "Granola helps you before, during and after your meetings."
+          ],
+          "ctaCount": 9
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "The AI notepad for back-to-back meetings",
+        "bounds": {
+          "x": 0,
+          "y": -12448,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 6,
+        "slots": {
+          "heading": "The AI notepad for back-to-back meetings",
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Effortless notes, enhanced instantly.",
+        "bounds": {
+          "x": 0,
+          "y": -11648,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "heading": "Effortless notes, enhanced instantly."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -11648,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 30,
+        "slots": {
+          "lede": "Q3 GTM sync\nToday\n4"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Effortless notes, enhanced instantly.",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "heading": "Effortless notes, enhanced instantly.",
+          "lede": "Effortless notes, enhanced instantly.Uses your computer audio, so doesn’t invite a botPrivate by default, easy to share if you chooseWorks with Zoom, Google Meet, Teams and every other meeting app."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "logo-wall",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "For the doers",
+        "bounds": {
+          "x": 0,
+          "y": -10848,
+          "w": 1280,
+          "h": 702.59375
+        },
+        "buttonCount": 0,
+        "cardCount": 13,
+        "slots": {
+          "heading": "For the doers"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Granola helps you before, during and after your meetings.",
+        "bounds": {
+          "x": 0,
+          "y": -10145.40625,
+          "w": 1280,
+          "h": 464
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Granola helps you before, during and after your meetings."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Start your meeting prepared",
+        "bounds": {
+          "x": 0,
+          "y": -9681.40625,
+          "w": 1280,
+          "h": 2451.5625
+        },
+        "buttonCount": 3,
+        "cardCount": 71,
+        "slots": {
+          "heading": "Start your meeting prepared",
+          "subheadings": [
+            "Give your full attention",
+            "Post-meeting admin, done"
+          ],
+          "ctaCount": 3,
+          "lede": "Before the meeting\nIn the meeting\nAfter the meeting\nStart your meeting prepared"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Perfect\nmeeting\nmemory",
+        "bounds": {
+          "x": 0,
+          "y": -7229.84375,
+          "w": 1280,
+          "h": 547.328125
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Perfect\nmeeting\nmemory",
+          "lede": "Granola Chat"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Helping busy people through busy days",
+        "bounds": {
+          "x": 0,
+          "y": -6682.515625,
+          "w": 1280,
+          "h": 847.96875
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Helping busy people through busy days"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Works everywhere you do, how you do",
+        "bounds": {
+          "x": 0,
+          "y": -5834.546875,
+          "w": 1280,
+          "h": 4474.96875
+        },
+        "buttonCount": 2,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Works everywhere you do, how you do",
+          "subheadings": [
+            "Humans in the room, not bots",
+            "Works with all meeting apps",
+            "Private by default, ready to share",
+            "Made for in-person meetings too"
+          ],
+          "ctaCount": 2,
+          "lede": "Features"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Use your meeting notes anywhere",
+        "bounds": {
+          "x": 0,
+          "y": -1359.578125,
+          "w": 1280,
+          "h": 1127.96875
+        },
+        "buttonCount": 1,
+        "cardCount": 57,
+        "slots": {
+          "heading": "Use your meeting notes anywhere",
+          "subheadings": [
+            "No more copy-pasting meeting transcripts into AI tools."
+          ],
+          "ctaCount": 1,
+          "lede": "Granola MCP Connector"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Unlimited meeting notes for free",
+        "bounds": {
+          "x": 0,
+          "y": -231.609375,
+          "w": 1280,
+          "h": 748.703125
+        },
+        "buttonCount": 2,
+        "cardCount": 4,
+        "slots": {
+          "heading": "Unlimited meeting notes for free",
+          "ctaCount": 2
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 15,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 581.09375,
+          "w": 1280,
+          "h": 797.921875
+        },
+        "buttonCount": 1,
+        "cardCount": 31,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Features\nNotepad\nChat\nMobile\nProduct\nPricing\nEnterprise\nAI notepad vs notetaker\nFor sales\nFor product management\nExplore more…\nCompany\nCareers\nPress\nEvents\nStartup program\nStudent program\nResources\nBlog\nSecurity\nHelp Center\nStatus\nAffiliates\nContact us\nTerms\nPrivacy\nLicense\n© Granola, Inc. 2026\nMade with ♥ in Shoreditch"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 581.09375,
+          "w": 1280,
+          "h": 797.921875
+        },
+        "buttonCount": 1,
+        "cardCount": 30,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Features\nNotepad\nChat\nMobile\nProduct\nPricing\nEnterprise\nAI notepad vs notetaker\nFor sales\nFor product management\nExplore more…\nCompany\nCareers\nPress\nEvents\nStartup program\nStudent program\nResources\nBlog\nSecurity\nHelp Center\nStatus\nAffiliates\nContact us\nTerms\nPrivacy\nLicense\n© Granola, Inc. 2026\nMade with ♥ in Shoreditch"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 2,
+      "pricing": 2,
+      "hero": 2,
+      "content": 5,
+      "logo-wall": 1,
+      "feature-grid": 2,
+      "testimonial": 1,
+      "footer": 1,
+      "comparison": 1
+    },
+    "readingOrder": [
+      "pricing",
+      "hero",
+      "content",
+      "content",
+      "logo-wall",
+      "content",
+      "feature-grid",
+      "content",
+      "testimonial",
+      "feature-grid",
+      "pricing",
+      "hero",
+      "content",
+      "nav",
+      "nav",
+      "footer",
+      "comparison"
+    ]
+  }
+}

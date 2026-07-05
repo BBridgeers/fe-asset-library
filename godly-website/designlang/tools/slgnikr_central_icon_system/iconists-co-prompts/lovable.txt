@@ -1,0 +1,15 @@
+Clone the design language of this blog-post page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: all-lowercase
+Primary palette: #000000, #0000ee, #ffffff, #bfbfbf, #999999.
+Typography: [object Object], [object Object], [object Object], [object Object].
+Corner radius vocabulary: 1, 4, 7, 10, 14, 20.
+Shadow vocabulary: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset | rgb(1, 68, 6) 0px -1px 3.5px 0px inset, rgb(13, 252, 33) 0px -1px 0.75px 0px inset, rgb(154, 255, 172) 0px 1px 1.5px 0px inset, rgb(38, 255, 0) 0px 0px 9px 0px.
+Use: Use Vuetify 3 components with a custom theme object.
+Page structure:
+- hero
+- pricing — heading: "the icons."
+- pricing — heading: "the grid."
+- pricing
+- pricing
+- faq
+- footer

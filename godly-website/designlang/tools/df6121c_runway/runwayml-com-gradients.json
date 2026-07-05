@@ -1,0 +1,68 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://runwayml.com",
+  "generated": "2026-07-05T00:31:52.695Z",
+  "count": 3,
+  "gradients": [
+    {
+      "raw": "linear-gradient(rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.42) 38%, rgba(0, 0, 0, 0.36) 72%, rgba(0, 0, 0, 0.58) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0.65)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.42)",
+          "position": "38%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.36)",
+          "position": "72%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.58)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to top, rgba(12, 12, 12, 0.85), rgba(0, 0, 0, 0))",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "rgba(12, 12, 12, 0.85)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(circle at 50% 44%, rgb(70, 58, 47) 0%, rgb(29, 26, 22) 53%, rgb(12, 8, 6) 100%)",
+      "type": "radial",
+      "direction": "circle at 50% 44%",
+      "stops": [
+        {
+          "color": "rgb(70, 58, 47)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(29, 26, 22)",
+          "position": "53%"
+        },
+        {
+          "color": "rgb(12, 8, 6)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    }
+  ]
+}

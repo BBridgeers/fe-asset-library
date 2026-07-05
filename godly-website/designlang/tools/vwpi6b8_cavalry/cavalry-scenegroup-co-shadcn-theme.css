@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://cavalry.scenegroup.co */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 253 100% 61%;
+    --foreground: 0 0% 0%;
+    --primary: 253 100% 61%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 60 100% 50%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 222 54% 48%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 100%;
+    --border: 0 0% 67%;
+    --radius: 1px;
+  }
+}

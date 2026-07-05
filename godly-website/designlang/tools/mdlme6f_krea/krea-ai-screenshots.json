@@ -1,0 +1,178 @@
+{
+  "components": [
+    {
+      "cluster": "button--default--md",
+      "variant": 0,
+      "path": "screenshots/button-default-md-0.png",
+      "bounds": {
+        "w": 116,
+        "h": 47
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--destructive--sm",
+      "variant": 0,
+      "path": "screenshots/button-destructive-sm-0.png",
+      "bounds": {
+        "w": 130,
+        "h": 36
+      },
+      "kind": "button",
+      "variantHint": "destructive",
+      "sizeHint": "sm",
+      "retina": true
+    },
+    {
+      "cluster": "button--destructive--sm",
+      "variant": 1,
+      "path": "screenshots/button-destructive-sm-1.png",
+      "bounds": {
+        "w": 70,
+        "h": 36
+      },
+      "kind": "button",
+      "variantHint": "destructive",
+      "sizeHint": "sm",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary",
+      "variant": 0,
+      "path": "screenshots/button-primary-0.png",
+      "bounds": {
+        "w": 48,
+        "h": 48
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary",
+      "variant": 1,
+      "path": "screenshots/button-primary-1.png",
+      "bounds": {
+        "w": 48,
+        "h": 48
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary",
+      "variant": 2,
+      "path": "screenshots/button-primary-2.png",
+      "bounds": {
+        "w": 110,
+        "h": 40
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary--xs",
+      "variant": 0,
+      "path": "screenshots/button-primary-xs-0.png",
+      "bounds": {
+        "w": 51,
+        "h": 28
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "xs",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary--xs",
+      "variant": 1,
+      "path": "screenshots/button-primary-xs-1.png",
+      "bounds": {
+        "w": 62,
+        "h": 28
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "xs",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary--xs",
+      "variant": 2,
+      "path": "screenshots/button-primary-xs-2.png",
+      "bounds": {
+        "w": 32,
+        "h": 28
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "xs",
+      "retina": true
+    },
+    {
+      "cluster": "button--default--xl",
+      "variant": 0,
+      "path": "screenshots/button-default-xl-0.png",
+      "bounds": {
+        "w": 114,
+        "h": 52
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "xl",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary--md",
+      "variant": 0,
+      "path": "screenshots/button-primary-md-0.png",
+      "bounds": {
+        "w": 48,
+        "h": 48
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary--md",
+      "variant": 1,
+      "path": "screenshots/button-primary-md-1.png",
+      "bounds": {
+        "w": 48,
+        "h": 48
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary--md",
+      "variant": 2,
+      "path": "screenshots/button-primary-md-2.png",
+      "bounds": {
+        "w": 48,
+        "h": 48
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "md",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 13
+}

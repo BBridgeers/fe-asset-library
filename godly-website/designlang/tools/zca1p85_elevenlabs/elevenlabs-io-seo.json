@@ -1,0 +1,68 @@
+{
+  "openGraph": {
+    "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
+    "description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 5,000+ voices in 70+ languages with secure APIs and SDKs.",
+    "site_name": "ElevenLabs",
+    "locale": "en",
+    "image": "https://elevenlabs.io/cover.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@elevenlabs",
+    "creator": "@elevenlabs",
+    "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
+    "description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 5,000+ voices in 70+ languages with secure APIs and SDKs.",
+    "image": "https://elevenlabs.io/cover.png",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 5,000+ voices in 70+ languages with secure APIs and SDKs.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://elevenlabs.io/favicon.ico?9c55860cee08706b",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://elevenlabs.io/icon.svg?c23f5371fdd26632",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://elevenlabs.io/apple-icon.png?6592732ab34b1d42",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "manifest": "https://elevenlabs.io/manifest.webmanifest",
+  "structuredData": [
+    {
+      "type": "Thing",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://elevenlabs.io#organization\",\"name\":\"ElevenLabs\",\"url\":\"https://elevenlabs.io\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://elevenlabs.io/favicon.ico\",\"caption\":\"ElevenLabs logo\"},\"description\":\"Powering the best enterprises, creators, and developers. From ElevenAgents for customer experience, ElevenCreative for conte"
+    },
+    {
+      "type": "Thing",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://elevenlabs.io#webpage\",\"url\":\"https://elevenlabs.io/\",\"name\":\"ElevenLabs Homepage\",\"inLanguage\":\"en\",\"isPartOf\":{\"@id\":\"https://elevenlabs.io#website\"},\"mainEntity\":{\"@id\":\"https://elevenlabs.io#softwareapplication\"},\"breadcrumb\":{\"@id\":\"https://elevenlabs.io#breadcrumbs\"}},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://elevenl"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

@@ -1,0 +1,152 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #9ecbff;
+  --color-secondary: #f97583;
+  --color-accent: #eef1f5;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #ffffff;
+  --color-neutral-100: #e5e7eb;
+  --color-neutral-200: #404040;
+  --color-neutral-300: #000000;
+  --color-neutral-400: #0c0c0c;
+  --color-neutral-500: #1a1a1a;
+  --color-neutral-600: #dcdcdc;
+  --color-neutral-700: #999999;
+  --color-neutral-800: #666e7a;
+  --color-neutral-900: #303030;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-1: #0c0c0c;
+  --color-bg-2: #000000;
+  --color-bg-3: #14141e;
+  --color-bg-4: #fafafa;
+
+  /* Colors — Text */
+  --color-text: #404040;
+  --color-text-1: #ffffff;
+  --color-text-2: #0c0c0c;
+  --color-text-3: #000000;
+  --color-text-4: #9d968e;
+
+  /* Typography — Families */
+  --font-sans: 'abcNormal', sans-serif;
+  --font-heading: 'Roboto', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-font-3: 'helvetica neue', sans-serif;
+  --font-body: 'Arial', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-124: 124px;
+  --font-size-84: 84px;
+  --font-size-64: 64px;
+  --font-size-44: 44px;
+  --font-size-36: 36px;
+  --font-size-24: 24px;
+  --font-size-20: 20px;
+  --font-size-16.38: 16.38px;
+  --font-size-16: 16px;
+  --font-size-15: 15px;
+  --font-size-14: 14px;
+  --font-size-13.3333: 13.3333px;
+
+  /* Spacing */
+  --spacing-2: 2px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-44: 44px;
+  --spacing-56: 56px;
+  --spacing-64: 64px;
+  --spacing-72: 72px;
+  --spacing-96: 96px;
+  --spacing-100: 100px;
+  --spacing-108: 108px;
+  --spacing-112: 112px;
+  --spacing-128: 128px;
+  --spacing-149: 149px;
+  --spacing-176: 176px;
+  --spacing-200: 200px;
+  --spacing-208: 208px;
+  --spacing-224: 224px;
+  --spacing-236: 236px;
+
+  /* Border Radius */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-md: 10px;
+  --radius-xl: 20px;
+  --radius-full: 25px;
+  --radius-full: 9999px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+  --shadow-xs: rgba(0, 0, 0, 0) 1px 1px 1px 0px;
+  --shadow-sm: rgba(0, 0, 0, 0.2) 0px 0px 4px 0px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-bg-opacity: 1;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-inset: ;
+  --tw-border-spacing-x: 0;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-border-spacing-y: 0;
+  --tw-ring-color: #3b82f680;
+  --tw-ring-offset-color: #fff;
+  /* — spacing — */
+  --tw-contain-size: ;
+  --tw-numeric-spacing: ;
+  /* — typography — */
+  --tw-text-opacity: 1;
+  /* — shadows — */
+  --tw-shadow: 0 0 #0000;
+  --tw-drop-shadow: ;
+  /* — other — */
+  --tw-contrast: ;
+  --tw-backdrop-sepia: ;
+  --tw-sepia: ;
+  --tw-skew-x: 0;
+  --tw-ordinal: ;
+  --tw-backdrop-saturate: ;
+  --tw-contain-style: ;
+  --tw-backdrop-blur: ;
+  --tw-translate-x: 0;
+  --tw-gradient-via-position: ;
+  --tw-backdrop-invert: ;
+  --tw-saturate: ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-grayscale: ;
+  --tw-scale-x: 1;
+  --tw-backdrop-hue-rotate: ;
+  --tw-gradient-to-position: ;
+  --tw-brightness: ;
+  --tw-numeric-fraction: ;
+  --tw-backdrop-grayscale: ;
+  --tw-hue-rotate: ;
+  --tw-scale-y: 1;
+  --tw-pan-y: ;
+  --tw-backdrop-contrast: ;
+  --tw-skew-y: 0;
+  --tw-backdrop-brightness: ;
+  --tw-slashed-zero: ;
+  --tw-blur: ;
+  --tw-invert: ;
+  --tw-pan-x: ;
+  --tw-translate-y: 0;
+  --tw-backdrop-opacity: ;
+  --tw-gradient-from-position: ;
+  --tw-numeric-figure: ;
+  --tw-rotate: 0;
+  --tw-pinch-zoom: ;
+  --tw-contain-paint: ;
+  --tw-contain-layout: ;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

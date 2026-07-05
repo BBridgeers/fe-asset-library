@@ -1,0 +1,46 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #ededec
+  #1a1a1c
+  #958d82
+  #0e1312
+  #ffffff
+  #000000
+  #8df0cc
+  #ffdb2a
+  #60a5fa
+  #7c8e86
+  #020a21
+  #34d399
+  #6e6a64
+  #059669
+FONTS: [object Object], [object Object]
+SPACING: 1, 32, 36, 40, 50, 56, 64, 80
+RADIUS: 3, 10, 50, 999
+SHADOWS: rgba(0, 0, 0, 0.5) 0px 24px 48px -18px, rgba(0, 0, 0, 0.28) 0px 10px 20px -8px
+MATERIAL LANGUAGE: material-you
+VOICE: Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+SECTIONS (in order):
+- pricing — heading: "Motion.
+Production-grade animation for the web."
+- hero — heading: "Motion.
+Production-grade animation for the web."
+- hero
+- feature-grid — heading: "Animations that move."
+- footer
+- footer
+- footer
+- footer
+- footer
+- footer
+- footer
+- footer
+- gallery — heading: "Copy, paste, ship."
+- pricing-table — heading: "The professional animation toolkit. Yours forever."
+- hero
+- hero
+- hero
+- hero — heading: "Find & fix animation performance issues."
+- footer — heading: "SPONSORS"
+- comparison
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

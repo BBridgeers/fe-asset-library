@@ -1,0 +1,1006 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 1233,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#0000ee",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 238,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 100,
+          "l": 47
+        },
+        "count": 150,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#333333",
+        "rgb": {
+          "r": 51,
+          "g": 51,
+          "b": 51,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 20
+        },
+        "count": 86,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#0669ff",
+        "rgb": {
+          "r": 6,
+          "g": 105,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 216,
+          "s": 100,
+          "l": 51
+        },
+        "count": 57,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#f6f6f6",
+        "rgb": {
+          "r": 246,
+          "g": 246,
+          "b": 246,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 96
+        },
+        "count": 53,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 30,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#1da1f2",
+        "rgb": {
+          "r": 29,
+          "g": 161,
+          "b": 242,
+          "a": 1
+        },
+        "hsl": {
+          "h": 203,
+          "s": 89,
+          "l": 53
+        },
+        "count": 24,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#666666",
+        "rgb": {
+          "r": 102,
+          "g": 102,
+          "b": 102,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 40
+        },
+        "count": 12,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#e2eeff",
+        "rgb": {
+          "r": 226,
+          "g": 238,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 215,
+          "s": 100,
+          "l": 94
+        },
+        "count": 5,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#2ccb89",
+        "rgb": {
+          "r": 44,
+          "g": 203,
+          "b": 137,
+          "a": 1
+        },
+        "hsl": {
+          "h": 155,
+          "s": 64,
+          "l": 48
+        },
+        "count": 5,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#dedede",
+        "rgb": {
+          "r": 222,
+          "g": 222,
+          "b": 222,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 87
+        },
+        "count": 2,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#004ec5",
+        "rgb": {
+          "r": 0,
+          "g": 78,
+          "b": 197,
+          "a": 1
+        },
+        "hsl": {
+          "h": 216,
+          "s": 100,
+          "l": 39
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": -8881,
+        "w": 1280,
+        "h": 464.875
+      },
+      "heading": "Capture your Mac’s screen like a pro.",
+      "buttonCount": 2,
+      "cardCount": 0,
+      "className": "header"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 102.390625,
+        "y": -8216.125,
+        "w": 1075.21875,
+        "h": 494
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "changes"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -7565.125,
+        "w": 1280,
+        "h": 5706.6875
+      },
+      "heading": "Quick Access",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "features"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -1658.4375,
+        "w": 1280,
+        "h": 584
+      },
+      "heading": "Self-timer",
+      "buttonCount": 0,
+      "cardCount": 6,
+      "className": "small-features"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -894.4375,
+        "w": 1280,
+        "h": 430
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "testimonials"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -264.4375,
+        "w": 1280,
+        "h": 398
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "buy col-1224"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 137.609375,
+        "y": 133.5625,
+        "w": 1004.78125,
+        "h": 394
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "newsletter"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 527.5625,
+        "w": 1280,
+        "h": 699.125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 27,
+      "className": "footer"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "li>a",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 5,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(6, 105, 255)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 25px 0px 25px",
+            "borderRadius": "20px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "instanceCount": 5
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>img>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(246, 246, 246)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 40px 0px 40px",
+            "borderRadius": "28px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "700"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 25px 0px 25px",
+            "borderRadius": "28px",
+            "border": "1px solid rgb(6, 105, 255)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": [
+      {
+        "fg": "#0669ff",
+        "bg": "#e2eeff",
+        "ratio": 4,
+        "rule": "AA-normal",
+        "suggestion": {
+          "replace": "fg",
+          "color": "#000000",
+          "newRatio": 17.91
+        }
+      }
+    ]
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 1860,
+        "usedBytes": 0,
+        "unusedBytes": 1860,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 2878,
+        "usedBytes": 1239,
+        "unusedBytes": 1639,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 2474,
+        "usedBytes": 1634,
+        "unusedBytes": 840,
+        "unusedPercent": 34
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 5381,
+        "usedBytes": 3177,
+        "unusedBytes": 2204,
+        "unusedPercent": 41
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 1021,
+        "usedBytes": 0,
+        "unusedBytes": 1021,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 1269,
+        "usedBytes": 614,
+        "unusedBytes": 655,
+        "unusedPercent": 52
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 4393,
+        "usedBytes": 1385,
+        "unusedBytes": 3008,
+        "unusedPercent": 68
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 8439,
+        "usedBytes": 6625,
+        "unusedBytes": 1814,
+        "unusedPercent": 21
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 1317,
+        "usedBytes": 1186,
+        "unusedBytes": 131,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 39,
+        "usedBytes": 39,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 4713,
+        "usedBytes": 2624,
+        "unusedBytes": 2089,
+        "unusedPercent": 44
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 1649,
+        "usedBytes": 1172,
+        "unusedBytes": 477,
+        "unusedPercent": 29
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 1904,
+        "usedBytes": 604,
+        "unusedBytes": 1300,
+        "unusedPercent": 68
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 1716,
+        "usedBytes": 283,
+        "unusedBytes": 1433,
+        "unusedPercent": 84
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 2996,
+        "usedBytes": 843,
+        "unusedBytes": 2153,
+        "unusedPercent": 72
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 917,
+        "usedBytes": 508,
+        "unusedBytes": 409,
+        "unusedPercent": 45
+      },
+      {
+        "url": "https://cleanshot.com/",
+        "totalBytes": 2199,
+        "usedBytes": 571,
+        "unusedBytes": 1628,
+        "unusedPercent": 74
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/Newsletter.BS9laRIa.css",
+        "totalBytes": 1270,
+        "usedBytes": 614,
+        "unusedBytes": 656,
+        "unusedPercent": 52
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/default.BiulUxA7.css",
+        "totalBytes": 2475,
+        "usedBytes": 1634,
+        "unusedBytes": 841,
+        "unusedPercent": 34
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/TextInput.Dualt5rz.css",
+        "totalBytes": 918,
+        "usedBytes": 508,
+        "unusedBytes": 410,
+        "unusedPercent": 45
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/BuyBanner.G8Qs4Hn_.css",
+        "totalBytes": 1895,
+        "usedBytes": 599,
+        "unusedBytes": 1296,
+        "unusedPercent": 68
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/entry.Co65XHW8.css",
+        "totalBytes": 10107,
+        "usedBytes": 2511,
+        "unusedBytes": 7596,
+        "unusedPercent": 75
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/FormSuccess.ytqrb8Go.css",
+        "totalBytes": 1318,
+        "usedBytes": 1186,
+        "unusedBytes": 132,
+        "unusedPercent": 10
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/MoneyBack.OB-Hzqqm.css",
+        "totalBytes": 1803,
+        "usedBytes": 0,
+        "unusedBytes": 1803,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/index.DAKWcefW.css",
+        "totalBytes": 27149,
+        "usedBytes": 15442,
+        "unusedBytes": 11707,
+        "unusedPercent": 43
+      },
+      {
+        "url": "https://cdn.paddle.com/paddle/assets/css/paddle.css",
+        "totalBytes": 32116,
+        "usedBytes": 0,
+        "unusedBytes": 32116,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cdn.paddle.com/paddle/assets/css/animate.css",
+        "totalBytes": 75017,
+        "usedBytes": 0,
+        "unusedBytes": 75017,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/cloud.C4MkUUNj.css",
+        "totalBytes": 4470,
+        "usedBytes": 0,
+        "unusedBytes": 4470,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/pricing.zcjBDFna.css",
+        "totalBytes": 5786,
+        "usedBytes": 0,
+        "unusedBytes": 5786,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/changelog.BoqKm7uE.css",
+        "totalBytes": 5704,
+        "usedBytes": 0,
+        "unusedBytes": 5704,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/FaqComponent.CU7c92MH.css",
+        "totalBytes": 2111,
+        "usedBytes": 0,
+        "unusedBytes": 2111,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cleanshot.com/_nuxt/testimonials.Dz2Z7sPa.css",
+        "totalBytes": 3546,
+        "usedBytes": 0,
+        "unusedBytes": 3546,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 220850,
+    "usedBytes": 44998,
+    "unusedBytes": 175852,
+    "unusedPercent": 80,
+    "importantCount": 293,
+    "duplicates": 2865,
+    "vendorPrefixes": {
+      "webkit": 1308,
+      "moz": 42,
+      "ms": 302,
+      "o": 6
+    },
+    "keyframes": [
+      {
+        "name": "paddle-bounce",
+        "steps": 4
+      },
+      {
+        "name": "paddle-flash",
+        "steps": 2
+      },
+      {
+        "name": "paddle-pulse",
+        "steps": 3
+      },
+      {
+        "name": "paddle-rubberBand",
+        "steps": 7
+      },
+      {
+        "name": "paddle-shake",
+        "steps": 3
+      },
+      {
+        "name": "paddle-headShake",
+        "steps": 6
+      },
+      {
+        "name": "paddle-swing",
+        "steps": 5
+      },
+      {
+        "name": "paddle-tada",
+        "steps": 5
+      },
+      {
+        "name": "paddle-wobble",
+        "steps": 7
+      },
+      {
+        "name": "paddle-jello",
+        "steps": 8
+      },
+      {
+        "name": "paddle-bounceIn",
+        "steps": 7
+      },
+      {
+        "name": "paddle-bounceInDown",
+        "steps": 6
+      },
+      {
+        "name": "paddle-bounceInLeft",
+        "steps": 6
+      },
+      {
+        "name": "paddle-bounceInRight",
+        "steps": 6
+      },
+      {
+        "name": "paddle-bounceInUp",
+        "steps": 6
+      },
+      {
+        "name": "paddle-bounceOut",
+        "steps": 3
+      },
+      {
+        "name": "paddle-bounceOutDown",
+        "steps": 3
+      },
+      {
+        "name": "paddle-bounceOutLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-bounceOutRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-bounceOutUp",
+        "steps": 3
+      },
+      {
+        "name": "paddle-fadeIn",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeInDown",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeInDownBig",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeInLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeInLeftBig",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeInRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeInRightBig",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeInUp",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeInUpBig",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOut",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOutDown",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOutDownBig",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOutLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOutLeftBig",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOutRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOutRightBig",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOutUp",
+        "steps": 2
+      },
+      {
+        "name": "paddle-fadeOutUpBig",
+        "steps": 2
+      },
+      {
+        "name": "paddle-flip",
+        "steps": 5
+      },
+      {
+        "name": "paddle-flipInX",
+        "steps": 5
+      },
+      {
+        "name": "paddle-flipInY",
+        "steps": 5
+      },
+      {
+        "name": "paddle-flipOutX",
+        "steps": 3
+      },
+      {
+        "name": "paddle-flipOutY",
+        "steps": 3
+      },
+      {
+        "name": "paddle-lightSpeedIn",
+        "steps": 4
+      },
+      {
+        "name": "paddle-lightSpeedOut",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateIn",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateInDownLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateInDownRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateInUpLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateInUpRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateOut",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateOutDownLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateOutDownRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateOutUpLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rotateOutUpRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-hinge",
+        "steps": 4
+      },
+      {
+        "name": "paddle-rollIn",
+        "steps": 2
+      },
+      {
+        "name": "paddle-rollOut",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomIn",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomInDown",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomInLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomInRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomInUp",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomOut",
+        "steps": 3
+      },
+      {
+        "name": "paddle-zoomOutDown",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomOutLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomOutRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-zoomOutUp",
+        "steps": 2
+      },
+      {
+        "name": "paddle-slideInDown",
+        "steps": 2
+      },
+      {
+        "name": "paddle-slideInLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-slideInRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-slideInUp",
+        "steps": 2
+      },
+      {
+        "name": "paddle-slideOutDown",
+        "steps": 2
+      },
+      {
+        "name": "paddle-slideOutLeft",
+        "steps": 2
+      },
+      {
+        "name": "paddle-slideOutRight",
+        "steps": 2
+      },
+      {
+        "name": "paddle-slideOutUp",
+        "steps": 2
+      }
+    ],
+    "specificity": {
+      "max": [
+        1,
+        7,
+        7
+      ],
+      "average": [
+        0,
+        1.59,
+        0.28
+      ],
+      "count": 1523
+    },
+    "issues": [
+      "293 !important rules",
+      "2865 duplicate declarations",
+      "80% unused CSS"
+    ]
+  }
+}

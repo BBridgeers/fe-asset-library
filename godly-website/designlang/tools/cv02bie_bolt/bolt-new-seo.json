@@ -1,0 +1,74 @@
+{
+  "openGraph": {
+    "type": "object",
+    "site_name": "bolt.new",
+    "title": "Bolt AI builder: Websites, apps & prototypes",
+    "description": "Build and scale high-performing websites & apps using your words. Join millions and start building today.",
+    "image": "https://bolt.new/static/social_preview_index.jpg"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Bolt AI builder: Websites, apps & prototypes",
+    "description": "Build and scale high-performing websites & apps using your words. Join millions and start building today.",
+    "image": "https://bolt.new/static/social_preview_index.jpg",
+    "site": "@StackBlitz"
+  },
+  "description": "Build and scale high-performing websites & apps using your words. Join millions and start building today.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=1280",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://bolt.new/static/favicon.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "icon",
+      "href": "https://bolt.new/static/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://bolt.new/static/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://bolt.new/static/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://bolt.new/static/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "WebApplication",
+      "name": "Bolt.new",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Bolt.new\",\"url\":\"https://bolt.new\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Web browser\",\"description\":\"Build and scale high-performing websites & apps using your words. Join millions and start building today.\",\"browserRequirements\":\"Requires JavaScript. Requires HTML5.\",\"image\":\"https://bolt.new/static/social"
+    },
+    {
+      "type": "Organization",
+      "name": "Bolt.new",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Bolt.new\",\"alternateName\":\"Bolt\",\"description\":\"Build and scale high-performing websites & apps using your words. Join millions and start building today.\",\"url\":\"https://bolt.new\",\"logo\":\"https://bolt.new/bolt-logo.svg\",\"sameAs\":[\"https://discord.com/invite/stackblitz\",\"https://www.linkedin.com/company/boltdotnew/\",\"https://x.com/bolt"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

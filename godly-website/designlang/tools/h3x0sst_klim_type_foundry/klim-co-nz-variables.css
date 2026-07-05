@@ -1,0 +1,255 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #d33c03;
+  --color-secondary: #24a7f2;
+  --color-accent: #0000ff;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #ffffff;
+  --color-neutral-100: #8d8d8d;
+  --color-neutral-200: #555555;
+  --color-neutral-300: #7f7f7f;
+  --color-neutral-400: #000000;
+  --color-neutral-500: #1c1c1c;
+  --color-neutral-600: #646464;
+  --color-neutral-700: #353535;
+  --color-neutral-800: #cecece;
+
+  /* Colors — Backgrounds */
+  --color-bg: #000000;
+  --color-bg-1: #d33c03;
+  --color-bg-2: #3c585f;
+  --color-bg-3: #24a7f2;
+  --color-bg-4: #101c19;
+  --color-bg-5: #141414;
+  --color-bg-6: #0000ff;
+  --color-bg-7: #f9f9f9;
+  --color-bg-8: #cecece;
+  --color-bg-9: #1c1c1c;
+
+  /* Colors — Text */
+  --color-text: #ffffff;
+  --color-text-1: #000000;
+  --color-text-2: #e90702;
+  --color-text-3: #ffe6d9;
+  --color-text-4: #ffff79;
+
+  /* Typography — Families */
+  --font-sans: 'SOEHNE', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-body: 'SOEHNE_IKON', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-25: 25px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-1: 1px;
+
+  /* Spacing */
+  --spacing-2: 2px;
+  --spacing-20: 20px;
+  --spacing-30: 30px;
+  --spacing-61: 61px;
+  --spacing-122: 122px;
+  --spacing-400: 400px;
+
+  /* Border Radius */
+  --radius-xs: 2px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --primaryColorRef: #FFFFFF;
+  --mixedColor1Ref: #e2e2e2;
+  --mixedColor1_5Ref: #d4d4d4;
+  --mixedColor2Ref: #c6c6c6;
+  --mixedColor3Ref: #aaa;
+  --mixedColor4Ref: #8d8d8d;
+  --mixedColor5Ref: #717171;
+  --mixedColor6Ref: #555;
+  --mixedColor7Ref: #383838;
+  --mixedColor7_5Ref: #2a2a2a;
+  --mixedColor8Ref: #1c1c1c;
+  --secondaryColorRef: #000000;
+  --tertiaryColorRef: #E4001C;
+  --secondaryColorGradientMin: rgba(0,0,0,0);
+  --secondaryColorGradientMax: rgba(0,0,0,100);
+  --primaryColorGradientMin: rgba(255,255,255,0);
+  --primaryColorGradientMax: rgba(255,255,255,100);
+  --menuBackgroundColor: var(--mixedColor8Ref);
+  --overlayBackgroundColor: var(--mixedColor8Ref);
+  --lozengeColor: var(--primaryColorRef);
+  --lozengeBackgroundColor: var(--secondaryColorRef);
+  --fontInfoShadowColor: rgba(0,0,0,100);
+  --foregroundColor: var(--primaryColorRef);
+  --foregroundColorMix1: var(--mixedColor1Ref);
+  --foregroundColorMix1_5: var(--mixedColor1_5Ref);
+  --foregroundColorMix2: var(--mixedColor2Ref);
+  --foregroundColorMix3: var(--mixedColor3Ref);
+  --foregroundColorMix4: var(--mixedColor4Ref);
+  --foregroundColorMix5: var(--mixedColor5Ref);
+  --foregroundColorMix6: var(--mixedColor6Ref);
+  --foregroundColorMix7: var(--mixedColor7Ref);
+  --foregroundColorMix7_5: var(--mixedColor7_5Ref);
+  --foregroundColorMix8: var(--mixedColor8Ref);
+  --backgroundColor: var(--secondaryColorRef);
+  --backgroundGradientColorMin: var(--secondaryColorGradientMin);
+  --backgroundGradientColorMax: var(--secondaryColorGradientMax);
+  --borderColor: var(--mixedColor7Ref);
+  --highlightColor: var(--tertiaryColorRef);
+  --errorColor: #E4001C;
+  /* — spacing — */
+  --fontSizeFluid1: calc(14 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid2: calc(16 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid3: calc(18 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid4: calc(24 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid5: calc(30 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid5_2: calc(32 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid5_5: calc(36 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid6: calc(48 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid6_5: calc(58 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid7: calc(64 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid7_5: calc(72 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid8: calc(80 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid9: calc(100 / var(--viewportBasis) * 100vw);
+  --fontSizeFluid10: calc(120 / var(--viewportBasis) * 100vw);
+  --fontSizeFixed1: 14px;
+  --fontSizeFixed2: 16px;
+  --fontSizeFixed3: 18px;
+  --fontSizeFixed4: 24px;
+  --fontSizeFixed5: 36px;
+  --fontSizeFixed6: 48px;
+  --fontSizeFixed7: 64px;
+  --fontSizeFixed8: 100px;
+  --fontBlockVerticalPadding: 30px;
+  --fontBlockHorizontalPadding: 20px;
+  --fontSizeBlog: 22px;
+  --fontSizeBlogGlyph: 21px;
+  --gridColumnGap: 10px;
+  --gridMarginGap: 20px;
+  --spacing0: calc(4 / var(--viewportBasis) * 100vw);
+  --spacing1: calc(8 / var(--viewportBasis) * 100vw);
+  --spacing2: calc(16 / var(--viewportBasis) * 100vw);
+  --spacing3: calc(24 / var(--viewportBasis) * 100vw);
+  --spacing4: calc(32 / var(--viewportBasis) * 100vw);
+  --spacing5: calc(40 / var(--viewportBasis) * 100vw);
+  --spacing6: calc(60 / var(--viewportBasis) * 100vw);
+  --spacing7: calc(80 / var(--viewportBasis) * 100vw);
+  --spacing8: calc(160 / var(--viewportBasis) * 100vw);
+  --spacing9: calc(240 / var(--viewportBasis) * 100vw);
+  --spacing10: calc(320 / var(--viewportBasis) * 100vw);
+  --spacing11: calc(580 / var(--viewportBasis) * 100vw);
+  --spacingCheckable: 0.33em;
+  --streamFieldSpacing: calc(130 / var(--viewportBasis) * 100vw);
+  --navbarVerticalMargin: 10px;
+  --cartPaddingTop: 20px;
+  --cartPaddingRight: 40px;
+  --cartPaddingBottom: 30px;
+  --cartPaddingLeft: 30px;
+  --pagePaddingBottom: 25vh;
+  --paddingPageDefault: 0 0 var(--pagePaddingBottom) 0;
+  --paddingPageMedium: max(100px,calc(26vh - var(--navbarHeightAtLoad))) 0 var(--pagePaddingBottom) 0;
+  /* — typography — */
+  --fontBlockHeight: calc( ( 5 * var(--fontSizeFixed2) * 1.3333 ) + (var(--fontBlockVerticalPadding) * 2) );
+  --fontFamilyFallbackSansSerif: -apple-system,system-ui,blinkmacsystemfont,'Helvetica','Arial',sans-serif;
+  --fontFamilyFallbackSerif: georgia,cambria,'Times New Roman',times,serif;
+  --fontFamilyFallbackMono: "Lucida Console",monaco,monospace;
+  --fontFamilySoehne: "SOEHNE",var(--fontFamilyFallbackSansSerif);
+  --fontFamilySoehneMono: "SOEHNE_MONO",var(--fontFamilyFallbackMono);
+  --fontFamilySoehneIkon: "SOEHNE_IKON";
+  --fontFamilyMartinaPlantijn: "MARTINA_PLANTIJN",var(--fontFamilyFallbackSerif);
+  --fontFamilyCalibre2: "CALIBRE2",var(--fontFamilyFallbackSansSerif);
+  /* — other — */
+  --overlayGradientMin: rgba(0,0,0,0);
+  --overlayGradientMax: rgba(0,0,0,100);
+  --viewportBasis: 1680;
+  --linkUnderlineThickness: max(0.0313em,1px);
+  --linkUnderlineThicknessHover: max(0.0625em,2px);
+  --linkUnderlineOffset: 0.12em;
+  --gridColumnCount: 12;
+  --gridTemplateColumnsDefault: repeat( var(--gridColumnCount),minmax(0,1fr) );
+  --lineHeightHeading1: 0.98;
+  --lineHeightHeading2: 1.25;
+  --lineHeightHeading3: 1.1;
+  --lineHeightBody1: 1.3333;
+  --lineHeightBody2: 1.5;
+  --lineHeightBody3: 0.75;
+  --lineHeightBody4: 1.8;
+  --lineHeightBlogBody: 1.4;
+  --lineHeightBlogBodyPx: calc(var(--lineHeightBlogBody) * var(--fontSizeBlog));
+  --navbarHeightCollapsed: 48px;
+  --navbarHeightAtLoad: var(--navbarHeightCollapsed);
+  --viewportHeightSmall: 100svh;
+  --viewportHeightWithoutNavbar: calc(100vh - var(--navbarHeightAtLoad));
+  --viewportHeightWithoutNavbarCollapsed: calc(100vh - var(--navbarHeightCollapsed));
+  --viewportHeightSmallWithoutNavbar: calc(var(--viewportHeightSmall) - var(--navbarHeightAtLoad));
+  --imageFilter: none;
+  --imageOpacity: 1;
+  --imageHoverOpacity: 0.8;
+  /* — dependencies — */
+  --menuBackgroundColor: --mixedColor8Ref;
+  --overlayBackgroundColor: --mixedColor8Ref;
+  --lozengeColor: --primaryColorRef;
+  --lozengeBackgroundColor: --secondaryColorRef;
+  --foregroundColor: --primaryColorRef;
+  --foregroundColorMix1: --mixedColor1Ref;
+  --foregroundColorMix1_5: --mixedColor1_5Ref;
+  --foregroundColorMix2: --mixedColor2Ref;
+  --foregroundColorMix3: --mixedColor3Ref;
+  --foregroundColorMix4: --mixedColor4Ref;
+  --foregroundColorMix5: --mixedColor5Ref;
+  --foregroundColorMix6: --mixedColor6Ref;
+  --foregroundColorMix7: --mixedColor7Ref;
+  --foregroundColorMix7_5: --mixedColor7_5Ref;
+  --foregroundColorMix8: --mixedColor8Ref;
+  --backgroundColor: --secondaryColorRef;
+  --backgroundGradientColorMin: --secondaryColorGradientMin;
+  --backgroundGradientColorMax: --secondaryColorGradientMax;
+  --borderColor: --mixedColor7Ref;
+  --highlightColor: --tertiaryColorRef;
+  --fontSizeFluid1: --viewportBasis;
+  --fontSizeFluid2: --viewportBasis;
+  --fontSizeFluid3: --viewportBasis;
+  --fontSizeFluid4: --viewportBasis;
+  --fontSizeFluid5: --viewportBasis;
+  --fontSizeFluid5_2: --viewportBasis;
+  --fontSizeFluid5_5: --viewportBasis;
+  --fontSizeFluid6: --viewportBasis;
+  --fontSizeFluid6_5: --viewportBasis;
+  --fontSizeFluid7: --viewportBasis;
+  --fontSizeFluid7_5: --viewportBasis;
+  --fontSizeFluid8: --viewportBasis;
+  --fontSizeFluid9: --viewportBasis;
+  --fontSizeFluid10: --viewportBasis;
+  --fontBlockHeight: --fontSizeFixed2,--fontBlockVerticalPadding;
+  --fontFamilySoehne: --fontFamilyFallbackSansSerif;
+  --fontFamilySoehneMono: --fontFamilyFallbackMono;
+  --fontFamilyMartinaPlantijn: --fontFamilyFallbackSerif;
+  --fontFamilyCalibre2: --fontFamilyFallbackSansSerif;
+  --gridTemplateColumnsDefault: --gridColumnCount;
+  --lineHeightBlogBodyPx: --lineHeightBlogBody,--fontSizeBlog;
+  --spacing0: --viewportBasis;
+  --spacing1: --viewportBasis;
+  --spacing2: --viewportBasis;
+  --spacing3: --viewportBasis;
+  --spacing4: --viewportBasis;
+  --spacing5: --viewportBasis;
+  --spacing6: --viewportBasis;
+  --spacing7: --viewportBasis;
+  --spacing8: --viewportBasis;
+  --spacing9: --viewportBasis;
+  --spacing10: --viewportBasis;
+  --spacing11: --viewportBasis;
+  --streamFieldSpacing: --viewportBasis;
+  --navbarHeightAtLoad: --navbarHeightCollapsed;
+  --viewportHeightWithoutNavbar: --navbarHeightAtLoad;
+  --viewportHeightWithoutNavbarCollapsed: --navbarHeightCollapsed;
+  --viewportHeightSmallWithoutNavbar: --viewportHeightSmall,--navbarHeightAtLoad;
+  --paddingPageDefault: --pagePaddingBottom;
+  --paddingPageMedium: --navbarHeightAtLoad,--pagePaddingBottom;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

@@ -1,0 +1,139 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #6437ff;
+  --color-secondary: #ffff00;
+  --color-accent: #3860be;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #ffffff;
+  --color-neutral-100: #000000;
+  --color-neutral-200: #696969;
+  --color-neutral-300: #555555;
+  --color-neutral-400: #aaaaaa;
+  --color-neutral-500: #c8c8c8;
+  --color-neutral-600: #d8d8d8;
+  --color-neutral-700: #111111;
+  --color-neutral-800: #808080;
+  --color-neutral-900: #2d2d2d;
+
+  /* Colors — Backgrounds */
+  --color-bg: #6437ff;
+  --color-bg-1: #ffffff;
+  --color-bg-2: #111111;
+  --color-bg-3: #000000;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #ffffff;
+  --color-text-2: #6437ff;
+  --color-text-3: #808080;
+  --color-text-4: #3860be;
+
+  /* Typography — Families */
+  --font-sans: 'Canva Sans-65f8d9fc23ecf321', sans-serif;
+  --font-heading: 'Canva Sans', sans-serif;
+  --font-font-2: 'Arial', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-64: 64px;
+  --font-size-32: 32px;
+  --font-size-24: 24px;
+  --font-size-21: 21px;
+  --font-size-19.2: 19.2px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14.4: 14.4px;
+  --font-size-14: 14px;
+  --font-size-13.6: 13.6px;
+  --font-size-13.3333: 13.3333px;
+  --font-size-13.008: 13.008px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-20: 20px;
+  --spacing-23: 23px;
+  --spacing-30: 30px;
+  --spacing-40: 40px;
+  --spacing-62: 62px;
+  --spacing-80: 80px;
+  --spacing-100: 100px;
+
+  /* Border Radius */
+  --radius-xs: 1px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-xl: 24px;
+  --radius-full: 29px;
+  --radius-full: 39px;
+  --radius-full: 44px;
+  --radius-full: 48px;
+  --radius-full: 100px;
+
+  /* Box Shadows */
+  --shadow-md: rgb(199, 197, 199) -3px -3px 5px -2px;
+  --shadow-md: rgb(153, 153, 153) 0px 2px 10px -3px;
+  --shadow-md: rgb(199, 197, 199) 0px 0px 12px 2px;
+  --shadow-md: rgba(0, 0, 0, 0.2) 0px 4px 8px 0px;
+  --shadow-lg: rgba(0, 0, 0, 0.2) 0px 0px 18px 0px;
+  --shadow-xl: rgba(0, 0, 0, 0.2) 0px -3px 102px 28px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --color-grey: #c8c8c8;
+  --color-dark-grey: #2d2d2d;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-black-20a: rgba(0,0,0,.2);
+  --color-black-60a: rgba(0,0,0,.6);
+  --color-green: #4ffd7a;
+  --color-yellow: #ff0;
+  --color-pink: #ff24e0;
+  --color-purple: #6437ff;
+  /* — spacing — */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+  --font-size-display-lg: 3.6rem;
+  --font-size-title-lg: 2.4rem;
+  --font-size-title-md: 2.1rem;
+  --font-size-title-sm: 1.6rem;
+  --font-size-xl: 1.8rem;
+  --font-size-lg: 1.6rem;
+  --font-size-md: 1.4rem;
+  --font-size-sm: 1.2rem;
+  --font-size-xs: 1.1rem;
+  /* — typography — */
+  --font-canva-sans: "Canva Sans-65f8d9fc23ecf321","Canva Sans-65f8d9fc23ecf321 fallback: Arial",system-ui,-apple-system,sans-serif;
+  --font-weight-display: 400;
+  --line-height-display: 110%;
+  --line-height-title-lg: 125%;
+  --line-height-title-md: 125%;
+  --line-height-title-sm: 2.4rem;
+  --font-weight: 400;
+  --font-weight-bold: 600;
+  --font-weight-title: 600;
+  --font-weight-xs: 600;
+  --font-weight-xs-bold: 700;
+  --line-height-xl: 150%;
+  --line-height-lg: 2.4rem;
+  --line-height-md: 2.2rem;
+  --line-height-sm: 2rem;
+  --line-height-xs: 1.6rem;
+  /* — other — */
+  --max-section-width: 1280px;
+  --top-navigation-height: 100px;
+  --z-index-default: 1;
+  --z-index-header: 2;
+  --z-index-base: 0;
+  --z-index-behind-content: -1;
+  --z-index-background: -2;
+  --motion-duration: .68s;
+  --motion-easing: cubic-bezier(.22,1,.36,1);
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

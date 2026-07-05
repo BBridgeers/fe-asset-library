@@ -1,0 +1,58 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "buy",
+      "count": 4
+    },
+    {
+      "value": "how",
+      "count": 1
+    },
+    {
+      "value": "learn",
+      "count": 1
+    },
+    {
+      "value": "subscribe",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "buy now",
+      "count": 4
+    },
+    {
+      "value": "how it works",
+      "count": 1
+    },
+    {
+      "value": "learn more",
+      "count": 1
+    },
+    {
+      "value": "subscribe",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Capture your Mac’s screen like a pro.",
+    "Quick Access",
+    "Annotate",
+    "CleanShot Cloud",
+    "Scrolling capture",
+    "Screen recording",
+    "Self-timer",
+    "Scale down Retina",
+    "Crosshair mode",
+    "Custom wallpaper"
+  ],
+  "stats": {
+    "buttons": 7,
+    "headings": 11
+  }
+}

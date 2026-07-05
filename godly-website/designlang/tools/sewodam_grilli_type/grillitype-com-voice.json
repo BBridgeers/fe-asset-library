@@ -1,0 +1,26 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "download",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "download trial fonts",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Grilli Type",
+    "Grilli Type"
+  ],
+  "stats": {
+    "buttons": 1,
+    "headings": 2
+  }
+}

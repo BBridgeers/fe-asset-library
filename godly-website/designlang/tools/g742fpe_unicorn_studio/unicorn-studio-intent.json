@@ -1,0 +1,191 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Unicorn Studio — No-code WebGL Tool",
+    "description": "Create enchanting WebGL effects, motion, and interactivity — in minutes, not hours. Unicorn Studio makes WebGL easy for designers to embed in Framer, Webflow, or any website.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "docs",
+        "weight": 0.3,
+        "detail": "sidebar=false article=14"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "docs",
+        "score": 0.3
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 5,
+          "y": -4701.890625,
+          "w": 1270,
+          "h": 492.6875
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "unicorn.studio"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Unlock a Whole New Dimension of Web Design",
+        "bounds": {
+          "x": 5,
+          "y": -4209.203125,
+          "w": 1270,
+          "h": 3287.09375
+        },
+        "buttonCount": 0,
+        "cardCount": 17,
+        "slots": {
+          "heading": "Unlock a Whole New Dimension of Web Design",
+          "subheadings": [
+            "75+ powerful effects",
+            "Time based and interaction events",
+            "Built for speed",
+            "Embed on your favorite platform"
+          ],
+          "lede": "Unlock a Whole New Dimension of Web Design\n75+ powerful effects"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 5,
+          "y": -2203.71875,
+          "w": 1270,
+          "h": 390
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Pricing",
+        "bounds": {
+          "x": 5,
+          "y": -922.109375,
+          "w": 1270,
+          "h": 822.734375
+        },
+        "buttonCount": 2,
+        "cardCount": 18,
+        "slots": {
+          "heading": "Pricing",
+          "subheadings": [
+            "Free",
+            "Legend"
+          ],
+          "ctaCount": 2,
+          "lede": "Pricing\nFree"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Start exploring",
+        "bounds": {
+          "x": 5,
+          "y": -99.375,
+          "w": 1270,
+          "h": 617.265625
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Start exploring",
+          "ctaCount": 1,
+          "lede": "Start exploring\nSign up"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 5,
+          "y": 517.890625,
+          "w": 1270,
+          "h": 282
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Join Unicorn today ↗\n© UNCRN 2026\nResources\nGetting Started\nChangelog\nEmbed\nEvents\nPerformance\nInspiration\nCompany\nAbout\nGitHub\nX / Twitter\nYouTube\nTerms of Service\nPrivacy Policy\nSupport\nDiscord\nDocumentation\nFAQs\nHire an expert"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "content": 2,
+      "testimonial": 1,
+      "pricing-table": 1,
+      "hero": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "content",
+      "testimonial",
+      "content",
+      "pricing-table",
+      "hero",
+      "footer"
+    ]
+  }
+}

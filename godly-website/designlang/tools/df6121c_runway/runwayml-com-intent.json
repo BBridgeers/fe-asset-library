@@ -1,0 +1,392 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Runway | Building AI to Simulate the World",
+    "description": "Build real-time conversational video agents from a single image with custom voices, knowledge, tools and expressive character motion.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 64
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {
+          "lede": "RESEARCH\nPRODUCT\nRESOURCES\nSOLUTIONS\nCOMPANY\nEnterprise Sales\nLogin\nTry Runway"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 414.5,
+          "y": 0,
+          "w": 451,
+          "h": 64
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "lede": "RESEARCH\nPRODUCT\nRESOURCES\nSOLUTIONS\nCOMPANY"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Runway Characters",
+        "bounds": {
+          "x": 0,
+          "y": -2367,
+          "w": 1280,
+          "h": 10492.234375
+        },
+        "buttonCount": 33,
+        "cardCount": 77,
+        "slots": {
+          "heading": "Runway Characters",
+          "subheadings": [
+            "Real-time video agents that drive action",
+            "Real-Time Tutoring & Education",
+            "Customer Support & Service",
+            "Training Simulations"
+          ],
+          "ctaCount": 33
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Runway Characters",
+        "bounds": {
+          "x": 0,
+          "y": -2367,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "heading": "Runway Characters"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -1567,
+          "w": 1280,
+          "h": 725.34375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Real-time video agents that drive action",
+        "bounds": {
+          "x": 0,
+          "y": -841.65625,
+          "w": 1280,
+          "h": 1581.375
+        },
+        "buttonCount": 16,
+        "cardCount": 32,
+        "slots": {
+          "heading": "Real-time video agents that drive action",
+          "subheadings": [
+            "Real-Time Tutoring & Education",
+            "Customer Support & Service",
+            "Training Simulations",
+            "Interactive Entertainment & Gaming"
+          ],
+          "ctaCount": 16,
+          "lede": "Real-time video agents that drive action\nReal-Time Tutoring & Education"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Real-time isn't a claim. It's a number.",
+        "bounds": {
+          "x": 0,
+          "y": 739.71875,
+          "w": 1280,
+          "h": 901.546875
+        },
+        "buttonCount": 1,
+        "cardCount": 3,
+        "slots": {
+          "heading": "Real-time isn't a claim. It's a number.",
+          "ctaCount": 1,
+          "lede": "PERFORMANCE"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "One platform.\nEvery character.",
+        "bounds": {
+          "x": 0,
+          "y": 1641.265625,
+          "w": 1280,
+          "h": 2579.234375
+        },
+        "buttonCount": 13,
+        "cardCount": 19,
+        "slots": {
+          "heading": "One platform.\nEvery character.",
+          "subheadings": [
+            "From model to product ecosystem.",
+            "Vision",
+            "Custom voice",
+            "Tool calling"
+          ],
+          "ctaCount": 13
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Integrate real-time avatars into your app.",
+        "bounds": {
+          "x": 0,
+          "y": 4220.5,
+          "w": 1280,
+          "h": 661
+        },
+        "buttonCount": 3,
+        "cardCount": 9,
+        "slots": {
+          "heading": "Integrate real-time avatars into your app.",
+          "ctaCount": 3,
+          "lede": "FOR DEVELOPERS"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Build a character in minutes.",
+        "bounds": {
+          "x": 0,
+          "y": 4881.5,
+          "w": 1280,
+          "h": 746.1875
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "heading": "Build a character in minutes."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Powering real work in production.",
+        "bounds": {
+          "x": 0,
+          "y": 5627.6875,
+          "w": 1280,
+          "h": 871.671875
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "heading": "Powering real work in production.",
+          "lede": "CUSTOMER PROOF"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "faq",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Frequently asked questions",
+        "bounds": {
+          "x": 0,
+          "y": 6499.359375,
+          "w": 1280,
+          "h": 925.5
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Frequently asked questions"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Build with Characters",
+        "bounds": {
+          "x": 0,
+          "y": 7424.859375,
+          "w": 1280,
+          "h": 700.375
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Build with Characters",
+          "subheadings": [
+            "Talk to sales",
+            "Read the docs",
+            "Apply for a grant"
+          ],
+          "lede": "Build with Characters\nTalk to sales"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 8125.234375,
+          "w": 1280,
+          "h": 560.765625
+        },
+        "buttonCount": 1,
+        "cardCount": 47,
+        "slots": {
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 8125.234375,
+          "w": 1280,
+          "h": 560.765625
+        },
+        "buttonCount": 1,
+        "cardCount": 47,
+        "slots": {
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      }
+    ],
+    "counts": {
+      "nav": 2,
+      "testimonial": 5,
+      "content": 2,
+      "feature-grid": 2,
+      "testimonials": 1,
+      "faq": 1,
+      "footer": 1,
+      "pricing": 1
+    },
+    "readingOrder": [
+      "testimonial",
+      "testimonial",
+      "content",
+      "feature-grid",
+      "nav",
+      "nav",
+      "testimonial",
+      "testimonial",
+      "testimonials",
+      "content",
+      "testimonial",
+      "faq",
+      "feature-grid",
+      "footer",
+      "pricing"
+    ]
+  }
+}

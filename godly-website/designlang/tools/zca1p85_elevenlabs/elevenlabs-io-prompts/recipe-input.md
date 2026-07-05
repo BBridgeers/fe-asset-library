@@ -1,0 +1,28 @@
+# Recipe: input
+Build one input component that matches this brand.
+Palette: #e5e5e5, #000000, #ffffff, #777169, #f5f3f1, #44403b
+Typography: [object Object], [object Object], [object Object]
+Material: material-you
+Signals: Radius: 2, 8, 12, 16, 20, 24 · Shadows: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.4) 0px 0px 1px 0px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px | rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.075) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px | rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px
+## Anatomy (detected)
+```json
+{
+  "kind": "input",
+  "structuralHash": "textarea",
+  "instanceCount": 1,
+  "variants": [
+    {
+      "css": {
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgba(0, 0, 0, 0)",
+        "padding": "16px 20px 0px 20px",
+        "borderRadius": "0px",
+        "border": "0px solid rgb(229, 229, 229)",
+        "fontSize": "16px",
+        "fontWeight": "400"
+      },
+      "instanceCount": 1
+    }
+  ]
+}
+```

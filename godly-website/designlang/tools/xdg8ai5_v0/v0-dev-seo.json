@@ -1,0 +1,65 @@
+{
+  "openGraph": {
+    "title": "v0 Templates - v0 by Vercel",
+    "description": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.",
+    "image": "https://v0.app/chat/api/og/templates"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "v0 Templates - v0 by Vercel",
+    "description": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.",
+    "image": "https://v0.app/chat/api/og/templates"
+  },
+  "description": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.",
+  "canonical": null,
+  "themeColor": "hsl(0 0% 98%)",
+  "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://v0.app/assets/icon-light-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://v0.app/assets/icon-dark-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://v0.app/assets/icon.svg",
+      "sizes": "32x32",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://v0.app/assets/apple-icon.png",
+      "sizes": "",
+      "type": "image/png"
+    }
+  ],
+  "manifest": "https://v0.app/manifest.json",
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Vercel",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Vercel\",\"url\":\"https://vercel.com\",\"logo\":\"https://assets.vercel.com/image/upload/front/favicon/vercel/favicon.ico\",\"sameAs\":[\"https://x.com/vercel\",\"https://x.com/v0\",\"https://github.com/vercel\",\"https://www.linkedin.com/company/vercel\",\"https://www.linkedin.com/company/v0dev\"]}"
+    },
+    {
+      "type": "WebApplication",
+      "name": "v0",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"v0\",\"url\":\"https://v0.app\",\"description\":\"Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.\",\"applicationCategory\":[\"DeveloperApplication\",\"DesignApplication\"],\"operatingSystem\":\"All\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Vercel\"}}"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

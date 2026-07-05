@@ -1,0 +1,17 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #080808, #ffffff, #5a5a5a, #6ca7ff, #d8d8d8.
+Typography: [object Object], [object Object], [object Object].
+Corner radius vocabulary: 2, 6, 50, 1280.
+Shadow vocabulary: rgba(0, 0, 0, 0) 0px 0px 0px 100px inset | rgba(0, 0, 0, 0.12) 0px 4px 24px 0px, rgba(0, 0, 0, 0.08) 0px 1px 4px 0px | rgba(0, 0, 0, 0) 0px 84px 24px 0px, rgba(0, 0, 0, 0.01) 0px 54px 22px 0px, rgba(0, 0, 0, 0.04) 0px 30px 18px 0px, rgba(0, 0, 0, 0.08) 0px 13px 13px 0px, rgba(0, 0, 0, 0.09) 0px 3px 7px 0px.
+Use: Use Bootstrap 5 utility classes. Customize via CSS variables.
+Page structure:
+- pricing-table — heading: "Make your website a growth engine"
+- pricing-table — heading: "Make your website a growth engine"
+- pricing-table — heading: "Make your website a growth engine"
+- testimonial — heading: "Webflow is the agentic web marketing platform for high-performing brands"
+- pricing-table — heading: "300,000+ brands move  the needle with Webflow"
+- testimonial — heading: "From idea to impact, faster"
+- testimonial — heading: "Everything marketing teams love about webflow"
+- cta — heading: "Make your website your competitive edge"
+- footer — heading: "Product"

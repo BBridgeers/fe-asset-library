@@ -1,0 +1,26 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #e5e5e5
+  #000000
+  #ffffff
+  #777169
+  #f5f3f1
+  #44403b
+  #a59f97
+  #59544f
+  #f41a2f
+  #0a59d2
+  #052f70
+  #ff4704
+  #0447ff
+FONTS: [object Object], [object Object], [object Object]
+SPACING: 1, 36, 40, 47, 52, 56, 64, 72
+RADIUS: 2, 8, 12, 16, 20, 24
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.4) 0px 0px 1px 0px, rgba(0, 0, 0, 0.04) 0px 1px 1px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px | rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.075) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px | rgb(255, 255, 255) 0px 0px 0px 0px inset, rgba(0, 0, 0, 0.1) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px
+MATERIAL LANGUAGE: material-you
+VOICE: Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+SECTIONS (in order):
+- testimonial — heading: "Bringing
+technology to life"
+- footer
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

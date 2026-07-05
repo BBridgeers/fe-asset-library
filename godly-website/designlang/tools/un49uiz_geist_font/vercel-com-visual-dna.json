@@ -1,0 +1,93 @@
+{
+  "materialLanguage": {
+    "label": "flat",
+    "confidence": 0,
+    "signals": [],
+    "metrics": {
+      "saturation": 0.149,
+      "shadowProfile": "soft",
+      "avgShadowBlur": 0,
+      "maxShadowBlur": 0,
+      "insetShadows": 0,
+      "avgRadius": 45.3,
+      "maxRadius": 128,
+      "hasPill": false,
+      "hasBackdropBlur": false,
+      "gradientCount": 1
+    },
+    "alternates": []
+  },
+  "imageryStyle": {
+    "label": "gradient-mesh",
+    "confidence": 1,
+    "counts": {
+      "total": 9,
+      "svg": 7,
+      "icon": 1,
+      "hero": 0,
+      "screenshot": 0,
+      "photoLike": 0
+    },
+    "dominantAspect": "portrait",
+    "radiusProfile": "square",
+    "alternates": [
+      {
+        "label": "flat-illustration",
+        "score": 1.3
+      }
+    ],
+    "signals": [
+      "svg-heavy"
+    ]
+  },
+  "backgroundPatterns": {
+    "labels": [
+      "line-grid"
+    ],
+    "counts": {
+      "noise": 0,
+      "dotGrid": 0,
+      "lineGrid": 16,
+      "meshCount": 0,
+      "svgPattern": 0
+    },
+    "gradientTotals": {
+      "radial": 0,
+      "linear": 16
+    },
+    "samples": [
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://readymag.com",
+  "generated": "2026-07-05T00:29:26.205Z",
+  "count": 5,
+  "gradients": [
+    {
+      "raw": "linear-gradient(to right, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))",
+      "type": "linear",
+      "direction": "to right",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": null
+        },
+        {
+          "color": "color(srgb 1 1 1 / 0.8)",
+          "position": null
+        },
+        {
+          "color": "color(srgb 0 0 0 / 0)",
+          "position": null
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to left, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))",
+      "type": "linear",
+      "direction": "to left",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": null
+        },
+        {
+          "color": "color(srgb 1 1 1 / 0.8)",
+          "position": null
+        },
+        {
+          "color": "color(srgb 0 0 0 / 0)",
+          "position": null
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to top, rgb(255, 255, 255), color(srgb 1 1 1 / 0.8), color(srgb 0 0 0 / 0))",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": null
+        },
+        {
+          "color": "color(srgb 1 1 1 / 0.8)",
+          "position": null
+        },
+        {
+          "color": "color(srgb 0 0 0 / 0)",
+          "position": null
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to right, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)",
+      "type": "linear",
+      "direction": "to right",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right, rgba(0, 0, 0, 0.31) 0%, rgba(0, 0, 0, 0.31) 100%)",
+      "type": "linear",
+      "direction": "to right",
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0.31)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.31)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "openGraph": {
+    "title": "Runway Characters | Real-Time Conversational Video Agents",
+    "description": "Build real-time conversational video agents from a single image with custom voices, knowledge, tools and expressive character motion.",
+    "image": "https://runwayml.com/_next/static/media/og.16_d3kgqu03ka.png?dpl=dpl_A9n4AoAdf5sxR6U51JM5eMFzBY9b",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Runway Characters | Real-Time Conversational Video Agents",
+    "description": "Build real-time conversational video agents from a single image with custom voices, knowledge, tools and expressive character motion.",
+    "image": "https://runwayml.com/_next/static/media/twitter.16_d3kgqu03ka.png?dpl=dpl_A9n4AoAdf5sxR6U51JM5eMFzBY9b",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "description": "Build real-time conversational video agents from a single image with custom voices, knowledge, tools and expressive character motion.",
+  "canonical": null,
+  "themeColor": "#0C0C0C",
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://runwayml.com/icon.png?icon.1qo8h6bl4klye.png?dpl=dpl_A9n4AoAdf5sxR6U51JM5eMFzBY9b",
+      "sizes": "320x320",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

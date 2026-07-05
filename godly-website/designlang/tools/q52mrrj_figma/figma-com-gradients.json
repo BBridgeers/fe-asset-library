@@ -1,0 +1,32 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://www.figma.com",
+  "generated": "2026-07-04T23:54:43.556Z",
+  "count": 1,
+  "gradients": [
+    {
+      "raw": "repeating-conic-gradient(rgb(0, 182, 255) 0deg, rgb(0, 182, 255) 18deg, rgba(0, 0, 0, 0) 18deg, rgba(0, 0, 0, 0) 30deg)",
+      "type": "repeating-conic",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(0, 182, 255) 0deg",
+          "position": null
+        },
+        {
+          "color": "rgb(0, 182, 255) 18deg",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0) 18deg",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0) 30deg",
+          "position": null
+        }
+      ],
+      "classification": "bold"
+    }
+  ]
+}

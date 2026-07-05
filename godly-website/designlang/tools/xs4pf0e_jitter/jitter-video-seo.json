@@ -1,0 +1,85 @@
+{
+  "openGraph": {
+    "description": "Jitter is a collaborative motion design tool that lets you create professional animations in minutes, no matter your experience with motion.",
+    "type": "website",
+    "image": "https://jitter.video/assets/homepage-2026-DXrOP74Y.png",
+    "title": "Customer stories · Jitter"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "description": "Jitter is a collaborative motion design tool that lets you create professional animations in minutes, no matter your experience with motion.",
+    "image": "https://jitter.video/assets/homepage-2026-DXrOP74Y.png",
+    "title": "Customer stories · Jitter"
+  },
+  "description": "Jitter is a collaborative motion design tool that lets you create professional animations in minutes, no matter your experience with motion.",
+  "canonical": null,
+  "themeColor": "#FFFFFF",
+  "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://jitter.video/favicon-32x32.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://jitter.video/icons/icon-48x48.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "48x48",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://jitter.video/icons/icon-72x72.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "72x72",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://jitter.video/icons/icon-96x96.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "96x96",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://jitter.video/icons/icon-144x144.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "144x144",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://jitter.video/icons/icon-192x192.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "192x192",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://jitter.video/icons/icon-256x256.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "256x256",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://jitter.video/icons/icon-384x384.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "384x384",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://jitter.video/icons/icon-512x512.png?v=21d28f330028d89e8d5b84bbf64c7c6a",
+      "sizes": "512x512",
+      "type": ""
+    }
+  ],
+  "manifest": "https://jitter.video/manifest.webmanifest",
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://www.krea.ai */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 6%;
+    --foreground: 0 0% 100%;
+    --primary: 47 100% 92%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 180 100% 90%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 180 100% 82%;
+    --accent-foreground: 0 0% 0%;
+    --muted: 24 9% 78%;
+    --muted-foreground: 0 0% 100%;
+    --border: 0 0% 64%;
+    --radius: 6px;
+  }
+}

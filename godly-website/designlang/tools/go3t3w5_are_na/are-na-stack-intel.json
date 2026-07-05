@@ -1,0 +1,11 @@
+{
+  "cms": [],
+  "analytics": [
+    "fathom"
+  ],
+  "experimentation": [],
+  "signals": {
+    "scriptCount": 29,
+    "metaCount": 21
+  }
+}

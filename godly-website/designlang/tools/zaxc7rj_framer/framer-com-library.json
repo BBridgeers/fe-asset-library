@@ -1,0 +1,14 @@
+{
+  "library": "vuetify",
+  "confidence": 0.86,
+  "evidence": [
+    "28 v-* classes"
+  ],
+  "alternates": [],
+  "signals": {
+    "tailwindLike": 0.002,
+    "radixAttrCount": 0,
+    "classSampleSize": 499
+  },
+  "needsSmart": false
+}

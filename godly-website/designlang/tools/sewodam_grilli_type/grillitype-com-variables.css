@@ -1,0 +1,64 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #8c8c8c;
+  --color-neutral-200: #ffffff;
+  --color-neutral-300: #a0a0a0;
+  --color-neutral-400: #323232;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #8c8c8c;
+
+  /* Typography — Families */
+  --font-sans: 'GT-Corporate-Web', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-body: 'GT-Mechanik-Semi-Regular', sans-serif;
+  --font-body: 'GT-Canon-L-Standard-Medium', sans-serif;
+  --font-body: 'GT-Era-Display-Regular', sans-serif;
+  --font-body: 'GT-Standard-L-Standard-Regular', sans-serif;
+  --font-body: 'GT-Flaire-Basic-Regular', sans-serif;
+  --font-body: 'GT-Pantheon-Display-Medium', sans-serif;
+  --font-body: 'GT-Pressura-Standard-Regular', sans-serif;
+  --font-body: 'Planar-Regular', sans-serif;
+  --font-body: 'Ultra-Standard-Regular', sans-serif;
+  --font-body: 'Maru-Regular', sans-serif;
+  --font-body: 'Flex-Stan-Regular', sans-serif;
+  --font-body: 'Alp-Sta-Regular', sans-serif;
+  --font-body: 'GT-Zirkon-Regular', sans-serif;
+  --font-body: 'GT-Super-Display-Medium', sans-serif;
+  --font-body: 'GT-Walsheim-Medium', sans-serif;
+  --font-body: 'Amer-Stand-Regular', sans-serif;
+  --font-body: 'Ee-Te-Regular', sans-serif;
+  --font-body: 'GT-Cinetype-Regular', sans-serif;
+  --font-body: 'GT-Haptik-Regular', sans-serif;
+  --font-body: 'GT-Sectra-Regular', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-42.496: 42.496px;
+  --font-size-20: 20px;
+  --font-size-16: 16px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-9: 9px;
+  --spacing-40: 40px;
+  --spacing-50: 50px;
+  --spacing-109: 109px;
+
+  /* Border Radius */
+  --radius-sm: 5px;
+
+  /* Original Site Variables */
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

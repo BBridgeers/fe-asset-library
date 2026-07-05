@@ -1,0 +1,32 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://vercel.com/font",
+  "generated": "2026-07-04T22:38:37.176Z",
+  "count": 1,
+  "gradients": [
+    {
+      "raw": "repeating-linear-gradient(90deg, rgb(168, 168, 168), rgb(168, 168, 168) 4px, rgba(0, 0, 0, 0) 4px, rgba(0, 0, 0, 0) 10px)",
+      "type": "repeating-linear",
+      "direction": "90deg",
+      "stops": [
+        {
+          "color": "rgb(168, 168, 168)",
+          "position": null
+        },
+        {
+          "color": "rgb(168, 168, 168)",
+          "position": "4px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "4px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "10px"
+        }
+      ],
+      "classification": "bold"
+    }
+  ]
+}

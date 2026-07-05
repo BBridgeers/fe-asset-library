@@ -1,0 +1,28 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #d2d2d2
+  #020202
+  #222222
+  #ffffff
+  #f4f4f4
+  #343434
+  #464646
+  #e2e2e2
+  #646464
+  #959595
+FONTS: [object Object], [object Object], [object Object]
+SPACING: 1, 48, 64, 72, 80, 108, 128, 192
+RADIUS: 4, 8, 12, 16, 35
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px, rgba(0, 0, 0, 0.04) 0px 2px 1px 0px
+MATERIAL LANGUAGE: flat
+VOICE: Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+LIBRARY: Use shadcn/ui components (Button, Card, Dialog, Input, Sheet, Tabs). Pair with Tailwind.
+SECTIONS (in order):
+- faq
+- footer — heading: "Product"
+- testimonial — heading: "What do you want to create?"
+- testimonials — heading: "Prompt.Build. Publish."
+- cta — heading: "Start building with v0"
+- footer — heading: "Product"
+- footer — heading: "Product"
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

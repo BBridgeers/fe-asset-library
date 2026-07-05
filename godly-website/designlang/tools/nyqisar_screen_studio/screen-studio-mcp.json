@@ -1,0 +1,570 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 2424,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#a091fa",
+        "rgb": {
+          "r": 160,
+          "g": 145,
+          "b": 250,
+          "a": 1
+        },
+        "hsl": {
+          "h": 249,
+          "s": 91,
+          "l": 77
+        },
+        "count": 98,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#13151b",
+        "rgb": {
+          "r": 19,
+          "g": 21,
+          "b": 27,
+          "a": 1
+        },
+        "hsl": {
+          "h": 225,
+          "s": 17,
+          "l": 9
+        },
+        "count": 57,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 33,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#1b1e26",
+        "rgb": {
+          "r": 27,
+          "g": 30,
+          "b": 38,
+          "a": 1
+        },
+        "hsl": {
+          "h": 224,
+          "s": 17,
+          "l": 13
+        },
+        "count": 25,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#444444",
+        "rgb": {
+          "r": 68,
+          "g": 68,
+          "b": 68,
+          "a": 0.6
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 27
+        },
+        "count": 24,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#a0a0a0",
+        "rgb": {
+          "r": 160,
+          "g": 160,
+          "b": 160,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 63
+        },
+        "count": 9,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#4d2ff5",
+        "rgb": {
+          "r": 77,
+          "g": 47,
+          "b": 245,
+          "a": 1
+        },
+        "hsl": {
+          "h": 249,
+          "s": 91,
+          "l": 57
+        },
+        "count": 5,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#2d3240",
+        "rgb": {
+          "r": 45,
+          "g": 50,
+          "b": 64,
+          "a": 1
+        },
+        "hsl": {
+          "h": 224,
+          "s": 17,
+          "l": 21
+        },
+        "count": 5,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#8c78f9",
+        "rgb": {
+          "r": 140,
+          "g": 120,
+          "b": 249,
+          "a": 1
+        },
+        "hsl": {
+          "h": 249,
+          "s": 91,
+          "l": 72
+        },
+        "count": 2,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#3d4457",
+        "rgb": {
+          "r": 61,
+          "g": 68,
+          "b": 87,
+          "a": 0.3
+        },
+        "hsl": {
+          "h": 224,
+          "s": 18,
+          "l": 29
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#0c0c0c",
+        "rgb": {
+          "r": 12,
+          "g": 12,
+          "b": 12,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 5
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 70
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "sc-78e4c392-0 ifqHhr"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -13971,
+        "w": 1280,
+        "h": 16049.828125
+      },
+      "heading": "Beautiful Screen Recordings in Minutes",
+      "buttonCount": 5,
+      "cardCount": 1,
+      "className": "sc-1746086c-0 fAfYGb"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": -13911,
+        "w": 1280,
+        "h": 2234.828125
+      },
+      "heading": "Beautiful Screen Recordings in Minutes",
+      "buttonCount": 1,
+      "cardCount": 1,
+      "className": "sc-31ce6b61-0 jsdszm"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -11495.171875,
+        "w": 1200,
+        "h": 594.640625
+      },
+      "heading": "Made with Screen Studio",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-ec2bb703-0 fTpOst"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -10284.84375,
+        "w": 1200,
+        "h": 737.140625
+      },
+      "heading": "Automatic zoom for engaging screen recordings",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-d3697f4c-0 iXmfVt sc-e0925a55-0 qUagz"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -9419.703125,
+        "w": 1200,
+        "h": 869.140625
+      },
+      "heading": "Professional animations by default",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "sc-d3697f4c-0 iXmfVt sc-e0925a55-0 qUagz"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -8422.5625,
+        "w": 1200,
+        "h": 1241.015625
+      },
+      "heading": "Add your style and branding",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-d3697f4c-0 iXmfVt sc-e0925a55-0 qUagz"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -6385.40625,
+        "w": 1200,
+        "h": 713.140625
+      },
+      "heading": "Record webcam, microphone, and system audio",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-d3697f4c-0 iXmfVt sc-e0925a55-0 qUagz"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -5544.265625,
+        "w": 1200,
+        "h": 759.671875
+      },
+      "heading": "Record iPhone or iPad on your Mac",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-d3697f4c-0 iXmfVt sc-e0925a55-0 qUagz"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -4656.59375,
+        "w": 1200,
+        "h": 1241.78125
+      },
+      "heading": "Export & Share. Smooth and easy.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-d3697f4c-0 iXmfVt sc-e0925a55-0 qUagz"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -3286.8125,
+        "w": 1200,
+        "h": 759.671875
+      },
+      "heading": "There is more",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-d3697f4c-0 iXmfVt sc-e0925a55-0 qUagz"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": -2346.140625,
+        "w": 1200,
+        "h": 282.421875
+      },
+      "heading": "Designed for macOS",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-84ce8512-0 kyfzBN"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -1882.71875,
+        "w": 1280,
+        "h": 2326.09375
+      },
+      "heading": "Meet Screen Studio users",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "sc-1ae9e2f6-0 gJsbJN"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": 504.375,
+        "w": 1200,
+        "h": 790.875
+      },
+      "heading": "One tool for your video-making needs",
+      "buttonCount": 2,
+      "cardCount": 0,
+      "className": "sc-d2be0018-0 gEDDmn"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 40,
+        "y": 1476.25,
+        "w": 1200,
+        "h": 602.578125
+      },
+      "heading": "Questions & Answers",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-76b1e29-0 daxvYq"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 20,
+        "y": 2198.828125,
+        "w": 1240,
+        "h": 626.5
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-ddb2b4d9-0 kvvBYk"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 40,
+        "y": 2318.828125,
+        "w": 1200,
+        "h": 426.5
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sc-ddb2b4d9-1 cTlqDq"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "div>div>div",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "14px 12px 14px 12px",
+            "borderRadius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(77, 47, 245)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "9999px",
+            "border": "1px solid rgba(255, 255, 255, 0.106)",
+            "fontSize": "13px",
+            "fontWeight": "449"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://screen.studio/",
+        "totalBytes": 100085,
+        "usedBytes": 0,
+        "unusedBytes": 100085,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,-25",
+        "totalBytes": 674,
+        "usedBytes": 371,
+        "unusedBytes": 303,
+        "unusedPercent": 45
+      },
+      {
+        "url": "https://screen.studio/_next/static/css/40d0ae0581b03a4b.css",
+        "totalBytes": 19095,
+        "usedBytes": 71,
+        "unusedBytes": 19024,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 119854,
+    "usedBytes": 442,
+    "unusedBytes": 119412,
+    "unusedPercent": 100,
+    "importantCount": 24,
+    "duplicates": 2929,
+    "vendorPrefixes": {
+      "webkit": 923,
+      "moz": 75,
+      "ms": 462,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        4,
+        2
+      ],
+      "average": [
+        0,
+        1.26,
+        0.43
+      ],
+      "count": 867
+    },
+    "issues": [
+      "24 !important rules",
+      "2929 duplicate declarations",
+      "100% unused CSS"
+    ]
+  }
+}

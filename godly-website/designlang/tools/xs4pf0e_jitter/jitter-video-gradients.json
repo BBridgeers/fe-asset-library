@@ -1,0 +1,64 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://jitter.video",
+  "generated": "2026-07-04T23:41:07.979Z",
+  "count": 3,
+  "gradients": [
+    {
+      "raw": "linear-gradient(rgb(169, 129, 255) 0%, rgb(208, 186, 254) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(169, 129, 255)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(208, 186, 254)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(rgb(0, 14, 101) 0%, rgb(7, 41, 130) 25%, rgb(2, 121, 225) 70.19%, rgb(137, 225, 248) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(0, 14, 101)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(7, 41, 130)",
+          "position": "25%"
+        },
+        {
+          "color": "rgb(2, 121, 225)",
+          "position": "70.19%"
+        },
+        {
+          "color": "rgb(137, 225, 248)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(rgb(41, 10, 103) 0%, rgb(54, 13, 135) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(41, 10, 103)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(54, 13, 135)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

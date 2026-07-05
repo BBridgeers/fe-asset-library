@@ -1,0 +1,110 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "k",
+      "count": 2
+    },
+    {
+      "value": "templates",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "filters",
+      "count": 1
+    },
+    {
+      "value": "trending",
+      "count": 1
+    },
+    {
+      "value": "load",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "145",
+      "count": 1
+    },
+    {
+      "value": "265",
+      "count": 1
+    },
+    {
+      "value": "270",
+      "count": 1
+    },
+    {
+      "value": "297",
+      "count": 1
+    },
+    {
+      "value": "394",
+      "count": 1
+    },
+    {
+      "value": "425",
+      "count": 1
+    },
+    {
+      "value": "476",
+      "count": 1
+    },
+    {
+      "value": "607",
+      "count": 1
+    },
+    {
+      "value": "688",
+      "count": 1
+    },
+    {
+      "value": "770",
+      "count": 1
+    },
+    {
+      "value": "templates",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "filters",
+      "count": 1
+    },
+    {
+      "value": "trending",
+      "count": 1
+    },
+    {
+      "value": "1k",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Community",
+    "Product",
+    "Company",
+    "Resources",
+    "Social",
+    "What do you want to create?",
+    "Start with a template",
+    "Prompt.Build. Publish.",
+    "Sync with a repo",
+    "Integrate with apps"
+  ],
+  "stats": {
+    "buttons": 17,
+    "headings": 26
+  }
+}

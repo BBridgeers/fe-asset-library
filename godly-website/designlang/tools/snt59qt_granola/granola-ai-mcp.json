@@ -1,0 +1,912 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#e3e3e3",
+        "rgb": {
+          "r": 227,
+          "g": 227,
+          "b": 227,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 89
+        },
+        "count": 1593,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#292929",
+        "rgb": {
+          "r": 41,
+          "g": 41,
+          "b": 41,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 16
+        },
+        "count": 557,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#0e0f0c",
+        "rgb": {
+          "r": 14,
+          "g": 15,
+          "b": 12,
+          "a": 1
+        },
+        "hsl": {
+          "h": 80,
+          "s": 11,
+          "l": 5
+        },
+        "count": 523,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 257,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 220,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#72726e",
+        "rgb": {
+          "r": 114,
+          "g": 114,
+          "b": 110,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 2,
+          "l": 44
+        },
+        "count": 150,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#4e4d4b",
+        "rgb": {
+          "r": 78,
+          "g": 77,
+          "b": 75,
+          "a": 1
+        },
+        "hsl": {
+          "h": 40,
+          "s": 2,
+          "l": 30
+        },
+        "count": 74,
+        "contexts": [
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#47432a",
+        "rgb": {
+          "r": 71,
+          "g": 67,
+          "b": 42,
+          "a": 0.2
+        },
+        "hsl": {
+          "h": 52,
+          "s": 26,
+          "l": 22
+        },
+        "count": 40,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#d5d5d2",
+        "rgb": {
+          "r": 213,
+          "g": 213,
+          "b": 210,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 3,
+          "l": 83
+        },
+        "count": 30,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#f7f7f2",
+        "rgb": {
+          "r": 247,
+          "g": 247,
+          "b": 242,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 24,
+          "l": 96
+        },
+        "count": 29,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#acada8",
+        "rgb": {
+          "r": 172,
+          "g": 173,
+          "b": 168,
+          "a": 1
+        },
+        "hsl": {
+          "h": 72,
+          "s": 3,
+          "l": 67
+        },
+        "count": 22,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#788c15",
+        "rgb": {
+          "r": 120,
+          "g": 140,
+          "b": 21,
+          "a": 1
+        },
+        "hsl": {
+          "h": 70,
+          "s": 74,
+          "l": 32
+        },
+        "count": 14,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#9e9e99",
+        "rgb": {
+          "r": 158,
+          "g": 158,
+          "b": 153,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 3,
+          "l": 61
+        },
+        "count": 10,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#b2c248",
+        "rgb": {
+          "r": 178,
+          "g": 194,
+          "b": 72,
+          "a": 1
+        },
+        "hsl": {
+          "h": 68,
+          "s": 50,
+          "l": 52
+        },
+        "count": 9,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#1cc691",
+        "rgb": {
+          "r": 28,
+          "g": 198,
+          "b": 145,
+          "a": 1
+        },
+        "hsl": {
+          "h": 161,
+          "s": 75,
+          "l": 44
+        },
+        "count": 4,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#5b6f00",
+        "rgb": {
+          "r": 91,
+          "g": 111,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 71,
+          "s": 100,
+          "l": 22
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#f5060a",
+        "rgb": {
+          "r": 245,
+          "g": 6,
+          "b": 10,
+          "a": 1
+        },
+        "hsl": {
+          "h": 359,
+          "s": 95,
+          "l": 49
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ff736a",
+        "rgb": {
+          "r": 255,
+          "g": 115,
+          "b": 106,
+          "a": 1
+        },
+        "hsl": {
+          "h": 4,
+          "s": 100,
+          "l": 71
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#febc2e",
+        "rgb": {
+          "r": 254,
+          "g": 188,
+          "b": 46,
+          "a": 1
+        },
+        "hsl": {
+          "h": 41,
+          "s": 99,
+          "l": 59
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#19c332",
+        "rgb": {
+          "r": 25,
+          "g": 195,
+          "b": 50,
+          "a": 1
+        },
+        "hsl": {
+          "h": 129,
+          "s": 77,
+          "l": 43
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#625a22",
+        "rgb": {
+          "r": 98,
+          "g": 90,
+          "b": 34,
+          "a": 0.06
+        },
+        "hsl": {
+          "h": 53,
+          "s": 48,
+          "l": 26
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#d1e043",
+        "rgb": {
+          "r": 209,
+          "g": 224,
+          "b": 67,
+          "a": 1
+        },
+        "hsl": {
+          "h": 66,
+          "s": 72,
+          "l": 57
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 8,
+        "w": 1280,
+        "h": 56
+      },
+      "heading": null,
+      "buttonCount": 2,
+      "cardCount": 18,
+      "className": "navbar-header"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 31.5,
+        "y": 8,
+        "w": 1217,
+        "h": 56
+      },
+      "heading": null,
+      "buttonCount": 2,
+      "cardCount": 17,
+      "className": "navbar-pill flex items-center flex-none h-14 text-content-primary"
+    },
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -12448,
+        "w": 1280,
+        "h": 12965.09375
+      },
+      "heading": "The AI notepad for back-to-back meetings",
+      "buttonCount": 9,
+      "cardCount": 275,
+      "className": "flex-1 w-full lg:mx-auto scrolled"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -12448,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "The AI notepad for back-to-back meetings",
+      "buttonCount": 1,
+      "cardCount": 6,
+      "className": "flex flex-col max-w-7xl mx-auto w-full px-4 md:px-10 2xl:px-0 items-start justify-start md:justify-center pt-24 md:pt-30 lg:min-h-screen h-auto"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -11648,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "Effortless notes, enhanced instantly.",
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "h-screen flex flex-col items-center justify-center max-w-7xl mx-auto w-full 2xl:px-0 relative px-0 xs:px-0 md:px-0"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -11648,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 30,
+      "className": "flex-col mx-auto w-full sticky top-24 lg:top-12 pointer-events-none flex items-center justify-center max-w-none px-0 xs:px-0 md:px-0 2xl:px-0 h-auto lg:h-screen"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "Effortless notes, enhanced instantly.",
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "flex flex-col items-center justify-center max-w-7xl mx-auto w-full 2xl:px-0 relative px-0 xs:px-0 md:px-0 h-auto"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -10848,
+        "w": 1280,
+        "h": 702.59375
+      },
+      "heading": "For the doers",
+      "buttonCount": 0,
+      "cardCount": 13,
+      "className": "doers-scope relative"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -10145.40625,
+        "w": 1280,
+        "h": 464
+      },
+      "heading": "Granola helps you before, during and after your meetings.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "flex flex-col items-center justify-center max-w-7xl mx-auto w-full px-4 md:px-10 2xl:px-0 h-auto py-24 lg:py-40"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -9681.40625,
+        "w": 1280,
+        "h": 2451.5625
+      },
+      "heading": "Start your meeting prepared",
+      "buttonCount": 3,
+      "cardCount": 71,
+      "className": "how-it-works-progress-scope relative hidden md:grid grid-cols-2 max-w-7xl mx-auto w-full px-4  md:px-10 2xl:px-0"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -7229.84375,
+        "w": 1280,
+        "h": 547.328125
+      },
+      "heading": "Perfect\nmeeting\nmemory",
+      "buttonCount": 0,
+      "cardCount": 6,
+      "className": "relative w-full overflow-x-clip bg-oats-green-300 py-20 text-ink-primary md:py-28"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -6682.515625,
+        "w": 1280,
+        "h": 847.96875
+      },
+      "heading": "Helping busy people through busy days",
+      "buttonCount": 0,
+      "cardCount": 1,
+      "className": "w-full overflow-hidden bg-fill-primary py-20 md:py-28"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -5834.546875,
+        "w": 1280,
+        "h": 4474.96875
+      },
+      "heading": "Works everywhere you do, how you do",
+      "buttonCount": 2,
+      "cardCount": 6,
+      "className": "w-full bg-white px-4 py-20 text-ink-primary md:px-10 md:py-32"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -1359.578125,
+        "w": 1280,
+        "h": 1127.96875
+      },
+      "heading": "Use your meeting notes anywhere",
+      "buttonCount": 1,
+      "cardCount": 57,
+      "className": "w-full bg-surface py-20 text-ink-primary md:py-32"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -231.609375,
+        "w": 1280,
+        "h": 748.703125
+      },
+      "heading": "Unlimited meeting notes for free",
+      "buttonCount": 2,
+      "cardCount": 4,
+      "className": "relative w-full overflow-hidden"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 581.09375,
+        "w": 1280,
+        "h": 797.921875
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 31,
+      "className": "mt-16"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 581.09375,
+        "w": 1280,
+        "h": 797.921875
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 30,
+      "className": "flex overflow-visible relative flex-col w-full items-center px-4 md:px-10 2xl:px-0 lg:max-w-7xl justify-center !pb-0 mx-auto text-center gap-16 md:gap-20 lg:gap-28"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>img>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(41, 41, 41)",
+            "padding": "10px 48px 10px 16px",
+            "borderRadius": "8px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a>svg",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(91, 111, 0)",
+            "color": "rgb(252, 252, 248)",
+            "padding": "9px 24px 9px 24px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "16px",
+            "fontWeight": "430"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(158, 158, 153)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(41, 41, 41)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(41, 41, 41)",
+            "color": "rgb(252, 252, 248)",
+            "padding": "9px 24px 9px 24px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "16px",
+            "fontWeight": "430"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(41, 41, 41)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(41, 41, 41)",
+            "padding": "9px 24px 9px 24px",
+            "borderRadius": "3.35544e+07px",
+            "border": "1px solid rgb(41, 41, 41)",
+            "fontSize": "16px",
+            "fontWeight": "430"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(41, 41, 41)",
+            "padding": "2px 0px 2px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(215, 215, 215)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "8px 32px 8px 32px",
+            "borderRadius": "64px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "8px 32px 8px 32px",
+            "borderRadius": "64px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(91, 111, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "4px 20px 4px 24px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(41, 41, 41)",
+            "padding": "8px 24px 8px 24px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(227, 227, 227)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.granola.ai/_next/static/css/e1fcbc99409de7e0.css",
+        "totalBytes": 240749,
+        "usedBytes": 209791,
+        "unusedBytes": 30958,
+        "unusedPercent": 13
+      },
+      {
+        "url": "https://www.granola.ai/",
+        "totalBytes": 19,
+        "usedBytes": 19,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://www.granola.ai/_next/static/css/03c25632819bd2c4.css",
+        "totalBytes": 1656,
+        "usedBytes": 240,
+        "unusedBytes": 1416,
+        "unusedPercent": 86
+      },
+      {
+        "url": "https://www.granola.ai/_next/static/css/575f3a2bda76f71e.css",
+        "totalBytes": 17120,
+        "usedBytes": 0,
+        "unusedBytes": 17120,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 259544,
+    "usedBytes": 210050,
+    "unusedBytes": 49494,
+    "unusedPercent": 19,
+    "importantCount": 125,
+    "duplicates": 2403,
+    "vendorPrefixes": {
+      "webkit": 79,
+      "moz": 9,
+      "ms": 2,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        2,
+        10,
+        6
+      ],
+      "average": [
+        0.02,
+        1.74,
+        0.19
+      ],
+      "count": 3496
+    },
+    "issues": [
+      "125 !important rules",
+      "2403 duplicate declarations"
+    ]
+  }
+}

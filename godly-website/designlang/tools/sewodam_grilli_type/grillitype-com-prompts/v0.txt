@@ -1,0 +1,19 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #000000
+  #8c8c8c
+  #ffffff
+  #a0a0a0
+  #323232
+FONTS: [object Object], [object Object], [object Object], [object Object]
+SPACING: 1, 9, 40, 50, 109
+RADIUS: 5
+SHADOWS: (none)
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Title Case · CTA verbs: [object Object]
+SECTIONS (in order):
+- feature-grid — heading: "Grilli Type"
+- feature-grid
+- feature-grid
+- footer — heading: "Grilli Type"
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

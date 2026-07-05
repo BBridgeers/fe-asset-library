@@ -1,0 +1,415 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.61,
+    "path": "/",
+    "title": "Framer: AI website builder for professional sites",
+    "description": "Create a professional website with Framer’s no-code AI website builder. Design freely, manage CMS content, optimize SEO, collaborate, and publish fast.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+footer"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": false
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 64
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Framer"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "The web design agent for professional sites",
+        "bounds": {
+          "x": 0,
+          "y": -10525,
+          "w": 1280,
+          "h": 9854.65625
+        },
+        "buttonCount": 12,
+        "cardCount": 21,
+        "slots": {
+          "heading": "The web design agent for professional sites",
+          "subheadings": [
+            "Shipped with Framer",
+            "Agents that work alongside you, not instead of you",
+            "Design with an agent",
+            "Run your CMS with an agent"
+          ],
+          "ctaCount": 12
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "The web design agent for professional sites",
+        "bounds": {
+          "x": 0,
+          "y": -10525,
+          "w": 1280,
+          "h": 1389
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "The web design agent for professional sites",
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "header",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "The web design agent for professional sites",
+        "bounds": {
+          "x": 0,
+          "y": -5230.5,
+          "w": 1280,
+          "h": 548
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "The web design agent for professional sites",
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "logo-wall",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Shipped with Framer",
+        "bounds": {
+          "x": 0,
+          "y": -9136,
+          "w": 1280,
+          "h": 1358.40625
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {
+          "heading": "Shipped with Framer"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Shipped with Framer",
+        "bounds": {
+          "x": 40,
+          "y": -8936,
+          "w": 1200,
+          "h": 48.40625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Shipped with Framer"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Agents that work alongside you, not instead of you",
+        "bounds": {
+          "x": 0,
+          "y": -7777.59375,
+          "w": 1280,
+          "h": 3196.8125
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Agents that work alongside you, not instead of you",
+          "subheadings": [
+            "Design with an agent",
+            "Run your CMS with an agent",
+            "Code with an agent",
+            "Connect to any AI"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Agents that work alongside you, not instead of you",
+        "bounds": {
+          "x": 40,
+          "y": -7617.59375,
+          "w": 1200,
+          "h": 96.8125
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Agents that work alongside you, not instead of you"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Not just vibes, a full platform",
+        "bounds": {
+          "x": 0,
+          "y": -4580.78125,
+          "w": 1280,
+          "h": 1816.8125
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Not just vibes, a full platform",
+          "subheadings": [
+            "Performance",
+            "CMS",
+            "SEO",
+            "Collaboration"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Not just vibes, a full platform",
+        "bounds": {
+          "x": 40,
+          "y": -4460.78125,
+          "w": 1200,
+          "h": 96.8125
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Not just vibes, a full platform"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Built on a community that isn’t going anywhere",
+        "bounds": {
+          "x": 0,
+          "y": -2763.96875,
+          "w": 1280,
+          "h": 1216.8125
+        },
+        "buttonCount": 10,
+        "cardCount": 2,
+        "slots": {
+          "heading": "Built on a community that isn’t going anywhere",
+          "ctaCount": 10
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 11,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Built on a community that isn’t going anywhere",
+        "bounds": {
+          "x": 40,
+          "y": -2643.96875,
+          "w": 1200,
+          "h": 96.8125
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Built on a community that isn’t going anywhere"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "logo-wall",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Trusted by teams shipping big sites",
+        "bounds": {
+          "x": 0,
+          "y": -1547.15625,
+          "w": 1280,
+          "h": 876.8125
+        },
+        "buttonCount": 0,
+        "cardCount": 7,
+        "slots": {
+          "heading": "Trusted by teams shipping big sites",
+          "subheadings": [
+            "Read story",
+            "Read story",
+            "Read story",
+            "Read story"
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Trusted by teams shipping big sites",
+        "bounds": {
+          "x": 40,
+          "y": -1427.15625,
+          "w": 1200,
+          "h": 96.8125
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Trusted by teams shipping big sites"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Get started with Framer",
+        "bounds": {
+          "x": 40,
+          "y": -531.140625,
+          "w": 1200,
+          "h": 185
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Get started with Framer"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 20,
+          "y": 201.859375,
+          "w": 1240,
+          "h": 638
+        },
+        "buttonCount": 0,
+        "cardCount": 57,
+        "slots": {
+          "lede": "Framer"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 7,
+      "testimonial": 2,
+      "hero": 3,
+      "logo-wall": 2,
+      "testimonials": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "testimonial",
+      "hero",
+      "logo-wall",
+      "nav",
+      "testimonial",
+      "nav",
+      "hero",
+      "testimonials",
+      "nav",
+      "hero",
+      "nav",
+      "logo-wall",
+      "nav",
+      "nav",
+      "nav",
+      "footer"
+    ]
+  }
+}

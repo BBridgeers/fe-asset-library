@@ -1,0 +1,217 @@
+{
+  "library": "heroicons-outline",
+  "confidence": 0.8,
+  "alternates": [
+    {
+      "id": "phosphor",
+      "score": 0.7
+    },
+    {
+      "id": "feather",
+      "score": 0.7
+    },
+    {
+      "id": "tabler",
+      "score": 0.6
+    }
+  ],
+  "stats": {
+    "count": 655,
+    "strokeOnly": 390,
+    "fillOnly": 7,
+    "mixed": 255,
+    "avgStrokeWidth": 2,
+    "gridDistribution": {
+      "24": 653
+    },
+    "roundedCapsFraction": 0.98
+  },
+  "signals": [
+    "strokeDominant",
+    "mixedFillStroke",
+    "roundedCaps",
+    "grid24"
+  ],
+  "icons": [
+    {
+      "class": "lucide-icon lucide lucide-x",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "lucide-icon lucide lucide-shield",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "feather feather-mail",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-panel-left",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "lucide-icon lucide lucide-chevrons-up-down ml-auto size-3.5 opacity-50 group-dat",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-search",
+      "grid": 24,
+      "strokeWidth": 2.5,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-ellipsis",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-ellipsis",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-ellipsis",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-ellipsis",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-ellipsis",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-ellipsis",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-ellipsis text-sidebar-foreground/30",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right transition-[translate] duration-150 ease-o",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-left size-4",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide-icon lucide lucide-arrow-right size-4",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    }
+  ]
+}

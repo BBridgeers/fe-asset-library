@@ -1,0 +1,81 @@
+{
+  "openGraph": {
+    "url": "https://klim.co.nz/",
+    "title": "Klim Type Foundry",
+    "description": "Klim Type Foundry is an independent typeface design studio led by Kris Sowersby and is based in Wellington, New Zealand. We sell a wide range of fonts online and undertake custom typographic work for international clients.",
+    "image": "https://klim.imgix.net/manual/klim-share.png?auto=format%2Ccompress&cs=srgb&q=90",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@klimtypefoundry",
+    "title": "Klim Type Foundry",
+    "image": "https://klim.imgix.net/manual/klim-share.png?auto=format%2Ccompress&cs=srgb&q=90",
+    "description": "Klim Type Foundry is an independent typeface design studio led by Kris Sowersby and is based in Wellington, New Zealand. We sell a wide range of fonts online and undertake custom typographic work for international clients."
+  },
+  "description": "Klim Type Foundry is an independent typeface design studio led by Kris Sowersby and is based in Wellington, New Zealand. We sell a wide range of fonts online and undertake custom typographic work for international clients.",
+  "canonical": null,
+  "themeColor": "#000000",
+  "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://klim.co.nz/favicon-32x32.png?v=7b50a9deb58e35dc4a051d953a04e724",
+      "sizes": "",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://klim.co.nz/static/favicons/klim-favicon-1024.png?v=7b50a9deb58e35dc4a051d953a04e724",
+      "sizes": "1024x1024",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://klim.co.nz/static/favicons/klim-favicon-16.png?v=7b50a9deb58e35dc4a051d953a04e724",
+      "sizes": "16x16",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://klim.co.nz/static/favicons/klim-favicon-24.png?v=7b50a9deb58e35dc4a051d953a04e724",
+      "sizes": "24x24",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://klim.co.nz/static/favicons/klim-favicon-29.png?v=7b50a9deb58e35dc4a051d953a04e724",
+      "sizes": "29x29",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://klim.co.nz/static/favicons/klim-favicon-32.png?v=7b50a9deb58e35dc4a051d953a04e724",
+      "sizes": "32x32",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://klim.co.nz/static/favicons/klim-favicon-36.png?v=7b50a9deb58e35dc4a051d953a04e724",
+      "sizes": "36x36",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://klim.co.nz/static/favicons/klim-favicon-40.png?v=7b50a9deb58e35dc4a051d953a04e724",
+      "sizes": "40x40",
+      "type": ""
+    }
+  ],
+  "manifest": "https://klim.co.nz/manifest.webmanifest",
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

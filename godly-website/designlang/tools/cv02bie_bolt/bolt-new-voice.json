@@ -1,0 +1,122 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "standard",
+      "count": 2
+    },
+    {
+      "value": "plan",
+      "count": 2
+    },
+    {
+      "value": "build",
+      "count": 2
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "sign",
+      "count": 1
+    },
+    {
+      "value": "get",
+      "count": 1
+    },
+    {
+      "value": "figma",
+      "count": 1
+    },
+    {
+      "value": "github",
+      "count": 1
+    },
+    {
+      "value": "porsche",
+      "count": 1
+    },
+    {
+      "value": "material",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "standard",
+      "count": 2
+    },
+    {
+      "value": "plan",
+      "count": 2
+    },
+    {
+      "value": "build now",
+      "count": 2
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "sign in",
+      "count": 1
+    },
+    {
+      "value": "get started",
+      "count": 1
+    },
+    {
+      "value": "figma",
+      "count": 1
+    },
+    {
+      "value": "github",
+      "count": 1
+    },
+    {
+      "value": "porsche\n\nporsche design system",
+      "count": 1
+    },
+    {
+      "value": "material ui\n\nmaterial design",
+      "count": 1
+    },
+    {
+      "value": "chakra\n\nchakra ui",
+      "count": 1
+    },
+    {
+      "value": "shadcn\n\nshadcn ui",
+      "count": 1
+    },
+    {
+      "value": "washington post\n\nwashington post design system",
+      "count": 1
+    },
+    {
+      "value": "import your design system",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Empowering product builders\nwith the most powerful coding agents",
+    "The best model, every time",
+    "Build big without breaking",
+    "Everything you need to scale\nBuilt in.",
+    "Unlimited databases",
+    "Enterprise-grade",
+    "User Management & Authentication",
+    "SEO optimization so your project ranks from day one.",
+    "Bolt gives you superpowers",
+    "Product managers"
+  ],
+  "stats": {
+    "buttons": 17,
+    "headings": 23
+  }
+}

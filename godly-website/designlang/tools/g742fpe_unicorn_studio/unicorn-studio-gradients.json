@@ -1,0 +1,24 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://unicorn.studio",
+  "generated": "2026-07-04T22:47:42.364Z",
+  "count": 1,
+  "gradients": [
+    {
+      "raw": "radial-gradient(circle, rgb(142, 108, 228), rgb(114, 79, 201))",
+      "type": "radial",
+      "direction": "circle",
+      "stops": [
+        {
+          "color": "rgb(142, 108, 228)",
+          "position": null
+        },
+        {
+          "color": "rgb(114, 79, 201)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

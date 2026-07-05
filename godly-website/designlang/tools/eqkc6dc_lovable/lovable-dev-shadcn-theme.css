@@ -1,0 +1,15 @@
+/* shadcn/ui Theme — extracted from https://lovable.dev */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 0%;
+    --primary: 42 38% 95%;
+    --primary-foreground: 0 0% 0%;
+    --muted: 0 0% 39%;
+    --muted-foreground: 45 17% 91%;
+    --border: 0 0% 39%;
+    --radius: 6px;
+  }
+}

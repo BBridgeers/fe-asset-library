@@ -1,0 +1,13 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: Title Case · CTA verbs: [object Object], [object Object], [object Object]
+Primary palette: #ffffff, #a091fa, #13151b, #000000, #1b1e26.
+Typography: [object Object], [object Object].
+Corner radius vocabulary: 6, 9, 12, 28, 49, 100.
+Shadow vocabulary: rgba(0, 0, 0, 0.267) 0px 2px 2px 0px | rgba(0, 0, 0, 0.4) 0px 0px 20px 10px | rgba(160, 145, 250, 0) 0px 0px 40px 10px.
+Page structure:
+- testimonial — heading: "Beautiful Screen Recordings in Minutes"
+- testimonial — heading: "Beautiful Screen Recordings in Minutes"
+- testimonial — heading: "Meet Screen Studio users"
+- cta — heading: "One tool for your video-making needs"
+- faq — heading: "Questions & Answers"
+- footer

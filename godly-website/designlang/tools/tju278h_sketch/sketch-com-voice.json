@@ -1,0 +1,78 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "get",
+      "count": 6
+    },
+    {
+      "value": "icon",
+      "count": 1
+    },
+    {
+      "value": "designing",
+      "count": 1
+    },
+    {
+      "value": "prototyping",
+      "count": 1
+    },
+    {
+      "value": "collaboration",
+      "count": 1
+    },
+    {
+      "value": "sign",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "get started for free",
+      "count": 4
+    },
+    {
+      "value": "get started",
+      "count": 2
+    },
+    {
+      "value": "icon-close",
+      "count": 1
+    },
+    {
+      "value": "designing in sketch",
+      "count": 1
+    },
+    {
+      "value": "prototyping in sketch",
+      "count": 1
+    },
+    {
+      "value": "collaboration in sketch",
+      "count": 1
+    },
+    {
+      "value": "sign up",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Designers, welcome home.",
+    "New in Sketch: Multi-paste, Perceptual and Vibrant gradients, and more",
+    "Design without distractions",
+    "Flexible foundations",
+    "Every point perfect",
+    "Designers, welcome home.",
+    "Design without distractions",
+    "Flexible foundations",
+    "Every point perfect",
+    "Zero to done"
+  ],
+  "stats": {
+    "buttons": 11,
+    "headings": 40
+  }
+}

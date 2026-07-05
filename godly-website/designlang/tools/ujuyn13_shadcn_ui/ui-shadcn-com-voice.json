@@ -1,0 +1,118 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "button",
+      "count": 3
+    },
+    {
+      "value": "build",
+      "count": 2
+    },
+    {
+      "value": "search",
+      "count": 1
+    },
+    {
+      "value": "toggle",
+      "count": 1
+    },
+    {
+      "value": "new",
+      "count": 1
+    },
+    {
+      "value": "secondary",
+      "count": 1
+    },
+    {
+      "value": "outline",
+      "count": 1
+    },
+    {
+      "value": "alert",
+      "count": 1
+    },
+    {
+      "value": "analytics",
+      "count": 1
+    },
+    {
+      "value": "transactions",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "build your own",
+      "count": 2
+    },
+    {
+      "value": "button group",
+      "count": 2
+    },
+    {
+      "value": "search documentation...",
+      "count": 1
+    },
+    {
+      "value": "toggle theme",
+      "count": 1
+    },
+    {
+      "value": "new",
+      "count": 1
+    },
+    {
+      "value": "button",
+      "count": 1
+    },
+    {
+      "value": "secondary",
+      "count": 1
+    },
+    {
+      "value": "outline",
+      "count": 1
+    },
+    {
+      "value": "alert dialog",
+      "count": 1
+    },
+    {
+      "value": "analytics",
+      "count": 1
+    },
+    {
+      "value": "transactions",
+      "count": 1
+    },
+    {
+      "value": "investments",
+      "count": 1
+    },
+    {
+      "value": "accounts",
+      "count": 1
+    },
+    {
+      "value": "spending",
+      "count": 1
+    },
+    {
+      "value": "documents",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "The Foundation for your Design System",
+    "The Foundation for your Design System"
+  ],
+  "stats": {
+    "buttons": 34,
+    "headings": 2
+  }
+}

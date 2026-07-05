@@ -1,0 +1,193 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#ff69b4",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#ffd700",
+          "name": "Secondary"
+        },
+        {
+          "slug": "accent",
+          "color": "#008000",
+          "name": "Accent"
+        },
+        {
+          "slug": "neutral-1",
+          "color": "#aeaac0",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#62626f",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#8b8e9c",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#000000",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#dad7de",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-08080a",
+          "color": "#08080a",
+          "name": "Background #08080a"
+        },
+        {
+          "slug": "bg-0b0b11",
+          "color": "#0b0b11",
+          "name": "Background #0b0b11"
+        },
+        {
+          "slug": "bg-0d0d12",
+          "color": "#0d0d12",
+          "name": "Background #0d0d12"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "gradient-1",
+          "gradient": "radial-gradient(circle, rgb(142, 108, 228), rgb(114, 79, 201))",
+          "name": "Gradient 1"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Times New Roman",
+          "slug": "times-new-roman",
+          "name": "Times New Roman"
+        },
+        {
+          "fontFamily": "Overused Grotesk",
+          "slug": "overused-grotesk",
+          "name": "Overused Grotesk"
+        },
+        {
+          "fontFamily": "Sprat",
+          "slug": "sprat",
+          "name": "Sprat"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "205.798px",
+          "slug": "size-205.798",
+          "name": "205.798px"
+        },
+        {
+          "size": "64px",
+          "slug": "size-64",
+          "name": "64px"
+        },
+        {
+          "size": "61.44px",
+          "slug": "size-61.44",
+          "name": "61.44px"
+        },
+        {
+          "size": "48px",
+          "slug": "size-48",
+          "name": "48px"
+        },
+        {
+          "size": "46.08px",
+          "slug": "size-46.08",
+          "name": "46.08px"
+        },
+        {
+          "size": "32px",
+          "slug": "size-32",
+          "name": "32px"
+        },
+        {
+          "size": "30px",
+          "slug": "size-30",
+          "name": "30px"
+        },
+        {
+          "size": "26px",
+          "slug": "size-26",
+          "name": "26px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "2px",
+          "slug": "spacing-2",
+          "name": "2px"
+        },
+        {
+          "size": "30px",
+          "slug": "spacing-30",
+          "name": "30px"
+        },
+        {
+          "size": "56px",
+          "slug": "spacing-56",
+          "name": "56px"
+        },
+        {
+          "size": "80px",
+          "slug": "spacing-80",
+          "name": "80px"
+        },
+        {
+          "size": "96px",
+          "slug": "spacing-96",
+          "name": "96px"
+        },
+        {
+          "size": "102px",
+          "slug": "spacing-102",
+          "name": "102px"
+        },
+        {
+          "size": "131px",
+          "slug": "spacing-131",
+          "name": "131px"
+        },
+        {
+          "size": "185px",
+          "slug": "spacing-185",
+          "name": "185px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1440px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#08080a",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "14px",
+      "lineHeight": "19.6px",
+      "fontFamily": "Times New Roman"
+    },
+    "spacing": {}
+  }
+}

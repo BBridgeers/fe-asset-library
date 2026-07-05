@@ -1,0 +1,109 @@
+{
+  "tone": "neutral",
+  "pronoun": "third-person",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "english",
+      "count": 2
+    },
+    {
+      "value": "elevencreative",
+      "count": 1
+    },
+    {
+      "value": "elevenagents",
+      "count": 1
+    },
+    {
+      "value": "elevenapi",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "spuds",
+      "count": 1
+    },
+    {
+      "value": "play",
+      "count": 1
+    },
+    {
+      "value": "x",
+      "count": 1
+    },
+    {
+      "value": "linkedin",
+      "count": 1
+    },
+    {
+      "value": "policies",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "english",
+      "count": 2
+    },
+    {
+      "value": "elevencreative",
+      "count": 1
+    },
+    {
+      "value": "elevenagents",
+      "count": 1
+    },
+    {
+      "value": "elevenapi",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "spuds oxley",
+      "count": 1
+    },
+    {
+      "value": "play",
+      "count": 1
+    },
+    {
+      "value": "x",
+      "count": 1
+    },
+    {
+      "value": "linkedin",
+      "count": 1
+    },
+    {
+      "value": "policies",
+      "count": 1
+    },
+    {
+      "value": "cookie settings",
+      "count": 1
+    },
+    {
+      "value": "voice chat",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Bringing\ntechnology to life",
+    "Powering the best enterprises, creators, and developers. From ElevenAgents for customer experience, ElevenCreative for content creation, to the leading AI voice generator.",
+    "Trusted by leading developers and enterprises",
+    "Two platforms built on the same research foundation",
+    "ElevenCreative"
+  ],
+  "stats": {
+    "buttons": 13,
+    "headings": 5
+  }
+}

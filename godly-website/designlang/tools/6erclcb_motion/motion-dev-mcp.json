@@ -1,0 +1,1194 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#ededec",
+        "rgb": {
+          "r": 237,
+          "g": 237,
+          "b": 236,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 3,
+          "l": 93
+        },
+        "count": 1192,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#1a1a1c",
+        "rgb": {
+          "r": 26,
+          "g": 26,
+          "b": 28,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 4,
+          "l": 11
+        },
+        "count": 369,
+        "contexts": [
+          "border",
+          "text"
+        ]
+      },
+      {
+        "hex": "#958d82",
+        "rgb": {
+          "r": 149,
+          "g": 141,
+          "b": 130,
+          "a": 1
+        },
+        "hsl": {
+          "h": 35,
+          "s": 8,
+          "l": 55
+        },
+        "count": 344,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#0e1312",
+        "rgb": {
+          "r": 14,
+          "g": 19,
+          "b": 18,
+          "a": 1
+        },
+        "hsl": {
+          "h": 168,
+          "s": 15,
+          "l": 6
+        },
+        "count": 229,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 189,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 181,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#8df0cc",
+        "rgb": {
+          "r": 141,
+          "g": 240,
+          "b": 204,
+          "a": 1
+        },
+        "hsl": {
+          "h": 158,
+          "s": 77,
+          "l": 75
+        },
+        "count": 92,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffdb2a",
+        "rgb": {
+          "r": 255,
+          "g": 219,
+          "b": 42,
+          "a": 1
+        },
+        "hsl": {
+          "h": 50,
+          "s": 100,
+          "l": 58
+        },
+        "count": 59,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#60a5fa",
+        "rgb": {
+          "r": 96,
+          "g": 165,
+          "b": 250,
+          "a": 1
+        },
+        "hsl": {
+          "h": 213,
+          "s": 94,
+          "l": 68
+        },
+        "count": 24,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#7c8e86",
+        "rgb": {
+          "r": 124,
+          "g": 142,
+          "b": 134,
+          "a": 1
+        },
+        "hsl": {
+          "h": 153,
+          "s": 7,
+          "l": 52
+        },
+        "count": 18,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#020a21",
+        "rgb": {
+          "r": 2,
+          "g": 10,
+          "b": 33,
+          "a": 1
+        },
+        "hsl": {
+          "h": 225,
+          "s": 89,
+          "l": 7
+        },
+        "count": 16,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#34d399",
+        "rgb": {
+          "r": 52,
+          "g": 211,
+          "b": 153,
+          "a": 1
+        },
+        "hsl": {
+          "h": 158,
+          "s": 64,
+          "l": 52
+        },
+        "count": 12,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#6e6a64",
+        "rgb": {
+          "r": 110,
+          "g": 106,
+          "b": 100,
+          "a": 1
+        },
+        "hsl": {
+          "h": 36,
+          "s": 5,
+          "l": 41
+        },
+        "count": 4,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#059669",
+        "rgb": {
+          "r": 5,
+          "g": 150,
+          "b": 105,
+          "a": 1
+        },
+        "hsl": {
+          "h": 161,
+          "s": 94,
+          "l": 30
+        },
+        "count": 4,
+        "contexts": [
+          "background",
+          "border",
+          "text"
+        ]
+      },
+      {
+        "hex": "#1c1a18",
+        "rgb": {
+          "r": 28,
+          "g": 26,
+          "b": 24,
+          "a": 1
+        },
+        "hsl": {
+          "h": 30,
+          "s": 8,
+          "l": 10
+        },
+        "count": 4,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#a78bfa",
+        "rgb": {
+          "r": 167,
+          "g": 139,
+          "b": 250,
+          "a": 1
+        },
+        "hsl": {
+          "h": 255,
+          "s": 92,
+          "l": 76
+        },
+        "count": 2,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#e0e0de",
+        "rgb": {
+          "r": 224,
+          "g": 224,
+          "b": 222,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 3,
+          "l": 87
+        },
+        "count": 2,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#ff5f57",
+        "rgb": {
+          "r": 255,
+          "g": 95,
+          "b": 87,
+          "a": 1
+        },
+        "hsl": {
+          "h": 3,
+          "s": 100,
+          "l": 67
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#febc2e",
+        "rgb": {
+          "r": 254,
+          "g": 188,
+          "b": 46,
+          "a": 1
+        },
+        "hsl": {
+          "h": 41,
+          "s": 99,
+          "l": 59
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#28c841",
+        "rgb": {
+          "r": 40,
+          "g": 200,
+          "b": 65,
+          "a": 1
+        },
+        "hsl": {
+          "h": 129,
+          "s": 67,
+          "l": 47
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#c4a8ff",
+        "rgb": {
+          "r": 196,
+          "g": 168,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 259,
+          "s": 100,
+          "l": 83
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 134,
+        "y": 12,
+        "w": 1012,
+        "h": 63
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "app-header"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 723.46875,
+        "y": 30,
+        "w": 225.828125,
+        "h": 27
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "app-nav"
+    },
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -11967,
+        "w": 1280,
+        "h": 12047.296875
+      },
+      "heading": "Motion.\nProduction-grade animation for the web.",
+      "buttonCount": 1,
+      "cardCount": 56,
+      "className": "app-main"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": -12042,
+        "w": 1280,
+        "h": 769.75
+      },
+      "heading": "Motion.\nProduction-grade animation for the web.",
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": "home-hero hero"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -11502,
+        "w": 980,
+        "h": 127.75
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": "home-hero-features"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -11152.25,
+        "w": 980,
+        "h": 944.375
+      },
+      "heading": "Animations that move.",
+      "buttonCount": 0,
+      "cardCount": 15,
+      "className": "home-section home-features"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -11152.25,
+        "w": 980,
+        "h": 213.375
+      },
+      "heading": "Animations that move.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sec-head"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 151,
+        "y": -10602.375,
+        "w": 234,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-feat-cell-foot"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 399,
+        "y": -10602.375,
+        "w": 234,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-feat-cell-foot"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 647,
+        "y": -10602.375,
+        "w": 234,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-feat-cell-foot"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 895,
+        "y": -10602.375,
+        "w": 234,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-feat-cell-foot"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 151,
+        "y": -10244.875,
+        "w": 234,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-feat-cell-foot"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 399,
+        "y": -10244.875,
+        "w": 234,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-feat-cell-foot"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 647,
+        "y": -10244.875,
+        "w": 234,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-feat-cell-foot"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 895,
+        "y": -10244.875,
+        "w": 234,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-feat-cell-foot"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -10087.875,
+        "w": 980,
+        "h": 1007.5
+      },
+      "heading": "Copy, paste, ship.",
+      "buttonCount": 0,
+      "cardCount": 12,
+      "className": "home-section home-ex plus-gallery"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -10087.875,
+        "w": 980,
+        "h": 213.375
+      },
+      "heading": "Copy, paste, ship.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sec-head"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -8960.375,
+        "w": 980,
+        "h": 384
+      },
+      "heading": "Made with Motion.",
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": "home-section home-showcase"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -8960.375,
+        "w": 980,
+        "h": 108
+      },
+      "heading": "Made with Motion.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sec-head sec-head--split"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -8456.375,
+        "w": 980,
+        "h": 691.390625
+      },
+      "heading": "Trusted by the world's leading teams.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-section home-sponsors"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -8456.375,
+        "w": 980,
+        "h": 212
+      },
+      "heading": "Trusted by the world's leading teams.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sec-head sec-head--split"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -7644.984375,
+        "w": 980,
+        "h": 6386.34375
+      },
+      "heading": "The professional animation toolkit. Yours forever.",
+      "buttonCount": 0,
+      "cardCount": 11,
+      "className": "home-section home-plus"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -7644.984375,
+        "w": 980,
+        "h": 391.0625
+      },
+      "heading": "The professional animation toolkit. Yours forever.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sec-head"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -7225.921875,
+        "w": 980,
+        "h": 13
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-plus-hero-head"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -6851.796875,
+        "w": 980,
+        "h": 13
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "home-plus-hero-head"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -1446.796875,
+        "w": 980,
+        "h": 109.15625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": "home-hero-features"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -1138.640625,
+        "w": 980,
+        "h": 416.5625
+      },
+      "heading": "Find & fix animation performance issues.",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "home-section home-score"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -1138.640625,
+        "w": 980,
+        "h": 213.375
+      },
+      "heading": "Find & fix animation performance issues.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sec-head home-score-head"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": -602.078125,
+        "w": 980,
+        "h": 586.375
+      },
+      "heading": "Pick your platform.",
+      "buttonCount": 0,
+      "cardCount": 3,
+      "className": "home-section home-docs"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -602.078125,
+        "w": 980,
+        "h": 161.375
+      },
+      "heading": "Pick your platform.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sec-head"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 150,
+        "y": -294.703125,
+        "w": 980,
+        "h": 31
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sub-sec-head"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 160.296875,
+        "w": 1280,
+        "h": 756
+      },
+      "heading": "SPONSORS",
+      "buttonCount": 1,
+      "cardCount": 25,
+      "className": "footer"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": 240.296875,
+        "w": 980,
+        "h": 221
+      },
+      "heading": "SPONSORS",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "sponsors"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 150,
+        "y": 627.296875,
+        "w": 980,
+        "h": 158
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 25,
+      "className": "footer-nav"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 150,
+        "y": 627.296875,
+        "w": 148,
+        "h": 158
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 7,
+      "className": "footer-nav-section"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 358,
+        "y": 627.296875,
+        "w": 148,
+        "h": 158
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": "footer-nav-section"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 566,
+        "y": 627.296875,
+        "w": 148,
+        "h": 158
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": "footer-nav-section"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 774,
+        "y": 627.296875,
+        "w": 148,
+        "h": 158
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "footer-nav-section"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 982,
+        "y": 627.296875,
+        "w": 148,
+        "h": 158
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "footer-nav-section"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 815.25,
+        "y": 856.296875,
+        "w": 182.03125,
+        "h": 20
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "footer-account-box"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(14, 19, 18)",
+            "padding": "8px 10px 8px 10px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(14, 19, 18)",
+            "fontSize": "11px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "span",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(237, 237, 236)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(237, 237, 236)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "structuralHash": "a>span>span",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(20, 26, 24)",
+            "color": "rgb(237, 237, 236)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "1px solid rgb(30, 38, 35)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(237, 237, 236)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(237, 237, 236)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(26, 26, 28)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(26, 26, 28)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>span>span>span>span",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(237, 237, 236)",
+            "padding": "14px 20px 14px 20px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(237, 237, 236)",
+            "fontSize": "11px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap",
+        "totalBytes": 2208,
+        "usedBytes": 0,
+        "unusedBytes": 2208,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://motion.dev/assets/plus-CSrsumVI.css",
+        "totalBytes": 55890,
+        "usedBytes": 100,
+        "unusedBytes": 55790,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://motion.dev/assets/modal-Bby_CSLB.css#",
+        "totalBytes": 3508,
+        "usedBytes": 0,
+        "unusedBytes": 3508,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://motion.dev/assets/examples-4cDL-NLF.css",
+        "totalBytes": 33450,
+        "usedBytes": 70,
+        "unusedBytes": 33380,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://motion.dev/assets/sponsor-wall-thA1NDwh.css",
+        "totalBytes": 6036,
+        "usedBytes": 3458,
+        "unusedBytes": 2578,
+        "unusedPercent": 43
+      },
+      {
+        "url": "https://motion.dev/assets/index-CyUZvWjC.css",
+        "totalBytes": 75174,
+        "usedBytes": 21235,
+        "unusedBytes": 53939,
+        "unusedPercent": 72
+      },
+      {
+        "url": "https://motion.dev/assets/home-Dclr5DUI.css",
+        "totalBytes": 56097,
+        "usedBytes": 35000,
+        "unusedBytes": 21097,
+        "unusedPercent": 38
+      },
+      {
+        "url": "https://cdn.paddle.com/paddle/v2/assets/css/paddle.css",
+        "totalBytes": 4564,
+        "usedBytes": 0,
+        "unusedBytes": 4564,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://examples.motion.dev/assets/index-3wZdGgAu.css",
+        "totalBytes": 79708,
+        "usedBytes": 5399,
+        "unusedBytes": 74309,
+        "unusedPercent": 93
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&display=swap",
+        "totalBytes": 4432,
+        "usedBytes": 0,
+        "unusedBytes": 4432,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap",
+        "totalBytes": 2208,
+        "usedBytes": 0,
+        "unusedBytes": 2208,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 323275,
+    "usedBytes": 65262,
+    "unusedBytes": 258013,
+    "unusedPercent": 80,
+    "importantCount": 15,
+    "duplicates": 6506,
+    "vendorPrefixes": {
+      "webkit": 105,
+      "moz": 24,
+      "ms": 6,
+      "o": 6
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        4,
+        7
+      ],
+      "average": [
+        0.01,
+        1.44,
+        0.14
+      ],
+      "count": 2716
+    },
+    "issues": [
+      "15 !important rules",
+      "6506 duplicate declarations",
+      "80% unused CSS"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #10100e
+  #c0c0ab
+  #000000
+  #30302b
+  #e8e8cf
+  #ffffe3
+  #606055
+  #fff1b5
+  #ffcfcf
+  #c4fdc7
+  #bafbff
+  #ffffff
+FONTS: [object Object], [object Object], [object Object]
+SPACING: 1, 40, 60, 75, 100
+RADIUS: 9999
+SHADOWS: (none)
+MATERIAL LANGUAGE: flat
+VOICE: Tone: neutral · Headings: unknown
+SECTIONS (in order):
+- footer
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

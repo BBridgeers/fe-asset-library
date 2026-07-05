@@ -1,0 +1,162 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#fff1b5",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#bafbff",
+          "name": "Secondary"
+        },
+        {
+          "slug": "accent",
+          "color": "#ffcfcf",
+          "name": "Accent"
+        },
+        {
+          "slug": "neutral-1",
+          "color": "#10100e",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#c0c0ab",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#000000",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#30302b",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#ffffe3",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-ffffe3",
+          "color": "#ffffe3",
+          "name": "Background #ffffe3"
+        },
+        {
+          "slug": "bg-f8f8dd",
+          "color": "#f8f8dd",
+          "name": "Background #f8f8dd"
+        }
+      ],
+      "gradients": []
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Passenger-Sans",
+          "slug": "passenger-sans",
+          "name": "Passenger-Sans"
+        },
+        {
+          "fontFamily": "_Satoshi_Variable",
+          "slug": "_satoshi_variable",
+          "name": "_Satoshi_Variable"
+        },
+        {
+          "fontFamily": "_Clash_Display_Variable",
+          "slug": "_clash_display_variable",
+          "name": "_Clash_Display_Variable"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "120px",
+          "slug": "size-120",
+          "name": "120px"
+        },
+        {
+          "size": "64px",
+          "slug": "size-64",
+          "name": "64px"
+        },
+        {
+          "size": "24px",
+          "slug": "size-24",
+          "name": "24px"
+        },
+        {
+          "size": "16px",
+          "slug": "size-16",
+          "name": "16px"
+        },
+        {
+          "size": "14px",
+          "slug": "size-14",
+          "name": "14px"
+        },
+        {
+          "size": "12px",
+          "slug": "size-12",
+          "name": "12px"
+        },
+        {
+          "size": "10px",
+          "slug": "size-10",
+          "name": "10px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "1px",
+          "slug": "spacing-1",
+          "name": "1px"
+        },
+        {
+          "size": "40px",
+          "slug": "spacing-40",
+          "name": "40px"
+        },
+        {
+          "size": "60px",
+          "slug": "spacing-60",
+          "name": "60px"
+        },
+        {
+          "size": "75px",
+          "slug": "spacing-75",
+          "name": "75px"
+        },
+        {
+          "size": "100px",
+          "slug": "spacing-100",
+          "name": "100px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "100%",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffe3",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "12px",
+      "lineHeight": "14px",
+      "fontFamily": "Passenger-Sans"
+    },
+    "spacing": {}
+  }
+}

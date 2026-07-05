@@ -1,0 +1,126 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 17,
+    "strokeOnly": 10,
+    "fillOnly": 2,
+    "mixed": 0,
+    "avgStrokeWidth": 1.5,
+    "gridDistribution": {
+      "16": 9,
+      "24": 2,
+      "32": 3
+    },
+    "roundedCapsFraction": 0.59
+  },
+  "signals": [
+    "strokeDominant",
+    "roundedCaps"
+  ],
+  "icons": [
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "Icon",
+      "grid": 16,
+      "strokeWidth": 1,
+      "style": "stroke"
+    },
+    {
+      "class": "",
+      "grid": 32,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": 32,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": 32,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "AccordionWebsiteIcon AccordionWebsiteIconPlus",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "stroke"
+    },
+    {
+      "class": "AccordionWebsiteIcon AccordionWebsiteIconPlus",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "stroke"
+    },
+    {
+      "class": "AccordionWebsiteIcon AccordionWebsiteIconPlus",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "stroke"
+    },
+    {
+      "class": "AccordionWebsiteIcon AccordionWebsiteIconPlus",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "stroke"
+    },
+    {
+      "class": "AccordionWebsiteIcon AccordionWebsiteIconPlus",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "stroke"
+    },
+    {
+      "class": "AccordionWebsiteIcon AccordionWebsiteIconPlus",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "stroke"
+    },
+    {
+      "class": "AccordionWebsiteIcon AccordionWebsiteIconPlus",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "stroke"
+    },
+    {
+      "class": "SearchInputIcon",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide lucide-corner-down-left",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    }
+  ]
+}

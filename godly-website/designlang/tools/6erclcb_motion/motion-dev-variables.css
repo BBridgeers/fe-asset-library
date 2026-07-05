@@ -1,0 +1,128 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #0e1312;
+  --color-secondary: #ffdb2a;
+  --color-accent: #ff5f57;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #ededec;
+  --color-neutral-100: #1a1a1c;
+  --color-neutral-200: #958d82;
+  --color-neutral-300: #ffffff;
+  --color-neutral-400: #000000;
+  --color-neutral-500: #7c8e86;
+  --color-neutral-600: #6e6a64;
+  --color-neutral-700: #1c1a18;
+  --color-neutral-800: #e0e0de;
+
+  /* Colors — Backgrounds */
+  --color-bg: #0e1312;
+  --color-bg-1: #ffdb2a;
+  --color-bg-2: #141a18;
+  --color-bg-3: #020a21;
+  --color-bg-4: #040b08;
+  --color-bg-5: #0a1210;
+  --color-bg-6: #0f1815;
+  --color-bg-7: #0b0d0f;
+  --color-bg-8: #f8f8f6;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #ededec;
+  --color-text-2: #0e1312;
+  --color-text-3: #ffdb2a;
+  --color-text-4: #958d82;
+
+  /* Typography — Families */
+  --font-sans: 'TASA Orbiter', sans-serif;
+  --font-mono: 'Geist Mono', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-230.4: 230.4px;
+  --font-size-52: 52px;
+  --font-size-48: 48px;
+  --font-size-40: 40px;
+  --font-size-24: 24px;
+  --font-size-22: 22px;
+  --font-size-20: 20px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-13: 13px;
+  --font-size-12: 12px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-32: 32px;
+  --spacing-36: 36px;
+  --spacing-40: 40px;
+  --spacing-50: 50px;
+  --spacing-56: 56px;
+  --spacing-64: 64px;
+  --spacing-80: 80px;
+  --spacing-95: 95px;
+  --spacing-110: 110px;
+  --spacing-120: 120px;
+  --spacing-150: 150px;
+
+  /* Border Radius */
+  --radius-sm: 3px;
+  --radius-md: 10px;
+  --radius-full: 50px;
+  --radius-full: 999px;
+
+  /* Box Shadows */
+  --shadow-xl: rgba(0, 0, 0, 0.5) 0px 24px 48px -18px, rgba(0, 0, 0, 0.28) 0px 10px 20px -8px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --foreground: #ededec;
+  --foreground-feint: #7a8180;
+  --border: #1e2427;
+  --accent: #e8eeee;
+  --accent-light: rgba(232, 238, 238, .08);
+  --accent-feint: rgba(232, 238, 238, .04);
+  --accent-2: #8df0cc;
+  --accent-3: #a5b4fc;
+  --code-bg: #111112;
+  --code-border: #1e1e20;
+  --bg-hue: 0deg;
+  --bg-grayscale: 0;
+  --dossier-stripe-color: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --on-accent: #fff;
+  --tier-s-bg: color-mix(in srgb, #ffd60a, transparent 90%);
+  --tier-a-bg: #34d39918;
+  --tier-b-bg: #60a5fa18;
+  --tier-c-bg: #a78bfa18;
+  --tier-d-bg: #e879f918;
+  --tier-f-bg: #f43f5e18;
+  /* — typography — */
+  --font-sans: "TASA Orbiter", "Inter", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --kicker-tracking-tight: .1em;
+  --kicker-tracking-loose: .18em;
+  /* — other — */
+  --background: #0d1111;
+  --layer: #13181a;
+  --surface-deep: #060607;
+  --surface-deepest: #030304;
+  --max-width: 980px;
+  --dossier-stripe-angle: 119deg;
+  --dossier-stripe-stroke: 1.5px;
+  --dossier-stripe-period: 8px;
+  --error: #ff5f57;
+  --tier-s: #ffd60a;
+  --tier-a: #34d399;
+  --tier-b: #60a5fa;
+  --tier-c: #a78bfa;
+  --tier-d: #e879f9;
+  --tier-f: #f43f5e;
+  /* — dependencies — */
+  --dossier-stripe-color: --foreground;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

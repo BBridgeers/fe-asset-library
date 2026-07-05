@@ -1,0 +1,578 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Cursor: AI coding agent",
+    "description": "Built to make you extraordinarily productive, Cursor is the best AI coding agent.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -999,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 52
+        },
+        "buttonCount": 9,
+        "cardCount": 35,
+        "slots": {
+          "ctaCount": 9,
+          "lede": "Skip to content\nCursor\nProduct\n↓\nEnterprise\nPricing\nResources\n↓\nSign in\nContact sales\nDownload"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 461,
+          "y": 8.90625,
+          "w": 358,
+          "h": 34.1875
+        },
+        "buttonCount": 2,
+        "cardCount": 23,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Product\n↓\nEnterprise\nPricing\nResources\n↓"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 3,
+        "cardCount": 8,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Product →EnterprisePricingResources →"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 1,
+        "cardCount": 1,
+        "slots": {
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "main",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "Cursor is your coding agent for building ambitious software.",
+        "bounds": {
+          "x": 0,
+          "y": -999,
+          "w": 1280,
+          "h": 7653.671875
+        },
+        "buttonCount": 47,
+        "cardCount": 318,
+        "slots": {
+          "heading": "Cursor is your coding agent for building ambitious software.",
+          "subheadings": [
+            "Trusted every day by teams that build world-class software",
+            "Agents turn ideas into code",
+            "Works autonomously, runs in parallel",
+            "In every tool, at every step"
+          ],
+          "ctaCount": 47
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "Cursor is your coding agent for building ambitious software.",
+        "bounds": {
+          "x": 0,
+          "y": -999,
+          "w": 1280,
+          "h": 1085.84375
+        },
+        "buttonCount": 20,
+        "cardCount": 74,
+        "slots": {
+          "heading": "Cursor is your coding agent for building ambitious software.",
+          "ctaCount": 20
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "aside",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": null,
+        "bounds": {
+          "x": 100,
+          "y": -622.34375,
+          "w": 219,
+          "h": 592
+        },
+        "buttonCount": 6,
+        "cardCount": 32,
+        "slots": {
+          "ctaCount": 6
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 684,
+          "y": -558.34375,
+          "w": 472,
+          "h": 28.796875
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Acme Labs"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Trusted every day by teams that build world-class software",
+        "bounds": {
+          "x": 0,
+          "y": 86.84375,
+          "w": 1280,
+          "h": 176.984375
+        },
+        "buttonCount": 0,
+        "cardCount": 16,
+        "slots": {
+          "heading": "Trusted every day by teams that build world-class software"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Agents turn ideas into code",
+        "bounds": {
+          "x": 0,
+          "y": 263.828125,
+          "w": 1280,
+          "h": 3203.15625
+        },
+        "buttonCount": 16,
+        "cardCount": 133,
+        "slots": {
+          "heading": "Agents turn ideas into code",
+          "subheadings": [
+            "Works autonomously, runs in parallel",
+            "In every tool, at every step",
+            "#feature-realtime-sync",
+            "Automate repetitive work"
+          ],
+          "ctaCount": 16
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Agents turn ideas into code",
+        "bounds": {
+          "x": 0,
+          "y": 331.015625,
+          "w": 1280,
+          "h": 715
+        },
+        "buttonCount": 8,
+        "cardCount": 23,
+        "slots": {
+          "heading": "Agents turn ideas into code",
+          "ctaCount": 8
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Works autonomously, runs in parallel",
+        "bounds": {
+          "x": 0,
+          "y": 1135.609375,
+          "w": 1280,
+          "h": 715
+        },
+        "buttonCount": 3,
+        "cardCount": 51,
+        "slots": {
+          "heading": "Works autonomously, runs in parallel",
+          "ctaCount": 3
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "In every tool, at every step",
+        "bounds": {
+          "x": 0,
+          "y": 1940.203125,
+          "w": 1280,
+          "h": 685
+        },
+        "buttonCount": 4,
+        "cardCount": 49,
+        "slots": {
+          "heading": "In every tool, at every step",
+          "subheadings": [
+            "#feature-realtime-sync"
+          ],
+          "ctaCount": 4
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Automate repetitive work",
+        "bounds": {
+          "x": 0,
+          "y": 2714.796875,
+          "w": 1280,
+          "h": 685
+        },
+        "buttonCount": 1,
+        "cardCount": 10,
+        "slots": {
+          "heading": "Automate repetitive work",
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "The new way to build software.",
+        "bounds": {
+          "x": 0,
+          "y": 3466.984375,
+          "w": 1280,
+          "h": 723.9375
+        },
+        "buttonCount": 0,
+        "cardCount": 13,
+        "slots": {
+          "heading": "The new way to build software."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Stay on the frontier",
+        "bounds": {
+          "x": 0,
+          "y": 4190.921875,
+          "w": 1280,
+          "h": 718.84375
+        },
+        "buttonCount": 9,
+        "cardCount": 36,
+        "slots": {
+          "heading": "Stay on the frontier",
+          "subheadings": [
+            "Use the best model for every task",
+            "Complete codebase understanding",
+            "Develop enduring software"
+          ],
+          "ctaCount": 9
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Changelog",
+        "bounds": {
+          "x": 0,
+          "y": 4909.765625,
+          "w": 1280,
+          "h": 334.046875
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {
+          "heading": "Changelog",
+          "lede": "Changelog\nJun 30, 2026"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 18,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Cursor is an applied research team focused on building the future of software development.",
+        "bounds": {
+          "x": 0,
+          "y": 5243.8125,
+          "w": 1280,
+          "h": 669.375
+        },
+        "buttonCount": 0,
+        "cardCount": 7,
+        "slots": {
+          "heading": "Cursor is an applied research team focused on building the future of software development.",
+          "lede": "Cursor is an applied research team focused on building the future of software development.\nJoin us\n→"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 19,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Recent highlights",
+        "bounds": {
+          "x": 0,
+          "y": 5913.1875,
+          "w": 1280,
+          "h": 395.0625
+        },
+        "buttonCount": 0,
+        "cardCount": 24,
+        "slots": {
+          "heading": "Recent highlights",
+          "lede": "Recent highlights\nMar 27, 2026\n·\nResearch"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 20,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Try Cursor now.",
+        "bounds": {
+          "x": 0,
+          "y": 6308.25,
+          "w": 1280,
+          "h": 346.421875
+        },
+        "buttonCount": 2,
+        "cardCount": 3,
+        "slots": {
+          "heading": "Try Cursor now.",
+          "ctaCount": 2,
+          "lede": "Try Cursor now.\nDownload for Linux\n⤓"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 21,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Product",
+        "bounds": {
+          "x": 0,
+          "y": 6654.671875,
+          "w": 1280,
+          "h": 525.921875
+        },
+        "buttonCount": 14,
+        "cardCount": 60,
+        "slots": {
+          "heading": "Product",
+          "subheadings": [
+            "Resources",
+            "Company",
+            "Legal",
+            "Connect"
+          ],
+          "ctaCount": 14,
+          "lede": "Product\nAgents\nTeams\nEnterprise\nPricing\nCode Review\nTab\nCLI\nCloud Agents\nMarketplace ↗\nResources\nDownload\nChangelog\nDocs\nLearn ↗\nForum ↗\nHelp ↗\nWorkshops\nStatus ↗\nCompany\nCareers\nBlog\nCommunity\nStudents\nBrand\nFuture\nAnysphere ↗\nLegal\nTerms of Service\nPrivacy Policy\nData Use\nSecurity\nConnect\nX ↗\nLinkedIn ↗\nYouTube ↗\n© 2026 Anysphere, Inc.\n🛡 SOC 2 Certified\n🖥\n☉\n☾\n🌐\nEnglish\n↓"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 22,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Product",
+        "bounds": {
+          "x": 20,
+          "y": 6721.859375,
+          "w": 1240,
+          "h": 298.46875
+        },
+        "buttonCount": 0,
+        "cardCount": 31,
+        "slots": {
+          "heading": "Product",
+          "subheadings": [
+            "Resources",
+            "Company",
+            "Legal",
+            "Connect"
+          ],
+          "lede": "Product\nAgents\nTeams\nEnterprise\nPricing\nCode Review\nTab\nCLI\nCloud Agents\nMarketplace ↗\nResources\nDownload\nChangelog\nDocs\nLearn ↗\nForum ↗\nHelp ↗\nWorkshops\nStatus ↗\nCompany\nCareers\nBlog\nCommunity\nStudents\nBrand\nFuture\nAnysphere ↗\nLegal\nTerms of Service\nPrivacy Policy\nData Use\nSecurity\nConnect\nX ↗\nLinkedIn ↗\nYouTube ↗"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "content": 6,
+      "cta": 1,
+      "nav": 5,
+      "comparison": 3,
+      "feature-grid": 4,
+      "hero": 2,
+      "testimonial": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "content",
+      "comparison",
+      "comparison",
+      "comparison",
+      "nav",
+      "cta",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "feature-grid",
+      "hero",
+      "feature-grid",
+      "feature-grid",
+      "feature-grid",
+      "testimonial",
+      "content",
+      "content",
+      "content",
+      "content",
+      "hero",
+      "footer",
+      "nav"
+    ]
+  }
+}

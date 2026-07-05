@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://www.granola.ai */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --primary: 71 100% 22%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 68 50% 52%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 4 100% 71%;
+    --accent-foreground: 0 0% 0%;
+    --muted: 60 3% 61%;
+    --muted-foreground: 0 0% 89%;
+    --border: 0 0% 100%;
+    --radius: 8px;
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "search",
+      "count": 1
+    },
+    {
+      "value": "what",
+      "count": 1
+    },
+    {
+      "value": "does",
+      "count": 1
+    },
+    {
+      "value": "which",
+      "count": 1
+    },
+    {
+      "value": "how",
+      "count": 1
+    },
+    {
+      "value": "can",
+      "count": 1
+    },
+    {
+      "value": "is",
+      "count": 1
+    },
+    {
+      "value": "do",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "search\n(ctrl+k)",
+      "count": 1
+    },
+    {
+      "value": "what is base ui?",
+      "count": 1
+    },
+    {
+      "value": "does base ui work with any styling library?",
+      "count": 1
+    },
+    {
+      "value": "which accessibility standards does base ui follow?",
+      "count": 1
+    },
+    {
+      "value": "how does base ui differ from radix ui?",
+      "count": 1
+    },
+    {
+      "value": "can i use base ui without react?",
+      "count": 1
+    },
+    {
+      "value": "is base ui free for commercial use?",
+      "count": 1
+    },
+    {
+      "value": "do you offer enterprise slas?",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Unstyled UI components for building accessible user interfaces",
+    "Made for the makers",
+    "So you know who to blame",
+    "The fine print",
+    "What is Base UI?",
+    "Unstyled UI components for building accessible user interfaces",
+    "Made for the makers",
+    "So you know who to blame",
+    "The fine print",
+    "What is Base UI?"
+  ],
+  "stats": {
+    "buttons": 8,
+    "headings": 13
+  }
+}

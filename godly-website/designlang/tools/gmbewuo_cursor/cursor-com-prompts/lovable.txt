@@ -1,0 +1,20 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #26251e, #050503, #141414, #f7f7f4, #b3003f.
+Typography: [object Object], [object Object], [object Object], [object Object].
+Corner radius vocabulary: 2, 8, 12.
+Shadow vocabulary: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.02) 0px 0px 16px 0px, rgba(0, 0, 0, 0.008) 0px 0px 8px 0px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(38, 37, 30) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px.
+Use: Use plain Tailwind CSS without a component library.
+Page structure:
+- cta
+- comparison — heading: "Cursor is your coding agent for building ambitious software."
+- comparison — heading: "Cursor is your coding agent for building ambitious software."
+- comparison
+- feature-grid — heading: "Agents turn ideas into code"
+- hero — heading: "Agents turn ideas into code"
+- feature-grid — heading: "Works autonomously, runs in parallel"
+- feature-grid — heading: "In every tool, at every step"
+- feature-grid — heading: "Automate repetitive work"
+- testimonial — heading: "The new way to build software."
+- hero — heading: "Try Cursor now."
+- footer — heading: "Product"

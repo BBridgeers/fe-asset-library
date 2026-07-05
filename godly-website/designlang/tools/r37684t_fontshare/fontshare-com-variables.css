@@ -1,0 +1,92 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #fff1b5;
+  --color-secondary: #bafbff;
+  --color-accent: #ffcfcf;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #10100e;
+  --color-neutral-100: #c0c0ab;
+  --color-neutral-200: #000000;
+  --color-neutral-300: #30302b;
+  --color-neutral-400: #ffffe3;
+  --color-neutral-500: #606055;
+  --color-neutral-600: #ffffff;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffe3;
+  --color-bg-1: #f8f8dd;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #10100e;
+  --color-text-2: #ffffe3;
+  --color-text-3: #606055;
+  --color-text-4: #c0c0ab;
+
+  /* Typography — Families */
+  --font-body: 'Passenger-Sans', sans-serif;
+  --font-body: '_Satoshi_Variable', sans-serif;
+  --font-body: '_Clash_Display_Variable', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-120: 120px;
+  --font-size-64: 64px;
+  --font-size-24: 24px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-12: 12px;
+  --font-size-10: 10px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-40: 40px;
+  --spacing-60: 60px;
+  --spacing-75: 75px;
+  --spacing-100: 100px;
+
+  /* Border Radius */
+  --radius-full: 9999px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --tw-ring-offset-color: #fff;
+  --gray-d3-color: #191815;
+  --gray-d2-color: #30302b;
+  --scrollbar-primary: #c0c0ab;
+  --theme-b-color: #FFFFE3;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --white-b-color: #FFFFE3;
+  --black-b-color: #10100e;
+  --scrollbar-bg: #FFFFE3;
+  --tw-ring-color: rgba(59, 130, 246, 0.5);
+  --inverted-color: #FFFFE3;
+  --gray-l1-color: #e8e8cf;
+  --gray-b-color: #c0c0ab;
+  --current-color: #10100e;
+  --tw-ring-inset: ;
+  --gray-l2-color: #f8f8dd;
+  --tw-ring-offset-width: 0px;
+  --scrollbar-primary-hover: #10100e;
+  --gray-d1-color: #606055;
+  /* — spacing — */
+  --padding: 4rem;
+  /* — shadows — */
+  --tw-shadow: 0 0 #0000;
+  /* — other — */
+  --one-column: calc((calc(var(--vw) * 100) - var(--padding) * 2) / 8);
+  --vh: 8px;
+  --vh100: 800;
+  --vw100: 1280;
+  --scrollbar-width: 0px;
+  --vw: 12.8px;
+  /* — dependencies — */
+  --one-column: --vw,--padding;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

@@ -1,0 +1,350 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 804,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#0000ee",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 238,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 100,
+          "l": 47
+        },
+        "count": 750,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 145,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#f1f1f1",
+        "rgb": {
+          "r": 241,
+          "g": 241,
+          "b": 241,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 95
+        },
+        "count": 113,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#999999",
+        "rgb": {
+          "r": 153,
+          "g": 153,
+          "b": 153,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 60
+        },
+        "count": 84,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#aaaaaa",
+        "rgb": {
+          "r": 170,
+          "g": 170,
+          "b": 170,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 67
+        },
+        "count": 36,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#121212",
+        "rgb": {
+          "r": 18,
+          "g": 18,
+          "b": 18,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 7
+        },
+        "count": 20,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#262626",
+        "rgb": {
+          "r": 38,
+          "g": 38,
+          "b": 38,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 15
+        },
+        "count": 11,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#1d1d1d",
+        "rgb": {
+          "r": 29,
+          "g": 29,
+          "b": 29,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 11
+        },
+        "count": 5,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffa41c",
+        "rgb": {
+          "r": 255,
+          "g": 164,
+          "b": 28,
+          "a": 1
+        },
+        "hsl": {
+          "h": 36,
+          "s": 100,
+          "l": 55
+        },
+        "count": 4,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#767676",
+        "rgb": {
+          "r": 118,
+          "g": 118,
+          "b": 118,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 46
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 140,
+        "y": 0,
+        "w": 1000,
+        "h": 64
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "framer-1akfccu"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 2825.359375,
+        "w": 1280,
+        "h": 757.640625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "framer-dIYYK framer-yGFaI framer-zhejH framer-diO1f framer-6cycdp framer-v-6cycdp"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>a>div>div",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(29, 29, 29)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 16px 0px 16px",
+            "borderRadius": "8px",
+            "border": "0px outset rgb(0, 0, 0)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "1px 2px 1px 2px",
+            "borderRadius": "0px",
+            "border": "2px inset rgb(118, 118, 118)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://rive.app/",
+        "totalBytes": 105936,
+        "usedBytes": 0,
+        "unusedBytes": 105936,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://rive.app/",
+        "totalBytes": 223,
+        "usedBytes": 0,
+        "unusedBytes": 223,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://rive.app/",
+        "totalBytes": 90,
+        "usedBytes": 90,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://rive.app/",
+        "totalBytes": 149044,
+        "usedBytes": 52681,
+        "unusedBytes": 96363,
+        "unusedPercent": 65
+      }
+    ],
+    "totalBytes": 255293,
+    "usedBytes": 52771,
+    "unusedBytes": 202522,
+    "unusedPercent": 79,
+    "importantCount": 14,
+    "duplicates": 3725,
+    "vendorPrefixes": {
+      "webkit": 58,
+      "moz": 2,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        4
+      ],
+      "average": [
+        0,
+        2,
+        0.51
+      ],
+      "count": 1075
+    },
+    "issues": [
+      "14 !important rules",
+      "3725 duplicate declarations",
+      "79% unused CSS"
+    ]
+  }
+}

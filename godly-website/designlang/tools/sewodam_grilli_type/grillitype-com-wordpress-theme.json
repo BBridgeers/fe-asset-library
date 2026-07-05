@@ -1,0 +1,217 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "neutral-1",
+          "color": "#000000",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#8c8c8c",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#ffffff",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#a0a0a0",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#323232",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-ffffff",
+          "color": "#ffffff",
+          "name": "Background #ffffff"
+        }
+      ],
+      "gradients": []
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "GT-Corporate-Web",
+          "slug": "gt-corporate-web",
+          "name": "GT-Corporate-Web"
+        },
+        {
+          "fontFamily": "Times New Roman",
+          "slug": "times-new-roman",
+          "name": "Times New Roman"
+        },
+        {
+          "fontFamily": "GT-Mechanik-Semi-Regular",
+          "slug": "gt-mechanik-semi-regular",
+          "name": "GT-Mechanik-Semi-Regular"
+        },
+        {
+          "fontFamily": "GT-Canon-L-Standard-Medium",
+          "slug": "gt-canon-l-standard-medium",
+          "name": "GT-Canon-L-Standard-Medium"
+        },
+        {
+          "fontFamily": "GT-Era-Display-Regular",
+          "slug": "gt-era-display-regular",
+          "name": "GT-Era-Display-Regular"
+        },
+        {
+          "fontFamily": "GT-Standard-L-Standard-Regular",
+          "slug": "gt-standard-l-standard-regular",
+          "name": "GT-Standard-L-Standard-Regular"
+        },
+        {
+          "fontFamily": "GT-Flaire-Basic-Regular",
+          "slug": "gt-flaire-basic-regular",
+          "name": "GT-Flaire-Basic-Regular"
+        },
+        {
+          "fontFamily": "GT-Pantheon-Display-Medium",
+          "slug": "gt-pantheon-display-medium",
+          "name": "GT-Pantheon-Display-Medium"
+        },
+        {
+          "fontFamily": "GT-Pressura-Standard-Regular",
+          "slug": "gt-pressura-standard-regular",
+          "name": "GT-Pressura-Standard-Regular"
+        },
+        {
+          "fontFamily": "Planar-Regular",
+          "slug": "planar-regular",
+          "name": "Planar-Regular"
+        },
+        {
+          "fontFamily": "Ultra-Standard-Regular",
+          "slug": "ultra-standard-regular",
+          "name": "Ultra-Standard-Regular"
+        },
+        {
+          "fontFamily": "Maru-Regular",
+          "slug": "maru-regular",
+          "name": "Maru-Regular"
+        },
+        {
+          "fontFamily": "Flex-Stan-Regular",
+          "slug": "flex-stan-regular",
+          "name": "Flex-Stan-Regular"
+        },
+        {
+          "fontFamily": "Alp-Sta-Regular",
+          "slug": "alp-sta-regular",
+          "name": "Alp-Sta-Regular"
+        },
+        {
+          "fontFamily": "GT-Zirkon-Regular",
+          "slug": "gt-zirkon-regular",
+          "name": "GT-Zirkon-Regular"
+        },
+        {
+          "fontFamily": "GT-Super-Display-Medium",
+          "slug": "gt-super-display-medium",
+          "name": "GT-Super-Display-Medium"
+        },
+        {
+          "fontFamily": "GT-Walsheim-Medium",
+          "slug": "gt-walsheim-medium",
+          "name": "GT-Walsheim-Medium"
+        },
+        {
+          "fontFamily": "Amer-Stand-Regular",
+          "slug": "amer-stand-regular",
+          "name": "Amer-Stand-Regular"
+        },
+        {
+          "fontFamily": "Ee-Te-Regular",
+          "slug": "ee-te-regular",
+          "name": "Ee-Te-Regular"
+        },
+        {
+          "fontFamily": "GT-Cinetype-Regular",
+          "slug": "gt-cinetype-regular",
+          "name": "GT-Cinetype-Regular"
+        },
+        {
+          "fontFamily": "GT-Haptik-Regular",
+          "slug": "gt-haptik-regular",
+          "name": "GT-Haptik-Regular"
+        },
+        {
+          "fontFamily": "GT-Sectra-Regular",
+          "slug": "gt-sectra-regular",
+          "name": "GT-Sectra-Regular"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "42.496px",
+          "slug": "size-42.496",
+          "name": "42.496px"
+        },
+        {
+          "size": "20px",
+          "slug": "size-20",
+          "name": "20px"
+        },
+        {
+          "size": "16px",
+          "slug": "size-16",
+          "name": "16px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "1px",
+          "slug": "spacing-1",
+          "name": "1px"
+        },
+        {
+          "size": "9px",
+          "slug": "spacing-9",
+          "name": "9px"
+        },
+        {
+          "size": "40px",
+          "slug": "spacing-40",
+          "name": "40px"
+        },
+        {
+          "size": "50px",
+          "slug": "spacing-50",
+          "name": "50px"
+        },
+        {
+          "size": "109px",
+          "slug": "spacing-109",
+          "name": "109px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffff",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "16px",
+      "lineHeight": "normal",
+      "fontFamily": "GT-Corporate-Web"
+    },
+    "spacing": {}
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "openGraph": {
+    "title": "Geist Font",
+    "description": "Geist is a typeface made for developers and designers, embodying Vercel's design principles of simplicity, minimalism, and speed, drawing inspiration from the renowned Swiss design movement.",
+    "image": "https://k2mkucxia43oc7fa.public.blob.vercel-storage.com/front/geist-font-page/og/geist-font-og.png",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@vercel",
+    "title": "Geist Font",
+    "description": "Geist is a typeface made for developers and designers, embodying Vercel's design principles of simplicity, minimalism, and speed, drawing inspiration from the renowned Swiss design movement.",
+    "image": "https://k2mkucxia43oc7fa.public.blob.vercel-storage.com/front/geist-font-page/og/geist-font-og.png"
+  },
+  "description": "Geist is a typeface made for developers and designers, embodying Vercel's design principles of simplicity, minimalism, and speed, drawing inspiration from the renowned Swiss design movement.",
+  "canonical": null,
+  "themeColor": "#FAFAFA",
+  "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+  "favicons": [],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": false,
+    "hasThemeColor": true
+  }
+}

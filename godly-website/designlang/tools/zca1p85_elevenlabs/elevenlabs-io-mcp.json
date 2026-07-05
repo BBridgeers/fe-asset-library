@@ -1,0 +1,542 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#e5e5e5",
+        "rgb": {
+          "r": 229,
+          "g": 229,
+          "b": 229,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 90
+        },
+        "count": 2389,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 2284,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 131,
+        "contexts": [
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#777169",
+        "rgb": {
+          "r": 119,
+          "g": 113,
+          "b": 105,
+          "a": 1
+        },
+        "hsl": {
+          "h": 34,
+          "s": 6,
+          "l": 44
+        },
+        "count": 120,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#f5f3f1",
+        "rgb": {
+          "r": 245,
+          "g": 243,
+          "b": 241,
+          "a": 1
+        },
+        "hsl": {
+          "h": 30,
+          "s": 17,
+          "l": 95
+        },
+        "count": 37,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#44403b",
+        "rgb": {
+          "r": 68,
+          "g": 64,
+          "b": 59,
+          "a": 1
+        },
+        "hsl": {
+          "h": 33,
+          "s": 7,
+          "l": 25
+        },
+        "count": 21,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#a59f97",
+        "rgb": {
+          "r": 165,
+          "g": 159,
+          "b": 151,
+          "a": 1
+        },
+        "hsl": {
+          "h": 34,
+          "s": 7,
+          "l": 62
+        },
+        "count": 16,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#59544f",
+        "rgb": {
+          "r": 89,
+          "g": 84,
+          "b": 79,
+          "a": 1
+        },
+        "hsl": {
+          "h": 30,
+          "s": 6,
+          "l": 33
+        },
+        "count": 9,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#f41a2f",
+        "rgb": {
+          "r": 244,
+          "g": 26,
+          "b": 47,
+          "a": 1
+        },
+        "hsl": {
+          "h": 354,
+          "s": 91,
+          "l": 53
+        },
+        "count": 9,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#0a59d2",
+        "rgb": {
+          "r": 10,
+          "g": 89,
+          "b": 210,
+          "a": 1
+        },
+        "hsl": {
+          "h": 216,
+          "s": 91,
+          "l": 43
+        },
+        "count": 9,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#052f70",
+        "rgb": {
+          "r": 5,
+          "g": 47,
+          "b": 112,
+          "a": 1
+        },
+        "hsl": {
+          "h": 216,
+          "s": 91,
+          "l": 23
+        },
+        "count": 8,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#ff4704",
+        "rgb": {
+          "r": 255,
+          "g": 71,
+          "b": 4,
+          "a": 1
+        },
+        "hsl": {
+          "h": 16,
+          "s": 100,
+          "l": 51
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#0447ff",
+        "rgb": {
+          "r": 4,
+          "g": 71,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 224,
+          "s": 100,
+          "l": 51
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 10645.734375
+      },
+      "heading": "Bringing\ntechnology to life",
+      "buttonCount": 36,
+      "cardCount": 324,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 64,
+        "y": 14,
+        "w": 738,
+        "h": 36
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 12,
+      "className": null
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 64,
+        "y": 9790.734375,
+        "w": 1152,
+        "h": 855
+      },
+      "heading": null,
+      "buttonCount": 5,
+      "cardCount": 83,
+      "className": "tw-relative tw-pb-32 container tw-mt-16"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "a",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "8px 12px 8px 12px",
+            "borderRadius": "18px",
+            "border": "0px solid rgb(229, 229, 229)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(229, 229, 229)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 8,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "9999px",
+            "border": "0px solid rgb(229, 229, 229)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 7
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "9px 6px 9px 6px",
+            "borderRadius": "4px",
+            "border": "0px solid rgb(229, 229, 229)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(245, 243, 241)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 16px 0px 16px",
+            "borderRadius": "9999px",
+            "border": "0px solid rgb(229, 229, 229)",
+            "fontSize": "15px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "textarea",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(0, 0, 0, 0)",
+            "padding": "16px 20px 0px 20px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(229, 229, 229)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>svg",
+      "instanceCount": 5,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 8px 0px 12px",
+            "borderRadius": "12px",
+            "border": "0px solid rgb(229, 229, 229)",
+            "fontSize": "15px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 5
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px 6px 0px 6px",
+            "borderRadius": "4px",
+            "border": "0px solid rgb(229, 229, 229)",
+            "fontSize": "15px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://elevenlabs.io/",
+        "totalBytes": 143,
+        "usedBytes": 0,
+        "unusedBytes": 143,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://elevenlabs.io/",
+        "totalBytes": 57,
+        "usedBytes": 50,
+        "unusedBytes": 7,
+        "unusedPercent": 12
+      },
+      {
+        "url": "https://elevenlabs.io/",
+        "totalBytes": 42,
+        "usedBytes": 42,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://elevenlabs.io/",
+        "totalBytes": 74534,
+        "usedBytes": 62620,
+        "unusedBytes": 11914,
+        "unusedPercent": 16
+      },
+      {
+        "url": "https://eleven-public-cdn.elevenlabs.io/marketing_website/_next/static/css/1015b25e6524b917.css?dpl=3c6b98a70dfc0806f43b7ca54a833e201e8e2012",
+        "totalBytes": 206934,
+        "usedBytes": 142900,
+        "unusedBytes": 64034,
+        "unusedPercent": 31
+      },
+      {
+        "url": "https://eleven-public-cdn.elevenlabs.io/marketing_website/_next/static/css/190b3f68c15cf43d.css?dpl=3c6b98a70dfc0806f43b7ca54a833e201e8e2012",
+        "totalBytes": 5436,
+        "usedBytes": 129,
+        "unusedBytes": 5307,
+        "unusedPercent": 98
+      },
+      {
+        "url": "https://eleven-public-cdn.elevenlabs.io/marketing_website/_next/static/css/8d7ef196a40817d4.css?dpl=3c6b98a70dfc0806f43b7ca54a833e201e8e2012",
+        "totalBytes": 88,
+        "usedBytes": 0,
+        "unusedBytes": 88,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://eleven-public-cdn.elevenlabs.io/marketing_website/_next/static/css/53b5f3632f5c8efc.css?dpl=3c6b98a70dfc0806f43b7ca54a833e201e8e2012",
+        "totalBytes": 497,
+        "usedBytes": 0,
+        "unusedBytes": 497,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://eleven-public-cdn.elevenlabs.io/marketing_website/_next/static/css/5f91e774b9d7a971.css?dpl=3c6b98a70dfc0806f43b7ca54a833e201e8e2012",
+        "totalBytes": 951,
+        "usedBytes": 511,
+        "unusedBytes": 440,
+        "unusedPercent": 46
+      },
+      {
+        "url": "https://eleven-public-cdn.elevenlabs.io/marketing_website/_next/static/css/50063c047c932150.css?dpl=3c6b98a70dfc0806f43b7ca54a833e201e8e2012",
+        "totalBytes": 274547,
+        "usedBytes": 157891,
+        "unusedBytes": 116656,
+        "unusedPercent": 42
+      }
+    ],
+    "totalBytes": 563229,
+    "usedBytes": 364143,
+    "unusedBytes": 199086,
+    "unusedPercent": 35,
+    "importantCount": 158,
+    "duplicates": 5366,
+    "vendorPrefixes": {
+      "webkit": 169,
+      "moz": 118,
+      "ms": 5,
+      "o": 22
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        2,
+        8,
+        5
+      ],
+      "average": [
+        0.01,
+        1.73,
+        0.08
+      ],
+      "count": 8355
+    },
+    "issues": [
+      "158 !important rules",
+      "5366 duplicate declarations"
+    ]
+  }
+}

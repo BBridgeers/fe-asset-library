@@ -1,0 +1,34 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "copy",
+      "count": 4
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "copy",
+      "count": 4
+    }
+  ],
+  "sampleHeadings": [
+    "The web design agent for professional sites",
+    "Shipped with Framer",
+    "Agents that work alongside you, not instead of you",
+    "Design with an agent",
+    "Run your CMS with an agent",
+    "The web design agent for professional sites",
+    "The web design agent for professional sites",
+    "Shipped with Framer",
+    "Shipped with Framer",
+    "Agents that work alongside you, not instead of you"
+  ],
+  "stats": {
+    "buttons": 4,
+    "headings": 30
+  }
+}

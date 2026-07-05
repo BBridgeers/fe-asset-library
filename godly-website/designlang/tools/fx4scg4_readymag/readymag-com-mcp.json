@@ -1,0 +1,649 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 4569,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#282828",
+        "rgb": {
+          "r": 40,
+          "g": 40,
+          "b": 40,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 16
+        },
+        "count": 1757,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 934,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#d6d6d6",
+        "rgb": {
+          "r": 214,
+          "g": 214,
+          "b": 214,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 84
+        },
+        "count": 688,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#141414",
+        "rgb": {
+          "r": 20,
+          "g": 20,
+          "b": 20,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 8
+        },
+        "count": 395,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#1032cf",
+        "rgb": {
+          "r": 16,
+          "g": 50,
+          "b": 207,
+          "a": 1
+        },
+        "hsl": {
+          "h": 229,
+          "s": 86,
+          "l": 44
+        },
+        "count": 191,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#0000ee",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 238,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 100,
+          "l": 47
+        },
+        "count": 50,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#808080",
+        "rgb": {
+          "r": 128,
+          "g": 128,
+          "b": 128,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 50
+        },
+        "count": 16,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#444444",
+        "rgb": {
+          "r": 68,
+          "g": 68,
+          "b": 68,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 27
+        },
+        "count": 10,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#8800ff",
+        "rgb": {
+          "r": 136,
+          "g": 0,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 272,
+          "s": 100,
+          "l": 50
+        },
+        "count": 8,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#f4f4f4",
+        "rgb": {
+          "r": 244,
+          "g": 244,
+          "b": 244,
+          "a": 0.96
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 96
+        },
+        "count": 6,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ec520b",
+        "rgb": {
+          "r": 236,
+          "g": 82,
+          "b": 11,
+          "a": 1
+        },
+        "hsl": {
+          "h": 19,
+          "s": 91,
+          "l": 48
+        },
+        "count": 5,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#e7e7e7",
+        "rgb": {
+          "r": 231,
+          "g": 231,
+          "b": 231,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 91
+        },
+        "count": 5,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ff5000",
+        "rgb": {
+          "r": 255,
+          "g": 80,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 19,
+          "s": 100,
+          "l": 50
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffa200",
+        "rgb": {
+          "r": 255,
+          "g": 162,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 38,
+          "s": 100,
+          "l": 50
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#00362b",
+        "rgb": {
+          "r": 0,
+          "g": 54,
+          "b": 43,
+          "a": 1
+        },
+        "hsl": {
+          "h": 168,
+          "s": 100,
+          "l": 11
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#8d7128",
+        "rgb": {
+          "r": 141,
+          "g": 113,
+          "b": 40,
+          "a": 1
+        },
+        "hsl": {
+          "h": 43,
+          "s": 56,
+          "l": 35
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#b2cc00",
+        "rgb": {
+          "r": 178,
+          "g": 204,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 68,
+          "s": 100,
+          "l": 40
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffbb00",
+        "rgb": {
+          "r": 255,
+          "g": 187,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 44,
+          "s": 100,
+          "l": 50
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#0080ff",
+        "rgb": {
+          "r": 0,
+          "g": 128,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 210,
+          "s": 100,
+          "l": 50
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffcc00",
+        "rgb": {
+          "r": 255,
+          "g": 204,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 48,
+          "s": 100,
+          "l": 50
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#c7c7c7",
+        "rgb": {
+          "r": 199,
+          "g": 199,
+          "b": 199,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 78
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#2c0fb1",
+        "rgb": {
+          "r": 44,
+          "g": 15,
+          "b": 177,
+          "a": 1
+        },
+        "hsl": {
+          "h": 251,
+          "s": 84,
+          "l": 38
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "Design and launch outstanding websites",
+      "buttonCount": 19,
+      "cardCount": 25,
+      "className": "mag viewer-type-vertical pages-pos-normal navigation-white-arrows"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(68, 68, 68)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "40px",
+            "border": "0px none rgb(68, 68, 68)",
+            "fontSize": "12px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(68, 68, 68)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "40px",
+            "border": "0px none rgb(68, 68, 68)",
+            "fontSize": "12px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>div",
+      "instanceCount": 9,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 238)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "102px",
+            "border": "0px none rgb(0, 0, 238)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 9
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>div>div",
+      "instanceCount": 9,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 80, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "102px",
+            "border": "0px solid rgb(0, 0, 0)",
+            "fontSize": "12px",
+            "fontWeight": "700"
+          },
+          "instanceCount": 4
+        },
+        {
+          "css": {
+            "background": "rgb(136, 0, 255)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "16px",
+            "border": "0px solid rgb(0, 0, 0)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        },
+        {
+          "css": {
+            "background": "rgb(178, 204, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "16px",
+            "border": "0px solid rgb(0, 0, 0)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": [
+      {
+        "fg": "#ffffff",
+        "bg": "#d6d6d6",
+        "ratio": 1.45,
+        "rule": "AA-normal",
+        "suggestion": {
+          "replace": "fg",
+          "color": "#000000",
+          "newRatio": 14.45
+        }
+      }
+    ]
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://readymag.com/",
+        "totalBytes": 449,
+        "usedBytes": 443,
+        "unusedBytes": 6,
+        "unusedPercent": 1
+      },
+      {
+        "url": "https://readymag.com/",
+        "totalBytes": 286,
+        "usedBytes": 0,
+        "unusedBytes": 286,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://st-p.rmcdn1.net/84755564/dist/viewer.css",
+        "totalBytes": 183976,
+        "usedBytes": 10178,
+        "unusedBytes": 173798,
+        "unusedPercent": 94
+      },
+      {
+        "url": "https://readymag.com/",
+        "totalBytes": 11178,
+        "usedBytes": 0,
+        "unusedBytes": 11178,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://readymag.com/",
+        "totalBytes": 11178,
+        "usedBytes": 2665,
+        "unusedBytes": 8513,
+        "unusedPercent": 76
+      },
+      {
+        "url": "https://readymag.com/",
+        "totalBytes": 425,
+        "usedBytes": 194,
+        "unusedBytes": 231,
+        "unusedPercent": 54
+      }
+    ],
+    "totalBytes": 207492,
+    "usedBytes": 13480,
+    "unusedBytes": 194012,
+    "unusedPercent": 94,
+    "importantCount": 527,
+    "duplicates": 3369,
+    "vendorPrefixes": {
+      "webkit": 480,
+      "moz": 81,
+      "ms": 179,
+      "o": 6
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        2,
+        10,
+        4
+      ],
+      "average": [
+        0.05,
+        3.37,
+        0.26
+      ],
+      "count": 1880
+    },
+    "issues": [
+      "527 !important rules",
+      "3369 duplicate declarations",
+      "94% unused CSS"
+    ]
+  }
+}

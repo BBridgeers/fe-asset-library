@@ -1,0 +1,29 @@
+---
+name: designlang-tokens
+description: Use when styling UI for www.grillitype.com — references the extracted design system tokens instead of inventing colors, spacing, or typography.
+---
+
+# designlang tokens
+Source: https://www.grillitype.com
+Extracted by designlang v7.0.0 on 2026-07-04T23:14:03.156Z
+
+## Semantic tokens (use these)
+- color.action.primary: #000000
+- color.surface.default: #ffffff
+- color.text.body: #000000
+- radius.control: 5px
+- typography.body.fontFamily: GT-Corporate-Web
+
+## Regions
+- nav
+- nav
+- pricing
+- content
+- features
+- footer
+
+## How to use
+- Prefer `semantic.*` tokens over `primitive.*`.
+- Never invent new tokens or hex values; reuse the ones above.
+- When a value is missing, pick the closest existing semantic token and flag the gap.
+- Reference tokens by their dotted path (e.g. `semantic.color.action.primary`).

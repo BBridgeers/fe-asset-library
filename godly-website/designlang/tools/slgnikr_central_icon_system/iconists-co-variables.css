@@ -1,0 +1,101 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #82ff8f;
+  --color-secondary: #0000ee;
+  --color-accent: #ff7a7a;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #ffffff;
+  --color-neutral-200: #bfbfbf;
+  --color-neutral-300: #999999;
+  --color-neutral-400: #8c8c8c;
+  --color-neutral-500: #444444;
+  --color-neutral-600: #f0f0f0;
+  --color-neutral-700: #121212;
+  --color-neutral-800: #575757;
+  --color-neutral-900: #1c1c1c;
+
+  /* Colors — Backgrounds */
+  --color-bg: #000000;
+  --color-bg-1: #ffffff;
+  --color-bg-2: #ff7a7a;
+  --color-bg-3: #121212;
+  --color-bg-4: #1c1c1c;
+  --color-bg-5: #d1d1d1;
+  --color-bg-6: #3d3d3d;
+  --color-bg-7: #6b6b6b;
+  --color-bg-8: #2e2e2e;
+  --color-bg-9: #171717;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #0000ee;
+  --color-text-2: #ffffff;
+  --color-text-3: #bfbfbf;
+  --color-text-4: #8c8c8c;
+
+  /* Typography — Families */
+  --font-sans: 'Inter', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-body: 'Inter-Medium', sans-serif;
+  --font-heading: 'Inter-Black', sans-serif;
+  --font-body: 'Inter-SemiBold', sans-serif;
+  --font-body: 'Inter Medium', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-72: 72px;
+  --font-size-56: 56px;
+  --font-size-24: 24px;
+  --font-size-20: 20px;
+  --font-size-18: 18px;
+  --font-size-17: 17px;
+  --font-size-16: 16px;
+  --font-size-15.1: 15.1px;
+  --font-size-14: 14px;
+  --font-size-12: 12px;
+  --font-size-11: 11px;
+  --font-size-10: 10px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-23: 23px;
+  --spacing-28: 28px;
+  --spacing-40: 40px;
+  --spacing-56: 56px;
+  --spacing-60: 60px;
+  --spacing-72: 72px;
+  --spacing-80: 80px;
+  --spacing-92: 92px;
+  --spacing-100: 100px;
+  --spacing-120: 120px;
+  --spacing-140: 140px;
+  --spacing-200: 200px;
+
+  /* Border Radius */
+  --radius-xs: 1px;
+  --radius-sm: 4px;
+  --radius-md: 7px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 32px;
+  --radius-full: 55px;
+  --radius-full: 64px;
+  --radius-full: 77px;
+  --radius-full: 99px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset;
+  --shadow-sm: rgb(1, 68, 6) 0px -1px 3.5px 0px inset, rgb(13, 252, 33) 0px -1px 0.75px 0px inset, rgb(154, 255, 172) 0px 1px 1.5px 0px inset, rgb(38, 255, 0) 0px 0px 9px 0px;
+
+  /* Original Site Variables */
+  /* — other — */
+  --one-if-corner-shape-supported: 1;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

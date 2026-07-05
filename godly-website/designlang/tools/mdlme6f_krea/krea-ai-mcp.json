@@ -1,0 +1,1902 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 6864,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#fff6d5",
+        "rgb": {
+          "r": 255,
+          "g": 246,
+          "b": 213,
+          "a": 1
+        },
+        "hsl": {
+          "h": 47,
+          "s": 100,
+          "l": 92
+        },
+        "count": 602,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.9
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 397,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ceffff",
+        "rgb": {
+          "r": 206,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 180,
+          "s": 100,
+          "l": 90
+        },
+        "count": 296,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#f4f4f4",
+        "rgb": {
+          "r": 244,
+          "g": 244,
+          "b": 244,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 96
+        },
+        "count": 272,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#e6f4ff",
+        "rgb": {
+          "r": 230,
+          "g": 244,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 206,
+          "s": 100,
+          "l": 95
+        },
+        "count": 211,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#fff8a9",
+        "rgb": {
+          "r": 255,
+          "g": 248,
+          "b": 169,
+          "a": 1
+        },
+        "hsl": {
+          "h": 55,
+          "s": 100,
+          "l": 83
+        },
+        "count": 178,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#a1ffff",
+        "rgb": {
+          "r": 161,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 180,
+          "s": 100,
+          "l": 82
+        },
+        "count": 175,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#b0ffff",
+        "rgb": {
+          "r": 176,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 180,
+          "s": 100,
+          "l": 85
+        },
+        "count": 104,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffe0cd",
+        "rgb": {
+          "r": 255,
+          "g": 224,
+          "b": 205,
+          "a": 1
+        },
+        "hsl": {
+          "h": 23,
+          "s": 100,
+          "l": 90
+        },
+        "count": 104,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#fff7bb",
+        "rgb": {
+          "r": 255,
+          "g": 247,
+          "b": 187,
+          "a": 1
+        },
+        "hsl": {
+          "h": 53,
+          "s": 100,
+          "l": 87
+        },
+        "count": 103,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffe1b5",
+        "rgb": {
+          "r": 255,
+          "g": 225,
+          "b": 181,
+          "a": 1
+        },
+        "hsl": {
+          "h": 36,
+          "s": 100,
+          "l": 85
+        },
+        "count": 68,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#f0ffff",
+        "rgb": {
+          "r": 240,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 180,
+          "s": 100,
+          "l": 97
+        },
+        "count": 68,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#fff9e9",
+        "rgb": {
+          "r": 255,
+          "g": 249,
+          "b": 233,
+          "a": 1
+        },
+        "hsl": {
+          "h": 44,
+          "s": 100,
+          "l": 96
+        },
+        "count": 68,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#c4ffff",
+        "rgb": {
+          "r": 196,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 180,
+          "s": 100,
+          "l": 88
+        },
+        "count": 41,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#fff41d",
+        "rgb": {
+          "r": 255,
+          "g": 244,
+          "b": 29,
+          "a": 1
+        },
+        "hsl": {
+          "h": 57,
+          "s": 100,
+          "l": 56
+        },
+        "count": 36,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#80ffb6",
+        "rgb": {
+          "r": 128,
+          "g": 255,
+          "b": 182,
+          "a": 1
+        },
+        "hsl": {
+          "h": 146,
+          "s": 100,
+          "l": 75
+        },
+        "count": 35,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffc3ab",
+        "rgb": {
+          "r": 255,
+          "g": 195,
+          "b": 171,
+          "a": 1
+        },
+        "hsl": {
+          "h": 17,
+          "s": 100,
+          "l": 84
+        },
+        "count": 35,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#8ffff8",
+        "rgb": {
+          "r": 143,
+          "g": 255,
+          "b": 248,
+          "a": 1
+        },
+        "hsl": {
+          "h": 176,
+          "s": 100,
+          "l": 78
+        },
+        "count": 34,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffff70",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 112,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 100,
+          "l": 72
+        },
+        "count": 34,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffe5de",
+        "rgb": {
+          "r": 255,
+          "g": 229,
+          "b": 222,
+          "a": 1
+        },
+        "hsl": {
+          "h": 13,
+          "s": 100,
+          "l": 94
+        },
+        "count": 34,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#efff68",
+        "rgb": {
+          "r": 239,
+          "g": 255,
+          "b": 104,
+          "a": 1
+        },
+        "hsl": {
+          "h": 66,
+          "s": 100,
+          "l": 70
+        },
+        "count": 28,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#5a5a5a",
+        "rgb": {
+          "r": 90,
+          "g": 90,
+          "b": 90,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 35
+        },
+        "count": 22,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#a3a3a3",
+        "rgb": {
+          "r": 163,
+          "g": 163,
+          "b": 163,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 64
+        },
+        "count": 20,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#101010",
+        "rgb": {
+          "r": 16,
+          "g": 16,
+          "b": 16,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 6
+        },
+        "count": 7,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#737373",
+        "rgb": {
+          "r": 115,
+          "g": 115,
+          "b": 115,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 45
+        },
+        "count": 7,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#ffd5f3",
+        "rgb": {
+          "r": 255,
+          "g": 213,
+          "b": 243,
+          "a": 1
+        },
+        "hsl": {
+          "h": 317,
+          "s": 100,
+          "l": 92
+        },
+        "count": 6,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#d4d4d5",
+        "rgb": {
+          "r": 212,
+          "g": 212,
+          "b": 213,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 1,
+          "l": 83
+        },
+        "count": 5,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#0027ff",
+        "rgb": {
+          "r": 0,
+          "g": 39,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 231,
+          "s": 100,
+          "l": 50
+        },
+        "count": 3,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#155cff",
+        "rgb": {
+          "r": 21,
+          "g": 92,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 222,
+          "s": 100,
+          "l": 54
+        },
+        "count": 2,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#2d4c61",
+        "rgb": {
+          "r": 45,
+          "g": 76,
+          "b": 97,
+          "a": 1
+        },
+        "hsl": {
+          "h": 204,
+          "s": 37,
+          "l": 28
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#263534",
+        "rgb": {
+          "r": 38,
+          "g": 53,
+          "b": 52,
+          "a": 1
+        },
+        "hsl": {
+          "h": 176,
+          "s": 16,
+          "l": 18
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#e5ecef",
+        "rgb": {
+          "r": 229,
+          "g": 236,
+          "b": 239,
+          "a": 1
+        },
+        "hsl": {
+          "h": 198,
+          "s": 24,
+          "l": 92
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#404040",
+        "rgb": {
+          "r": 64,
+          "g": 64,
+          "b": 64,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 25
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#4a90d8",
+        "rgb": {
+          "r": 74,
+          "g": 144,
+          "b": 216,
+          "a": 1
+        },
+        "hsl": {
+          "h": 210,
+          "s": 65,
+          "l": 57
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#020518",
+        "rgb": {
+          "r": 2,
+          "g": 5,
+          "b": 24,
+          "a": 0.8
+        },
+        "hsl": {
+          "h": 232,
+          "s": 85,
+          "l": 5
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#55718c",
+        "rgb": {
+          "r": 85,
+          "g": 113,
+          "b": 140,
+          "a": 1
+        },
+        "hsl": {
+          "h": 209,
+          "s": 24,
+          "l": 44
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#e32d2b",
+        "rgb": {
+          "r": 227,
+          "g": 45,
+          "b": 43,
+          "a": 1
+        },
+        "hsl": {
+          "h": 1,
+          "s": 77,
+          "l": 53
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#eb5e15",
+        "rgb": {
+          "r": 235,
+          "g": 94,
+          "b": 21,
+          "a": 1
+        },
+        "hsl": {
+          "h": 20,
+          "s": 84,
+          "l": 50
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#6f5634",
+        "rgb": {
+          "r": 111,
+          "g": 86,
+          "b": 52,
+          "a": 1
+        },
+        "hsl": {
+          "h": 35,
+          "s": 36,
+          "l": 32
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#527174",
+        "rgb": {
+          "r": 82,
+          "g": 113,
+          "b": 116,
+          "a": 1
+        },
+        "hsl": {
+          "h": 185,
+          "s": 17,
+          "l": 39
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#e60f15",
+        "rgb": {
+          "r": 230,
+          "g": 15,
+          "b": 21,
+          "a": 1
+        },
+        "hsl": {
+          "h": 358,
+          "s": 88,
+          "l": 48
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#910520",
+        "rgb": {
+          "r": 145,
+          "g": 5,
+          "b": 32,
+          "a": 1
+        },
+        "hsl": {
+          "h": 348,
+          "s": 93,
+          "l": 29
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#84513a",
+        "rgb": {
+          "r": 132,
+          "g": 81,
+          "b": 58,
+          "a": 1
+        },
+        "hsl": {
+          "h": 19,
+          "s": 39,
+          "l": 37
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#7b1310",
+        "rgb": {
+          "r": 123,
+          "g": 19,
+          "b": 16,
+          "a": 1
+        },
+        "hsl": {
+          "h": 2,
+          "s": 77,
+          "l": 27
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#134881",
+        "rgb": {
+          "r": 19,
+          "g": 72,
+          "b": 129,
+          "a": 1
+        },
+        "hsl": {
+          "h": 211,
+          "s": 74,
+          "l": 29
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#3f838d",
+        "rgb": {
+          "r": 63,
+          "g": 131,
+          "b": 141,
+          "a": 1
+        },
+        "hsl": {
+          "h": 188,
+          "s": 38,
+          "l": 40
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#b29987",
+        "rgb": {
+          "r": 178,
+          "g": 153,
+          "b": 135,
+          "a": 1
+        },
+        "hsl": {
+          "h": 25,
+          "s": 22,
+          "l": 61
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#0b5786",
+        "rgb": {
+          "r": 11,
+          "g": 87,
+          "b": 134,
+          "a": 1
+        },
+        "hsl": {
+          "h": 203,
+          "s": 85,
+          "l": 28
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#173c44",
+        "rgb": {
+          "r": 23,
+          "g": 60,
+          "b": 68,
+          "a": 1
+        },
+        "hsl": {
+          "h": 191,
+          "s": 49,
+          "l": 18
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#064145",
+        "rgb": {
+          "r": 6,
+          "g": 65,
+          "b": 69,
+          "a": 1
+        },
+        "hsl": {
+          "h": 184,
+          "s": 84,
+          "l": 15
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#f4bfe1",
+        "rgb": {
+          "r": 244,
+          "g": 191,
+          "b": 225,
+          "a": 1
+        },
+        "hsl": {
+          "h": 322,
+          "s": 71,
+          "l": 85
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#6b9546",
+        "rgb": {
+          "r": 107,
+          "g": 149,
+          "b": 70,
+          "a": 1
+        },
+        "hsl": {
+          "h": 92,
+          "s": 36,
+          "l": 43
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#cbc5c1",
+        "rgb": {
+          "r": 203,
+          "g": 197,
+          "b": 193,
+          "a": 1
+        },
+        "hsl": {
+          "h": 24,
+          "s": 9,
+          "l": 78
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#cab464",
+        "rgb": {
+          "r": 202,
+          "g": 180,
+          "b": 100,
+          "a": 1
+        },
+        "hsl": {
+          "h": 47,
+          "s": 49,
+          "l": 59
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#0f3252",
+        "rgb": {
+          "r": 15,
+          "g": 50,
+          "b": 82,
+          "a": 1
+        },
+        "hsl": {
+          "h": 209,
+          "s": 69,
+          "l": 19
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#1b556d",
+        "rgb": {
+          "r": 27,
+          "g": 85,
+          "b": 109,
+          "a": 1
+        },
+        "hsl": {
+          "h": 198,
+          "s": 60,
+          "l": 27
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#71ced4",
+        "rgb": {
+          "r": 113,
+          "g": 206,
+          "b": 212,
+          "a": 1
+        },
+        "hsl": {
+          "h": 184,
+          "s": 54,
+          "l": 64
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#dade05",
+        "rgb": {
+          "r": 218,
+          "g": 222,
+          "b": 5,
+          "a": 1
+        },
+        "hsl": {
+          "h": 61,
+          "s": 96,
+          "l": 45
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#bf8588",
+        "rgb": {
+          "r": 191,
+          "g": 133,
+          "b": 136,
+          "a": 1
+        },
+        "hsl": {
+          "h": 357,
+          "s": 31,
+          "l": 64
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#03322a",
+        "rgb": {
+          "r": 3,
+          "g": 50,
+          "b": 42,
+          "a": 1
+        },
+        "hsl": {
+          "h": 170,
+          "s": 89,
+          "l": 10
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 15957
+      },
+      "heading": "Start by generating with Krea 2",
+      "buttonCount": 156,
+      "cardCount": 662,
+      "className": "app"
+    },
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 256,
+        "y": 0,
+        "w": 1024,
+        "h": 15957
+      },
+      "heading": "Start by generating with Krea 2",
+      "buttonCount": 133,
+      "cardCount": 622,
+      "className": "bg-background relative flex w-full flex-1 flex-col md:peer-data-[variant=inset]:m-2 md:peer-data-[variant=inset]:ms-0 md:peer-data-[variant=inset]:rounded-xl md:peer-data-[variant=inset]:shadow-sm md:peer-data-[variant=inset]:peer-data-[state=collapsed]:ms-2"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 1,
+      "className": "bg-background fixed top-0 right-0 z-50 flex h-16 w-full shrink-0 items-center gap-2 transition-[width,height] ease-linear group-has-data-[collapsible=icon]/sidebar-wrapper:h-14 md:hidden svelte-1v2axqk"
+    },
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 256,
+        "y": 0,
+        "w": 1024,
+        "h": 15957
+      },
+      "heading": "Start by generating with Krea 2",
+      "buttonCount": 132,
+      "cardCount": 620,
+      "className": "@container pt-16 md:pt-0 svelte-1v2axqk"
+    },
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 256,
+        "y": 0,
+        "w": 1024,
+        "h": 15957
+      },
+      "heading": "Start by generating with Krea 2",
+      "buttonCount": 132,
+      "cardCount": 620,
+      "className": "dark:bg-primary-950 flex flex-col gap-14 p-6 md:p-12"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 304,
+        "y": 48,
+        "w": 928,
+        "h": 11637
+      },
+      "heading": "Start by generating with Krea 2",
+      "buttonCount": 16,
+      "cardCount": 70,
+      "className": "flex flex-col gap-14"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 254,
+        "y": 48,
+        "w": 1028,
+        "h": 448
+      },
+      "heading": "Start by generating with Krea 2",
+      "buttonCount": 12,
+      "cardCount": 22,
+      "className": "-mx-6 md:-mx-12.5"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 304,
+        "y": 11798,
+        "w": 928,
+        "h": 220
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "grid w-full grid-cols-1 gap-4 [contain-intrinsic-size:auto_760px] [content-visibility:auto] @sm:grid-cols-2 @sm:gap-8 @sm:[contain-intrinsic-size:auto_430px] @4xl:grid-cols-4 @4xl:[contain-intrinsic-size:auto_220px]"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 256,
+        "y": 12131,
+        "w": 1024,
+        "h": 400
+      },
+      "heading": null,
+      "buttonCount": 40,
+      "cardCount": 214,
+      "className": "-mx-6 flex w-[calc(100%+theme(spacing.12))] flex-col gap-8 duration-300 [contain-intrinsic-size:auto_400px] [content-visibility:auto] md:-mx-12 md:w-[calc(100%+theme(spacing.24))]"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 256,
+        "y": 12587,
+        "w": 1024,
+        "h": 440
+      },
+      "heading": null,
+      "buttonCount": 51,
+      "cardCount": 266,
+      "className": "-mx-6 flex w-[calc(100%+theme(spacing.12))] flex-col gap-8 duration-300 [contain-intrinsic-size:auto_440px] [content-visibility:auto] md:-mx-12 md:w-[calc(100%+theme(spacing.24))]"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 304,
+        "y": 13140,
+        "w": 928,
+        "h": 620
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 5,
+      "className": "flex w-full flex-col gap-8 [contain-intrinsic-size:auto_1200px] [content-visibility:auto] md:[contain-intrinsic-size:auto_620px]"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 304,
+        "y": 13873,
+        "w": 928,
+        "h": 560
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 2,
+      "className": "flex flex-col gap-8 [contain-intrinsic-size:auto_1000px] [content-visibility:auto] md:[contain-intrinsic-size:auto_560px]"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 256,
+        "y": 14546,
+        "w": 1024,
+        "h": 400
+      },
+      "heading": null,
+      "buttonCount": 17,
+      "cardCount": 18,
+      "className": "-mx-6 flex w-[calc(100%+theme(spacing.12))] flex-col gap-8 duration-300 [contain-intrinsic-size:auto_400px] [content-visibility:auto] md:-mx-12 md:w-[calc(100%+theme(spacing.24))]"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 304,
+        "y": 15059,
+        "w": 928,
+        "h": 850
+      },
+      "heading": "Krea",
+      "buttonCount": 0,
+      "cardCount": 45,
+      "className": "text-primary-500 py-8 dark:text-primary-400 bg-transparent *:max-w-full *:px-0! dark:bg-transparent relative z-10"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 304,
+        "y": 15091,
+        "w": 200,
+        "h": 226
+      },
+      "heading": "Krea",
+      "buttonCount": 0,
+      "cardCount": 6,
+      "className": null
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 304,
+        "y": 15365,
+        "w": 200,
+        "h": 362
+      },
+      "heading": "Resources",
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 536,
+        "y": 15091,
+        "w": 200,
+        "h": 158
+      },
+      "heading": "Solutions",
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": null
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 536,
+        "y": 15297,
+        "w": 200,
+        "h": 158
+      },
+      "heading": "About",
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 768,
+        "y": 15091,
+        "w": 200,
+        "h": 362
+      },
+      "heading": "All Tools",
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 768,
+        "y": 15501,
+        "w": 200,
+        "h": 260
+      },
+      "heading": "Models",
+      "buttonCount": 0,
+      "cardCount": 7,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 1000,
+        "y": 15091,
+        "w": 200,
+        "h": 56
+      },
+      "heading": "News",
+      "buttonCount": 0,
+      "cardCount": 1,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 15957,
+        "w": 1280,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "svelte-14wlss8"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 12,
+      "variants": [
+        {
+          "css": {
+            "background": "oklab(0 0 0 / 0.2)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "14px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "oklch(1 0 0)",
+            "color": "oklch(0 0 0)",
+            "padding": "0px 32px 0px 32px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 11
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg>span",
+      "instanceCount": 22,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "12px 16px 12px 16px",
+            "borderRadius": "14px",
+            "border": "1px solid rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 3
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "oklch(0.708 0 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "8px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 9
+        },
+        {
+          "css": {
+            "background": "oklch(0.269 0 0)",
+            "color": "oklch(0.985 0 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 10
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "oklab(0 0 0 / 0.25)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "12px 12px 12px 44px",
+            "borderRadius": "14px",
+            "border": "1px solid rgb(64, 64, 64)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 108,
+      "variants": [
+        {
+          "css": {
+            "background": "oklab(0.579 -0.0558729 -0.243369 / 0.15)",
+            "color": "oklch(0.579 0.2497 257.07)",
+            "padding": "13px 0px 13px 0px",
+            "borderRadius": "14px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 2
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "8px 16px 8px 0px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "16px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 106
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div>span>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "oklab(0.269 0 0 / 0.5)",
+            "color": "oklch(0.985 0 0)",
+            "padding": "8px 10px 8px 10px",
+            "borderRadius": "8px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a>img>span",
+      "instanceCount": 11,
+      "variants": [
+        {
+          "css": {
+            "background": "oklch(0.269 0 0)",
+            "color": "oklch(0.985 0 0)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "8px",
+            "border": "0px solid rgba(0, 0, 0, 0)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 11
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "oklch(0.985 0 0)",
+            "color": "oklch(0.145 0 0)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "8px",
+            "border": "0px solid rgba(0, 0, 0, 0)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "oklch(1 0 0)",
+            "color": "oklch(0 0 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "structuralHash": "a>div",
+      "instanceCount": 36,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(85, 113, 140)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 36
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div>div",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "8px 8px 8px 8px",
+            "borderRadius": "24px",
+            "border": "0px solid oklch(1 0 0 / 0.1)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/header.BNr071AT.css",
+        "totalBytes": 2095,
+        "usedBytes": 1039,
+        "unusedBytes": 1056,
+        "unusedPercent": 50
+      },
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/Marquee.DfFDPfmy.css",
+        "totalBytes": 716,
+        "usedBytes": 210,
+        "unusedBytes": 506,
+        "unusedPercent": 71
+      },
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/is.BWwYGYB8.css",
+        "totalBytes": 114,
+        "usedBytes": 51,
+        "unusedBytes": 63,
+        "unusedPercent": 55
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 214,
+        "usedBytes": 0,
+        "unusedBytes": 214,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 317,
+        "usedBytes": 0,
+        "unusedBytes": 317,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 214,
+        "usedBytes": 0,
+        "unusedBytes": 214,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 214,
+        "usedBytes": 0,
+        "unusedBytes": 214,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 317,
+        "usedBytes": 0,
+        "unusedBytes": 317,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 317,
+        "usedBytes": 0,
+        "unusedBytes": 317,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 317,
+        "usedBytes": 0,
+        "unusedBytes": 317,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 214,
+        "usedBytes": 0,
+        "unusedBytes": 214,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 214,
+        "usedBytes": 0,
+        "unusedBytes": 214,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/fonts/fonts.css",
+        "totalBytes": 4341,
+        "usedBytes": 0,
+        "unusedBytes": 4341,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/stores.Bpl3V4ti.css",
+        "totalBytes": 3320,
+        "usedBytes": 0,
+        "unusedBytes": 3320,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/0.BGXyMO_d.css",
+        "totalBytes": 1004079,
+        "usedBytes": 971112,
+        "unusedBytes": 32967,
+        "unusedPercent": 3
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 214,
+        "usedBytes": 0,
+        "unusedBytes": 214,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 214,
+        "usedBytes": 0,
+        "unusedBytes": 214,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/AuthForm.B5nOJgiJ.css",
+        "totalBytes": 797,
+        "usedBytes": 0,
+        "unusedBytes": 797,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 214,
+        "usedBytes": 0,
+        "unusedBytes": 214,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 317,
+        "usedBytes": 0,
+        "unusedBytes": 317,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 317,
+        "usedBytes": 0,
+        "unusedBytes": 317,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/129.7e-mpS1b.css",
+        "totalBytes": 3547,
+        "usedBytes": 2414,
+        "unusedBytes": 1133,
+        "unusedPercent": 32
+      },
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/PricingSection.MF01gKMD.css",
+        "totalBytes": 2251,
+        "usedBytes": 1611,
+        "unusedBytes": 640,
+        "unusedPercent": 28
+      },
+      {
+        "url": "https://www.krea.ai/_app/2139ad58f3ed7ecb/immutable/assets/Footer.CbFC7Ovu.css",
+        "totalBytes": 143,
+        "usedBytes": 0,
+        "unusedBytes": 143,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 317,
+        "usedBytes": 0,
+        "unusedBytes": 317,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.krea.ai/",
+        "totalBytes": 317,
+        "usedBytes": 0,
+        "unusedBytes": 317,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 1025651,
+    "usedBytes": 976437,
+    "unusedBytes": 49214,
+    "unusedPercent": 5,
+    "importantCount": 686,
+    "duplicates": 8647,
+    "vendorPrefixes": {
+      "webkit": 259,
+      "moz": 46,
+      "ms": 3,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        12,
+        16
+      ],
+      "average": [
+        0.01,
+        1.88,
+        0.06
+      ],
+      "count": 11892
+    },
+    "issues": [
+      "686 !important rules",
+      "8647 duplicate declarations"
+    ]
+  }
+}

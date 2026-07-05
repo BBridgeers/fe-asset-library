@@ -1,0 +1,486 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Figma: The Collaborative Interface Design Tool",
+    "description": "Figma is the leading collaborative design platform for building meaningful products. Design, prototype, and build products faster—while gathering feedback all in one place.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "What you can do in figma",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 78.390625
+        },
+        "buttonCount": 4,
+        "cardCount": 68,
+        "slots": {
+          "heading": "What you can do in figma",
+          "subheadings": [
+            "Explore all products",
+            "Additional product resources",
+            "Use cases",
+            "Roles"
+          ],
+          "ctaCount": 4,
+          "lede": "Products\nSolutions\nCommunity\nResources"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "What you can do in figma",
+        "bounds": {
+          "x": 83,
+          "y": 19.59375,
+          "w": 506,
+          "h": 39.1875
+        },
+        "buttonCount": 4,
+        "cardCount": 65,
+        "slots": {
+          "heading": "What you can do in figma",
+          "subheadings": [
+            "Explore all products",
+            "Additional product resources",
+            "Use cases",
+            "Roles"
+          ],
+          "ctaCount": 4,
+          "lede": "Products\nSolutions\nCommunity\nResources"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "What you can do in figma",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 15,
+        "slots": {
+          "heading": "What you can do in figma",
+          "subheadings": [
+            "Explore all products",
+            "Additional product resources"
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Use cases",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 20,
+        "slots": {
+          "heading": "Use cases",
+          "subheadings": [
+            "Roles",
+            "Organizations"
+          ],
+          "lede": "Use casesDesign systemsPrototypingUX designWeb designWireframingOnline whiteboardAgileStrategic planningBrainstormingDiagrammingProduct developmentWeb developmentDesign handoffSee all solutionsRolesDesignEngineeringProduct managersOrganizationsEnterpriseEducationGovernment"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 5,
+        "slots": {
+          "lede": "Config 2026Join virtually June 24–25 for freeEventsLearn best practices at virtual eventsUser groupsJoin a local Friends of Figma groupCustomer storiesRead about leading product teamsFigma GalleryExplore Figma Make and Figma Sites projects made by our users"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "GET STARTED",
+        "bounds": {
+          "x": 40,
+          "y": 118,
+          "w": 1200,
+          "h": 355.6875
+        },
+        "buttonCount": 0,
+        "cardCount": 16,
+        "slots": {
+          "heading": "GET STARTED",
+          "subheadings": [
+            "LEARN"
+          ],
+          "lede": "Shortcut: The Figma blog"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 1,
+        "cardCount": 3,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Log inContact salesGet startedGet started for free"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "The intelligent canvas for infinite creativity",
+        "bounds": {
+          "x": 0,
+          "y": 78,
+          "w": 1280,
+          "h": 7313.8125
+        },
+        "buttonCount": 13,
+        "cardCount": 75,
+        "slots": {
+          "heading": "The intelligent canvas for infinite creativity",
+          "subheadings": [
+            "One workspace for your entire product development process.",
+            "Design anything you can imagine",
+            "Build with intention",
+            "Move fast in the right direction on an AI-native canvas."
+          ],
+          "ctaCount": 13,
+          "lede": "The intelligent canvas for infinite creativity\nGet started\nOne workspace for your entire product development process."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "The intelligent canvas for infinite creativity",
+        "bounds": {
+          "x": 0,
+          "y": 78,
+          "w": 1280,
+          "h": 860
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "The intelligent canvas for infinite creativity",
+          "ctaCount": 1,
+          "lede": "The intelligent canvas for infinite creativity\nGet started"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "One workspace for your entire product development process.",
+        "bounds": {
+          "x": 0,
+          "y": 938,
+          "w": 1280,
+          "h": 990.15625
+        },
+        "buttonCount": 1,
+        "cardCount": 4,
+        "slots": {
+          "heading": "One workspace for your entire product development process.",
+          "subheadings": [
+            "Design anything you can imagine",
+            "Build with intention"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Move fast in the right direction on an AI-native canvas.",
+        "bounds": {
+          "x": 0,
+          "y": 1928.15625,
+          "w": 1280,
+          "h": 1034.984375
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Move fast in the right direction on an AI-native canvas.",
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Powerfully expressive. Incredibly precise.",
+        "bounds": {
+          "x": 0,
+          "y": 2963.140625,
+          "w": 1280,
+          "h": 1459
+        },
+        "buttonCount": 6,
+        "cardCount": 12,
+        "slots": {
+          "heading": "Powerfully expressive. Incredibly precise.",
+          "ctaCount": 6
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Start with design context. Build with consistency.",
+        "bounds": {
+          "x": 0,
+          "y": 4422.140625,
+          "w": 1280,
+          "h": 1023.375
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Start with design context. Build with consistency.",
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "The products you love are designed in Figma",
+        "bounds": {
+          "x": 0,
+          "y": 5445.515625,
+          "w": 1280,
+          "h": 708.34375
+        },
+        "buttonCount": 1,
+        "cardCount": 49,
+        "slots": {
+          "heading": "The products you love are designed in Figma",
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Ideas no longer have to wait their turn",
+        "bounds": {
+          "x": 0,
+          "y": 6153.859375,
+          "w": 1280,
+          "h": 400.390625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Ideas no longer have to wait their turn",
+          "lede": "Ideas no longer have to wait their turn\nGet started"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Explore what you can do in Figma.",
+        "bounds": {
+          "x": 0,
+          "y": 6554.25,
+          "w": 1280,
+          "h": 837.5625
+        },
+        "buttonCount": 2,
+        "cardCount": 10,
+        "slots": {
+          "heading": "Explore what you can do in Figma.",
+          "subheadings": [
+            "UI kits",
+            "Websites",
+            "Social media",
+            "Mobile apps"
+          ],
+          "ctaCount": 2
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Figma Socials",
+        "bounds": {
+          "x": 0,
+          "y": 7391.8125,
+          "w": 1280,
+          "h": 1174.78125
+        },
+        "buttonCount": 1,
+        "cardCount": 72,
+        "slots": {
+          "heading": "Figma Socials",
+          "subheadings": [
+            "PRODUCT",
+            "PLANS",
+            "USE CASES",
+            "RESOURCES"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "testimonial": 1,
+      "nav": 7,
+      "content": 3,
+      "hero": 5,
+      "cta": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "testimonial",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "hero",
+      "nav",
+      "content",
+      "hero",
+      "hero",
+      "hero",
+      "hero",
+      "cta",
+      "content",
+      "footer"
+    ]
+  }
+}

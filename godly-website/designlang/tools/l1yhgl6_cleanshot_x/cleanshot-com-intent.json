@@ -1,0 +1,237 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "CleanShot X for Mac",
+    "description": "CleanShot X is the best screenshot and screen recording app for Mac with a built-in annotation tool, Cloud uploading, scrolling capture, and a lot more.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Capture your Mac’s screen like a pro.",
+        "bounds": {
+          "x": 0,
+          "y": -8881,
+          "w": 1280,
+          "h": 464.875
+        },
+        "buttonCount": 2,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Capture your Mac’s screen like a pro.",
+          "ctaCount": 2,
+          "lede": "Apple Silicon & macOS Tahoe ready!\nCapture your Mac’s screen like a pro.\nBuy now\nHow it works\n30-Day Money-Back Guarantee\nCleanShot is an exceptionally well executed product. Quickly turned into my screenshot tool of choice. Bravo.\nJason Fried, Basecamp"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 102.390625,
+          "y": -8216.125,
+          "w": 1075.21875,
+          "h": 494
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "It feels like 7 apps in one.\nCleanShot X provides over 50 features making it the ultimate screen capturing tool.\nCheck all features\nWhat's new?"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Quick Access",
+        "bounds": {
+          "x": 0,
+          "y": -7565.125,
+          "w": 1280,
+          "h": 5706.6875
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Quick Access",
+          "subheadings": [
+            "Annotate",
+            "CleanShot Cloud",
+            "Scrolling capture",
+            "Screen recording"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Self-timer",
+        "bounds": {
+          "x": 0,
+          "y": -1658.4375,
+          "w": 1280,
+          "h": 584
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Self-timer",
+          "subheadings": [
+            "Scale down Retina",
+            "Crosshair mode",
+            "Custom wallpaper",
+            "Tweak your workflow"
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -894.4375,
+          "w": 1280,
+          "h": 430
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Feedback"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -264.4375,
+          "w": 1280,
+          "h": 398
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Take your screenshots to the next level!"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 137.609375,
+          "y": 133.5625,
+          "w": 1004.78125,
+          "h": 394
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Be the first to know"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 527.5625,
+          "w": 1280,
+          "h": 699.125
+        },
+        "buttonCount": 0,
+        "cardCount": 27,
+        "slots": {
+          "lede": "Product\nAll Features\nChangelog\nTestimonials\nAffiliate Program\nAvailable discounts\nURL scheme API\nDropbox Capture Migration\nCleanShot Cloud\nAbout CleanShot Cloud\nLog in to Cloud\nSecurity\nTerms of Service\nPrivacy Policy\nBug Bounty\nLicense\nPricing\nLicense Manager\nBuy additional seats\nEULA\nDownload\nSupport\nContact us\nFAQ\nPress kit\nStatus Page\nYouTube\n© Copyright MTW\nFollow us on 𝕏"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "hero": 1,
+      "content": 3,
+      "testimonial": 2,
+      "feature-grid": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "hero",
+      "content",
+      "testimonial",
+      "feature-grid",
+      "testimonial",
+      "content",
+      "content",
+      "footer"
+    ]
+  }
+}

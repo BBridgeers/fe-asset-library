@@ -1,0 +1,109 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "try",
+      "count": 4
+    },
+    {
+      "value": "company",
+      "count": 2
+    },
+    {
+      "value": "landing",
+      "count": 2
+    },
+    {
+      "value": "editorials",
+      "count": 2
+    },
+    {
+      "value": "presentations",
+      "count": 2
+    },
+    {
+      "value": "design",
+      "count": 2
+    },
+    {
+      "value": "portfolios",
+      "count": 2
+    },
+    {
+      "value": "or",
+      "count": 2
+    },
+    {
+      "value": "allow",
+      "count": 1
+    },
+    {
+      "value": "manage",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "try readymag",
+      "count": 2
+    },
+    {
+      "value": "company websites",
+      "count": 2
+    },
+    {
+      "value": "landing pages",
+      "count": 2
+    },
+    {
+      "value": "editorials",
+      "count": 2
+    },
+    {
+      "value": "presentations",
+      "count": 2
+    },
+    {
+      "value": "design studios",
+      "count": 2
+    },
+    {
+      "value": "portfolios",
+      "count": 2
+    },
+    {
+      "value": "try for free",
+      "count": 2
+    },
+    {
+      "value": "or choose your subscription plan",
+      "count": 2
+    },
+    {
+      "value": "allow all",
+      "count": 1
+    },
+    {
+      "value": "manage",
+      "count": 1
+    },
+    {
+      "value": "reject all",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Design and launch outstanding websites",
+    "Hello!",
+    "Ready",
+    "?",
+    "Enjoy easy workflow"
+  ],
+  "stats": {
+    "buttons": 21,
+    "headings": 5
+  }
+}

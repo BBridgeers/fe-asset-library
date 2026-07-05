@@ -1,0 +1,152 @@
+{
+  "components": [
+    {
+      "cluster": "button--primary--md",
+      "variant": 0,
+      "path": "screenshots/button-primary-md-0.png",
+      "bounds": {
+        "w": 291,
+        "h": 70
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--sm",
+      "variant": 0,
+      "path": "screenshots/button-outline-sm-0.png",
+      "bounds": {
+        "w": 206,
+        "h": 56
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "sm",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--sm",
+      "variant": 1,
+      "path": "screenshots/button-outline-sm-1.png",
+      "bounds": {
+        "w": 206,
+        "h": 56
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "sm",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--sm",
+      "variant": 2,
+      "path": "screenshots/button-outline-sm-2.png",
+      "bounds": {
+        "w": 206,
+        "h": 56
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "sm",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary",
+      "variant": 0,
+      "path": "screenshots/button-primary-0.png",
+      "bounds": {
+        "w": 174,
+        "h": 25
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary",
+      "variant": 1,
+      "path": "screenshots/button-primary-1.png",
+      "bounds": {
+        "w": 224,
+        "h": 36
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--tertiary",
+      "variant": 0,
+      "path": "screenshots/button-tertiary-0.png",
+      "bounds": {
+        "w": 174,
+        "h": 25
+      },
+      "kind": "button",
+      "variantHint": "tertiary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--tertiary",
+      "variant": 1,
+      "path": "screenshots/button-tertiary-1.png",
+      "bounds": {
+        "w": 174,
+        "h": 25
+      },
+      "kind": "button",
+      "variantHint": "tertiary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--lg",
+      "variant": 0,
+      "path": "screenshots/button-outline-lg-0.png",
+      "bounds": {
+        "w": 230,
+        "h": 56
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "button--tertiary--md",
+      "variant": 0,
+      "path": "screenshots/button-tertiary-md-0.png",
+      "bounds": {
+        "w": 46,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "tertiary",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--default",
+      "variant": 0,
+      "path": "screenshots/button-default-0.png",
+      "bounds": {
+        "w": 224,
+        "h": 36
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 11
+}

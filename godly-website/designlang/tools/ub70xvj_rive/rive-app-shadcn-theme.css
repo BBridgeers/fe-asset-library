@@ -1,0 +1,17 @@
+/* shadcn/ui Theme — extracted from https://rive.app */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 0%;
+    --primary: 240 100% 47%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 36 100% 55%;
+    --secondary-foreground: 0 0% 0%;
+    --muted: 0 0% 46%;
+    --muted-foreground: 0 0% 0%;
+    --border: 0 0% 67%;
+    --radius: 8px;
+  }
+}

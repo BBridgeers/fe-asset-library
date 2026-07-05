@@ -1,0 +1,203 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 44,
+    "strokeOnly": 9,
+    "fillOnly": 6,
+    "mixed": 0,
+    "avgStrokeWidth": 1.8,
+    "gridDistribution": {
+      "20": 2,
+      "24": 32
+    },
+    "roundedCapsFraction": 0.66
+  },
+  "signals": [
+    "roundedCaps",
+    "grid24"
+  ],
+  "icons": [
+    {
+      "class": "mr-3 h-7 relative top-px mb-0.5 z-[70]",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "w-5 h-5]",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-4",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-6 shrink-0",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0 text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0 text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0 text-ink-tertiary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-4",
+      "grid": 20,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "lucide lucide-mic size-2.5",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide lucide-video size-2.5",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide lucide-phone size-2.5 rotate-135",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "shrink-0",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0 text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0 text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-3 text-white",
+      "grid": null,
+      "strokeWidth": 1.5,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "mr-1.5 inline-block align-[-0.18em] text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0 text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0 text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-3 text-white",
+      "grid": null,
+      "strokeWidth": 1.5,
+      "style": "mixed"
+    },
+    {
+      "class": "lucide lucide-mic size-2.5",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide lucide-video size-2.5",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "lucide lucide-phone size-2.5 rotate-135",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "shrink-0 text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "shrink-0 text-ink-secondary",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "size-3 text-white",
+      "grid": null,
+      "strokeWidth": 1.5,
+      "style": "mixed"
+    }
+  ]
+}

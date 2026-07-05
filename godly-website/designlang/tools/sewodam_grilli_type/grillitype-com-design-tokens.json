@@ -1,0 +1,221 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://www.grillitype.com",
+    "generatedAt": "2026-07-04T23:14:03.156Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#000000",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#8c8c8c",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#a0a0a0",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#323232",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#ffffff",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#8c8c8c",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "1px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "9px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "40px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "50px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "109px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "5px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {},
+    "fontFamily": {
+      "f0": {
+        "$value": "GT-Corporate-Web",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "Times New Roman",
+        "$type": "fontFamily"
+      },
+      "f2": {
+        "$value": "GT-Mechanik-Semi-Regular",
+        "$type": "fontFamily"
+      },
+      "f3": {
+        "$value": "GT-Canon-L-Standard-Medium",
+        "$type": "fontFamily"
+      },
+      "f4": {
+        "$value": "GT-Era-Display-Regular",
+        "$type": "fontFamily"
+      },
+      "f5": {
+        "$value": "GT-Standard-L-Standard-Regular",
+        "$type": "fontFamily"
+      },
+      "f6": {
+        "$value": "GT-Flaire-Basic-Regular",
+        "$type": "fontFamily"
+      },
+      "f7": {
+        "$value": "GT-Pantheon-Display-Medium",
+        "$type": "fontFamily"
+      },
+      "f8": {
+        "$value": "GT-Pressura-Standard-Regular",
+        "$type": "fontFamily"
+      },
+      "f9": {
+        "$value": "Planar-Regular",
+        "$type": "fontFamily"
+      },
+      "f10": {
+        "$value": "Ultra-Standard-Regular",
+        "$type": "fontFamily"
+      },
+      "f11": {
+        "$value": "Maru-Regular",
+        "$type": "fontFamily"
+      },
+      "f12": {
+        "$value": "Flex-Stan-Regular",
+        "$type": "fontFamily"
+      },
+      "f13": {
+        "$value": "Alp-Sta-Regular",
+        "$type": "fontFamily"
+      },
+      "f14": {
+        "$value": "GT-Zirkon-Regular",
+        "$type": "fontFamily"
+      },
+      "f15": {
+        "$value": "GT-Super-Display-Medium",
+        "$type": "fontFamily"
+      },
+      "f16": {
+        "$value": "GT-Walsheim-Medium",
+        "$type": "fontFamily"
+      },
+      "f17": {
+        "$value": "Amer-Stand-Regular",
+        "$type": "fontFamily"
+      },
+      "f18": {
+        "$value": "Ee-Te-Regular",
+        "$type": "fontFamily"
+      },
+      "f19": {
+        "$value": "GT-Cinetype-Regular",
+        "$type": "fontFamily"
+      },
+      "f20": {
+        "$value": "GT-Haptik-Regular",
+        "$type": "fontFamily"
+      },
+      "f21": {
+        "$value": "GT-Sectra-Regular",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "GT-Corporate-Web",
+          "fontSize": "42.496px",
+          "fontWeight": "400",
+          "lineHeight": "42.496px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

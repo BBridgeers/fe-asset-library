@@ -1,0 +1,86 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "try",
+      "count": 3
+    },
+    {
+      "value": "get",
+      "count": 3
+    },
+    {
+      "value": "skip",
+      "count": 2
+    },
+    {
+      "value": "all",
+      "count": 1
+    },
+    {
+      "value": "companies",
+      "count": 1
+    },
+    {
+      "value": "agencies",
+      "count": 1
+    },
+    {
+      "value": "studios",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "get started for free",
+      "count": 3
+    },
+    {
+      "value": "skip to main content",
+      "count": 2
+    },
+    {
+      "value": "try for free",
+      "count": 2
+    },
+    {
+      "value": "log in\ntry for free",
+      "count": 1
+    },
+    {
+      "value": "all",
+      "count": 1
+    },
+    {
+      "value": "companies",
+      "count": 1
+    },
+    {
+      "value": "agencies",
+      "count": 1
+    },
+    {
+      "value": "studios",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Main navigation",
+    "Import\nfrom Figma",
+    "A brand-new way to design and animate",
+    "Import from Figma",
+    "A brand-new way to design and animate",
+    "Main navigation",
+    "Import\nfrom Figma",
+    "A brand-new way to design and animate",
+    "Import from Figma",
+    "A brand-new way to design and animate"
+  ],
+  "stats": {
+    "buttons": 12,
+    "headings": 28
+  }
+}

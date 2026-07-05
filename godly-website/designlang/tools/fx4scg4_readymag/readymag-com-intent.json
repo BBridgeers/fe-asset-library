@@ -1,0 +1,67 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Readymag – the design tool for outstanding websites",
+    "description": "Design, prototype, collaborate, publish.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Design and launch outstanding websites",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 19,
+        "cardCount": 25,
+        "slots": {
+          "heading": "Design and launch outstanding websites",
+          "subheadings": [
+            "Hello!",
+            "Ready",
+            "?",
+            "Enjoy easy workflow"
+          ],
+          "ctaCount": 19,
+          "lede": "Readymag\nSolutions\nPricing\nExamples\nTemplates\nLearn\nLog in\nSign up\nTry Readymag\nDesign and launch outstanding websites\nHello!\nReady\n?\nCompany websites\nLanding pages\nEditorials\nPresentations\nDesign studios\nPortfolios\nTry for free\nor choose your subscription plan\nEnjoy easy workflow"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "testimonial": 1
+    },
+    "readingOrder": [
+      "testimonial"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://motion.dev */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 168 15% 6%;
+    --foreground: 0 0% 0%;
+    --primary: 168 15% 6%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 50 100% 58%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 3 100% 67%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 60 3% 87%;
+    --muted-foreground: 60 3% 93%;
+    --border: 0 0% 0%;
+    --radius: 10px;
+  }
+}

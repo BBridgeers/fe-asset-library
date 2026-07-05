@@ -1,0 +1,42 @@
+{
+  "targets": [
+    {
+      "type": "auth",
+      "url": "https://www.are.na/login",
+      "anchor": "Log in"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.are.na/login",
+      "type": "auth",
+      "intent": {
+        "type": "auth",
+        "confidence": 1,
+        "path": "/login",
+        "title": "Login | Are.na",
+        "description": "",
+        "signals": [
+          {
+            "kind": "url",
+            "type": "auth",
+            "weight": 0.95
+          },
+          {
+            "kind": "title",
+            "type": "auth",
+            "weight": 0.5
+          }
+        ],
+        "alternates": [],
+        "needsSmart": false
+      },
+      "error": null
+    }
+  ],
+  "consistency": {
+    "pairwise": [],
+    "drift": {},
+    "shared": {}
+  }
+}

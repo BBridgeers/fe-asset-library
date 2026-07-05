@@ -1,0 +1,208 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#5b6f00",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#b2c248",
+          "name": "Secondary"
+        },
+        {
+          "slug": "accent",
+          "color": "#ff736a",
+          "name": "Accent"
+        },
+        {
+          "slug": "neutral-1",
+          "color": "#e3e3e3",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#292929",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#0e0f0c",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#000000",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#ffffff",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-ffffff",
+          "color": "#ffffff",
+          "name": "Background #ffffff"
+        },
+        {
+          "slug": "bg-b2c248",
+          "color": "#b2c248",
+          "name": "Background #b2c248"
+        },
+        {
+          "slug": "bg-f7f7f2",
+          "color": "#f7f7f2",
+          "name": "Background #f7f7f2"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "gradient-1",
+          "gradient": "repeating-linear-gradient(rgb(222, 222, 222) 0px, rgb(222, 222, 222) 8px, rgba(0, 0, 0, 0) 8px, rgba(0, 0, 0, 0) 22px)",
+          "name": "Gradient 1"
+        },
+        {
+          "slug": "gradient-2",
+          "gradient": "repeating-linear-gradient(rgb(222, 222, 222) 0px, rgb(222, 222, 222) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 80px)",
+          "name": "Gradient 2"
+        },
+        {
+          "slug": "gradient-3",
+          "gradient": "linear-gradient(90deg, rgb(114, 114, 110) 0px, rgb(114, 114, 110) 33.33%, rgb(254, 190, 41) 40%, rgb(255, 145, 224) 45%, rgb(206, 190, 248) 50%, rgb(210, 228, 248) 55%, rgb(209, 224, 67) 60%, rgba(0, 0, 0, 0) 66.67%, rgba(0, 0, 0, 0))",
+          "name": "Gradient 3"
+        },
+        {
+          "slug": "gradient-4",
+          "gradient": "linear-gradient(90deg, rgb(41, 41, 41) 0px, rgb(41, 41, 41) 33.33%, rgb(254, 190, 41) 40%, rgb(255, 145, 224) 45%, rgb(206, 190, 248) 50%, rgb(210, 228, 248) 55%, rgb(209, 224, 67) 60%, rgba(0, 0, 0, 0) 66.67%, rgba(0, 0, 0, 0))",
+          "name": "Gradient 4"
+        },
+        {
+          "slug": "gradient-5",
+          "gradient": "linear-gradient(147deg, rgb(255, 255, 255) 30%, rgb(250, 247, 245) 72%)",
+          "name": "Gradient 5"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "__melange_3929d6",
+          "slug": "__melange_3929d6",
+          "name": "__melange_3929d6"
+        },
+        {
+          "fontFamily": "__quadrant_2f05b1",
+          "slug": "__quadrant_2f05b1",
+          "name": "__quadrant_2f05b1"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "153.6px",
+          "slug": "size-153.6",
+          "name": "153.6px"
+        },
+        {
+          "size": "96px",
+          "slug": "size-96",
+          "name": "96px"
+        },
+        {
+          "size": "88px",
+          "slug": "size-88",
+          "name": "88px"
+        },
+        {
+          "size": "76.8px",
+          "slug": "size-76.8",
+          "name": "76.8px"
+        },
+        {
+          "size": "60px",
+          "slug": "size-60",
+          "name": "60px"
+        },
+        {
+          "size": "48px",
+          "slug": "size-48",
+          "name": "48px"
+        },
+        {
+          "size": "39.43px",
+          "slug": "size-39.43",
+          "name": "39.43px"
+        },
+        {
+          "size": "36px",
+          "slug": "size-36",
+          "name": "36px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "1px",
+          "slug": "spacing-1",
+          "name": "1px"
+        },
+        {
+          "size": "28px",
+          "slug": "spacing-28",
+          "name": "28px"
+        },
+        {
+          "size": "32px",
+          "slug": "spacing-32",
+          "name": "32px"
+        },
+        {
+          "size": "36px",
+          "slug": "spacing-36",
+          "name": "36px"
+        },
+        {
+          "size": "40px",
+          "slug": "spacing-40",
+          "name": "40px"
+        },
+        {
+          "size": "48px",
+          "slug": "spacing-48",
+          "name": "48px"
+        },
+        {
+          "size": "52px",
+          "slug": "spacing-52",
+          "name": "52px"
+        },
+        {
+          "size": "56px",
+          "slug": "spacing-56",
+          "name": "56px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "100%",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffff",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "16px",
+      "lineHeight": "24px",
+      "fontFamily": "__melange_3929d6"
+    },
+    "spacing": {}
+  }
+}

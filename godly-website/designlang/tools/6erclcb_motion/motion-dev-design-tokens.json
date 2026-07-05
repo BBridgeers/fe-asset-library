@@ -1,0 +1,274 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://motion.dev",
+    "generatedAt": "2026-07-04T22:40:28.012Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#0e1312",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "#ffdb2a",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#ededec",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#1a1a1c",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#958d82",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#7c8e86",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#6e6a64",
+          "$type": "color"
+        },
+        "n800": {
+          "$value": "#1c1a18",
+          "$type": "color"
+        },
+        "n900": {
+          "$value": "#e0e0de",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#0e1312",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#ffdb2a",
+          "$type": "color"
+        },
+        "bg2": {
+          "$value": "#141a18",
+          "$type": "color"
+        },
+        "bg3": {
+          "$value": "#020a21",
+          "$type": "color"
+        },
+        "bg4": {
+          "$value": "#040b08",
+          "$type": "color"
+        },
+        "bg5": {
+          "$value": "#0a1210",
+          "$type": "color"
+        },
+        "bg6": {
+          "$value": "#0f1815",
+          "$type": "color"
+        },
+        "bg7": {
+          "$value": "#0b0d0f",
+          "$type": "color"
+        },
+        "bg8": {
+          "$value": "#f8f8f6",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#ededec",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#0e1312",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#ffdb2a",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#958d82",
+          "$type": "color"
+        },
+        "text5": {
+          "$value": "#60a5fa",
+          "$type": "color"
+        },
+        "text6": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "text7": {
+          "$value": "#0a1210",
+          "$type": "color"
+        },
+        "text8": {
+          "$value": "#7c8e86",
+          "$type": "color"
+        },
+        "text9": {
+          "$value": "#8df0cc",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "1px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "32px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "36px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "40px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "50px",
+        "$type": "dimension"
+      },
+      "s5": {
+        "$value": "56px",
+        "$type": "dimension"
+      },
+      "s6": {
+        "$value": "64px",
+        "$type": "dimension"
+      },
+      "s7": {
+        "$value": "80px",
+        "$type": "dimension"
+      },
+      "s8": {
+        "$value": "95px",
+        "$type": "dimension"
+      },
+      "s9": {
+        "$value": "110px",
+        "$type": "dimension"
+      },
+      "s10": {
+        "$value": "120px",
+        "$type": "dimension"
+      },
+      "s11": {
+        "$value": "150px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "3px",
+        "$type": "dimension"
+      },
+      "r1": {
+        "$value": "10px",
+        "$type": "dimension"
+      },
+      "r2": {
+        "$value": "50px",
+        "$type": "dimension"
+      },
+      "r3": {
+        "$value": "999px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "sh0": {
+        "$value": "rgba(0, 0, 0, 0.5) 0px 24px 48px -18px, rgba(0, 0, 0, 0.28) 0px 10px 20px -8px",
+        "$type": "shadow"
+      }
+    },
+    "fontFamily": {
+      "f0": {
+        "$value": "TASA Orbiter",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "Geist Mono",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{primitive.color.brand.secondary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "TASA Orbiter",
+          "fontSize": "230.4px",
+          "fontWeight": "400",
+          "lineHeight": "184.32px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

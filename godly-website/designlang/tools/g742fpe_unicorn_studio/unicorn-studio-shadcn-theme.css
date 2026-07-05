@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://unicorn.studio */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 240 11% 4%;
+    --foreground: 0 0% 0%;
+    --primary: 330 100% 71%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 51 100% 50%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 120 100% 25%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 240 10% 16%;
+    --muted-foreground: 251 15% 71%;
+    --border: 266 10% 86%;
+    --radius: 8px;
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "tone": "neutral",
+  "pronoun": "third-person",
+  "headingStyle": "unknown",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "download",
+      "count": 8
+    },
+    {
+      "value": "install",
+      "count": 2
+    },
+    {
+      "value": "send",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "download",
+      "count": 2
+    },
+    {
+      "value": "download for mac\ndownload for windows (beta)",
+      "count": 2
+    },
+    {
+      "value": "download for mac",
+      "count": 2
+    },
+    {
+      "value": "download for windows (beta)",
+      "count": 2
+    },
+    {
+      "value": "install via homebrew",
+      "count": 2
+    },
+    {
+      "value": "send",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [],
+  "stats": {
+    "buttons": 11,
+    "headings": 0
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "tone": "neutral",
+  "pronoun": "third-person",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "sign",
+      "count": 3
+    },
+    {
+      "value": "login",
+      "count": 2
+    },
+    {
+      "value": "get",
+      "count": 2
+    },
+    {
+      "value": "start",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "sign up",
+      "count": 3
+    },
+    {
+      "value": "login",
+      "count": 2
+    },
+    {
+      "value": "start creating",
+      "count": 1
+    },
+    {
+      "value": "get started for free",
+      "count": 1
+    },
+    {
+      "value": "get started with legend",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Unlock a Whole New Dimension of Web Design",
+    "75+ powerful effects",
+    "Time based and interaction events",
+    "Built for speed",
+    "Embed on your favorite platform",
+    "Pricing",
+    "Free",
+    "Legend",
+    "Start exploring"
+  ],
+  "stats": {
+    "buttons": 8,
+    "headings": 9
+  }
+}

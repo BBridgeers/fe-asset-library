@@ -1,0 +1,50 @@
+{
+  "tone": "friendly",
+  "pronoun": "third-person",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "get",
+      "count": 2
+    },
+    {
+      "value": "download",
+      "count": 1
+    },
+    {
+      "value": "cookie",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "get it",
+      "count": 2
+    },
+    {
+      "value": "download",
+      "count": 1
+    },
+    {
+      "value": "cookie preferences",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Geist.",
+    "Description",
+    "Interactive glyph inspector",
+    "Interactive font playground",
+    "How to install",
+    "Geist.",
+    "Description",
+    "Interactive glyph inspector",
+    "Interactive font playground",
+    "How to install"
+  ],
+  "stats": {
+    "buttons": 4,
+    "headings": 14
+  }
+}

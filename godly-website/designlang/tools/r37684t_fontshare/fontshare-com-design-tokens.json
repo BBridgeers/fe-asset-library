@@ -1,0 +1,181 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://www.fontshare.com",
+    "generatedAt": "2026-07-04T22:53:01.944Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#fff1b5",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "#bafbff",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#10100e",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#c0c0ab",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#30302b",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#ffffe3",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#606055",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#ffffff",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#ffffe3",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#f8f8dd",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#10100e",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#ffffe3",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#606055",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#c0c0ab",
+          "$type": "color"
+        },
+        "text5": {
+          "$value": "#e8e8cf",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "1px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "40px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "60px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "75px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "100px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "9999px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {},
+    "fontFamily": {
+      "f0": {
+        "$value": "Passenger-Sans",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "_Satoshi_Variable",
+        "$type": "fontFamily"
+      },
+      "f2": {
+        "$value": "_Clash_Display_Variable",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{primitive.color.brand.secondary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "Passenger-Sans",
+          "fontSize": "120px",
+          "fontWeight": "400",
+          "lineHeight": "144px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

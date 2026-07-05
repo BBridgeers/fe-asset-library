@@ -1,0 +1,364 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://elevenlabs.io",
+  "generated": "2026-07-04T22:03:19.562Z",
+  "count": 8,
+  "gradients": [
+    {
+      "raw": "linear-gradient(to right, rgb(245, 243, 241), rgba(0, 0, 0, 0))",
+      "type": "linear",
+      "direction": "to right",
+      "stops": [
+        {
+          "color": "rgb(245, 243, 241)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to left, rgb(245, 243, 241), rgba(0, 0, 0, 0))",
+      "type": "linear",
+      "direction": "to left",
+      "stops": [
+        {
+          "color": "rgb(245, 243, 241)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to top, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.345) 8.07%, rgba(0, 0, 0, 0.333) 15.54%, rgba(0, 0, 0, 0.314) 22.5%, rgba(0, 0, 0, 0.29) 29.04%, rgba(0, 0, 0, 0.26) 35.26%, rgba(0, 0, 0, 0.227) 41.25%, rgba(0, 0, 0, 0.192) 47.1%, rgba(0, 0, 0, 0.157) 52.9%, rgba(0, 0, 0, 0.12) 58.75%, rgba(0, 0, 0, 0.09) 64.74%, rgba(0, 0, 0, 0.063) 70.96%, rgba(0, 0, 0, 0.035) 77.5%, rgba(0, 0, 0, 0.016) 84.46%, rgba(0, 0, 0, 0.004) 91.93%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0.35)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.345)",
+          "position": "8.07%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.333)",
+          "position": "15.54%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.314)",
+          "position": "22.5%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.29)",
+          "position": "29.04%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.26)",
+          "position": "35.26%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.227)",
+          "position": "41.25%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.192)",
+          "position": "47.1%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.157)",
+          "position": "52.9%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.12)",
+          "position": "58.75%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.09)",
+          "position": "64.74%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.063)",
+          "position": "70.96%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.035)",
+          "position": "77.5%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.016)",
+          "position": "84.46%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.004)",
+          "position": "91.93%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "complex"
+    },
+    {
+      "raw": "linear-gradient(to top, rgb(255, 255, 255), rgba(255, 255, 255, 0))",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": null
+        },
+        {
+          "color": "rgba(255, 255, 255, 0)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to right, rgb(255, 255, 255) 0%, rgba(255, 255, 255, 0.99) 8.07%, rgba(255, 255, 255, 0.953) 15.54%, rgba(255, 255, 255, 0.894) 22.5%, rgba(255, 255, 255, 0.824) 29.04%, rgba(255, 255, 255, 0.74) 35.26%, rgba(255, 255, 255, 0.647) 41.25%, rgba(255, 255, 255, 0.55) 47.1%, rgba(255, 255, 255, 0.45) 52.9%, rgba(255, 255, 255, 0.353) 58.75%, rgba(255, 255, 255, 0.26) 64.74%, rgba(255, 255, 255, 0.176) 70.96%, rgba(255, 255, 255, 0.106) 77.5%, rgba(255, 255, 255, 0.047) 84.46%, rgba(255, 255, 255, 0.01) 91.93%, rgba(255, 255, 255, 0) 100%)",
+      "type": "linear",
+      "direction": "to right",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.99)",
+          "position": "8.07%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.953)",
+          "position": "15.54%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.894)",
+          "position": "22.5%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.824)",
+          "position": "29.04%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.74)",
+          "position": "35.26%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.647)",
+          "position": "41.25%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.55)",
+          "position": "47.1%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.45)",
+          "position": "52.9%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.353)",
+          "position": "58.75%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.26)",
+          "position": "64.74%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.176)",
+          "position": "70.96%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.106)",
+          "position": "77.5%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.047)",
+          "position": "84.46%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.01)",
+          "position": "91.93%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "complex"
+    },
+    {
+      "raw": "linear-gradient(to left, rgb(255, 255, 255) 0%, rgba(255, 255, 255, 0.99) 8.07%, rgba(255, 255, 255, 0.953) 15.54%, rgba(255, 255, 255, 0.894) 22.5%, rgba(255, 255, 255, 0.824) 29.04%, rgba(255, 255, 255, 0.74) 35.26%, rgba(255, 255, 255, 0.647) 41.25%, rgba(255, 255, 255, 0.55) 47.1%, rgba(255, 255, 255, 0.45) 52.9%, rgba(255, 255, 255, 0.353) 58.75%, rgba(255, 255, 255, 0.26) 64.74%, rgba(255, 255, 255, 0.176) 70.96%, rgba(255, 255, 255, 0.106) 77.5%, rgba(255, 255, 255, 0.047) 84.46%, rgba(255, 255, 255, 0.01) 91.93%, rgba(255, 255, 255, 0) 100%)",
+      "type": "linear",
+      "direction": "to left",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.99)",
+          "position": "8.07%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.953)",
+          "position": "15.54%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.894)",
+          "position": "22.5%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.824)",
+          "position": "29.04%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.74)",
+          "position": "35.26%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.647)",
+          "position": "41.25%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.55)",
+          "position": "47.1%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.45)",
+          "position": "52.9%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.353)",
+          "position": "58.75%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.26)",
+          "position": "64.74%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.176)",
+          "position": "70.96%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.106)",
+          "position": "77.5%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.047)",
+          "position": "84.46%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.01)",
+          "position": "91.93%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "complex"
+    },
+    {
+      "raw": "radial-gradient(50% 50%, rgb(255, 255, 255) calc(100% - 16px), rgba(255, 255, 255, 0))",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "",
+          "position": "50%"
+        },
+        {
+          "color": "rgb(255, 255, 255) calc(100% - 16px)",
+          "position": null
+        },
+        {
+          "color": "rgba(255, 255, 255, 0)",
+          "position": null
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to top, rgba(0, 0, 0, 0.5) 50%, rgba(0, 0, 0, 0.494) 54.03%, rgba(0, 0, 0, 0.475) 57.77%, rgba(0, 0, 0, 0.447) 61.25%, rgba(0, 0, 0, 0.41) 64.52%, rgba(0, 0, 0, 0.37) 67.63%, rgba(0, 0, 0, 0.325) 70.62%, rgba(0, 0, 0, 0.275) 73.55%, rgba(0, 0, 0, 0.224) 76.45%, rgba(0, 0, 0, 0.176) 79.38%, rgba(0, 0, 0, 0.13) 82.37%, rgba(0, 0, 0, 0.086) 85.48%, rgba(0, 0, 0, 0.05) 88.75%, rgba(0, 0, 0, 0.024) 92.23%, rgba(0, 0, 0, 0.008) 95.97%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0.5)",
+          "position": "50%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.494)",
+          "position": "54.03%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.475)",
+          "position": "57.77%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.447)",
+          "position": "61.25%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.41)",
+          "position": "64.52%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.37)",
+          "position": "67.63%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.325)",
+          "position": "70.62%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.275)",
+          "position": "73.55%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.224)",
+          "position": "76.45%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.176)",
+          "position": "79.38%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.13)",
+          "position": "82.37%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.086)",
+          "position": "85.48%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.05)",
+          "position": "88.75%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.024)",
+          "position": "92.23%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.008)",
+          "position": "95.97%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "complex"
+    }
+  ]
+}

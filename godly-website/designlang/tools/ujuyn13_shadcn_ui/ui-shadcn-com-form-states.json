@@ -1,0 +1,30 @@
+{
+  "flags": [
+    "skeleton-loading",
+    "error-state",
+    "forms"
+  ],
+  "forms": {
+    "count": 2,
+    "families": [
+      1,
+      1
+    ]
+  },
+  "inputTypesSeen": {
+    "input": 18,
+    "textarea": 2
+  },
+  "modals": [],
+  "toastLibraries": [],
+  "loading": {
+    "skeleton": 255,
+    "spinner": 0
+  },
+  "empty": {
+    "count": 0
+  },
+  "error": {
+    "count": 17
+  }
+}

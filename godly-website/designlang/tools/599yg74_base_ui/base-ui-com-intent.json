@@ -1,0 +1,262 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "Unstyled UI components for accessible design systems · Base UI",
+    "description": "Unstyled UI components for building accessible web apps and design systems.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "X\nGitHub\nDiscord\nSearch\n(Ctrl+k)"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 664,
+          "y": -1506,
+          "w": 260,
+          "h": 82
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "X\nGitHub\nDiscord"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Unstyled UI components for building accessible user interfaces",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 7,
+        "cardCount": 16,
+        "slots": {
+          "heading": "Unstyled UI components for building accessible user interfaces",
+          "subheadings": [
+            "Made for the makers",
+            "So you know who to blame",
+            "The fine print",
+            "What is Base UI?"
+          ],
+          "ctaCount": 7,
+          "lede": "Unstyled UI components for building accessible user interfaces\nDocumentation"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Unstyled UI components for building accessible user interfaces",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Unstyled UI components for building accessible user interfaces",
+          "lede": "Unstyled UI components for building accessible user interfaces\nDocumentation"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "From the creators of Radix, Floating UI, and Material UI, Base UI is a comprehensive UI component library for building accessible user interfaces with React."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Made for the makers",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Made for the makers",
+          "lede": "Made for the makers\nPaper\nGitHub\nZed\nUnsplash\nOperate\nInterfere"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "So you know who to blame",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 10,
+        "slots": {
+          "heading": "So you know who to blame",
+          "lede": "So you know who to blame\nColm Tuite\nDirector of Design Engineering\nMarija Najdova\nDirector of Engineering\nAlbert Yu\nEngineer\nFlavien Delangle\nEngineer\nJames Nelson\nEngineer\nJenna Smith\nEngineer\nLukas Tyla\nEngineer\nMichał Dudak\nEngineer\nAarón García\nDesign Engineer\nVlad Moroz\nContributor"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "The fine print",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 7,
+        "cardCount": 0,
+        "slots": {
+          "heading": "The fine print",
+          "subheadings": [
+            "What is Base UI?",
+            "Does Base UI work with any styling library?",
+            "Which accessibility standards does Base UI follow?",
+            "How does Base UI differ from Radix UI?"
+          ],
+          "ctaCount": 7,
+          "lede": "The fine print\nWhat is Base UI?\nDoes Base UI work with any styling library?\nWhich accessibility standards does Base UI follow?\nHow does Base UI differ from Radix UI?\nCan I use Base UI without React?\nIs Base UI free for commercial use?\nDo you offer enterprise SLAs?"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "© Base UI\nX\nGitHub\nDiscord\nnpm\nBluesky"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 356,
+          "y": 626,
+          "w": 568,
+          "h": 142
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "X\nGitHub\nDiscord\nnpm\nBluesky"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 3,
+      "testimonial": 2,
+      "content": 3,
+      "pricing": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "nav",
+      "testimonial",
+      "content",
+      "testimonial",
+      "content",
+      "content",
+      "pricing",
+      "footer",
+      "nav"
+    ]
+  }
+}

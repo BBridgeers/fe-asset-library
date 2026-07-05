@@ -1,0 +1,12 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object]
+Primary palette: #000000, #0000ee, #333333, #0669ff, #f6f6f6.
+Typography: [object Object].
+Corner radius vocabulary: 8, 16, 20, 28, 50.
+Shadow vocabulary: rgb(226, 238, 255) 0px 0px 0px 4px | rgba(14, 12, 27, 0.05) 0px 14px 20px -8px | rgba(0, 0, 0, 0.08) 0px 16px 24px 0px.
+Page structure:
+- hero — heading: "Capture your Mac’s screen like a pro."
+- testimonial — heading: "Quick Access"
+- feature-grid — heading: "Self-timer"
+- testimonial
+- footer

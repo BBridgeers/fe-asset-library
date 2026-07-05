@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://bolt.new */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 240 4% 9%;
+    --foreground: 0 0% 100%;
+    --primary: 205 100% 58%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 258 90% 66%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 210 97% 53%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 0%;
+    --muted-foreground: 0 0% 100%;
+    --border: 240 4% 18%;
+    --radius: 7px;
+  }
+}

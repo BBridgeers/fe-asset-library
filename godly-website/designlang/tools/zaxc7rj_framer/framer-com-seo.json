@@ -1,0 +1,60 @@
+{
+  "openGraph": {
+    "type": "website",
+    "title": "Framer: AI website builder for professional sites",
+    "description": "Create a professional website with Framer’s no-code AI website builder. Design freely, manage CMS content, optimize SEO, collaborate, and publish fast.",
+    "image": "https://framerusercontent.com/images/qAuYmOzzj4F8wIEJiqfcOgjFdiY.png",
+    "url": "https://www.framer.com/",
+    "logo": "https://framerusercontent.com/images/s8byoJvwTkn7Gm2jKWNdTPv9F8Q.svg",
+    "site_name": "Framer",
+    "image:width": "2400",
+    "image:height": "1260"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Framer: AI website builder for professional sites",
+    "description": "Create a professional website with Framer’s no-code AI website builder. Design freely, manage CMS content, optimize SEO, collaborate, and publish fast.",
+    "image": "https://framerusercontent.com/images/qAuYmOzzj4F8wIEJiqfcOgjFdiY.png"
+  },
+  "description": "Create a professional website with Framer’s no-code AI website builder. Design freely, manage CMS content, optimize SEO, collaborate, and publish fast.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://framerusercontent.com/images/Io89FonxEaWg4nxvQQllVLwPUUI.png",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://framerusercontent.com/images/IWSWAkpF5evn8F9z67GntQanjk.png",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://framerusercontent.com/images/aXvo6HfUhqvR7oFjFL8b4AcyGfg.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Framer",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"image\":\"https://framerusercontent.com/images/b2hliN8q6RI1alDDMojdsEiXDU.png\",\"url\":\"https://www.framer.com\",\"sameAs\":[\"https://twitter.com/framer\",\"https://www.framer.community/c/support/\"],\"logo\":\"https://framerusercontent.com/images/s8byoJvwTkn7Gm2jKWNdTPv9F8Q.svg\",\"name\":\"Framer\",\"legalName\":\"Framer B.V.\",\"description\":\"The web builder fo"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

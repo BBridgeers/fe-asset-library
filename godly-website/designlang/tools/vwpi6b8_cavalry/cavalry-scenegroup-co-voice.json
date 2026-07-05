@@ -1,0 +1,118 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "watch",
+      "count": 10
+    },
+    {
+      "value": "get",
+      "count": 5
+    },
+    {
+      "value": "download",
+      "count": 2
+    },
+    {
+      "value": "contact",
+      "count": 2
+    },
+    {
+      "value": "view",
+      "count": 2
+    },
+    {
+      "value": "reduce",
+      "count": 1
+    },
+    {
+      "value": "english",
+      "count": 1
+    },
+    {
+      "value": "manage",
+      "count": 1
+    },
+    {
+      "value": "accept",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "watch series",
+      "count": 10
+    },
+    {
+      "value": "contact sales",
+      "count": 2
+    },
+    {
+      "value": "view documentation",
+      "count": 2
+    },
+    {
+      "value": "get cavalry",
+      "count": 1
+    },
+    {
+      "value": "download for free",
+      "count": 1
+    },
+    {
+      "value": "get for enterprise",
+      "count": 1
+    },
+    {
+      "value": "reduce motion",
+      "count": 1
+    },
+    {
+      "value": "get for macos\nget for windows",
+      "count": 1
+    },
+    {
+      "value": "get for macos",
+      "count": 1
+    },
+    {
+      "value": "get for windows",
+      "count": 1
+    },
+    {
+      "value": "download example files",
+      "count": 1
+    },
+    {
+      "value": "english",
+      "count": 1
+    },
+    {
+      "value": "manage cookies",
+      "count": 1
+    },
+    {
+      "value": "accept all",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Motion design reinvented",
+    "Move faster. Scale further.",
+    "Change it once, watch it ripple",
+    "Design in real-time",
+    "Your data, in motion",
+    "Motion design reinvented",
+    "Move faster. Scale further.",
+    "Change it once, watch it ripple",
+    "Design in real-time",
+    "Your data, in motion"
+  ],
+  "stats": {
+    "buttons": 25,
+    "headings": 23
+  }
+}

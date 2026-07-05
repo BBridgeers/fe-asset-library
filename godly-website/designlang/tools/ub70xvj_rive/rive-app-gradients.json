@@ -1,0 +1,56 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://rive.app",
+  "generated": "2026-07-04T23:43:13.742Z",
+  "count": 1,
+  "gradients": [
+    {
+      "raw": "linear-gradient(90deg in oklch, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 30%, rgb(48, 132, 255) 35%, rgb(25, 242, 255) 45%, rgb(255, 164, 28) 50%, rgb(243, 0, 88) 55%, rgb(255, 72, 60) 60%, rgb(243, 0, 88) 65%, rgb(0, 0, 0) 70%, rgb(0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": "90deg in oklch",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": "30%"
+        },
+        {
+          "color": "rgb(48, 132, 255)",
+          "position": "35%"
+        },
+        {
+          "color": "rgb(25, 242, 255)",
+          "position": "45%"
+        },
+        {
+          "color": "rgb(255, 164, 28)",
+          "position": "50%"
+        },
+        {
+          "color": "rgb(243, 0, 88)",
+          "position": "55%"
+        },
+        {
+          "color": "rgb(255, 72, 60)",
+          "position": "60%"
+        },
+        {
+          "color": "rgb(243, 0, 88)",
+          "position": "65%"
+        },
+        {
+          "color": "rgb(0, 0, 0)",
+          "position": "70%"
+        },
+        {
+          "color": "rgb(0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "complex"
+    }
+  ]
+}

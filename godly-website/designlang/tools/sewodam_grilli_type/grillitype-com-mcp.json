@@ -1,0 +1,283 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 405,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#8c8c8c",
+        "rgb": {
+          "r": 140,
+          "g": 140,
+          "b": 140,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 55
+        },
+        "count": 203,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#a0a0a0",
+        "rgb": {
+          "r": 160,
+          "g": 160,
+          "b": 160,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 63
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#323232",
+        "rgb": {
+          "r": 50,
+          "g": 50,
+          "b": 50,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 20
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 108.796875,
+        "y": -2770.8125,
+        "w": 1062.40625,
+        "h": 69
+      },
+      "heading": "Grilli Type",
+      "buttonCount": 0,
+      "cardCount": 7,
+      "className": "border-bottom-black layout-grid"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 263.421875,
+        "y": -2745.8125,
+        "w": 907.78125,
+        "h": 28
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 7,
+      "className": null
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 108.796875,
+        "y": -2172.921875,
+        "w": 1062.40625,
+        "h": 876.5
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 21,
+      "className": "layout-grid library-overview-2columns margin-bottom-l"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 108.796875,
+        "y": 233.75,
+        "w": 1062.40625,
+        "h": 332.171875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "  layout-grid highlight-block highlight-imgtwoup margin-bottom-l"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 108.796875,
+        "y": 1588.875,
+        "w": 1062.40625,
+        "h": 249.296875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "layout-grid recent-blog-posts"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 108.796875,
+        "y": 1868.171875,
+        "w": 1062.40625,
+        "h": 559
+      },
+      "heading": "Grilli Type",
+      "buttonCount": 0,
+      "cardCount": 39,
+      "className": "layout-grid layout-footer"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(140, 140, 140)",
+            "padding": "1px 20px 1px 20px",
+            "borderRadius": "5px",
+            "border": "1px solid rgb(160, 160, 160)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": [
+      {
+        "fg": "#8c8c8c",
+        "bg": "#ffffff",
+        "ratio": 3.36,
+        "rule": "AA-normal",
+        "suggestion": {
+          "replace": "fg",
+          "color": "#000000",
+          "newRatio": 21
+        }
+      }
+    ]
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.grillitype.com/styles.5067b49f46ddec1c0cb3.css",
+        "totalBytes": 620735,
+        "usedBytes": 11063,
+        "unusedBytes": 609672,
+        "unusedPercent": 98
+      },
+      {
+        "url": "https://www.grillitype.com/",
+        "totalBytes": 367,
+        "usedBytes": 0,
+        "unusedBytes": 367,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.grillitype.com/",
+        "totalBytes": 0,
+        "usedBytes": 0,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://www.grillitype.com/",
+        "totalBytes": 281,
+        "usedBytes": 0,
+        "unusedBytes": 281,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 621383,
+    "usedBytes": 11063,
+    "unusedBytes": 610320,
+    "unusedPercent": 98,
+    "importantCount": 76,
+    "duplicates": 5420,
+    "vendorPrefixes": {
+      "webkit": 223,
+      "moz": 16,
+      "ms": 16,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        2,
+        6,
+        4
+      ],
+      "average": [
+        0.16,
+        1.1,
+        0.26
+      ],
+      "count": 2502
+    },
+    "issues": [
+      "76 !important rules",
+      "5420 duplicate declarations",
+      "98% unused CSS"
+    ]
+  }
+}

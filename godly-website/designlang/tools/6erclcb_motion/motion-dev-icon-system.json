@@ -1,0 +1,201 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 79,
+    "strokeOnly": 27,
+    "fillOnly": 52,
+    "mixed": 0,
+    "avgStrokeWidth": 1.64,
+    "gridDistribution": {
+      "24": 27
+    },
+    "roundedCapsFraction": 0.34
+  },
+  "signals": [
+    "fillDominant"
+  ],
+  "icons": [
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--js tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--js tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--js tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--js tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--js tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--js tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--js tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--react tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--js tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "tut-fw-logo tut-fw-logo--vue tut-fw-logo--mono",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "fill"
+    },
+    {
+      "class": "lucide lucide-move-right-icon lucide-move-right",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    },
+    {
+      "class": "plus-gallery-hero-open-icon",
+      "grid": 24,
+      "strokeWidth": 2,
+      "style": "stroke"
+    }
+  ]
+}

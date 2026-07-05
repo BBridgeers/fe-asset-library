@@ -1,0 +1,241 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://klim.co.nz",
+    "generatedAt": "2026-07-04T23:16:03.339Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#d33c03",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "#24a7f2",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#8d8d8d",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#555555",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#7f7f7f",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#1c1c1c",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#646464",
+          "$type": "color"
+        },
+        "n800": {
+          "$value": "#353535",
+          "$type": "color"
+        },
+        "n900": {
+          "$value": "#cecece",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#d33c03",
+          "$type": "color"
+        },
+        "bg2": {
+          "$value": "#3c585f",
+          "$type": "color"
+        },
+        "bg3": {
+          "$value": "#24a7f2",
+          "$type": "color"
+        },
+        "bg4": {
+          "$value": "#101c19",
+          "$type": "color"
+        },
+        "bg5": {
+          "$value": "#141414",
+          "$type": "color"
+        },
+        "bg6": {
+          "$value": "#0000ff",
+          "$type": "color"
+        },
+        "bg7": {
+          "$value": "#f9f9f9",
+          "$type": "color"
+        },
+        "bg8": {
+          "$value": "#cecece",
+          "$type": "color"
+        },
+        "bg9": {
+          "$value": "#1c1c1c",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#e90702",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#ffe6d9",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#ffff79",
+          "$type": "color"
+        },
+        "text5": {
+          "$value": "#93ffe6",
+          "$type": "color"
+        },
+        "text6": {
+          "$value": "#7f7f7f",
+          "$type": "color"
+        },
+        "text7": {
+          "$value": "#9494ff",
+          "$type": "color"
+        },
+        "text8": {
+          "$value": "#353535",
+          "$type": "color"
+        },
+        "text9": {
+          "$value": "#939393",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "2px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "20px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "30px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "61px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "122px",
+        "$type": "dimension"
+      },
+      "s5": {
+        "$value": "400px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "2px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {},
+    "fontFamily": {
+      "f0": {
+        "$value": "SOEHNE",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "Times New Roman",
+        "$type": "fontFamily"
+      },
+      "f2": {
+        "$value": "SOEHNE_IKON",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{primitive.color.brand.secondary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "SOEHNE",
+          "fontSize": "25px",
+          "fontWeight": "700",
+          "lineHeight": "24.5px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

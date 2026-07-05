@@ -1,0 +1,58 @@
+{
+  "tone": "friendly",
+  "pronoun": "we→you",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "verbose",
+  "ctaVerbs": [
+    {
+      "value": "download",
+      "count": 2
+    },
+    {
+      "value": "get",
+      "count": 2
+    },
+    {
+      "value": "allow",
+      "count": 2
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "get started",
+      "count": 2
+    },
+    {
+      "value": "download",
+      "count": 1
+    },
+    {
+      "value": "download screen studio",
+      "count": 1
+    },
+    {
+      "value": "allow all cookies",
+      "count": 1
+    },
+    {
+      "value": "allow only essential cookies",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Beautiful Screen Recordings in Minutes",
+    "macOS screen recorder with automatic zoom and smooth animations for product demos, tutorials, and social media videos.",
+    "Made with Screen Studio",
+    "Thousands of people use Screen Studio to record product demos, courses, tutorials, and social media posts.",
+    "Engaging screen recordings.\n\nCreated in minutes.",
+    "Beautiful Screen Recordings in Minutes",
+    "macOS screen recorder with automatic zoom and smooth animations for product demos, tutorials, and social media videos.",
+    "Made with Screen Studio",
+    "Thousands of people use Screen Studio to record product demos, courses, tutorials, and social media posts.",
+    "Automatic zoom for engaging screen recordings"
+  ],
+  "stats": {
+    "buttons": 6,
+    "headings": 33
+  }
+}

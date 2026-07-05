@@ -1,0 +1,91 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #4d2ff5;
+  --color-secondary: #a091fa;
+  --color-accent: #8c78f9;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #ffffff;
+  --color-neutral-100: #13151b;
+  --color-neutral-200: #000000;
+  --color-neutral-300: #1b1e26;
+  --color-neutral-400: #444444;
+  --color-neutral-500: #a0a0a0;
+  --color-neutral-600: #2d3240;
+  --color-neutral-700: #3d4457;
+  --color-neutral-800: #0c0c0c;
+
+  /* Colors — Backgrounds */
+  --color-bg: #000000;
+  --color-bg-1: #0e0f11;
+  --color-bg-2: #ffffff;
+  --color-bg-3: #13151b;
+  --color-bg-4: #1d212a;
+
+  /* Colors — Text */
+  --color-text: #ffffff;
+  --color-text-1: #000000;
+  --color-text-2: #a091fa;
+  --color-text-3: #8c78f9;
+  --color-text-4: #a0a0a0;
+
+  /* Typography — Families */
+  --font-body: 'Times New Roman', sans-serif;
+  --font-body: 'Material Symbols Rounded', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-70: 70px;
+  --font-size-62: 62px;
+  --font-size-50: 50px;
+  --font-size-48: 48px;
+  --font-size-38: 38px;
+  --font-size-36: 36px;
+  --font-size-26.4: 26.4px;
+  --font-size-26: 26px;
+  --font-size-24: 24px;
+  --font-size-21.12: 21.12px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-20: 20px;
+  --spacing-23: 23px;
+  --spacing-32: 32px;
+  --spacing-38: 38px;
+  --spacing-45: 45px;
+  --spacing-48: 48px;
+  --spacing-60: 60px;
+  --spacing-64: 64px;
+  --spacing-80: 80px;
+  --spacing-96: 96px;
+  --spacing-120: 120px;
+  --spacing-128: 128px;
+  --spacing-181: 181px;
+  --spacing-400: 400px;
+
+  /* Border Radius */
+  --radius-md: 6px;
+  --radius-md: 9px;
+  --radius-lg: 12px;
+  --radius-full: 28px;
+  --radius-full: 49px;
+  --radius-full: 100px;
+  --radius-full: 1000px;
+  --radius-full: 9999px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(0, 0, 0, 0.267) 0px 2px 2px 0px;
+  --shadow-lg: rgba(0, 0, 0, 0.4) 0px 0px 20px 10px;
+  --shadow-xl: rgba(160, 145, 250, 0) 0px 0px 40px 10px;
+  --shadow-xl: rgba(160, 145, 250, 0.1) 0px 0px 40px 10px;
+  --shadow-xl: rgb(0, 0, 0) 0px 0px 200px 200px inset;
+
+  /* Original Site Variables */
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

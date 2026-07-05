@@ -1,0 +1,77 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #0000ee;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #141414;
+  --color-neutral-200: #ffffff;
+  --color-neutral-300: #717171;
+  --color-neutral-400: #adadad;
+  --color-neutral-500: #404040;
+  --color-neutral-600: #ededed;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-1: #404040;
+  --color-bg-2: #141414;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #0000ee;
+  --color-text-2: #141414;
+  --color-text-3: #717171;
+  --color-text-4: #ffffff;
+
+  /* Typography — Families */
+  --font-sans: 'M Saans Variable Light', sans-serif;
+  --font-heading: 'M Saans 652', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-font-3: 'M Saans 600', sans-serif;
+  --font-body: 'M Saans 456', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-80: 80px;
+  --font-size-56: 56px;
+  --font-size-32: 32px;
+  --font-size-24: 24px;
+  --font-size-20: 20px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-12: 12px;
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --spacing-72: 72px;
+  --spacing-80: 80px;
+  --spacing-96: 96px;
+  --spacing-120: 120px;
+  --spacing-160: 160px;
+  --spacing-180: 180px;
+  --spacing-200: 200px;
+
+  /* Border Radius */
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-xl: 24px;
+  --radius-full: 30px;
+  --radius-full: 99px;
+  --radius-full: 999px;
+
+  /* Box Shadows */
+  --shadow-sm: rgb(255, 255, 255) 0px 0px 0px 2px;
+  --shadow-xs: rgba(0, 0, 0, 0.04) 0px 1px 2px 0px;
+  --shadow-xl: rgba(0, 0, 0, 0.04) 0px 8px 40px 0px;
+
+  /* Original Site Variables */
+  /* — other — */
+  --one-if-corner-shape-supported: 1;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

@@ -1,0 +1,17 @@
+/* shadcn/ui Theme — extracted from https://vercel.com/font */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 9%;
+    --primary: 212 100% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 358 66% 48%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 22%;
+    --muted-foreground: 0 0% 9%;
+    --border: 0 0% 56%;
+    --radius: 6px;
+  }
+}

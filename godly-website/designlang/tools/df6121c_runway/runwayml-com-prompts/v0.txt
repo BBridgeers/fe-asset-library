@@ -1,0 +1,37 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #ffffff
+  #e5e7eb
+  #404040
+  #000000
+  #0c0c0c
+  #1a1a1a
+  #dcdcdc
+  #999999
+  #f97583
+  #666e7a
+  #9ecbff
+  #b392f0
+  #303030
+  #262626
+FONTS: [object Object], [object Object], [object Object], [object Object]
+SPACING: 2, 32, 40, 44, 56, 64, 72, 96
+RADIUS: 3, 6, 10, 20, 25, 9999
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px | rgba(0, 0, 0, 0) 1px 1px 1px 0px | rgba(0, 0, 0, 0.2) 0px 0px 4px 0px
+MATERIAL LANGUAGE: flat
+VOICE: Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+LIBRARY: Use plain Tailwind CSS without a component library.
+SECTIONS (in order):
+- testimonial — heading: "Runway Characters"
+- testimonial — heading: "Runway Characters"
+- feature-grid — heading: "Real-time video agents that drive action"
+- testimonial — heading: "Real-time isn't a claim. It's a number."
+- testimonial — heading: "One platform.
+Every character."
+- testimonials — heading: "Integrate real-time avatars into your app."
+- testimonial — heading: "Powering real work in production."
+- faq — heading: "Frequently asked questions"
+- feature-grid — heading: "Build with Characters"
+- footer
+- pricing
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

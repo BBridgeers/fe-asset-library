@@ -1,0 +1,106 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #0669ff;
+  --color-secondary: #004ec5;
+  --color-accent: #e2eeff;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #333333;
+  --color-neutral-200: #f6f6f6;
+  --color-neutral-300: #ffffff;
+  --color-neutral-400: #666666;
+  --color-neutral-500: #dedede;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-1: #000000;
+  --color-bg-2: #f6f6f6;
+  --color-bg-3: #fafafa;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #0000ee;
+  --color-text-2: #333333;
+  --color-text-3: #666666;
+  --color-text-4: #0669ff;
+
+  /* Typography — Families */
+  --font-sans: 'Inter', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-48: 48px;
+  --font-size-40: 40px;
+  --font-size-36: 36px;
+  --font-size-32: 32px;
+  --font-size-20: 20px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-12: 12px;
+  --font-size-10: 10px;
+
+  /* Spacing */
+  --spacing-1: 1px;
+  --spacing-15: 15px;
+  --spacing-38: 38px;
+  --spacing-43: 43px;
+  --spacing-50: 50px;
+  --spacing-60: 60px;
+  --spacing-65: 65px;
+  --spacing-75: 75px;
+  --spacing-80: 80px;
+  --spacing-90: 90px;
+  --spacing-94: 94px;
+  --spacing-100: 100px;
+  --spacing-122: 122px;
+  --spacing-138: 138px;
+  --spacing-150: 150px;
+  --spacing-180: 180px;
+  --spacing-200: 200px;
+
+  /* Border Radius */
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 28px;
+  --radius-full: 50px;
+
+  /* Box Shadows */
+  --shadow-sm: rgb(226, 238, 255) 0px 0px 0px 4px;
+  --shadow-xl: rgba(14, 12, 27, 0.05) 0px 14px 20px -8px;
+  --shadow-xl: rgba(0, 0, 0, 0.08) 0px 16px 24px 0px;
+  --shadow-xl: rgba(0, 0, 0, 0.25) 0px 24px 50px 0px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --vc-clr-primary: #000;
+  --vc-clr-secondary: #090f207f;
+  --vc-nav-border-radius: 0;
+  --vc-nav-color: var(--vc-clr-primary);
+  --vc-nav-color-hover: var(--vc-clr-secondary);
+  --vc-pgn-border-radius: 0;
+  --vc-pgn-background-color: var(--vc-clr-secondary);
+  --vc-pgn-active-color: var(--vc-clr-primary);
+  /* — spacing — */
+  --vc-pgn-margin: 4px;
+  /* — other — */
+  --vc-clr-white: #fff;
+  --vc-icn-width: 1.2em;
+  --vc-nav-width: 30px;
+  --vc-nav-height: 30px;
+  --vc-nav-background: transparent;
+  --vc-pgn-width: 12px;
+  --vc-pgn-height: 4px;
+  /* — dependencies — */
+  --vc-nav-color: --vc-clr-primary;
+  --vc-nav-color-hover: --vc-clr-secondary;
+  --vc-pgn-background-color: --vc-clr-secondary;
+  --vc-pgn-active-color: --vc-clr-primary;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

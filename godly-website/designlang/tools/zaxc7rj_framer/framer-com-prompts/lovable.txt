@@ -1,0 +1,17 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: Sentence case · CTA verbs: [object Object]
+Primary palette: #000000, #0000ee, #ffffff, #999999, #242424.
+Typography: [object Object], [object Object], [object Object], [object Object].
+Corner radius vocabulary: 1, 4, 7, 10, 14, 18.
+Shadow vocabulary: rgb(17, 17, 17) 0px 0px 0px 2px | rgb(17, 17, 17) 0px 0px 0px 1.5px | rgba(0, 153, 255, 0.15) 0px 1px 2px 0px, rgba(0, 153, 255, 0.2) 0px 2px 4px 0px.
+Use: Use Vuetify 3 components with a custom theme object.
+Page structure:
+- testimonial — heading: "The web design agent for professional sites"
+- hero — heading: "The web design agent for professional sites"
+- hero — heading: "The web design agent for professional sites"
+- logo-wall — heading: "Shipped with Framer"
+- testimonial — heading: "Agents that work alongside you, not instead of you"
+- testimonials — heading: "Not just vibes, a full platform"
+- hero — heading: "Built on a community that isn’t going anywhere"
+- logo-wall — heading: "Trusted by teams shipping big sites"
+- footer

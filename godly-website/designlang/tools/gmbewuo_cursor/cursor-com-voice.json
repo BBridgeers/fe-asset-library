@@ -1,0 +1,126 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "get",
+      "count": 5
+    },
+    {
+      "value": "build",
+      "count": 4
+    },
+    {
+      "value": "jun",
+      "count": 4
+    },
+    {
+      "value": "download",
+      "count": 3
+    },
+    {
+      "value": "agent",
+      "count": 3
+    },
+    {
+      "value": "composer",
+      "count": 3
+    },
+    {
+      "value": "read",
+      "count": 3
+    },
+    {
+      "value": "feature",
+      "count": 2
+    },
+    {
+      "value": "opus",
+      "count": 2
+    },
+    {
+      "value": "gemini",
+      "count": 2
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "agent",
+      "count": 3
+    },
+    {
+      "value": "composer 2.5",
+      "count": 3
+    },
+    {
+      "value": "↓",
+      "count": 2
+    },
+    {
+      "value": "download for linux\n⤓",
+      "count": 2
+    },
+    {
+      "value": "get cursor",
+      "count": 2
+    },
+    {
+      "value": "get cli",
+      "count": 2
+    },
+    {
+      "value": "opus 4.8",
+      "count": 2
+    },
+    {
+      "value": "skip to content",
+      "count": 1
+    },
+    {
+      "value": "contact sales",
+      "count": 1
+    },
+    {
+      "value": "download",
+      "count": 1
+    },
+    {
+      "value": "request a demo\n→",
+      "count": 1
+    },
+    {
+      "value": "build landing page\nnow\ndone. fonts preload in the head, critical css is inlined, and i added a color-scheme meta tag so dark mode renders insta",
+      "count": 1
+    },
+    {
+      "value": "analyze tab vs agent usage patterns\nnow\nall set! we now track focus share, switching rates, and rolling engagement so pms can compare tab-first and agent-first",
+      "count": 1
+    },
+    {
+      "value": "plan mission control\nnow\n+20\n-3\n·\ndrafted implementation steps in `feature-prd.md`. a few quick questions before i start building:",
+      "count": 1
+    },
+    {
+      "value": "pytorch mnist experiments\n10m\npytorch mnist experiments",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Cursor is your coding agent for building ambitious software.",
+    "Trusted every day by teams that build world-class software",
+    "Agents turn ideas into code",
+    "Works autonomously, runs in parallel",
+    "In every tool, at every step",
+    "Cursor is your coding agent for building ambitious software.",
+    "Trusted every day by teams that build world-class software",
+    "Agents turn ideas into code",
+    "Works autonomously, runs in parallel",
+    "In every tool, at every step"
+  ],
+  "stats": {
+    "buttons": 69,
+    "headings": 36
+  }
+}

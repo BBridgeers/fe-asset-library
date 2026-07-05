@@ -1,0 +1,404 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#2e2e2e",
+        "rgb": {
+          "r": 46,
+          "g": 46,
+          "b": 46,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 18
+        },
+        "count": 752,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 149,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#767676",
+        "rgb": {
+          "r": 118,
+          "g": 118,
+          "b": 118,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 46
+        },
+        "count": 21,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#8c8c8c",
+        "rgb": {
+          "r": 140,
+          "g": 140,
+          "b": 140,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 55
+        },
+        "count": 11,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f3f3f3",
+        "rgb": {
+          "r": 243,
+          "g": 243,
+          "b": 243,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 95
+        },
+        "count": 8,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f9f9f9",
+        "rgb": {
+          "r": 249,
+          "g": 249,
+          "b": 249,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 98
+        },
+        "count": 7,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#e0e0e0",
+        "rgb": {
+          "r": 224,
+          "g": 224,
+          "b": 224,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 88
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "bui-d-c"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 664,
+        "y": -1506,
+        "w": 260,
+        "h": 82
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "bui-d-f bui-fd-c bui-g-2 bui-gcs-5 bui-gce-8 bp2:bui-gcs-5 bp2:bui-gce-9 bp3:bui-gcs-5 bp3:bui-gce-7"
+    },
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "Unstyled UI components for building accessible user interfaces",
+      "buttonCount": 7,
+      "cardCount": 16,
+      "className": "bui-d-c"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "Unstyled UI components for building accessible user interfaces",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "bui-d-c"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "bui-d-c"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "Made for the makers",
+      "buttonCount": 0,
+      "cardCount": 6,
+      "className": "bui-d-c"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "So you know who to blame",
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": "bui-d-c"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": "The fine print",
+      "buttonCount": 7,
+      "cardCount": 0,
+      "className": "bui-d-c"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "bui-d-c"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 356,
+        "y": 626,
+        "w": 568,
+        "h": 142
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "bui-d-f bui-fd-c bui-g-2 bui-gcs-1 bui-gce-9 bp2:bui-gcs-3 bp4:bui-gce-7"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(46, 46, 46)",
+            "padding": "4px 8px 4px 8px",
+            "borderRadius": "6px",
+            "border": "0px none rgb(46, 46, 46)",
+            "fontSize": "15px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg>svg",
+      "instanceCount": 7,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(46, 46, 46)",
+            "padding": "12px 0px 12px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(46, 46, 46)",
+            "fontSize": "18px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 7
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(46, 46, 46)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(46, 46, 46)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://base-ui.com/_next/static/css/81514f3fb8a4f5b1.css",
+        "totalBytes": 863,
+        "usedBytes": 808,
+        "unusedBytes": 55,
+        "unusedPercent": 6
+      },
+      {
+        "url": "https://base-ui.com/_next/static/css/73ea934f194f1299.css",
+        "totalBytes": 5558,
+        "usedBytes": 855,
+        "unusedBytes": 4703,
+        "unusedPercent": 85
+      },
+      {
+        "url": "https://base-ui.com/_next/static/css/5774a299aa1b92d5.css",
+        "totalBytes": 2753,
+        "usedBytes": 2459,
+        "unusedBytes": 294,
+        "unusedPercent": 11
+      },
+      {
+        "url": "https://base-ui.com/_next/static/css/507ff96e6772d082.css",
+        "totalBytes": 147621,
+        "usedBytes": 125636,
+        "unusedBytes": 21985,
+        "unusedPercent": 15
+      }
+    ],
+    "totalBytes": 156795,
+    "usedBytes": 129758,
+    "unusedBytes": 27037,
+    "unusedPercent": 17,
+    "importantCount": 7,
+    "duplicates": 1477,
+    "vendorPrefixes": {
+      "webkit": 63,
+      "moz": 6,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        10,
+        6
+      ],
+      "average": [
+        0,
+        1.96,
+        0.12
+      ],
+      "count": 1899
+    },
+    "issues": [
+      "7 !important rules",
+      "1477 duplicate declarations"
+    ]
+  }
+}

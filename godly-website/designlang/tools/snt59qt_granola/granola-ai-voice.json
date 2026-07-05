@@ -1,0 +1,110 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "download",
+      "count": 5
+    },
+    {
+      "value": "granola",
+      "count": 1
+    },
+    {
+      "value": "before",
+      "count": 1
+    },
+    {
+      "value": "in",
+      "count": 1
+    },
+    {
+      "value": "after",
+      "count": 1
+    },
+    {
+      "value": "view",
+      "count": 1
+    },
+    {
+      "value": "mobile",
+      "count": 1
+    },
+    {
+      "value": "manage",
+      "count": 1
+    },
+    {
+      "value": "save",
+      "count": 1
+    },
+    {
+      "value": "send",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "download for free",
+      "count": 4
+    },
+    {
+      "value": "granola for mobile\n\nmeeting notes on the go and for your phone calls",
+      "count": 1
+    },
+    {
+      "value": "before the meeting",
+      "count": 1
+    },
+    {
+      "value": "in the meeting",
+      "count": 1
+    },
+    {
+      "value": "after the meeting",
+      "count": 1
+    },
+    {
+      "value": "download for mobile",
+      "count": 1
+    },
+    {
+      "value": "view pricing",
+      "count": 1
+    },
+    {
+      "value": "mobile",
+      "count": 1
+    },
+    {
+      "value": "manage my preferences",
+      "count": 1
+    },
+    {
+      "value": "save and continue",
+      "count": 1
+    },
+    {
+      "value": "send link",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "The AI notepad for back-to-back meetings",
+    "Effortless notes, enhanced instantly.",
+    "Effortless notes, enhanced instantly.",
+    "For the doers",
+    "Granola helps you before, during and after your meetings.",
+    "The AI notepad for back-to-back meetings",
+    "Effortless notes, enhanced instantly.",
+    "Effortless notes, enhanced instantly.",
+    "For the doers",
+    "Granola helps you before, during and after your meetings."
+  ],
+  "stats": {
+    "buttons": 14,
+    "headings": 23
+  }
+}

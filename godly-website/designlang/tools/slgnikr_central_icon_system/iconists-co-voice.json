@@ -1,0 +1,17 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "all-lowercase",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [],
+  "buttonPatterns": [],
+  "sampleHeadings": [
+    "the icons.",
+    "the grid.",
+    "the system."
+  ],
+  "stats": {
+    "buttons": 0,
+    "headings": 3
+  }
+}

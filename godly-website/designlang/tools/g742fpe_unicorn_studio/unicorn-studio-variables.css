@@ -1,0 +1,135 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #ff69b4;
+  --color-secondary: #ffd700;
+  --color-accent: #008000;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #aeaac0;
+  --color-neutral-100: #62626f;
+  --color-neutral-200: #8b8e9c;
+  --color-neutral-300: #000000;
+  --color-neutral-400: #dad7de;
+  --color-neutral-500: #08080a;
+  --color-neutral-600: #ffffff;
+  --color-neutral-700: #17171c;
+  --color-neutral-800: #25252d;
+
+  /* Colors — Backgrounds */
+  --color-bg: #08080a;
+  --color-bg-1: #0b0b11;
+  --color-bg-2: #0d0d12;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #dad7de;
+  --color-text-2: #aeaac0;
+  --color-text-3: #8b8e9c;
+  --color-text-4: #ffffff;
+
+  /* Typography — Families */
+  --font-body: 'Times New Roman', sans-serif;
+  --font-heading: 'Overused Grotesk', sans-serif;
+  --font-body: 'Sprat', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-205.798: 205.798px;
+  --font-size-64: 64px;
+  --font-size-61.44: 61.44px;
+  --font-size-48: 48px;
+  --font-size-46.08: 46.08px;
+  --font-size-32: 32px;
+  --font-size-30: 30px;
+  --font-size-26: 26px;
+  --font-size-24: 24px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+
+  /* Spacing */
+  --spacing-2: 2px;
+  --spacing-30: 30px;
+  --spacing-56: 56px;
+  --spacing-80: 80px;
+  --spacing-96: 96px;
+  --spacing-102: 102px;
+  --spacing-131: 131px;
+  --spacing-185: 185px;
+  --spacing-225: 225px;
+  --spacing-236: 236px;
+  --spacing-254: 254px;
+  --spacing-415: 415px;
+  --spacing-425: 425px;
+  --spacing-445: 445px;
+
+  /* Border Radius */
+  --radius-xs: 2px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-full: 50px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(255, 255, 255, 0.25) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.15) 0px 2px 6px 0px;
+  --shadow-xs: rgb(49, 49, 58) 0px 1px 0px 0px inset;
+  --shadow-sm: rgba(0, 0, 0, 0.25) 0px 1px 4px 0px;
+  --shadow-sm: rgba(0, 0, 0, 0.4) 0px 2px 4px -1.5px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --primary-color: #8e6ce4;
+  --primary-color-40a: #baa2f640;
+  --primary-active-bg: var(--white);
+  --primary-hover-color: #a98fe8;
+  --font-color: #1e1e1e;
+  --font-secondary-color: #666;
+  --font-tertiary-color: #aaa;
+  --bg-color: var(--white);
+  --bg-color-no-alpha: #ffffff00;
+  --artboard-color: #efefef;
+  --field-bg: var(--white);
+  --accent-color: #f5f5f5;
+  --border-color: #eaeaea;
+  --selected-radio-color: var(--white);
+  --menu-bg-color: #191919;
+  --menu-hover-color: #262626;
+  --selected-fill-color: #1389fd;
+  --selected-bg-color: var(--white);
+  --loader-bg-color: #191919;
+  --primary-bg: #281c46;
+  --primary-color-light: #ab8ff1;
+  --primary-color-50a: #8e6ce450;
+  --accent-color-hover: #33333d;
+  /* — other — */
+  --unit6: 4rem;
+  --unit5: 3rem;
+  --unit4: 2rem;
+  --unit3: 1.5rem;
+  --unit2: 1rem;
+  --unit1: .5rem;
+  --unit0: 0;
+  --param-width: 16rem;
+  --sidebar-width: 28rem;
+  --gray10: #f5f5f5;
+  --gray15: #efefef;
+  --gray20: #eaeaea;
+  --gray30: #a5a5a5;
+  --gray40: #b7b7b7;
+  --gray60: #555;
+  --gray70: #333;
+  --black: #1e1e1e;
+  --white: #fff;
+  --gold: #f1a22b;
+  --gold-hover: #df9321;
+  /* — dependencies — */
+  --primary-active-bg: --white;
+  --bg-color: --white;
+  --field-bg: --white;
+  --selected-radio-color: --white;
+  --selected-bg-color: --white;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

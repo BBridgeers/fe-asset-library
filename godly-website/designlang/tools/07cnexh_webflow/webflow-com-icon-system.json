@@ -1,0 +1,200 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 39,
+    "strokeOnly": 0,
+    "fillOnly": 0,
+    "mixed": 0,
+    "avgStrokeWidth": 1.15,
+    "gridDistribution": {
+      "16": 3,
+      "24": 5
+    },
+    "roundedCapsFraction": 0.21
+  },
+  "signals": [],
+  "icons": [
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "nav-dropdown_arrow",
+      "grid": 24,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "nav-mode_btn-icon",
+      "grid": 24,
+      "strokeWidth": 1.5,
+      "style": "mixed"
+    },
+    {
+      "class": "nav-mode_btn-icon",
+      "grid": 24,
+      "strokeWidth": 1.50323,
+      "style": "mixed"
+    },
+    {
+      "class": "nav-mode_btn-icon cc-auto",
+      "grid": 24,
+      "strokeWidth": 1.5,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "customer_logo_icon",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "inline-video_playback-icon",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "mm-button-icon cc-open",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "inline-video_playback-icon",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "inline-video_playback-icon",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "inline-video_playback-icon",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "inline-video_playback-icon",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "inline-video_playback-icon",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "inline-video_playback-icon",
+      "grid": null,
+      "strokeWidth": 1,
+      "style": "mixed"
+    },
+    {
+      "class": "mm-button-icon cc-open",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "mixed"
+    },
+    {
+      "class": "mm-button-icon cc-open",
+      "grid": 16,
+      "strokeWidth": null,
+      "style": "mixed"
+    }
+  ]
+}

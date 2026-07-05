@@ -1,0 +1,69 @@
+{
+  "openGraph": {
+    "title": "Screen Studio — Professional screen recorder for macOS",
+    "description": "Screen recorder for macOS. Create engaging product demos, courses, tutorial and social media videos. Add automatic zoom on mouse actions, smooth mouse movement, and other powerful effects and animations. Designed for macOS.",
+    "url": "https://screen.studio",
+    "site_name": "Screen Studio",
+    "image": "https://screen.studio/og-main-2.png",
+    "image:secure_url": "/og-main-2.png",
+    "image:width": "1200",
+    "image:height": "627",
+    "image:alt": "Screen Studio - Screen Recorder for macOS",
+    "video": "https://screen.studio/videos/hero/hero-demo.mp4",
+    "video:secure_url": "https://screen.studio/videos/hero/hero-demo.mp4",
+    "video:width": "1280",
+    "video:height": "720",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "creator": "@pie6k",
+    "creator:id": "pie6k",
+    "title": "Screen Studio — Professional screen recorder for macOS",
+    "description": "Screen recorder for macOS. Create engaging product demos, courses, tutorial and social media videos. Add automatic zoom on mouse actions, smooth mouse movement, and other powerful effects and animations. Designed for macOS.",
+    "image": "https://screen.studio/og-main-2.png",
+    "image:secure_url": "/og-main-2.png",
+    "image:width": "1200",
+    "image:height": "627",
+    "image:alt": "Screen Studio - Screen Recorder for macOS"
+  },
+  "description": "Screen recorder for macOS. Create engaging product demos, courses, tutorial and social media videos. Add automatic zoom on mouse actions, smooth mouse movement, and other powerful effects and animations. Designed for macOS.",
+  "canonical": null,
+  "themeColor": "#000000",
+  "viewport": "width=device-width, height=device-height, initial-scale=1, viewport-fit=cover, maximum-scale=1.0, user-scalable=0",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://screen.studio/icon.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Screen Studio",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Screen Studio\",\"url\":\"https://www.screen.studio\",\"logo\":\"https://www.screen.studio/icon.png\",\"sameAs\":[\"https://x.com/screenstudio\"],\"contactPoint\":[{\"@type\":\"ContactPoint\",\"contactType\":\"customer support\",\"email\":\"team@screen.studio\",\"availableLanguage\":[\"en\"]}]}"
+    },
+    {
+      "type": "WebSite",
+      "name": "Screen Studio",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Screen Studio\",\"url\":\"https://www.screen.studio\"}"
+    },
+    {
+      "type": "SoftwareApplication",
+      "name": "Screen Studio",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"Screen Studio\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"ScreenRecordingSoftware\",\"operatingSystem\":\"macOS\",\"url\":\"https://www.screen.studio\",\"downloadUrl\":\"https://www.screen.studio/download\",\"softwareVersion\":\"https://www.screen.studio/changelog\",\"description\":\"Screen recorder for macOS. Create e"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "openGraph": {
+    "url": "https://www.grillitype.com/",
+    "title": "Welcome to Grilli Type – Independent Swiss Type Foundry",
+    "description": "Grilli Type offers original retail and custom typefaces with a contemporary aesthetic in the Swiss tradition.",
+    "image": "https://www.grillitype.com/assets/images/meta/grillitype.jpg",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@grillitype",
+    "title": "Welcome to Grilli Type – Independent Swiss Type Foundry",
+    "description": "Grilli Type offers original retail and custom typefaces with a contemporary aesthetic in the Swiss tradition.",
+    "image": "https://www.grillitype.com/assets/images/meta/grillitype.jpg"
+  },
+  "description": "Grilli Type offers original retail and custom typefaces with a contemporary aesthetic in the Swiss tradition.",
+  "canonical": null,
+  "themeColor": "#000000",
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-57x57.png",
+      "sizes": "57x57",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-60x60.png",
+      "sizes": "60x60",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-72x72.png",
+      "sizes": "72x72",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-76x76.png",
+      "sizes": "76x76",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-114x114.png",
+      "sizes": "114x114",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-120x120.png",
+      "sizes": "120x120",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-144x144.png",
+      "sizes": "144x144",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-152x152.png",
+      "sizes": "152x152",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.grillitype.com/icons/apple-icon-180x180.png",
+      "sizes": "180x180",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.grillitype.com/icons/android-icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

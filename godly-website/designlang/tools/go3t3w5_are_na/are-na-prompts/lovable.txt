@@ -1,0 +1,9 @@
+Clone the design language of this pricing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: Sentence case
+Primary palette: #000000, #333333, #ffffff, #696969, #dedede.
+Typography: [object Object], [object Object].
+Corner radius vocabulary: 3, 50.
+Shadow vocabulary: (none).
+Page structure:
+- pricing-table — heading: "Long-term vision"
+- footer — heading: "Downloads"

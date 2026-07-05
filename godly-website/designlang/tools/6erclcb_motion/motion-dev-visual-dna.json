@@ -1,0 +1,95 @@
+{
+  "materialLanguage": {
+    "label": "material-you",
+    "confidence": 0.45,
+    "signals": [
+      {
+        "label": "material-you",
+        "weight": 0.45,
+        "detail": "pill shapes + soft shadows"
+      }
+    ],
+    "metrics": {
+      "saturation": 0.401,
+      "shadowProfile": "soft",
+      "avgShadowBlur": 0,
+      "maxShadowBlur": 0,
+      "insetShadows": 0,
+      "avgRadius": 265.5,
+      "maxRadius": 999,
+      "hasPill": true,
+      "hasBackdropBlur": false,
+      "gradientCount": 18
+    },
+    "alternates": []
+  },
+  "imageryStyle": {
+    "label": "flat-illustration",
+    "confidence": 0.043,
+    "counts": {
+      "total": 54,
+      "svg": 47,
+      "icon": 35,
+      "hero": 0,
+      "screenshot": 0,
+      "photoLike": 0
+    },
+    "dominantAspect": "square-ish",
+    "radiusProfile": "square",
+    "alternates": [],
+    "signals": [
+      "svg-heavy"
+    ]
+  },
+  "backgroundPatterns": {
+    "labels": [
+      "line-grid",
+      "gradient-mesh"
+    ],
+    "counts": {
+      "noise": 0,
+      "dotGrid": 0,
+      "lineGrid": 12,
+      "meshCount": 1,
+      "svgPattern": 0
+    },
+    "gradientTotals": {
+      "radial": 3,
+      "linear": 33
+    },
+    "samples": [
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(119deg, color(srgb 0.054902 0.0745098 0.0705882 / 0.2) 0px, color(srgb 0.054902 0.0745098 0.0705882 / 0.2) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 5px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(119deg, color(srgb 1 0.858824 0.164706 / 0.28) 0px, color(srgb 1 0.858824 0.164706 / 0.28) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 6px)"
+      },
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(circle, rgb(14, 19, 18) 0.6px, rgba(0, 0, 0, 0) 1.1px), radial-gradient(circle, rgb(14, 19, 18) 0.6px, rgba(0, 0, 0, 0) 1.1px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(119deg, rgb(14, 19, 18) 0px, rgb(14, 19, 18) 1.5px, rgba(0, 0, 0, 0) 1.5px, rgba(0, 0, 0, 0) 8px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(119deg, color(srgb 0.929412 0.929412 0.92549 / 0.1) 0px, color(srgb 0.929412 0.929412 0.92549 / 0.1) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 7px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(color(srgb 0.163843 0.190824 0.183529) 0px, color(srgb 0.163843 0.190824 0.183529) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 9px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(color(srgb 0.163843 0.190824 0.183529) 0px, color(srgb 0.163843 0.190824 0.183529) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 9px)"
+      },
+      {
+        "tag": "line-grid",
+        "value": "repeating-linear-gradient(119deg, color(srgb 0.929412 0.929412 0.92549 / 0.14) 0px, color(srgb 0.929412 0.929412 0.92549 / 0.14) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 6px)"
+      }
+    ]
+  }
+}

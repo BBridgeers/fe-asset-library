@@ -1,0 +1,54 @@
+{
+  "openGraph": {
+    "title": "Free 2D animation & motion graphics software for Mac and Windows | Cavalry",
+    "description": "Download Cavalry free on Mac or Windows. Real-time 2D animation, motion design, and data-driven workflows - built for animators and motion designers.",
+    "image": "https://cavalry.studio/assets/images/og-image.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "url": "https://cavalry.studio/en/",
+    "site_name": "Cavalry",
+    "locale": "en",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Free 2D animation & motion graphics software for Mac and Windows | Cavalry",
+    "description": "Download Cavalry free on Mac or Windows. Real-time 2D animation, motion design, and data-driven workflows - built for animators and motion designers.",
+    "image": "https://cavalry.studio/assets/images/og-image.png"
+  },
+  "description": "Download Cavalry free on Mac or Windows. Real-time 2D animation, motion design, and data-driven workflows - built for animators and motion designers.",
+  "canonical": null,
+  "themeColor": "#6437ff",
+  "viewport": "width=device-width, viewport-fit=cover",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://cavalry.studio/favicon.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "icon",
+      "href": "https://cavalry.studio/favicon.ico",
+      "sizes": "any",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://cavalry.studio/apple-touch-icon-precomposed.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

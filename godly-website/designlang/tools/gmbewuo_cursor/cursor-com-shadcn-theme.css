@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://cursor.com */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 60 16% 96%;
+    --foreground: 0 0% 0%;
+    --primary: 60 16% 96%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 53 12% 13%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 50 11% 89%;
+    --accent-foreground: 0 0% 0%;
+    --muted: 34 6% 22%;
+    --muted-foreground: 60 25% 2%;
+    --border: 36 11% 26%;
+    --radius: 8px;
+  }
+}

@@ -1,0 +1,20 @@
+Build a pricing page with this exact visual language.
+COLORS:
+  #000000
+  #333333
+  #ffffff
+  #696969
+  #dedede
+  #ededed
+  #999999
+  #00075f
+FONTS: [object Object], [object Object]
+SPACING: 5, 35, 65, 100, 130
+RADIUS: 3, 50
+SHADOWS: (none)
+MATERIAL LANGUAGE: flat
+VOICE: Tone: neutral · Headings: Sentence case
+SECTIONS (in order):
+- pricing-table — heading: "Long-term vision"
+- footer — heading: "Downloads"
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

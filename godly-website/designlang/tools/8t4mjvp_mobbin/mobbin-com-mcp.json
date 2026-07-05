@@ -1,0 +1,460 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 2028,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#141414",
+        "rgb": {
+          "r": 20,
+          "g": 20,
+          "b": 20,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 8
+        },
+        "count": 251,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 84,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#717171",
+        "rgb": {
+          "r": 113,
+          "g": 113,
+          "b": 113,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 44
+        },
+        "count": 43,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#adadad",
+        "rgb": {
+          "r": 173,
+          "g": 173,
+          "b": 173,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 68
+        },
+        "count": 23,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#404040",
+        "rgb": {
+          "r": 64,
+          "g": 64,
+          "b": 64,
+          "a": 0.06
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 25
+        },
+        "count": 9,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#0000ee",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 238,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 100,
+          "l": 47
+        },
+        "count": 4,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ededed",
+        "rgb": {
+          "r": 237,
+          "g": 237,
+          "b": 237,
+          "a": 0.64
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 93
+        },
+        "count": 2,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 348,
+        "y": 0,
+        "w": 584,
+        "h": 84
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "framer-hqghb9"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 348,
+        "y": 24,
+        "w": 584,
+        "h": 60
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "framer-508YY framer-16x0zco framer-v-16x0zco"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 288,
+        "w": 1280,
+        "h": 512
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "framer-3c7xM framer-lYig1 framer-tbezy framer-ma36u framer-NG263 framer-uzVUT framer-1eelage framer-v-1eelage"
+    }
+  ],
+  "componentClusters": [],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 447,
+        "usedBytes": 0,
+        "unusedBytes": 447,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 221,
+        "usedBytes": 203,
+        "unusedBytes": 18,
+        "unusedPercent": 8
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 14995,
+        "usedBytes": 0,
+        "unusedBytes": 14995,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 236516,
+        "usedBytes": 151595,
+        "unusedBytes": 84921,
+        "unusedPercent": 36
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 97,
+        "usedBytes": 97,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 45,
+        "usedBytes": 45,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 354,
+        "usedBytes": 0,
+        "unusedBytes": 354,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://mobbin.com/",
+        "totalBytes": 386,
+        "usedBytes": 0,
+        "unusedBytes": 386,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://accounts.google.com/gsi/style",
+        "totalBytes": 696,
+        "usedBytes": 0,
+        "unusedBytes": 696,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 261897,
+    "usedBytes": 151940,
+    "unusedBytes": 109957,
+    "unusedPercent": 42,
+    "importantCount": 88,
+    "duplicates": 1961,
+    "vendorPrefixes": {
+      "webkit": 71,
+      "moz": 2,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        4
+      ],
+      "average": [
+        0.01,
+        1.9,
+        0.51
+      ],
+      "count": 971
+    },
+    "issues": [
+      "88 !important rules",
+      "1961 duplicate declarations"
+    ]
+  }
+}

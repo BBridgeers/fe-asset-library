@@ -1,0 +1,21 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #eceae4
+  #030303
+  #1c1c1c
+  #f7f4ed
+  #636363
+FONTS: [object Object], [object Object]
+SPACING: 1, 80, 128, 144, 160, 176, 192, 352
+RADIUS: 6, 10, 16, 19, 24, 28
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(247, 244, 237, 0.008) 0px -0.0072408px 0px 0px inset | rgb(0, 0, 0) 0px 0px 0px 1px inset | oklch(0 0 0 / 0.25) 0px 0px 0px 1px inset
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+LIBRARY: Use shadcn/ui components (Button, Card, Dialog, Input, Sheet, Tabs). Pair with Tailwind.
+SECTIONS (in order):
+- pricing-table — heading: "Build something Lovable"
+- hero — heading: "Build something Lovable"
+- pricing — heading: "Discover templates"
+- pricing — heading: "Lovable in numbers"
+- footer — heading: "Company"
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

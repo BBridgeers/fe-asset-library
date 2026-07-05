@@ -1,0 +1,93 @@
+{
+  "openGraph": {
+    "title": "Cursor: AI coding agent",
+    "description": "Built to make you extraordinarily productive, Cursor is the best AI coding agent.",
+    "url": "https://cursor.com",
+    "site_name": "Cursor",
+    "locale": "en-US",
+    "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Cursor: AI coding agent",
+    "description": "Built to make you extraordinarily productive, Cursor is the best AI coding agent.",
+    "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png"
+  },
+  "description": "Built to make you extraordinarily productive, Cursor is the best AI coding agent.",
+  "canonical": null,
+  "themeColor": "#f7f7f4",
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "shortcut icon",
+      "href": "https://cursor.com/marketing-static/favicon.ico",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://cursor.com/marketing-static/favicon.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "icon",
+      "href": "https://cursor.com/marketing-static/favicon-light.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "icon",
+      "href": "https://cursor.com/marketing-static/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://cursor.com/marketing-static/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://cursor.com/marketing-static/apple-touch-icon.png",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://cursor.com/marketing-static/favicon-light.ico",
+      "sizes": "any",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://cursor.com/marketing-static/favicon-light.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    }
+  ],
+  "manifest": "https://cursor.com/marketing-static/manifest.webmanifest",
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Cursor",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://cursor.com/#org\",\"name\":\"Cursor\",\"description\":\"Cursor is the best AI coding agent.\",\"url\":\"https://cursor.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png\",\"width\":200,\"height\":60},\"sameAs\":[\"https://x.com/cursor_ai\",\"https://www.linkedin.com/comp"
+    },
+    {
+      "type": "WebSite",
+      "name": "Cursor",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://cursor.com/#website\",\"name\":\"Cursor\",\"description\":\"Cursor is the best AI coding agent.\",\"url\":\"https://cursor.com\",\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://cursor.com/#org\"}}"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

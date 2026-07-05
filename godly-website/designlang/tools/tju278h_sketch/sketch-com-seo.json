@@ -1,0 +1,64 @@
+{
+  "openGraph": {
+    "title": "Sketch · Design, prototype, collaborate and handoff",
+    "description": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
+    "image": "https://www.sketch.com/images/metadata/pages/home.jpg",
+    "url": "https://www.sketch.com/",
+    "type": "website",
+    "locale": "en_US",
+    "site_name": "Sketch"
+  },
+  "twitter": {
+    "title": "Sketch · Design, prototype, collaborate and handoff",
+    "description": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
+    "card": "summary_large_image",
+    "site": "@sketch"
+  },
+  "description": "Sketch puts the focus back on you and your work. Made by designers, for designers.",
+  "canonical": null,
+  "themeColor": "#ffffff",
+  "viewport": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.sketch.com/images/metadata/icon-16.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.sketch.com/images/metadata/icon-16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.sketch.com/images/metadata/icon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.sketch.com/images/metadata/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Sketch",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Sketch\",\"legalName\":\"Sketch B.V.\",\"url\":\"https://www.sketch.com\",\"logo\":\"https://cdn.sketch.com/logo/horizontal_onetrust_trans.png\",\"foundingDate\":\"2010\",\"founder\":[{\"@type\":\"Person\",\"name\":\"Emanuel Sá\"},{\"@type\":\"Person\",\"name\":\"Pieter Omvlee\"}],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"Customer Support\",\"email\":\"support@"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

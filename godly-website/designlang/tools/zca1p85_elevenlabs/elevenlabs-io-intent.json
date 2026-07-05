@@ -1,0 +1,123 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.27,
+    "path": "/",
+    "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
+    "description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 5,000+ voices in 70+ languages with secure APIs and SDKs.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "docs",
+        "weight": 0.44999999999999996,
+        "detail": "sidebar=false article=2000"
+      },
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "docs",
+        "score": 0.45
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Bringing\ntechnology to life",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 10645.734375
+        },
+        "buttonCount": 36,
+        "cardCount": 324,
+        "slots": {
+          "heading": "Bringing\ntechnology to life",
+          "subheadings": [
+            "Powering the best enterprises, creators, and developers. From ElevenAgents for customer experience, ElevenCreative for content creation, to the leading AI voice generator.",
+            "Trusted by leading developers and enterprises",
+            "Two platforms built on the same research foundation",
+            "ElevenCreative"
+          ],
+          "ctaCount": 36
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 64,
+          "y": 14,
+          "w": 738,
+          "h": 36
+        },
+        "buttonCount": 4,
+        "cardCount": 12,
+        "slots": {
+          "ctaCount": 4,
+          "lede": "ElevenCreative\nElevenAgents\nElevenAPI\nResources\nEnterprise\nPricing"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 64,
+          "y": 9790.734375,
+          "w": 1152,
+          "h": 855
+        },
+        "buttonCount": 5,
+        "cardCount": 83,
+        "slots": {
+          "ctaCount": 5,
+          "lede": "English\nEnglish\nSvenska\nPolski\nPortuguês\n日本語\n한국어\nहिन्दी\nEspañol\nFrançais\nDeutsch\nItaliano\n简体中文"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "testimonial": 1,
+      "nav": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "testimonial",
+      "nav",
+      "footer"
+    ]
+  }
+}

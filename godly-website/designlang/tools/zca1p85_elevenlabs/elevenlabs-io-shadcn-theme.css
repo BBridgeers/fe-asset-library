@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://elevenlabs.io */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 20% 99%;
+    --foreground: 0 0% 0%;
+    --primary: 30 17% 95%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 16 100% 51%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 224 100% 51%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 30 6% 33%;
+    --muted-foreground: 0 0% 90%;
+    --border: 33 7% 25%;
+    --radius: 8px;
+  }
+}

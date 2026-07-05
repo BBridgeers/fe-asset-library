@@ -1,0 +1,386 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "v0 by Vercel - Build Full-Stack Web Apps with AI",
+    "description": "Your collaborative AI assistant to design, iterate, and scale full-stack applications for the web.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "role": "faq",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 50
+        },
+        "buttonCount": 3,
+        "cardCount": 18,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "New Chat\nTemplates\nResources\nEnterprise\nPricing\niOS\nStudents\nFAQ\nSign In\nSign Up"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 10.5,
+          "w": 1280,
+          "h": 28
+        },
+        "buttonCount": 2,
+        "cardCount": 10,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Templates\nResources\nEnterprise\nPricing\niOS\nStudents\nFAQ"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Community",
+        "bounds": {
+          "x": 0,
+          "y": 50,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 3,
+        "cardCount": 9,
+        "slots": {
+          "heading": "Community",
+          "ctaCount": 3
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Product",
+        "bounds": {
+          "x": 36,
+          "y": 2334.109375,
+          "w": 1208,
+          "h": 260
+        },
+        "buttonCount": 0,
+        "cardCount": 30,
+        "slots": {
+          "heading": "Product",
+          "subheadings": [
+            "Company",
+            "Resources",
+            "Social"
+          ],
+          "lede": "Product\nHome\nEnterprise\nPricing\nv0 for Students\nCompany\nTerms\nAI Policy\nPrivacy\nResources\nFAQs\nDocs\nAmbassadors\nVercel Community\nVercel\nSocial\nTwitter\nLinkedIn"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 3,
+        "cardCount": 18,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "New ChatTemplates Resources EnterprisePricingiOSStudentsFAQSign InSign Up"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 2,
+        "cardCount": 10,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "Templates Resources EnterprisePricingiOSStudentsFAQ"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "What do you want to create?",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 71,
+        "cardCount": 596,
+        "slots": {
+          "heading": "What do you want to create?",
+          "subheadings": [
+            "Start with a template",
+            "Prompt.Build. Publish.",
+            "Sync with a repo",
+            "Integrate with apps"
+          ],
+          "ctaCount": 71
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Start with a template",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 50,
+        "cardCount": 463,
+        "slots": {
+          "heading": "Start with a template",
+          "ctaCount": 50
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Prompt.Build. Publish.",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 29,
+        "slots": {
+          "heading": "Prompt.Build. Publish.",
+          "subheadings": [
+            "Sync with a repo",
+            "Integrate with apps",
+            "Deploy to Vercel",
+            "Edit with design mode"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Ship mobile sites",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 11,
+        "cardCount": 68,
+        "slots": {
+          "heading": "Ship mobile sites",
+          "ctaCount": 11,
+          "lede": "Ship mobile sitesBrowse allDashboard – M.O.N.K.Y7.5K720Garden City Game833D Gallery Photography Template1.8K397Modern Smart Home Dashboard22281New Components - shadcn/ui672182v0 icon53973Modern Booking Page185Wadada run club hero59095Modern Agency Website - Liquid Glass4.2K575Sleek Landing Page10333The Orb3.5K81"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Start building with v0",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 1,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Start building with v0",
+          "ctaCount": 1,
+          "lede": "Start building with v0Go from idea to production in seconds with smart, secure infrastructureGet Started"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 13,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Product",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 30,
+        "slots": {
+          "heading": "Product",
+          "subheadings": [
+            "Company",
+            "Resources",
+            "Social"
+          ],
+          "lede": "ProductHomeEnterprisePricingv0 for StudentsCompanyTermsAI PolicyPrivacyCookiesResourcesFAQsDocsAmbassadorsVercel CommunityVercelSocialTwitterLinkedIn"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 14,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Product",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 30,
+        "slots": {
+          "heading": "Product",
+          "subheadings": [
+            "Company",
+            "Resources",
+            "Social"
+          ],
+          "lede": "ProductHomeEnterprisePricingv0 for StudentsCompanyTermsAI PolicyPrivacyCookiesResourcesFAQsDocsAmbassadorsVercel CommunityVercelSocialTwitterLinkedIn"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "content": 4,
+      "faq": 1,
+      "nav": 4,
+      "footer": 3,
+      "testimonial": 1,
+      "testimonials": 1,
+      "cta": 1
+    },
+    "readingOrder": [
+      "content",
+      "faq",
+      "nav",
+      "nav",
+      "testimonial",
+      "content",
+      "testimonials",
+      "content",
+      "content",
+      "cta",
+      "footer",
+      "footer",
+      "nav",
+      "nav",
+      "footer"
+    ]
+  }
+}

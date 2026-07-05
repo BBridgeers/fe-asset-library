@@ -1,0 +1,83 @@
+{
+  "$description": "Motion tokens extracted by designlang",
+  "duration": {
+    "instant": {
+      "$value": "10ms",
+      "$type": "duration",
+      "ms": 10
+    },
+    "xs": {
+      "$value": "100ms",
+      "$type": "duration",
+      "ms": 100
+    },
+    "sm": {
+      "$value": "160ms",
+      "$type": "duration",
+      "ms": 160
+    },
+    "md": {
+      "$value": "300ms",
+      "$type": "duration",
+      "ms": 300
+    },
+    "lg": {
+      "$value": "500ms",
+      "$type": "duration",
+      "ms": 500
+    },
+    "xl": {
+      "$value": "800ms",
+      "$type": "duration",
+      "ms": 800
+    }
+  },
+  "easing": {
+    "linear": {
+      "$value": "linear",
+      "$type": "cubicBezier",
+      "family": "linear"
+    },
+    "ease-out-312": {
+      "$value": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+      "$type": "cubicBezier",
+      "family": "ease-out"
+    },
+    "ease-out-5": {
+      "$value": "cubic-bezier(0.19, 1, 0.22, 1)",
+      "$type": "cubicBezier",
+      "family": "ease-out"
+    },
+    "spring-306": {
+      "$value": "cubic-bezier(0.33, 1.42, 0.05, 0.96)",
+      "$type": "cubicBezier",
+      "family": "spring"
+    },
+    "spring-255": {
+      "$value": "cubic-bezier(0.22, 0.73, 0.3, 1.39)",
+      "$type": "cubicBezier",
+      "family": "spring"
+    },
+    "ease-in-out": {
+      "$value": "ease",
+      "$type": "cubicBezier",
+      "family": "ease-in-out"
+    }
+  },
+  "spring": {
+    "spring-1": {
+      "$value": "cubic-bezier(0.33, 1.42, 0.05, 0.96)",
+      "$type": "cubicBezier",
+      "overshoot": true
+    },
+    "spring-2": {
+      "$value": "cubic-bezier(0.22, 0.73, 0.3, 1.39)",
+      "$type": "cubicBezier",
+      "overshoot": true
+    }
+  },
+  "$meta": {
+    "feel": "springy",
+    "scrollLinked": true
+  }
+}

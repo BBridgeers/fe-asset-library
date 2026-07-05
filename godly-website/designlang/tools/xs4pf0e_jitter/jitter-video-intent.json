@@ -1,0 +1,299 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.59,
+    "path": "/",
+    "title": "Jitter · A fast and simple motion design tool on the web",
+    "description": "Jitter is a collaborative motion design tool that lets you create professional animations in minutes, no matter your experience with motion.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+footer"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "Main navigation",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 129
+        },
+        "buttonCount": 9,
+        "cardCount": 31,
+        "slots": {
+          "heading": "Main navigation",
+          "subheadings": [
+            "Import\nfrom Figma",
+            "A brand-new way to design and animate",
+            "Import from Figma",
+            "A brand-new way to design and animate"
+          ],
+          "ctaCount": 9,
+          "lede": "Main navigation\nProduct\nSubmenu 0\nImport\nfrom Figma\nLearn more\nA brand-new way to design and animate\nLearn more\nUnlock collaboration\nLearn more\nExport to 4K, GIF, Lottie\nLearn more"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Main navigation",
+        "bounds": {
+          "x": 316,
+          "y": 39,
+          "w": 439.78125,
+          "h": 90
+        },
+        "buttonCount": 4,
+        "cardCount": 31,
+        "slots": {
+          "heading": "Main navigation",
+          "subheadings": [
+            "Import\nfrom Figma",
+            "A brand-new way to design and animate",
+            "Import from Figma",
+            "A brand-new way to design and animate"
+          ],
+          "ctaCount": 4,
+          "lede": "Main navigation\nProduct\nSubmenu 0\nImport\nfrom Figma\nLearn more\nA brand-new way to design and animate\nLearn more\nUnlock collaboration\nLearn more\nExport to 4K, GIF, Lottie\nLearn more"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 827.5625,
+          "y": 169,
+          "w": 242.4375,
+          "h": 238
+        },
+        "buttonCount": 2,
+        "cardCount": 3,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "What's new"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 827.5,
+          "y": 169,
+          "w": 242.5,
+          "h": 214
+        },
+        "buttonCount": 2,
+        "cardCount": 3,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "All customers"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "main",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Customer stories",
+        "bounds": {
+          "x": 0,
+          "y": -5042,
+          "w": 1280,
+          "h": 4496.96875
+        },
+        "buttonCount": 4,
+        "cardCount": 82,
+        "slots": {
+          "heading": "Customer stories",
+          "subheadings": [
+            "Customer stories listing",
+            "How makemepulse crafts award-winning interactive experiences with Jitter",
+            "How 27b uses Jitter to scale motion without slowing down",
+            "How Gamma uses Jitter to add moments of magic to everything they create"
+          ],
+          "ctaCount": 4
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Customer stories",
+        "bounds": {
+          "x": 0,
+          "y": -5042,
+          "w": 1280,
+          "h": 425
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Customer stories"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Customer stories listing",
+        "bounds": {
+          "x": 0,
+          "y": -4477,
+          "w": 1280,
+          "h": 880
+        },
+        "buttonCount": 0,
+        "cardCount": 42,
+        "slots": {
+          "heading": "Customer stories listing",
+          "subheadings": [
+            "How makemepulse crafts award-winning interactive experiences with Jitter",
+            "How 27b uses Jitter to scale motion without slowing down",
+            "How Gamma uses Jitter to add moments of magic to everything they create",
+            "How Hervé uses Jitter to create delightful interactive experiences"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "logo-wall",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Trusted by over 20,000 brands and agencies.",
+        "bounds": {
+          "x": 0,
+          "y": -3597,
+          "w": 1280,
+          "h": 3051.96875
+        },
+        "buttonCount": 4,
+        "cardCount": 40,
+        "slots": {
+          "heading": "Trusted by over 20,000 brands and agencies.",
+          "ctaCount": 4,
+          "lede": "Trusted by over 20,000 brands and agencies.\nAll\nCompanies\nAgencies\nStudios"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "header",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Trusted by over 20,000 brands and agencies.",
+        "bounds": {
+          "x": 0,
+          "y": -3417,
+          "w": 1280,
+          "h": 96
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Trusted by over 20,000 brands and agencies."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Try Jitter today",
+        "bounds": {
+          "x": 0,
+          "y": -545.03125,
+          "w": 1280,
+          "h": 1345
+        },
+        "buttonCount": 3,
+        "cardCount": 30,
+        "slots": {
+          "heading": "Try Jitter today",
+          "subheadings": [
+            "Product",
+            "Templates",
+            "Resources",
+            "Company"
+          ],
+          "ctaCount": 3
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "cta": 1,
+      "nav": 3,
+      "testimonials": 2,
+      "hero": 2,
+      "logo-wall": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "testimonials",
+      "hero",
+      "testimonials",
+      "logo-wall",
+      "hero",
+      "footer",
+      "cta",
+      "nav",
+      "nav",
+      "nav"
+    ]
+  }
+}

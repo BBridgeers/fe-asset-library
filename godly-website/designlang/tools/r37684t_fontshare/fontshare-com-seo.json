@@ -1,0 +1,40 @@
+{
+  "openGraph": {
+    "type": "website",
+    "title": "Fontshare: Quality Fonts. Free.",
+    "site_name": "Fontshare: Quality Fonts. Free.",
+    "url": "https://fontshare.com/",
+    "description": "Fontshare is a free fonts service from the Indian Type Foundry (ITF), making quality fonts accessible to all.",
+    "image": "https://www.fontshare.com/assets/images/share.f415a558.jpg",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@fontshare_com",
+    "creator": "@itfoundry"
+  },
+  "description": "Fontshare is a free fonts service from the Indian Type Foundry (ITF), making quality fonts accessible to all.",
+  "canonical": null,
+  "themeColor": "#FFFFE3",
+  "viewport": "width=device-width,initial-scale=1,shrink-to-fit=no",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://www.fontshare.com/static/favicon.png",
+      "sizes": "",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

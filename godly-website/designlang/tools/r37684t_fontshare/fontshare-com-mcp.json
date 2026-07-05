@@ -1,0 +1,364 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#10100e",
+        "rgb": {
+          "r": 16,
+          "g": 16,
+          "b": 14,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 7,
+          "l": 6
+        },
+        "count": 782,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#c0c0ab",
+        "rgb": {
+          "r": 192,
+          "g": 192,
+          "b": 171,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 14,
+          "l": 71
+        },
+        "count": 546,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 60,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#30302b",
+        "rgb": {
+          "r": 48,
+          "g": 48,
+          "b": 43,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 5,
+          "l": 18
+        },
+        "count": 44,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#e8e8cf",
+        "rgb": {
+          "r": 232,
+          "g": 232,
+          "b": 207,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 35,
+          "l": 86
+        },
+        "count": 41,
+        "contexts": [
+          "border",
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffe3",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 227,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 100,
+          "l": 95
+        },
+        "count": 34,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#606055",
+        "rgb": {
+          "r": 96,
+          "g": 96,
+          "b": 85,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 6,
+          "l": 35
+        },
+        "count": 32,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#fff1b5",
+        "rgb": {
+          "r": 255,
+          "g": 241,
+          "b": 181,
+          "a": 1
+        },
+        "hsl": {
+          "h": 49,
+          "s": 100,
+          "l": 85
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffcfcf",
+        "rgb": {
+          "r": 255,
+          "g": 207,
+          "b": 207,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 100,
+          "l": 91
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#c4fdc7",
+        "rgb": {
+          "r": 196,
+          "g": 253,
+          "b": 199,
+          "a": 1
+        },
+        "hsl": {
+          "h": 123,
+          "s": 93,
+          "l": 88
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#bafbff",
+        "rgb": {
+          "r": 186,
+          "g": 251,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 183,
+          "s": 100,
+          "l": 86
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 160
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "KJUXdvtG -CLmIQPi"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 5651,
+        "w": 1280,
+        "h": 80
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "uf9jikbK"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(16, 16, 14)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(16, 16, 14)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.fontshare.com/main.f7feb5d5.css",
+        "totalBytes": 136744,
+        "usedBytes": 36175,
+        "unusedBytes": 100569,
+        "unusedPercent": 74
+      },
+      {
+        "url": "https://www.fontshare.com/91.f7feb5d5.css",
+        "totalBytes": 5578,
+        "usedBytes": 2671,
+        "unusedBytes": 2907,
+        "unusedPercent": 52
+      },
+      {
+        "url": "https://www.fontshare.com/365.f7feb5d5.css",
+        "totalBytes": 23714,
+        "usedBytes": 5368,
+        "unusedBytes": 18346,
+        "unusedPercent": 77
+      }
+    ],
+    "totalBytes": 166036,
+    "usedBytes": 44214,
+    "unusedBytes": 121822,
+    "unusedPercent": 73,
+    "importantCount": 23,
+    "duplicates": 2787,
+    "vendorPrefixes": {
+      "webkit": 211,
+      "moz": 47,
+      "ms": 30,
+      "o": 1
+    },
+    "keyframes": [
+      {
+        "name": "spin",
+        "steps": 1
+      },
+      {
+        "name": "ping",
+        "steps": 1
+      },
+      {
+        "name": "pulse",
+        "steps": 1
+      },
+      {
+        "name": "bounce",
+        "steps": 2
+      },
+      {
+        "name": "pQ4TzM0C",
+        "steps": 1
+      }
+    ],
+    "specificity": {
+      "max": [
+        1,
+        8,
+        60
+      ],
+      "average": [
+        0,
+        1.5,
+        1.1
+      ],
+      "count": 1353
+    },
+    "issues": [
+      "23 !important rules",
+      "2787 duplicate declarations",
+      "73% unused CSS"
+    ]
+  }
+}

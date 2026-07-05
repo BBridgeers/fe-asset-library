@@ -1,0 +1,562 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Krea: AI Creative Suite for Images, Video & 3D",
+    "description": "Krea is the world's most powerful creative AI suite. Generate, edit, and enhance images and videos using powerful AI for free.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Start by generating with Krea 2",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 15957
+        },
+        "buttonCount": 156,
+        "cardCount": 662,
+        "slots": {
+          "heading": "Start by generating with Krea 2",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 156
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "main",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Start by generating with Krea 2",
+        "bounds": {
+          "x": 256,
+          "y": 0,
+          "w": 1024,
+          "h": 15957
+        },
+        "buttonCount": 133,
+        "cardCount": 622,
+        "slots": {
+          "heading": "Start by generating with Krea 2",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 133
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 2,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 1,
+        "cardCount": 1,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Toggle Sidebar"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "main",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Start by generating with Krea 2",
+        "bounds": {
+          "x": 256,
+          "y": 0,
+          "w": 1024,
+          "h": 15957
+        },
+        "buttonCount": 132,
+        "cardCount": 620,
+        "slots": {
+          "heading": "Start by generating with Krea 2",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 132
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "main",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Start by generating with Krea 2",
+        "bounds": {
+          "x": 256,
+          "y": 0,
+          "w": 1024,
+          "h": 15957
+        },
+        "buttonCount": 132,
+        "cardCount": 620,
+        "slots": {
+          "heading": "Start by generating with Krea 2",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 132
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Start by generating with Krea 2",
+        "bounds": {
+          "x": 304,
+          "y": 48,
+          "w": 928,
+          "h": 11637
+        },
+        "buttonCount": 16,
+        "cardCount": 70,
+        "slots": {
+          "heading": "Start by generating with Krea 2",
+          "ctaCount": 16,
+          "lede": "Start by generating with Krea 2\nTry Krea 2\nLearn more\nTry with Krea 2\nLearn more\nTry Seedance 2\nRead more\nTry Krea 2\nRead more\nTry Krea 2\nRead more\nTry Seedance 2.0\nRead more\nPrevious slide\nNext slide\nSearch \nminimalist illustration\nDrop to search by image\nImages\nMoodboards"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Start by generating with Krea 2",
+        "bounds": {
+          "x": 254,
+          "y": 48,
+          "w": 1028,
+          "h": 448
+        },
+        "buttonCount": 12,
+        "cardCount": 22,
+        "slots": {
+          "heading": "Start by generating with Krea 2",
+          "ctaCount": 12,
+          "lede": "Start by generating with Krea 2\nTry Krea 2\nLearn more\nTry with Krea 2\nLearn more\nTry Seedance 2\nRead more\nTry Krea 2\nRead more\nTry Krea 2\nRead more\nTry Seedance 2.0\nRead more\nPrevious slide\nNext slide"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 304,
+          "y": 11798,
+          "w": 928,
+          "h": 220
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 256,
+          "y": 12131,
+          "w": 1024,
+          "h": 400
+        },
+        "buttonCount": 40,
+        "cardCount": 214,
+        "slots": {
+          "heading": "",
+          "ctaCount": 40
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 256,
+          "y": 12587,
+          "w": 1024,
+          "h": 440
+        },
+        "buttonCount": 51,
+        "cardCount": 266,
+        "slots": {
+          "heading": "",
+          "ctaCount": 51
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 304,
+          "y": 13140,
+          "w": 928,
+          "h": 620
+        },
+        "buttonCount": 4,
+        "cardCount": 5,
+        "slots": {
+          "heading": "",
+          "ctaCount": 4
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 304,
+          "y": 13873,
+          "w": 928,
+          "h": 560
+        },
+        "buttonCount": 4,
+        "cardCount": 2,
+        "slots": {
+          "heading": "",
+          "ctaCount": 4
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 256,
+          "y": 14546,
+          "w": 1024,
+          "h": 400
+        },
+        "buttonCount": 17,
+        "cardCount": 18,
+        "slots": {
+          "heading": "",
+          "ctaCount": 17
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 13,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Krea",
+        "bounds": {
+          "x": 304,
+          "y": 15059,
+          "w": 928,
+          "h": 850
+        },
+        "buttonCount": 0,
+        "cardCount": 45,
+        "slots": {
+          "heading": "Krea",
+          "subheadings": [
+            "Resources",
+            "Solutions",
+            "About",
+            "All Tools"
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Krea",
+        "bounds": {
+          "x": 304,
+          "y": 15091,
+          "w": 200,
+          "h": 226
+        },
+        "buttonCount": 0,
+        "cardCount": 6,
+        "slots": {
+          "heading": "Krea",
+          "lede": "Krea\nLog In\nPricing\nEnterprise\nModels\nModel Licensing\nDownload iOS"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Resources",
+        "bounds": {
+          "x": 304,
+          "y": 15365,
+          "w": 200,
+          "h": 362
+        },
+        "buttonCount": 0,
+        "cardCount": 10,
+        "slots": {
+          "heading": "Resources",
+          "lede": "Resources\nPricing\nCareers\nTerms of Service\nPrivacy Policy\nPress\nRelease Notes\nAPI\nImage Galleries\nAI Apps\nDocumentation"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Solutions",
+        "bounds": {
+          "x": 536,
+          "y": 15091,
+          "w": 200,
+          "h": 158
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "heading": "Solutions",
+          "lede": "Solutions\nArchitecture\nInterior Design\nEcommerce\nGaming"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "About",
+        "bounds": {
+          "x": 536,
+          "y": 15297,
+          "w": 200,
+          "h": 158
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "heading": "About",
+          "lede": "About\nNews\nCustomer Stories\nDiscord\nArticles"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 18,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "All Tools",
+        "bounds": {
+          "x": 768,
+          "y": 15091,
+          "w": 200,
+          "h": 362
+        },
+        "buttonCount": 0,
+        "cardCount": 10,
+        "slots": {
+          "heading": "All Tools",
+          "lede": "All Tools\nKrea 2\nImage\nVideo\nEnhancer\nNano Banana\nRealtime\nEdit\nLip Sync\nMotion Transfer\n3D"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 19,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Models",
+        "bounds": {
+          "x": 768,
+          "y": 15501,
+          "w": 200,
+          "h": 260
+        },
+        "buttonCount": 0,
+        "cardCount": 7,
+        "slots": {
+          "heading": "Models",
+          "lede": "Models\nKrea 2\nSeedance 2\nNano Banana 2\nVeo 3.1\nKrea 1\nKling\nGPT-IMG-2"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 20,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "News",
+        "bounds": {
+          "x": 1000,
+          "y": 15091,
+          "w": 200,
+          "h": 56
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "News",
+          "lede": "News\nNews"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 21,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 15957,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      }
+    ],
+    "counts": {
+      "pricing": 6,
+      "nav": 1,
+      "hero": 7,
+      "content": 6,
+      "footer": 1,
+      "testimonials": 1
+    },
+    "readingOrder": [
+      "pricing",
+      "pricing",
+      "nav",
+      "pricing",
+      "pricing",
+      "hero",
+      "hero",
+      "content",
+      "hero",
+      "hero",
+      "hero",
+      "hero",
+      "hero",
+      "footer",
+      "pricing",
+      "content",
+      "content",
+      "content",
+      "testimonials",
+      "pricing",
+      "content",
+      "content"
+    ]
+  }
+}

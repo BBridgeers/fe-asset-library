@@ -1,0 +1,142 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #00075f;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #333333;
+  --color-neutral-200: #ffffff;
+  --color-neutral-300: #696969;
+  --color-neutral-400: #dedede;
+  --color-neutral-500: #ededed;
+  --color-neutral-600: #999999;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-1: #00075f;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #696969;
+  --color-text-2: #333333;
+  --color-text-3: #ffffff;
+  --color-text-4: #dedede;
+
+  /* Typography — Families */
+  --font-sans: 'areal', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-16: 16px;
+  --font-size-14.4: 14.4px;
+  --font-size-12.5: 12.5px;
+
+  /* Spacing */
+  --spacing-5: 5px;
+  --spacing-35: 35px;
+  --spacing-65: 65px;
+  --spacing-100: 100px;
+  --spacing-130: 130px;
+
+  /* Border Radius */
+  --radius-sm: 3px;
+  --radius-full: 50px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --colors-channelPrivate2: #DFBEBE;
+  --colors-foregroundLight: rgba(0, 0, 0, 0.6);
+  --colors-focus: #3D46C2;
+  --colors-red2: #DFBEBE;
+  --colors-link: #333;
+  --colors-slate: #696969;
+  --colors-gray7: #000;
+  --colors-darkModeSetting: "DRKM" 0;
+  --colors-channelClosed3: #333;
+  --colors-channelPublic1: #F4F8F3;
+  --colors-notification: #A87253;
+  --colors-foregroundShadow: rgba(0, 0, 0, 0.08);
+  --colors-blend: multiply;
+  --colors-gray3: #DEDEDE;
+  --colors-blue2: #3D46C2;
+  --colors-gray0: #FFF;
+  --colors-blue3: #00075F;
+  --colors-green1: #F4F8F3;
+  --colors-green3: #238020;
+  --colors-gray2: #EDEDED;
+  --colors-gray6: #333;
+  --colors-foregroundHeavy: rgba(0, 0, 0, 0.85);
+  --colors-gray5: #696969;
+  --colors-foreground: #000;
+  --colors-red1: #FAF4F3;
+  --colors-brandLight: #EBECF7;
+  --colors-channelClosed2: #DEDEDE;
+  --colors-channelClosed1: #F7F7F7;
+  --colors-backgroundShadow: rgba(255, 255, 255, 0.08);
+  --colors-blendInverted: screen;
+  --colors-gray1: #F7F7F7;
+  --colors-green2: #B4D6B3;
+  --colors-brandDark: #00075F;
+  --colors-blue1: #EBECF7;
+  --colors-backgroundLight: rgba(247, 247, 247, 0.6);
+  --colors-alert: #E15100;
+  --colors-channelPublic2: #B4D6B3;
+  --colors-red3: #B93D3D;
+  --colors-channelPrivate1: #FAF4F3;
+  --colors-channelPrivate3: #B93D3D;
+  --colors-background: #FFF;
+  --colors-gray4: #999;
+  --colors-channelPublic3: #238020;
+  --colors-backgroundHeavy: rgba(255, 255, 255, 0.95);
+  /* — spacing — */
+  --fontSizes-9: 3rem;
+  --sizes-2: 10px;
+  --space-9: 80px;
+  --space-4: 20px;
+  --space-7: 45px;
+  --space-8: 65px;
+  --sizes-9: 80px;
+  --fontSizes-7: 2rem;
+  --fontSizes-8: 2.5rem;
+  --sizes-7: 45px;
+  --sizes-1: 5px;
+  --sizes-nudge: 2px;
+  --sizes-11: 130px;
+  --space-6: 35px;
+  --space-11: 130px;
+  --space-5: 25px;
+  --fontSizes-6: 1.75rem;
+  --sizes-8: 65px;
+  --sizes-5: 25px;
+  --space-2: 10px;
+  --space-3: 15px;
+  --fontSizes-2: 0.9rem;
+  --fontSizes-3: 1rem;
+  --space-1: 5px;
+  --space-10: 100px;
+  --sizes-3: 15px;
+  --sizes-4: 20px;
+  --fontSizes-4: 1.2rem;
+  --sizes-10: 100px;
+  --sizes-6: 35px;
+  --fontSizes-1: 0.78125rem;
+  --space-nudge: 2px;
+  --fontSizes-5: 1.5rem;
+  /* — typography — */
+  --fonts-serif: Times New Roman, Times, serif;
+  --fonts-sans: 'areal', 'areal Fallback', Arial, Helvetica, sans-serif, Arial, Helvetica, sans-serif;
+  --fonts-mono: 'areal', 'areal Fallback', Arial, Helvetica, sans-serif, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  /* — shadows — */
+  --shadows-1: 0px 0px 20px 0px rgba(0, 0, 0, 0.08);
+  /* — other — */
+  --blurs-1: blur(15px);
+  --radii-round: 50%;
+  --radii-1: 3px;
+  --radii-pill: 9999px;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

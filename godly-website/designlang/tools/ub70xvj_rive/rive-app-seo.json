@@ -1,0 +1,44 @@
+{
+  "openGraph": {
+    "type": "website",
+    "title": "Rive — the interactive experience engine",
+    "description": "Behind Spotify Wrapped, Duolingo, and products reaching 2 billion users. Design, animate, and code in one place. Ship everywhere.",
+    "image": "https://framerusercontent.com/images/yEWMbP7UtsS81SlkoxTasfabvc.png",
+    "url": "https://rive.app/"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Rive — the interactive experience engine",
+    "description": "Behind Spotify Wrapped, Duolingo, and products reaching 2 billion users. Design, animate, and code in one place. Ship everywhere.",
+    "image": "https://framerusercontent.com/images/yEWMbP7UtsS81SlkoxTasfabvc.png"
+  },
+  "description": "Behind Spotify Wrapped, Duolingo, and products reaching 2 billion users. Design, animate, and code in one place. Ship everywhere.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://framerusercontent.com/images/jMyKrhKKXqpc15qYqC3A0pZELw.png",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://framerusercontent.com/images/jMyKrhKKXqpc15qYqC3A0pZELw.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

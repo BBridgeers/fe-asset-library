@@ -1,0 +1,37 @@
+{
+  "openGraph": {
+    "type": "website",
+    "url": "https://readymag.com/",
+    "site_name": "Readymag – the design tool for outstanding websites",
+    "image": "https://c-p.rmcdn.net/5f747d54a0bfc900b69a5fea/Image-dae06291-eaaa-4d69-babf-c997a2f27a8c.jpg",
+    "title": "Readymag",
+    "description": "The design tool for outstanding websites"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "@readymag"
+  },
+  "description": "Design, prototype, collaborate, publish.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=10.0,minimal-ui",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://readymag.com/dist/img/favicons/favicon.ico",
+      "sizes": "",
+      "type": "image/x-icon"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

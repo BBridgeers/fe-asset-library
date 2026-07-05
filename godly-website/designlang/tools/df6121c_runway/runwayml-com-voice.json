@@ -1,0 +1,126 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "unmute",
+      "count": 14
+    },
+    {
+      "value": "k",
+      "count": 1
+    },
+    {
+      "value": "test",
+      "count": 1
+    },
+    {
+      "value": "language",
+      "count": 1
+    },
+    {
+      "value": "higher",
+      "count": 1
+    },
+    {
+      "value": "ecommerce",
+      "count": 1
+    },
+    {
+      "value": "software",
+      "count": 1
+    },
+    {
+      "value": "travel",
+      "count": 1
+    },
+    {
+      "value": "telecom",
+      "count": 1
+    },
+    {
+      "value": "sales",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "unmute",
+      "count": 14
+    },
+    {
+      "value": "k-12",
+      "count": 1
+    },
+    {
+      "value": "test prep",
+      "count": 1
+    },
+    {
+      "value": "language learning",
+      "count": 1
+    },
+    {
+      "value": "higher ed",
+      "count": 1
+    },
+    {
+      "value": "ecommerce",
+      "count": 1
+    },
+    {
+      "value": "software / saas",
+      "count": 1
+    },
+    {
+      "value": "travel & hospitality",
+      "count": 1
+    },
+    {
+      "value": "telecom",
+      "count": 1
+    },
+    {
+      "value": "sales coaching",
+      "count": 1
+    },
+    {
+      "value": "interview prep",
+      "count": 1
+    },
+    {
+      "value": "management training",
+      "count": 1
+    },
+    {
+      "value": "employee onboarding",
+      "count": 1
+    },
+    {
+      "value": "rpg / open world",
+      "count": 1
+    },
+    {
+      "value": "sports & simulation",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Runway Characters",
+    "Real-time video agents that drive action",
+    "Real-Time Tutoring & Education",
+    "Customer Support & Service",
+    "Training Simulations",
+    "Runway Characters",
+    "Real-time video agents that drive action",
+    "Real-Time Tutoring & Education",
+    "Customer Support & Service",
+    "Training Simulations"
+  ],
+  "stats": {
+    "buttons": 34,
+    "headings": 25
+  }
+}

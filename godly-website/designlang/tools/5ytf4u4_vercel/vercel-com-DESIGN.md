@@ -1,0 +1,130 @@
+---
+site: Agentic Infrastructure - Vercel
+url: "https://vercel.com"
+generated_at: "2026-07-04T23:01:13.035Z"
+generator: "designlang@12.18.0"
+intent: landing
+material: flat
+library: shadcn/ui
+tokens:
+  colors:
+    primary: "#0070f3"
+    secondary: "#297a3a"
+    background: "#fafafa"
+    foreground: "#171717"
+  typography:
+    sans: GeistSans
+    mono: Geist Mono
+    base: 14
+  spacing:
+    base: 4
+    scale: "[1, 32, 40, 80, 208, 256, 276]"
+  radii:
+    xs: 1
+    sm: 4
+    md: 8
+    lg: 12
+    full: 100
+  shadows:
+    sm: "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 0px 0px"
+---
+
+# Overview
+
+A **landing** page (heuristic confidence 0.29), dressed in **flat** material.
+
+Component library appears to be **shadcn/ui** (0.65).
+
+> "Agent Stack"
+
+The author writes in a **neutral** voice; headings tend to be **Sentence case** case and **tight**.
+
+Reading order detected on the source: `feature-grid → content → nav → nav → feature-grid → content → content → testimonials → content → content → feature-grid → nav → nav → cta → nav → sidebar → nav → nav → content → content → footer → nav`.
+
+Source: <https://vercel.com>.
+
+# Colors
+
+| role | hex | usage |
+|---|---|---|
+| primary | `#0070f3` | 3 |
+| secondary | `#297a3a` | 3 |
+| background | `#fafafa` | — |
+| foreground | `#171717` | — |
+
+**Neutrals:** `#ebebeb` · `#171717` · `#4d4d4d` · `#666666` · `#ffffff`
+
+**Total unique colors detected:** 12.
+
+# Typography
+
+**Families**
+- `GeistSans` · 1125 uses
+- `Geist Mono` · 84 uses
+
+**Body size:** `14px` / line-height `20px`.
+
+**Heading scale**
+| level | size | weight | line-height |
+|---|---|---|---|
+| h1 | `64px` | `400` | `64px` |
+| h2 | `56px` | `450` | `56px` |
+| h3 | `14px` | `400` | `20px` |
+| h4 | `12px` | `400` | `16px` |
+
+# Layout
+
+**Spacing base:** `4px` increments.
+**Scale:** `1px` · `32px` · `40px` · `80px` · `208px` · `256px` · `276px`
+
+**Layout primitives:** 10 grid containers · 348 flex containers.
+
+**Breakpoints:** `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px` · `[object Object]px`
+
+# Elevation and Depth
+
+**Shadow scale**
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(255, 255, 255) 0px 0px 0px 2px, rgb(0, 114, 245) 0px 0px 0px 4px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 1px 0px 0px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.04) 0px 2px 2px 0px, rgba(0, 0, 0, 0.04) 0px 8px 16px -4px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 0px 0px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(235, 235, 235) 0px 0px 0px 1px`
+- `sm` — `rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px inset`
+
+**Z-index layers:** 13 · ⚠ 1 issue(s)
+
+# Shapes
+
+**Radius scale**
+- `xs` — `1px`
+- `sm` — `4px`
+- `md` — `8px`
+- `lg` — `12px`
+- `full` — `100px`
+
+# Components
+
+**Detected patterns:** `buttons` · `cards` · `inputs` · `links` · `navigation` · `footer` · `modals` · `dropdowns` · `badges` · `accordions` · `tooltips`
+
+**Anatomy**
+| kind | variants | sizes | instances |
+|---|---|---|---|
+| button | outline | md, sm | 11 |
+
+# Do's and Don'ts
+
+**Do's**
+- Use `products`, `resources`, `plugin` as the primary verbs in CTAs — these dominate the source.
+- Write headings in **Sentence case** case, **tight** length.
+- Address the reader with the pronoun posture **you-only**.
+- Stay inside the **flat** material — match shadow and radius habits.
+
+**Don'ts**
+- Don't ship copy on the colors flagged in accessibility — 1 contrast pair(s) fail WCAG AA on the source itself.
+- Don't 1 wcag contrast failures.
+- Don't 1227 !important rules — prefer specificity over overrides.
+- Don't 10643 duplicate css declarations.
+
+---
+_Generated by [designlang](https://github.com/Manavarya09/design-extract) v12.18.0 from <https://vercel.com>._
+_Compatible with the DESIGN.md convention pioneered by [design-extractor.com](https://www.design-extractor.com) — extended with intent, material, voice, anatomy, and library detection._
