@@ -1,0 +1,172 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://www.silosilosilo.com/",
+    "generatedAt": "2026-07-04T22:28:08.970Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#000000",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#666666",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#707070",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#362e3d",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#222222",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#5b5b5b",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#616161",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#222222",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#666666",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#707070",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "4px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "80px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "100px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "192px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "373px",
+        "$type": "dimension"
+      },
+      "s5": {
+        "$value": "392px",
+        "$type": "dimension"
+      },
+      "s6": {
+        "$value": "403px",
+        "$type": "dimension"
+      },
+      "s7": {
+        "$value": "420px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {},
+    "shadow": {},
+    "fontFamily": {
+      "f0": {
+        "$value": "Kantumruy Pro Variable",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "Times New Roman",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "Kantumruy Pro Variable",
+          "fontSize": "96px",
+          "fontWeight": "400",
+          "lineHeight": "105.6px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

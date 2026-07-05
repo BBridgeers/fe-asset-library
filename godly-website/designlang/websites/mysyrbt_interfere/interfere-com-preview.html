@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Language: Production visibility for teams that ship fast › Interfere</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #0a0a0a; --bg-card: #141414; --border: #222; --text: #e5e5e5; --text-heading: #fff;
+    --text-muted: #666; --text-sub: #a0a0a0; --text-dim: #444; --text-faint: #555; --row-border: #1a1a1a;
+  }
+  [data-theme="light"] {
+    --bg: #f5f5f5; --bg-card: #fff; --border: #ddd; --text: #333; --text-heading: #111;
+    --text-muted: #888; --text-sub: #666; --text-dim: #999; --text-faint: #aaa; --row-border: #e5e5e5;
+  }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 40px 24px; }
+  .header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .theme-toggle { background: var(--bg-card); border: 1px solid var(--border); color: var(--text); padding: 6px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; white-space: nowrap; }
+  h1 { font-size: 36px; font-weight: 700; margin-bottom: 8px; color: var(--text-heading); }
+  h2 { font-size: 24px; font-weight: 600; margin: 48px 0 20px; color: var(--text-heading); border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+  h3 { font-size: 16px; font-weight: 600; margin: 24px 0 12px; color: var(--text-sub); text-transform: uppercase; letter-spacing: 0.05em; }
+  .meta { color: var(--text-muted); font-size: 14px; margin-bottom: 32px; }
+  .meta span { margin-right: 16px; }
+  .grid { display: grid; gap: 12px; }
+  .grid-2 { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+  .grid-3 { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .grid-4 { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+  @media (max-width: 600px) {
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr 1fr; }
+    h1 { font-size: 24px; }
+    .container { padding: 20px 12px; }
+  }
+  @media (max-width: 380px) {
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  }
+
+  /* Color swatches */
+  .swatch { border-radius: 12px; overflow: hidden; background: var(--bg-card); border: 1px solid var(--border); cursor: pointer; position: relative; }
+  .swatch-color { height: 80px; position: relative; }
+  .swatch-info { padding: 10px 12px; font-size: 13px; }
+  .swatch-hex { font-weight: 600; font-family: monospace; color: var(--text-heading); }
+  .swatch-label { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+  .swatch-role { display: inline-block; font-size: 10px; background: var(--border); color: var(--text-sub); padding: 2px 8px; border-radius: 4px; margin-top: 4px; }
+  .copied-tip { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,0.8); color: #fff; padding: 4px 12px; border-radius: 6px; font-size: 12px; pointer-events: none; opacity: 0; transition: opacity 0.2s; }
+  .copied-tip.show { opacity: 1; }
+
+  /* Type scale */
+  .type-row { display: flex; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--row-border); }
+  .type-size { font-family: monospace; color: var(--text-muted); min-width: 60px; font-size: 13px; }
+  .type-meta { font-size: 12px; color: var(--text-dim); margin-left: auto; font-family: monospace; }
+
+  /* Spacing */
+  .spacing-row { display: flex; align-items: center; gap: 12px; padding: 6px 0; }
+  .spacing-bar { background: linear-gradient(90deg, #3b82f6, #8b5cf6); border-radius: 4px; height: 24px; min-width: 4px; transition: width 0.3s; }
+  .spacing-label { font-family: monospace; font-size: 13px; color: var(--text-sub); min-width: 60px; }
+
+  /* Shadows */
+  .shadow-card { background: var(--bg-card); border-radius: 12px; padding: 24px; text-align: center; min-height: 80px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border); }
+  .shadow-label { font-size: 12px; color: var(--text); font-family: monospace; }
+
+  /* Radii */
+  .radius-item { width: 60px; height: 60px; background: linear-gradient(135deg, #3b82f6, #8b5cf6); display: flex; align-items: center; justify-content: center; font-size: 11px; color: #fff; font-weight: 600; }
+
+  /* Accessibility */
+  .a11y-score { font-size: 64px; font-weight: 800; }
+  .a11y-score.good { color: #22c55e; }
+  .a11y-score.warn { color: #eab308; }
+  .a11y-score.bad { color: #ef4444; }
+  .a11y-pair { display: flex; align-items: center; gap: 12px; padding: 10px 16px; background: var(--bg-card); border-radius: 8px; margin-bottom: 6px; border: 1px solid var(--border); flex-wrap: wrap; }
+  .a11y-sample { width: 120px; padding: 6px 12px; border-radius: 6px; text-align: center; font-size: 14px; font-weight: 500; }
+  .a11y-ratio { font-family: monospace; font-size: 14px; min-width: 50px; }
+  .a11y-badge { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+  .a11y-badge.pass { background: #22c55e20; color: #22c55e; }
+  .a11y-badge.fail { background: #ef444420; color: #ef4444; }
+
+  /* Components */
+  .comp-screenshot { border-radius: 8px; border: 1px solid var(--border); max-width: 100%; }
+
+  /* Stat cards */
+  .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; margin: 24px 0; }
+  .stat { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+  .stat-value { font-size: 28px; font-weight: 700; color: var(--text-heading); }
+  .stat-label { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+  .font-tag { display: inline-block; background: #1e1e2e; color: #a78bfa; padding: 4px 10px; border-radius: 6px; font-size: 13px; margin: 4px 4px 4px 0; }
+  [data-theme="light"] .font-tag { background: #ede9fe; color: #6d28d9; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header-row">
+  <h1>Production visibility for teams that ship fast › Interfere</h1>
+  <button class="theme-toggle" onclick="toggleTheme()">Toggle Light/Dark</button>
+</div>
+<div class="meta">
+  <span>https://interfere.com/</span>
+  <span>2900 elements</span>
+  <span>7/5/2026</span>
+  
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="stat-value">30</div><div class="stat-label">Colors</div></div>
+  <div class="stat"><div class="stat-value">5</div><div class="stat-label">Font Families</div></div>
+  <div class="stat"><div class="stat-value">10</div><div class="stat-label">Spacing Values</div></div>
+  <div class="stat"><div class="stat-value">3</div><div class="stat-label">Shadows</div></div>
+  <div class="stat"><div class="stat-value">5</div><div class="stat-label">Border Radii</div></div>
+  <div class="stat"><div class="stat-value">8</div><div class="stat-label">Components</div></div>
+  <div class="stat"><div class="stat-value good" style="color: #22c55e">100%</div><div class="stat-label">A11y Score</div></div>
+</div>
+
+<!-- Colors -->
+<h2>Color Palette</h2>
+
+
+<h3>Brand Colors</h3>
+<div class="grid grid-3">
+  <div class="swatch">
+    <div class="swatch-color" style="background:#0086f0"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#0086f0</div>
+      <div class="swatch-label">Primary</div>
+      <div class="swatch-label">210 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#00713f"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#00713f</div>
+      <div class="swatch-label">Secondary</div>
+      <div class="swatch-label">44 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#008f4a"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#008f4a</div>
+      <div class="swatch-label">Accent</div>
+      <div class="swatch-label">28 uses</div>
+    </div>
+  </div>
+</div>
+
+
+<h3>Neutrals</h3>
+<div class="grid grid-4">
+  <div class="swatch">
+    <div class="swatch-color" style="background:#000000"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#000000</div>
+      
+      <div class="swatch-label">5218 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#ffffff"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#ffffff</div>
+      
+      <div class="swatch-label">92 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#e8e8e8"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#e8e8e8</div>
+      
+      <div class="swatch-label">2 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#d4d4d4"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#d4d4d4</div>
+      
+      <div class="swatch-label">1 uses</div>
+    </div>
+  </div>
+</div>
+
+
+<h3>Full Palette</h3>
+<div class="grid grid-4">
+  <div class="swatch">
+    <div class="swatch-color" style="background:#000000"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#000000</div>
+      <div class="swatch-label">text, border, background</div>
+      <div class="swatch-label">5218 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#0086f0"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#0086f0</div>
+      <div class="swatch-label">text, border, background</div>
+      <div class="swatch-label">210 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#5b5bd6"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#5b5bd6</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">120 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#ffffff"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#ffffff</div>
+      <div class="swatch-label">background, text, border</div>
+      <div class="swatch-label">92 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#e93d82"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#e93d82</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">64 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#00713f"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#00713f</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">44 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#ffb300"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#ffb300</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">42 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#a144af"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#a144af</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">38 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#008f4a"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#008f4a</div>
+      <div class="swatch-label">background, text, border</div>
+      <div class="swatch-label">28 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#ef5f00"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#ef5f00</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">28 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#953ea3"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#953ea3</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">26 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#007b17"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#007b17</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">22 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#3e63dd"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#3e63dd</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">20 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#00a2c7"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#00a2c7</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">14 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#df2600"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#df2600</div>
+      <div class="swatch-label">background, text, border</div>
+      <div class="swatch-label">12 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#d10005"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#d10005</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">8 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#ffc53d"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#ffc53d</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">8 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#dd4425"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#dd4425</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">8 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#2400b7"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#2400b7</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">6 uses</div>
+    </div>
+  </div>
+  <div class="swatch">
+    <div class="swatch-color" style="background:#0094b7"></div>
+    <div class="swatch-info">
+      <div class="swatch-hex">#0094b7</div>
+      <div class="swatch-label">text, border</div>
+      <div class="swatch-label">6 uses</div>
+    </div>
+  </div>
+</div>
+
+
+<h3>Gradients</h3>
+<div class="grid grid-2">
+  <div class="swatch"><div class="swatch-color" style="background-image:linear-gradient(90deg, rgba(255, 59, 0, 0.2) 0%, rgba(246, 0, 157, 0.2) 38%, rgba(151, 62, 198, 0.2) 71%, rgba(0, 142, 255, 0.2) 100%);height:100px"></div></div>
+  <div class="swatch"><div class="swatch-color" style="background-image:linear-gradient(to right, oklab(0.623548 0.200985 0.125228 / 0.0564706) 0%, oklch(0.623548 0.236806 31.9258 / 0.0553581) 9.99%, oklch(0.623548 0.236806 31.9258 / 0.0522861) 19.07%, oklch(0.623548 0.236806 31.9258 / 0.0476442) 27.44%, oklch(0.623548 0.236806 31.9258 / 0.0418278) 35.26%, oklch(0.623548 0.236806 31.9258 / 0.0352264) 42.72%, oklch(0.623548 0.236806 31.9258 / 0.0282353) 50%, oklch(0.623548 0.236806 31.9258 / 0.0212442) 57.28%, oklch(0.623548 0.236806 31.9258 / 0.0146428) 64.74%, oklch(0.623548 0.236806 31.9258 / 0.00882071) 72.56%, oklch(0.623548 0.236806 31.9258 / 0.00418447) 80.93%, oklch(0.623548 0.236806 31.9258 / 0.00111247) 90.01%, oklch(0 0 0 / 0) 100%);height:100px"></div></div>
+  <div class="swatch"><div class="swatch-color" style="background-image:linear-gradient(to right, oklab(0.625282 -0.158681 0.107557 / 0.0588235) 0%, oklch(0.625282 0.191698 145.87 / 0.0576647) 9.99%, oklch(0.625282 0.191698 145.87 / 0.0544647) 19.07%, oklch(0.625282 0.191698 145.87 / 0.0496294) 27.44%, oklch(0.625282 0.191698 145.87 / 0.0435706) 35.26%, oklch(0.625282 0.191698 145.87 / 0.0366941) 42.72%, oklch(0.625282 0.191698 145.87 / 0.0294117) 50%, oklch(0.625282 0.191698 145.87 / 0.0221294) 57.28%, oklch(0.625282 0.191698 145.87 / 0.0152529) 64.74%, oklch(0.625282 0.191698 145.87 / 0.00918823) 72.56%, oklch(0.625282 0.191698 145.87 / 0.00435882) 80.93%, oklch(0.625282 0.191698 145.87 / 0.00115882) 90.01%, oklch(0 0 0 / 0) 100%);height:100px"></div></div>
+  <div class="swatch"><div class="swatch-color" style="background-image:linear-gradient(90deg, rgba(0, 0, 0, 0.447) 0%, rgba(0, 0, 0, 0.447) 40%, rgba(0, 0, 0, 0.875) 50%, rgba(0, 0, 0, 0.447) 60%, rgba(0, 0, 0, 0.447) 100%);height:100px"></div></div>
+  <div class="swatch"><div class="swatch-color" style="background-image:linear-gradient(rgba(0, 0, 0, 0.024) 0%, oklch(0 0 0 / 0.0230659) 9.99%, oklch(0 0 0 / 0.0217859) 19.07%, oklch(0 0 0 / 0.0198518) 27.44%, oklch(0 0 0 / 0.0174282) 35.26%, oklch(0 0 0 / 0.0146776) 42.72%, oklch(0 0 0 / 0.0117647) 50%, oklch(0 0 0 / 0.00885176) 57.28%, oklch(0 0 0 / 0.00610118) 64.74%, oklch(0 0 0 / 0.00367529) 72.56%, oklch(0 0 0 / 0.00174353) 80.93%, oklch(0 0 0 / 0.000463529) 90.01%, oklch(0 0 0 / 0) 100%);height:100px"></div></div>
+  <div class="swatch"><div class="swatch-color" style="background-image:linear-gradient(rgba(0, 0, 0, 0.06) 0%, oklch(0.160382 0.0482147 42.2033 / 0.0757423) 9.99%, oklch(0.373116 0.112168 42.2033 / 0.122462) 19.07%, oklch(0.49923 0.150081 42.2033 / 0.193058) 27.44%, oklch(0.567972 0.170746 42.2033 / 0.281516) 35.26%, oklch(0.607411 0.182603 42.2033 / 0.381913) 42.72%, oklch(0.631494 0.189842 42.2033 / 0.488235) 50%, oklch(0.646964 0.194493 42.2033 / 0.594558) 57.28%, oklch(0.657226 0.197578 42.2033 / 0.694954) 64.74%, oklch(0.664094 0.199643 42.2033 / 0.783499) 72.56%, oklch(0.668545 0.200981 42.2033 / 0.854008) 80.93%, oklch(0.67111 0.201752 42.2033 / 0.900728) 90.01%, oklch(0.671974 0.202012 42.2033 / 0.917647) 100%);height:100px"></div></div>
+</div>
+
+<!-- Typography -->
+<h2>Typography</h2>
+
+
+<h3>Font Families</h3>
+<div>
+  <span class="font-tag">InterVariable <span style="color:#666">(all, 2546x)</span></span><span class="font-tag">BerkeleyMono <span style="color:#666">(body, 303x)</span></span><span class="font-tag">HeldaneText <span style="color:#666">(body, 29x)</span></span><span class="font-tag">DepartureMono <span style="color:#666">(body, 20x)</span></span><span class="font-tag">Redaction35 <span style="color:#666">(body, 2x)</span></span>
+</div>
+
+
+<h3>Type Scale</h3>
+<div>
+  
+  <div class="type-row">
+    <span class="type-size">59px</span>
+    <span style="font-size:48px;font-weight:500;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">500 / 59px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">56px</span>
+    <span style="font-size:48px;font-weight:500;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">500 / 56px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">28px</span>
+    <span style="font-size:28px;font-weight:500;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">500 / 36px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">24px</span>
+    <span style="font-size:24px;font-weight:500;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">500 / 32px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">16px</span>
+    <span style="font-size:16px;font-weight:400;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">400 / 24px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">15px</span>
+    <span style="font-size:15px;font-weight:400;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">400 / 24px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">13px</span>
+    <span style="font-size:13px;font-weight:450;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">450 / 16px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">12px</span>
+    <span style="font-size:12px;font-weight:400;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">400 / 16px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">11px</span>
+    <span style="font-size:11px;font-weight:500;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">500 / 16px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">10px</span>
+    <span style="font-size:10px;font-weight:550;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">550 / 14px</span>
+  </div>
+  <div class="type-row">
+    <span class="type-size">8px</span>
+    <span style="font-size:8px;font-weight:550;color:var(--text-heading)">The quick brown fox</span>
+    <span class="type-meta">550 / 12px</span>
+  </div>
+</div>
+
+<!-- Spacing -->
+
+<h2>Spacing Scale (base: 4px)</h2>
+<div>
+  
+  <div class="spacing-row">
+    <span class="spacing-label">1px</span>
+    <div class="spacing-bar" style="width:2px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">64px</span>
+    <div class="spacing-bar" style="width:128px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">80px</span>
+    <div class="spacing-bar" style="width:160px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">96px</span>
+    <div class="spacing-bar" style="width:192px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">120px</span>
+    <div class="spacing-bar" style="width:240px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">144px</span>
+    <div class="spacing-bar" style="width:288px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">160px</span>
+    <div class="spacing-bar" style="width:320px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">251px</span>
+    <div class="spacing-bar" style="width:500px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">263px</span>
+    <div class="spacing-bar" style="width:500px"></div>
+  </div>
+  <div class="spacing-row">
+    <span class="spacing-label">315px</span>
+    <div class="spacing-bar" style="width:500px"></div>
+  </div>
+</div>
+
+<!-- Shadows -->
+
+<h2>Box Shadows</h2>
+<div class="grid grid-3">
+  
+  <div class="shadow-card" style="box-shadow:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0.5px inset, rgba(0, 0, 0, 0.06) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.1) 0px 1px 1px -1px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px">
+    <span class="shadow-label">sm (inset)</span>
+  </div>
+  <div class="shadow-card" style="box-shadow:rgba(0, 0, 0, 0.07) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.07) 0px 149px 199px 0px, rgba(0, 0, 0, 0.05) 0px 62.249px 83.137px 0px, rgba(0, 0, 0, 0.04) 0px 33.281px 44.449px 0px, rgba(0, 0, 0, 0.04) 0px 18.657px 24.918px 0px, rgba(0, 0, 0, 0.03) 0px 9.909px 13.234px 0px, rgba(0, 0, 0, 0.02) 0px 4.123px 5.507px 0px">
+    <span class="shadow-label">sm</span>
+  </div>
+  <div class="shadow-card" style="box-shadow:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.811864 0.0000370353 0.0000162631 / 0.294118) 0px 0px 0px 0.5px, rgba(0, 0, 0, 0.06) 0px 2px 3px -2px, rgba(0, 0, 0, 0.1) 0px 3px 12px -4px, rgba(0, 0, 0, 0.05) 0px 4px 16px -8px">
+    <span class="shadow-label">sm</span>
+  </div>
+</div>
+
+<!-- Border Radii -->
+
+<h2>Border Radii</h2>
+<div style="display:flex;gap:16px;flex-wrap:wrap;align-items:end">
+  
+  <div style="text-align:center">
+    <div class="radius-item" style="border-radius:2px">2px</div>
+    <div style="font-size:11px;color:#666;margin-top:6px">xs</div>
+  </div>
+  <div style="text-align:center">
+    <div class="radius-item" style="border-radius:6px">6px</div>
+    <div style="font-size:11px;color:#666;margin-top:6px">md</div>
+  </div>
+  <div style="text-align:center">
+    <div class="radius-item" style="border-radius:10px">10px</div>
+    <div style="font-size:11px;color:#666;margin-top:6px">md</div>
+  </div>
+  <div style="text-align:center">
+    <div class="radius-item" style="border-radius:16px">16px</div>
+    <div style="font-size:11px;color:#666;margin-top:6px">lg</div>
+  </div>
+  <div style="text-align:center">
+    <div class="radius-item" style="border-radius:300px">300px</div>
+    <div style="font-size:11px;color:#666;margin-top:6px">full</div>
+  </div>
+</div>
+
+<!-- Accessibility -->
+
+<h2>Accessibility</h2>
+<div style="display:flex;align-items:center;gap:24px;margin-bottom:24px">
+  <div class="a11y-score good">100%</div>
+  <div>
+    <div style="color:#fff;font-weight:600">WCAG Contrast Score</div>
+    <div style="color:#666;font-size:14px">0 passing / 0 failing color pairs</div>
+  </div>
+</div>
+
+<h3>Color Pair Analysis</h3>
+
+
+
+<!-- Component Screenshots -->
+
+<h2>Component Screenshots</h2>
+<div class="grid grid-2">
+  
+  <div>
+    <h3>undefined</h3>
+    <img class="comp-screenshot" src="undefined" alt="undefined" />
+  </div>
+  <div>
+    <h3>undefined</h3>
+    <img class="comp-screenshot" src="screenshots/full-page.png" alt="undefined" />
+  </div>
+  <div>
+    <h3>undefined</h3>
+    <img class="comp-screenshot" src="undefined" alt="undefined" />
+  </div>
+</div>
+
+</div>
+<script>
+function toggleTheme() {
+  const html = document.documentElement;
+  const current = html.getAttribute('data-theme');
+  html.setAttribute('data-theme', current === 'light' ? 'dark' : 'light');
+}
+document.querySelectorAll('.swatch').forEach(el => {
+  el.addEventListener('click', () => {
+    const hex = el.querySelector('.swatch-hex');
+    if (!hex) return;
+    navigator.clipboard.writeText(hex.textContent).then(() => {
+      let tip = el.querySelector('.copied-tip');
+      if (!tip) { tip = document.createElement('div'); tip.className = 'copied-tip'; tip.textContent = 'Copied!'; el.appendChild(tip); }
+      tip.classList.add('show');
+      setTimeout(() => tip.classList.remove('show'), 1200);
+    });
+  });
+});
+</script>
+</body>
+</html>

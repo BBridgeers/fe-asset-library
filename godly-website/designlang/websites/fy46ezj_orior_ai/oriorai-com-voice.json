@@ -1,0 +1,34 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "start",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "start creating",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "One character. Endless content.",
+    "See them in motion.",
+    "One character. Endless content.",
+    "See them in motion.",
+    "Create anywhere.\nPost everywhere.",
+    "One character. Endless content.",
+    "See them in motion.",
+    "One character. Endless content.",
+    "See them in motion.",
+    "Create anywhere.\nPost everywhere."
+  ],
+  "stats": {
+    "buttons": 1,
+    "headings": 10
+  }
+}

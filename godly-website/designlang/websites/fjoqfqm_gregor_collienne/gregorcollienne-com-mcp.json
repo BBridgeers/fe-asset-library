@@ -1,0 +1,180 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#0c0c0c",
+        "rgb": {
+          "r": 12,
+          "g": 12,
+          "b": 12,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 5
+        },
+        "count": 1616,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 1614,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f5f3f0",
+        "rgb": {
+          "r": 245,
+          "g": 243,
+          "b": 240,
+          "a": 1
+        },
+        "hsl": {
+          "h": 36,
+          "s": 20,
+          "l": 95
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 624,
+        "y": 16,
+        "w": 32,
+        "h": 32
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "c-header"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 24,
+        "y": -31,
+        "w": 1232,
+        "h": 156.8125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 2,
+      "className": "c-element-navigation c-nav__navigation"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -1.59375,
+        "w": 1280,
+        "h": 14618.46875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 188,
+      "className": "c-body js-content"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -1.59375,
+        "w": 1280,
+        "h": 14618.46875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 188,
+      "className": "c-section"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 561.4375,
+        "y": 750,
+        "w": 157.125,
+        "h": 34
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 2,
+      "className": "c-footer js-dynamic-show"
+    }
+  ],
+  "componentClusters": [],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://gregorcollienne.com/wp-content/themes/fstheme/assets/css/main.css?ver=1.0.14",
+        "totalBytes": 64867,
+        "usedBytes": 10540,
+        "unusedBytes": 54327,
+        "unusedPercent": 84
+      }
+    ],
+    "totalBytes": 64867,
+    "usedBytes": 10540,
+    "unusedBytes": 54327,
+    "unusedPercent": 84,
+    "importantCount": 24,
+    "duplicates": 1041,
+    "vendorPrefixes": {
+      "webkit": 2,
+      "moz": 1,
+      "ms": 1,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        7,
+        3
+      ],
+      "average": [
+        0.01,
+        1.99,
+        0.36
+      ],
+      "count": 794
+    },
+    "issues": [
+      "24 !important rules",
+      "1041 duplicate declarations",
+      "84% unused CSS"
+    ]
+  }
+}

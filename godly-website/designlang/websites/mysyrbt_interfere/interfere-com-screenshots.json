@@ -1,0 +1,230 @@
+{
+  "components": [
+    {
+      "cluster": "button--secondary--md",
+      "variant": 0,
+      "path": "screenshots/button-secondary-md-0.png",
+      "bounds": {
+        "w": 65,
+        "h": 28
+      },
+      "kind": "button",
+      "variantHint": "secondary",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--secondary--md",
+      "variant": 1,
+      "path": "screenshots/button-secondary-md-1.png",
+      "bounds": {
+        "w": 109,
+        "h": 28
+      },
+      "kind": "button",
+      "variantHint": "secondary",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--md",
+      "variant": 0,
+      "path": "screenshots/button-outline-md-0.png",
+      "bounds": {
+        "w": 24,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--xl",
+      "variant": 0,
+      "path": "screenshots/button-outline-xl-0.png",
+      "bounds": {
+        "w": 28,
+        "h": 28
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "xl",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--xl",
+      "variant": 1,
+      "path": "screenshots/button-outline-xl-1.png",
+      "bounds": {
+        "w": 32,
+        "h": 32
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "xl",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--xl",
+      "variant": 2,
+      "path": "screenshots/button-outline-xl-2.png",
+      "bounds": {
+        "w": 32,
+        "h": 32
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "xl",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--lg",
+      "variant": 0,
+      "path": "screenshots/card-default-lg-0.png",
+      "bounds": {
+        "w": 327,
+        "h": 190
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--lg",
+      "variant": 1,
+      "path": "screenshots/card-default-lg-1.png",
+      "bounds": {
+        "w": 363,
+        "h": 190
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--md",
+      "variant": 0,
+      "path": "screenshots/card-default-md-0.png",
+      "bounds": {
+        "w": 138,
+        "h": 68
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--md",
+      "variant": 1,
+      "path": "screenshots/card-default-md-1.png",
+      "bounds": {
+        "w": 137,
+        "h": 66
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--md",
+      "variant": 2,
+      "path": "screenshots/card-default-md-2.png",
+      "bounds": {
+        "w": 137,
+        "h": 66
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "card--primary--lg",
+      "variant": 0,
+      "path": "screenshots/card-primary-lg-0.png",
+      "bounds": {
+        "w": 363,
+        "h": 190
+      },
+      "kind": "card",
+      "variantHint": "primary",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "card--outline--md",
+      "variant": 0,
+      "path": "screenshots/card-outline-md-0.png",
+      "bounds": {
+        "w": 1200,
+        "h": 492
+      },
+      "kind": "card",
+      "variantHint": "outline",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "card--default",
+      "variant": 0,
+      "path": "screenshots/card-default-0.png",
+      "bounds": {
+        "w": 1200,
+        "h": 640
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "card--default",
+      "variant": 1,
+      "path": "screenshots/card-default-1.png",
+      "bounds": {
+        "w": 1200,
+        "h": 640
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "card--default",
+      "variant": 2,
+      "path": "screenshots/card-default-2.png",
+      "bounds": {
+        "w": 1200,
+        "h": 640
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "card--outline--lg",
+      "variant": 0,
+      "path": "screenshots/card-outline-lg-0.png",
+      "bounds": {
+        "w": 1200,
+        "h": 328
+      },
+      "kind": "card",
+      "variantHint": "outline",
+      "sizeHint": "lg",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 17
+}

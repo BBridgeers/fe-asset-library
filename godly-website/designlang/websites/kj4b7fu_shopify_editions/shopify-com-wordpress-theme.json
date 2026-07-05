@@ -1,0 +1,203 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#f7f7ee",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#292919",
+          "name": "Secondary"
+        },
+        {
+          "slug": "accent",
+          "color": "#8051ff",
+          "name": "Accent"
+        },
+        {
+          "slug": "neutral-1",
+          "color": "#000000",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#dcdcd0",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#909083",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#ffffff",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#5c5c4e",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-000000",
+          "color": "#000000",
+          "name": "Background #000000"
+        },
+        {
+          "slug": "bg-ffffff",
+          "color": "#ffffff",
+          "name": "Background #ffffff"
+        },
+        {
+          "slug": "bg-f7f7ee",
+          "color": "#f7f7ee",
+          "name": "Background #f7f7ee"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "gradient-1",
+          "gradient": "linear-gradient(in oklab, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+          "name": "Gradient 1"
+        },
+        {
+          "slug": "gradient-2",
+          "gradient": "linear-gradient(in oklab, rgb(220, 220, 208) 0%, rgba(0, 0, 0, 0) 100%)",
+          "name": "Gradient 2"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "NeueMontreal",
+          "slug": "neuemontreal",
+          "name": "NeueMontreal"
+        },
+        {
+          "fontFamily": "HWCigars",
+          "slug": "hwcigars",
+          "name": "HWCigars"
+        },
+        {
+          "fontFamily": "Inter-Variable",
+          "slug": "inter-variable",
+          "name": "Inter-Variable"
+        },
+        {
+          "fontFamily": "PP Neue Montreal",
+          "slug": "pp-neue-montreal",
+          "name": "PP Neue Montreal"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "176.14px",
+          "slug": "size-176.14",
+          "name": "176.14px"
+        },
+        {
+          "size": "59.6141px",
+          "slug": "size-59.6141",
+          "name": "59.6141px"
+        },
+        {
+          "size": "40.9825px",
+          "slug": "size-40.9825",
+          "name": "40.9825px"
+        },
+        {
+          "size": "32px",
+          "slug": "size-32",
+          "name": "32px"
+        },
+        {
+          "size": "27.2456px",
+          "slug": "size-27.2456",
+          "name": "27.2456px"
+        },
+        {
+          "size": "24px",
+          "slug": "size-24",
+          "name": "24px"
+        },
+        {
+          "size": "20px",
+          "slug": "size-20",
+          "name": "20px"
+        },
+        {
+          "size": "18px",
+          "slug": "size-18",
+          "name": "18px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "0px",
+          "slug": "spacing-0",
+          "name": "0px"
+        },
+        {
+          "size": "30px",
+          "slug": "spacing-30",
+          "name": "30px"
+        },
+        {
+          "size": "39px",
+          "slug": "spacing-39",
+          "name": "39px"
+        },
+        {
+          "size": "50px",
+          "slug": "spacing-50",
+          "name": "50px"
+        },
+        {
+          "size": "60px",
+          "slug": "spacing-60",
+          "name": "60px"
+        },
+        {
+          "size": "80px",
+          "slug": "spacing-80",
+          "name": "80px"
+        },
+        {
+          "size": "88px",
+          "slug": "spacing-88",
+          "name": "88px"
+        },
+        {
+          "size": "100px",
+          "slug": "spacing-100",
+          "name": "100px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1680px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#000000",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "14px",
+      "lineHeight": "21px",
+      "fontFamily": "NeueMontreal"
+    },
+    "spacing": {}
+  }
+}

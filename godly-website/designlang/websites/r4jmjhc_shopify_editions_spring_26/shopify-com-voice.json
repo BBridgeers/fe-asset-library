@@ -1,0 +1,106 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "back",
+      "count": 10
+    },
+    {
+      "value": "search",
+      "count": 2
+    },
+    {
+      "value": "get",
+      "count": 2
+    },
+    {
+      "value": "add",
+      "count": 2
+    },
+    {
+      "value": "editions",
+      "count": 1
+    },
+    {
+      "value": "clear",
+      "count": 1
+    },
+    {
+      "value": "a",
+      "count": 1
+    },
+    {
+      "value": "custom",
+      "count": 1
+    },
+    {
+      "value": "split",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "back to navigation",
+      "count": 10
+    },
+    {
+      "value": "search",
+      "count": 2
+    },
+    {
+      "value": "editions",
+      "count": 1
+    },
+    {
+      "value": "clear",
+      "count": 1
+    },
+    {
+      "value": "a\ng\ne\nn\nt\ni\nc\ns\ni\nd\ne\nk\ni\nc\nk\no\nn\nl\ni\nn\ne\nr\ne\nt\na\ni\nl\nm\na\nr\nk\ne\nt\ni\nn\ng\no\np\ne\nr\na\nt\ni\no\nn\ns\ns\nh\no\np\n \na\np\np\np\na\ny\nm\ne\nn\nt\ns\nf\ni\nn\na\nn\nc\ne\nd\ne\nv\ne\nl\no\np\ne\nr",
+      "count": 1
+    },
+    {
+      "value": "get shopify inbox",
+      "count": 1
+    },
+    {
+      "value": "get the everywhere cap",
+      "count": 1
+    },
+    {
+      "value": "add product",
+      "count": 1
+    },
+    {
+      "value": "custom discount",
+      "count": 1
+    },
+    {
+      "value": "add customer",
+      "count": 1
+    },
+    {
+      "value": "split payment",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Shopify Editions\nSpring ’26",
+    "Shopify Editions\nSpring ’26",
+    "E\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne",
+    "Agentic",
+    "Your products optimized for AI",
+    "Product data structured for agents",
+    "Checkout on more surfaces",
+    "E\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne",
+    "Agentic",
+    "Your products optimized for AI"
+  ],
+  "stats": {
+    "buttons": 21,
+    "headings": 103
+  }
+}

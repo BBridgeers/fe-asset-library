@@ -1,0 +1,218 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://www.belenjones.com/",
+    "generatedAt": "2026-07-05T06:54:59.633Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#ffc09d",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "#fff200",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#a6aca1",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#e5e1e1",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#747272",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#f5f4f2",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#f5f4f2",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#dec4af",
+          "$type": "color"
+        },
+        "bg2": {
+          "$value": "#a6aca1",
+          "$type": "color"
+        },
+        "bg3": {
+          "$value": "#ffc09d",
+          "$type": "color"
+        },
+        "bg4": {
+          "$value": "#e5e1e1",
+          "$type": "color"
+        },
+        "bg5": {
+          "$value": "#d4c1e8",
+          "$type": "color"
+        },
+        "bg6": {
+          "$value": "#fff200",
+          "$type": "color"
+        },
+        "bg7": {
+          "$value": "#747272",
+          "$type": "color"
+        },
+        "bg8": {
+          "$value": "#97a8d9",
+          "$type": "color"
+        },
+        "bg9": {
+          "$value": "#e8b9c7",
+          "$type": "color"
+        },
+        "bg10": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "bg11": {
+          "$value": "#000000",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#ffffff",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "6px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "22px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "32px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "40px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "60px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "20px",
+        "$type": "dimension"
+      },
+      "r1": {
+        "$value": "999px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "sh0": {
+        "$value": "rgba(0, 0, 0, 0.18) 0px 4px 12px 0px",
+        "$type": "shadow"
+      },
+      "sh1": {
+        "$value": "rgba(0, 0, 0, 0.12) 0px 8px 48px 0px",
+        "$type": "shadow"
+      }
+    },
+    "fontFamily": {
+      "f0": {
+        "$value": "Times New Roman",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "Robotomono Regular",
+        "$type": "fontFamily"
+      },
+      "f2": {
+        "$value": "Monument Extended Ultrabold",
+        "$type": "fontFamily"
+      },
+      "f3": {
+        "$value": "Monument Extended Regular",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{primitive.color.brand.secondary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "Times New Roman",
+          "fontSize": "96px",
+          "fontWeight": "400",
+          "lineHeight": "81.6px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

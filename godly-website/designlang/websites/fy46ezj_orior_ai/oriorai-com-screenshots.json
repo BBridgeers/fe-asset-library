@@ -1,0 +1,22 @@
+{
+  "components": [
+    {
+      "cluster": "button--destructive--sm",
+      "variant": 0,
+      "path": "screenshots/button-destructive-sm-0.png",
+      "bounds": {
+        "w": 138,
+        "h": 40
+      },
+      "kind": "button",
+      "variantHint": "destructive",
+      "sizeHint": "sm",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 1
+}

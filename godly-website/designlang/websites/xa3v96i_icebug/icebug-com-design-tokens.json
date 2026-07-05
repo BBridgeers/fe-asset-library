@@ -1,0 +1,242 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://www.icebug.com/en-GB?ref=minimal.gallery",
+    "generatedAt": "2026-07-05T07:02:16.508Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#262626",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#262626",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#ececec",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#808080",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#444444",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#cecece",
+          "$type": "color"
+        },
+        "n800": {
+          "$value": "#f6f6f6",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "bg2": {
+          "$value": "#ececec",
+          "$type": "color"
+        },
+        "bg3": {
+          "$value": "#262626",
+          "$type": "color"
+        },
+        "bg4": {
+          "$value": "#3c4c3d",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#262626",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#444444",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#3c4c3d",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "1px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "10px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "14px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "19px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "24px",
+        "$type": "dimension"
+      },
+      "s5": {
+        "$value": "30px",
+        "$type": "dimension"
+      },
+      "s6": {
+        "$value": "36px",
+        "$type": "dimension"
+      },
+      "s7": {
+        "$value": "40px",
+        "$type": "dimension"
+      },
+      "s8": {
+        "$value": "43px",
+        "$type": "dimension"
+      },
+      "s9": {
+        "$value": "46px",
+        "$type": "dimension"
+      },
+      "s10": {
+        "$value": "56px",
+        "$type": "dimension"
+      },
+      "s11": {
+        "$value": "59px",
+        "$type": "dimension"
+      },
+      "s12": {
+        "$value": "71px",
+        "$type": "dimension"
+      },
+      "s13": {
+        "$value": "99px",
+        "$type": "dimension"
+      },
+      "s14": {
+        "$value": "180px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "5px",
+        "$type": "dimension"
+      },
+      "r1": {
+        "$value": "999px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "sh0": {
+        "$value": "rgba(0, 0, 0, 0.12) 0px 5px 20px 0px",
+        "$type": "shadow"
+      }
+    },
+    "fontFamily": {
+      "f0": {
+        "$value": "suisseIntlMono",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "suisseIntlMedium",
+        "$type": "fontFamily"
+      },
+      "f2": {
+        "$value": "Times New Roman",
+        "$type": "fontFamily"
+      },
+      "f3": {
+        "$value": "suisseIntlRegular",
+        "$type": "fontFamily"
+      },
+      "f4": {
+        "$value": "suisseIntlSemiBold",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "suisseIntlMono",
+          "fontSize": "88px",
+          "fontWeight": "400",
+          "lineHeight": "79.2px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

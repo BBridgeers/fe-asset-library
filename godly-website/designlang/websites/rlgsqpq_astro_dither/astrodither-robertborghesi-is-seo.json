@@ -1,0 +1,67 @@
+{
+  "openGraph": {
+    "title": "ASTRODITHER — Robert Borghesi LAB — [SIGNAL. LOST. BEAUTY. FOUND. DIGITAL. CHAOS.]",
+    "type": "website",
+    "image": "https://astrodither.robertborghesi.is/share.jpg",
+    "url": "https://astrodither.robertborghesi.is/"
+  },
+  "twitter": {
+    "creator": "@dghez_",
+    "image": "https://astrodither.robertborghesi.is/share.jpg",
+    "title": "ASTRODITHER — Robert Borghesi LAB — [SIGNAL. LOST. BEAUTY. FOUND. DIGITAL. CHAOS.]",
+    "description": "[SIGNAL. LOST. BEAUTY. FOUND. DIGITAL. CHAOS.] — AstroDither, an audio reactive Threejs /WebGPU experiment by Robert Borghesi on dithering and fluid simulation with TSL."
+  },
+  "description": "[SIGNAL. LOST. BEAUTY. FOUND. DIGITAL. CHAOS.] — AstroDither, an audio reactive Threejs /WebGPU experiment by Robert Borghesi on dithering and fluid simulation with TSL.",
+  "canonical": null,
+  "themeColor": "#080808",
+  "viewport": "width=device-width",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://astrodither.robertborghesi.is/favicon.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "icon",
+      "href": "https://astrodither.robertborghesi.is/favicon.ico",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://astrodither.robertborghesi.is/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://astrodither.robertborghesi.is/favicon.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "shortcut icon",
+      "href": "https://astrodither.robertborghesi.is/favicon.ico",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://astrodither.robertborghesi.is/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": ""
+    }
+  ],
+  "manifest": "https://astrodither.robertborghesi.is/site.webmanifest",
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

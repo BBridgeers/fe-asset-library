@@ -1,0 +1,128 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://aside.com/",
+  "generated": "2026-07-04T22:28:01.365Z",
+  "count": 6,
+  "gradients": [
+    {
+      "raw": "radial-gradient(48% 6% at 50% 88%, rgba(0, 0, 0, 0.28) 0%, rgba(0, 0, 0, 0.16) 42%, rgba(0, 0, 0, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "48% 6% at 50%",
+          "position": "88%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.28)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.16)",
+          "position": "42%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(56% 10% at 50% 92%, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.07) 48%, rgba(0, 0, 0, 0) 100%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "56% 10% at 50%",
+          "position": "92%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.14)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.07)",
+          "position": "48%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.94) 100%)",
+      "type": "linear",
+      "direction": "90deg",
+      "stops": [
+        {
+          "color": "rgba(255, 255, 255, 0)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.94)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(lab(98.26 0 0) 0%, lab(100 0 0) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "lab(98.26 0 0)",
+          "position": "0%"
+        },
+        {
+          "color": "lab(100 0 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "radial-gradient(rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.28) 28%, rgba(0, 0, 0, 0.1) 54%, rgba(0, 0, 0, 0) 76%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(0, 0, 0, 0.4)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.28)",
+          "position": "28%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.1)",
+          "position": "54%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "76%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(lab(100 0 0) 18%, lab(98.26 0 0) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "lab(100 0 0)",
+          "position": "18%"
+        },
+        {
+          "color": "lab(98.26 0 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

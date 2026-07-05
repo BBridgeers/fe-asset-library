@@ -1,0 +1,129 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "Gregor Collienne - Overview",
+    "description": "Photographer working mainly in portrait,lifestyle, and commercial photography, either for advertising agencies ordirect clients of any size.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 624,
+          "y": 16,
+          "w": 32,
+          "h": 32
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 24,
+          "y": -31,
+          "w": 1232,
+          "h": 156.8125
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "lede": "OVERVIEW\nWORK"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -1.59375,
+          "w": 1280,
+          "h": 14618.46875
+        },
+        "buttonCount": 0,
+        "cardCount": 188,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -1.59375,
+          "w": 1280,
+          "h": 14618.46875
+        },
+        "buttonCount": 0,
+        "cardCount": 188,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 561.4375,
+          "y": 750,
+          "w": 157.125,
+          "h": 34
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "lede": "GRID\nLIST"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 2,
+      "content": 2,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "content",
+      "content",
+      "nav",
+      "footer"
+    ]
+  }
+}

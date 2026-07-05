@@ -1,0 +1,43 @@
+{
+  "openGraph": {
+    "title": "Aave",
+    "description": "Aave is an Open Source Protocol to create Non-Custodial Liquidity Markets to earn interest on supplying and borrowing assets with a variable interest rate. The protocol is designed for easy integration into your products and services.",
+    "site_name": "aave.com",
+    "url": "https://aave.com/",
+    "type": "website",
+    "image": "https://aave.com/og/default.png"
+  },
+  "twitter": {
+    "domain": "https://aave.com",
+    "card": "summary_large_image",
+    "site": "https://aave.com",
+    "creator": "@aave",
+    "title": "Aave",
+    "description": "Aave is an Open Source Protocol to create Non-Custodial Liquidity Markets to earn interest on supplying and borrowing assets with a variable interest rate. The protocol is designed for easy integration into your products and services.",
+    "url": "https://aave.com/",
+    "image": "https://aave.com/og/default.png"
+  },
+  "description": "Aave is an Open Source Protocol to create Non-Custodial Liquidity Markets to earn interest on supplying and borrowing assets with a variable interest rate. The protocol is designed for easy integration into your products and services.",
+  "canonical": null,
+  "themeColor": "#FFFFFF",
+  "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://aave.com/favicon.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

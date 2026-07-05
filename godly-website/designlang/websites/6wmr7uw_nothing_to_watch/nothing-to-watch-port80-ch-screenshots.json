@@ -1,0 +1,48 @@
+{
+  "components": [
+    {
+      "cluster": "button--outline--medium",
+      "variant": 0,
+      "path": "screenshots/button-outline-medium-0.png",
+      "bounds": {
+        "w": 26,
+        "h": 26
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "medium",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--medium",
+      "variant": 1,
+      "path": "screenshots/button-outline-medium-1.png",
+      "bounds": {
+        "w": 26,
+        "h": 26
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "medium",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--medium",
+      "variant": 2,
+      "path": "screenshots/button-outline-medium-2.png",
+      "bounds": {
+        "w": 26,
+        "h": 26
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "medium",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 3
+}

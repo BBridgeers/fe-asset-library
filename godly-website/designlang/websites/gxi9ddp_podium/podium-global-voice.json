@@ -1,0 +1,114 @@
+{
+  "tone": "friendly",
+  "pronoun": "we-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "work",
+      "count": 1
+    },
+    {
+      "value": "about",
+      "count": 1
+    },
+    {
+      "value": "contact",
+      "count": 1
+    },
+    {
+      "value": "view",
+      "count": 1
+    },
+    {
+      "value": "deviate",
+      "count": 1
+    },
+    {
+      "value": "winters",
+      "count": 1
+    },
+    {
+      "value": "milimani",
+      "count": 1
+    },
+    {
+      "value": "not",
+      "count": 1
+    },
+    {
+      "value": "western",
+      "count": 1
+    },
+    {
+      "value": "life",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "work",
+      "count": 1
+    },
+    {
+      "value": "about",
+      "count": 1
+    },
+    {
+      "value": "contact",
+      "count": 1
+    },
+    {
+      "value": "view toggle icon",
+      "count": 1
+    },
+    {
+      "value": "deviate\n\n2025\n\npuma",
+      "count": 1
+    },
+    {
+      "value": "80 winters\n\n2025\n\nauclair",
+      "count": 1
+    },
+    {
+      "value": "milimani\n\n2025\n\nsalomon",
+      "count": 1
+    },
+    {
+      "value": "not quite gone\n\n2026\n\nle braquet cycling club",
+      "count": 1
+    },
+    {
+      "value": "western states\n\n2025\n\nsalomon",
+      "count": 1
+    },
+    {
+      "value": "life edition (le)\n\n2025\n\nciele",
+      "count": 1
+    },
+    {
+      "value": "summer nights\n\n2025\n\nciele",
+      "count": 1
+    },
+    {
+      "value": "jay du temple\n\n2026\n\njay du temple",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "DEVIATE",
+    "80 WINTERS",
+    "MILIMANI",
+    "NOT QUITE GONE",
+    "WESTERN STATES",
+    "DEVIATE",
+    "80 WINTERS",
+    "MILIMANI",
+    "NOT QUITE GONE",
+    "WESTERN STATES"
+  ],
+  "stats": {
+    "buttons": 12,
+    "headings": 15
+  }
+}

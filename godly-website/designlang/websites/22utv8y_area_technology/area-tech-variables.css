@@ -1,0 +1,77 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #8696a4;
+  --color-neutral-200: #ffffff;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-1: #000000;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #8696a4;
+
+  /* Typography — Scale */
+  --font-size-16: 16px;
+  --font-size-11: 11px;
+
+  /* Spacing */
+  --spacing-8: 8px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --tw-ring-offset-color: #fff;
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --color-white: #fff;
+  --tw-ring-shadow: 0 0 #0000;
+  --color-gray-800: oklch(27.8% .033 256.848);
+  --color-gray-600: oklch(44.6% .03 256.802);
+  --tw-border-style: solid;
+  --color-gray-100: oklch(96.7% .003 264.542);
+  --tw-ring-offset-width: 0px;
+  --color-black: #000;
+  --tw-inset-ring-shadow: 0 0 #0000;
+  --color-gray-300: oklch(87.2% .01 258.338);
+  --color-gray-500: oklch(55.1% .027 264.364);
+  --color-gray-900: oklch(21% .034 264.665);
+  /* — spacing — */
+  --spacing: .25rem;
+  --tw-space-y-reverse: 0;
+  /* — typography — */
+  --leading-relaxed: 1.625;
+  --font-sans: ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+  --text-sm--line-height: calc(1.25/.875);
+  --default-font-family: ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+  --font-weight-medium: 500;
+  --font-mono: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+  --tracking-wide: .025em;
+  --text-sm: .875rem;
+  --default-mono-font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+  /* — shadows — */
+  --tw-inset-shadow-alpha: 100%;
+  --tw-shadow-alpha: 100%;
+  --tw-drop-shadow-alpha: 100%;
+  --tw-shadow: 0 0 #0000;
+  --tw-inset-shadow: 0 0 #0000;
+  /* — radii — */
+  --radius-lg: .5rem;
+  /* — other — */
+  --default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+  --tw-translate-x: 0;
+  --tw-outline-style: solid;
+  --tw-translate-z: 0;
+  --default-transition-duration: .15s;
+  --container-xl: 36rem;
+  --tw-translate-y: 0;
+  --ease-out: cubic-bezier(0,0,.2,1);
+  --ease-in-out: cubic-bezier(.4,0,.2,1);
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

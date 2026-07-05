@@ -1,0 +1,11 @@
+Clone the design language of this legal page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #000000, #292919, #dcdcd0, #f7f7ee, #909083.
+Typography: [object Object], [object Object], [object Object], [object Object].
+Corner radius vocabulary: 2, 6, 12.
+Shadow vocabulary: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.13) 3px 6px 12px 0px.
+Use: Use plain Tailwind CSS without a component library.
+Page structure:
+- testimonials — heading: "The Renaissance Edition"
+- feature-grid — heading: "The Renaissance Edition"
+- logo-wall — heading: "Checkout"

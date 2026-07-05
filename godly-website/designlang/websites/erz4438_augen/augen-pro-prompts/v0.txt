@@ -1,0 +1,20 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #0f1012
+  #f2f2f4
+  #0071e3
+  #000000
+  #5e5e5e
+  #ffffff
+  #787878
+  #1d1e20
+FONTS: [object Object]
+SPACING: 1, 20, 25, 34, 42, 57, 60, 65
+RADIUS: 2, 10, 26, 50, 54, 63
+SHADOWS: (none)
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Title Case · CTA verbs: [object Object], [object Object], [object Object]
+SECTIONS (in order):
+- hero — heading: "Beyond Humanware."
+- footer
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

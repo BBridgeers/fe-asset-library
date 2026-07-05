@@ -1,0 +1,93 @@
+{
+  "openGraph": {
+    "title": "Orior AI — Create Photorealistic UGC Characters & Post Everywhere",
+    "description": "Generate photorealistic AI characters with precise pose control. Create images, videos with lip-sync, and auto-post to Instagram, X, TikTok, Threads, YouTube & Snapchat. Start free.",
+    "url": "https://www.oriorai.com",
+    "site_name": "Orior AI",
+    "locale": "en_US",
+    "image:alt": "Orior AI — The New Era of Influencing.",
+    "image:type": "image/png",
+    "image": "https://www.oriorai.com/opengraph-image?8f43f329fe0512ab",
+    "image:width": "1200",
+    "image:height": "630",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Orior AI — Create Photorealistic UGC Characters & Post Everywhere",
+    "description": "Generate photorealistic AI characters with precise pose control. Create images, videos with lip-sync, and auto-post to Instagram, X, TikTok, Threads, YouTube & Snapchat. Start free.",
+    "image:alt": "Orior AI — The New Era of Influencing.",
+    "image:type": "image/png",
+    "image": "https://www.oriorai.com/opengraph-image?8f43f329fe0512ab",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "description": "Generate photorealistic AI characters with precise pose control. Create images, videos with lip-sync, and auto-post to Instagram, X, TikTok, Threads, YouTube & Snapchat. Used by 10,000+ creators. Start free.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "shortcut icon",
+      "href": "https://www.oriorai.com/favicon.ico",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.oriorai.com/favicon.ico?favicon.f2395f4f.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.oriorai.com/favicon.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.oriorai.com/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.oriorai.com/favicon.png",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Orior AI",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Orior AI\",\"url\":\"https://www.oriorai.com\",\"logo\":\"https://www.oriorai.com/favicon.png\",\"description\":\"AI-powered platform to create photorealistic UGC characters with precise pose control, video generation with lip-sync, and one-click social media posting.\",\"foundingDate\":\"2025\",\"sameAs\":[]}"
+    },
+    {
+      "type": "WebSite",
+      "name": "Orior AI",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Orior AI\",\"url\":\"https://www.oriorai.com\",\"description\":\"Generate photorealistic AI characters with precise pose control. Create images, videos with lip-sync, and auto-post to Instagram, X, TikTok, Threads, YouTube & Snapchat.\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Orior AI\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://www.oriorai.co"
+    },
+    {
+      "type": "SoftwareApplication",
+      "name": "Orior AI",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"Orior AI\",\"applicationCategory\":\"MultimediaApplication\",\"operatingSystem\":\"Web\",\"url\":\"https://www.oriorai.com\",\"description\":\"AI UGC character generator with pose control, video generation, lip-sync, and social media auto-posting.\",\"offers\":[{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"EUR\",\"name\":\"Free\",\"description\":\"3 cred"
+    },
+    {
+      "type": "FAQPage",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is Orior AI?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Orior AI is a UGC character generator that allows you to create photorealistic AI-generated characters with precise control over poses, expressions, and details using text prompts or reference images.\"}},{\"@type\":\"Question\",\"name\":\"How accurate "
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

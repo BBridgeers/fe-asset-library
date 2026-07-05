@@ -1,0 +1,338 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Displace Agency - Web experiences that move, Madrid & Miami",
+    "description": "Websites that move. Displace is a web engineering studio in Madrid and Miami building fast, custom sites and platforms in Next.js and TypeScript.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Displace OS, the Displace Agency portfolio as an operating system",
+        "bounds": {
+          "x": -1,
+          "y": -1,
+          "w": 1,
+          "h": 1
+        },
+        "buttonCount": 0,
+        "cardCount": 121,
+        "slots": {
+          "heading": "Displace OS, the Displace Agency portfolio as an operating system",
+          "subheadings": [
+            "Selected work",
+            "About Displace",
+            "About Displace",
+            "How we work"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Selected work",
+        "bounds": {
+          "x": -7700,
+          "y": -2187,
+          "w": 1,
+          "h": 432
+        },
+        "buttonCount": 0,
+        "cardCount": 17,
+        "slots": {
+          "heading": "Selected work"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "role": "steps",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "About Displace",
+        "bounds": {
+          "x": -7700,
+          "y": -1755,
+          "w": 1,
+          "h": 1152
+        },
+        "buttonCount": 0,
+        "cardCount": 5,
+        "slots": {
+          "heading": "About Displace",
+          "subheadings": [
+            "About Displace",
+            "How we work",
+            "Services",
+            "Questions we always get"
+          ],
+          "lede": "About Displace\nAbout Displace"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Live client sites",
+        "bounds": {
+          "x": -7700,
+          "y": -603,
+          "w": 1,
+          "h": 384
+        },
+        "buttonCount": 0,
+        "cardCount": 15,
+        "slots": {
+          "heading": "Live client sites"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "Journal",
+        "bounds": {
+          "x": -7700,
+          "y": -219,
+          "w": 1,
+          "h": 192
+        },
+        "buttonCount": 0,
+        "cardCount": 7,
+        "slots": {
+          "heading": "Journal"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Open source apps we built",
+        "bounds": {
+          "x": -7700,
+          "y": -27,
+          "w": 1,
+          "h": 1416
+        },
+        "buttonCount": 0,
+        "cardCount": 54,
+        "slots": {
+          "heading": "Open source apps we built",
+          "subheadings": [
+            "Interactive demos",
+            "Log"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Contact",
+        "bounds": {
+          "x": -7700,
+          "y": 1389,
+          "w": 1,
+          "h": 48
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Contact"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Displace Agency",
+        "bounds": {
+          "x": -7700,
+          "y": 1437,
+          "w": 1,
+          "h": 216
+        },
+        "buttonCount": 0,
+        "cardCount": 8,
+        "slots": {
+          "heading": "Displace Agency"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Apps",
+        "bounds": {
+          "x": -7700,
+          "y": 1653,
+          "w": 1,
+          "h": 384
+        },
+        "buttonCount": 0,
+        "cardCount": 15,
+        "slots": {
+          "heading": "Apps"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 28
+        },
+        "buttonCount": 10,
+        "cardCount": 19,
+        "slots": {
+          "ctaCount": 10,
+          "lede": "App Store\nFile\nEdit\nWindow\nHelp\n9.0k/m\nSun Jul 5  7:09 AM"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "aside",
+        "role": "sidebar",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 90,
+          "y": 72,
+          "w": 208,
+          "h": 604
+        },
+        "buttonCount": 4,
+        "cardCount": 6,
+        "slots": {
+          "ctaCount": 4,
+          "lede": "Discover\nDemos\nCategories\nLog\nDisplace Agency\nMadrid + Miami"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 90,
+          "y": 116,
+          "w": 207,
+          "h": 148
+        },
+        "buttonCount": 4,
+        "cardCount": 4,
+        "slots": {
+          "ctaCount": 4,
+          "lede": "Discover\nDemos\nCategories\nLog"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 728,
+          "w": 1280,
+          "h": 66
+        },
+        "buttonCount": 12,
+        "cardCount": 1,
+        "slots": {
+          "ctaCount": 12,
+          "lede": "Finder\nSafari\nApp Store\nNotes\nMail\nAssistant\nCalendar\nPhotos\nMusic\nSystem Settings\nTerminal\nTrash"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "content": 4,
+      "steps": 1,
+      "comparison": 1,
+      "pricing": 1,
+      "nav": 5,
+      "sidebar": 1
+    },
+    "readingOrder": [
+      "content",
+      "steps",
+      "content",
+      "comparison",
+      "pricing",
+      "content",
+      "nav",
+      "sidebar",
+      "nav",
+      "nav",
+      "content",
+      "nav",
+      "nav"
+    ]
+  }
+}

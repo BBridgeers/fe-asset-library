@@ -1,0 +1,28 @@
+Build a legal page with this exact visual language.
+COLORS:
+  #000000
+  #292919
+  #dcdcd0
+  #f7f7ee
+  #909083
+  #ffffff
+  #5c5c4e
+  #303030
+  #5433eb
+  #434343
+  #c9c9c9
+  #8051ff
+  #6a7282
+  #9a9a92
+FONTS: [object Object], [object Object], [object Object], [object Object]
+SPACING: 0, 30, 39, 50, 60, 80, 88, 100
+RADIUS: 2, 6, 12
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px | rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.13) 3px 6px 12px 0px
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+LIBRARY: Use plain Tailwind CSS without a component library.
+SECTIONS (in order):
+- testimonials — heading: "The Renaissance Edition"
+- feature-grid — heading: "The Renaissance Edition"
+- logo-wall — heading: "Checkout"
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

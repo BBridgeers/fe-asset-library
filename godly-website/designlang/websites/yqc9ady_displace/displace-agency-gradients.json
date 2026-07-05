@@ -1,0 +1,144 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://displace.agency/",
+  "generated": "2026-07-05T07:15:18.616Z",
+  "count": 7,
+  "gradients": [
+    {
+      "raw": "radial-gradient(1440px 960px at 110% -10%, rgba(243, 53, 12, 0.45), rgba(0, 0, 0, 0) 60%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "1440px 960px at 1",
+          "position": "10%"
+        },
+        {
+          "color": "rgba(243, 53, 12, 0.45)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "60%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(1120px 800px at -10% 40%, rgba(86, 38, 118, 0.42), rgba(0, 0, 0, 0) 55%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "1120px 800px at -10%",
+          "position": "40%"
+        },
+        {
+          "color": "rgba(86, 38, 118, 0.42)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "55%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(960px 800px at 50% 125%, rgba(28, 56, 114, 0.4), rgba(0, 0, 0, 0) 65%)",
+      "type": "radial",
+      "direction": null,
+      "stops": [
+        {
+          "color": "960px 800px at 50%",
+          "position": "125%"
+        },
+        {
+          "color": "rgba(28, 56, 114, 0.4)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "65%"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(160deg, rgb(18, 18, 20) 0%, rgb(27, 25, 31) 100%)",
+      "type": "linear",
+      "direction": "160deg",
+      "stops": [
+        {
+          "color": "rgb(18, 18, 20)",
+          "position": "0%"
+        },
+        {
+          "color": "rgb(27, 25, 31)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "conic-gradient(rgb(243, 53, 12), rgb(255, 217, 168), rgb(123, 44, 191), rgb(243, 53, 12))",
+      "type": "conic",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(243, 53, 12)",
+          "position": null
+        },
+        {
+          "color": "rgb(255, 217, 168)",
+          "position": null
+        },
+        {
+          "color": "rgb(123, 44, 191)",
+          "position": null
+        },
+        {
+          "color": "rgb(243, 53, 12)",
+          "position": null
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(circle at 34% 28%, rgb(255, 217, 168), rgb(243, 53, 12) 52%, rgb(123, 44, 191))",
+      "type": "radial",
+      "direction": "circle at 34% 28%",
+      "stops": [
+        {
+          "color": "rgb(255, 217, 168)",
+          "position": null
+        },
+        {
+          "color": "rgb(243, 53, 12)",
+          "position": "52%"
+        },
+        {
+          "color": "rgb(123, 44, 191)",
+          "position": null
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "radial-gradient(circle at 32% 24%, rgba(255, 255, 255, 0.5), rgba(0, 0, 0, 0) 42%)",
+      "type": "radial",
+      "direction": "circle at 32% 24%",
+      "stops": [
+        {
+          "color": "rgba(255, 255, 255, 0.5)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "42%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

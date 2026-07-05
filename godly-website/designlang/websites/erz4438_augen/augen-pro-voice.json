@@ -1,0 +1,50 @@
+{
+  "tone": "friendly",
+  "pronoun": "we-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "wearable",
+      "count": 1
+    },
+    {
+      "value": "neural",
+      "count": 1
+    },
+    {
+      "value": "search",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "wearable",
+      "count": 1
+    },
+    {
+      "value": "neural",
+      "count": 1
+    },
+    {
+      "value": "search",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Beyond Humanware.",
+    "At Augen Pro\nWe make humans better",
+    "Invisible Approach",
+    "Our Progress",
+    "The new Method",
+    "At Augen Pro\nWe make humans better",
+    "Invisible Approach",
+    "Our Progress",
+    "The new Method",
+    "Where the future is wearable"
+  ],
+  "stats": {
+    "buttons": 3,
+    "headings": 13
+  }
+}

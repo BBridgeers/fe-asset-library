@@ -1,0 +1,19 @@
+Clone the design language of this legal page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: Title Case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #262626, #ffffff, #ececec, #808080, #444444.
+Typography: [object Object], [object Object], [object Object], [object Object].
+Corner radius vocabulary: 5, 999.
+Shadow vocabulary: rgba(0, 0, 0, 0.12) 0px 5px 20px 0px.
+Page structure:
+- faq — heading: "This website uses cookies"
+- hero — heading: "One Shoe for Every Summer Plan"
+- hero — heading: "One Shoe for Every Summer Plan"
+- gallery — heading: "SPRING NEWS"
+- gallery
+- hero — heading: "Run with a great traction"
+- gallery — heading: "TRAIL RUNNING SHOES"
+- pricing — heading: "ROVER 2 MID RB9X GTX"
+- gallery — heading: "HIKING SHOES"
+- testimonials — heading: "WE’RE IN IT FOR THE LONG RUN. AND SO IS OUR GEAR."
+- footer — heading: "INFO"
+- cta

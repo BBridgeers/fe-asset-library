@@ -1,0 +1,563 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 400,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#666666",
+        "rgb": {
+          "r": 102,
+          "g": 102,
+          "b": 102,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 40
+        },
+        "count": 174,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 55,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#707070",
+        "rgb": {
+          "r": 112,
+          "g": 112,
+          "b": 112,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 44
+        },
+        "count": 39,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#362e3d",
+        "rgb": {
+          "r": 54,
+          "g": 46,
+          "b": 61,
+          "a": 1
+        },
+        "hsl": {
+          "h": 272,
+          "s": 14,
+          "l": 21
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#222222",
+        "rgb": {
+          "r": 34,
+          "g": 34,
+          "b": 34,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 13
+        },
+        "count": 1,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#5b5b5b",
+        "rgb": {
+          "r": 91,
+          "g": 91,
+          "b": 91,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 36
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 3,
+      "cardCount": 2,
+      "className": "nav_wrapper hide"
+    },
+    {
+      "role": "nav",
+      "tag": "div",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 3,
+      "cardCount": 2,
+      "className": "navbar w-nav"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 1,
+      "className": "nav_menu-items w-nav-menu"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 7501.671875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "main-wrapper"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 720
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-hero"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 720,
+        "w": 1280,
+        "h": 1378.796875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2098.796875,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2270.390625,
+        "w": 1280,
+        "h": 522.3125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage-extra"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2792.703125,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2964.296875,
+        "w": 1280,
+        "h": 582.390625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage-extra"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3546.6875,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3718.28125,
+        "w": 1280,
+        "h": 730.609375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage-extra"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4448.890625,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4620.484375,
+        "w": 1280,
+        "h": 237.359375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage-extra sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4857.84375,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5029.4375,
+        "w": 1280,
+        "h": 286.234375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage-extra sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5315.671875,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5487.265625,
+        "w": 1280,
+        "h": 339.78125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage-extra sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5827.046875,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5998.640625,
+        "w": 1280,
+        "h": 449.4375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage-extra sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6448.078125,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6619.671875,
+        "w": 1280,
+        "h": 588.40625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_hp-storage-extra sku-addon"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 7208.078125,
+        "w": 1280,
+        "h": 171.59375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section_cart sku-addon"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 7501.671875,
+        "w": 1280,
+        "h": 134
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 2,
+      "className": "section_footer"
+    }
+  ],
+  "componentClusters": [],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://cdn.prod.website-files.com/67b34e4928a0b575614410f4/css/siloweb.webflow.shared.309fd5a5e.css",
+        "totalBytes": 100497,
+        "usedBytes": 9969,
+        "unusedBytes": 90528,
+        "unusedPercent": 90
+      },
+      {
+        "url": "https://www.silosilosilo.com/",
+        "totalBytes": 93,
+        "usedBytes": 0,
+        "unusedBytes": 93,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.silosilosilo.com/",
+        "totalBytes": 3570,
+        "usedBytes": 2488,
+        "unusedBytes": 1082,
+        "unusedPercent": 30
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css",
+        "totalBytes": 18451,
+        "usedBytes": 71,
+        "unusedBytes": 18380,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.silosilosilo.com/",
+        "totalBytes": 5175,
+        "usedBytes": 509,
+        "unusedBytes": 4666,
+        "unusedPercent": 90
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/lenis@1.2.3/dist/lenis.css",
+        "totalBytes": 191,
+        "usedBytes": 39,
+        "unusedBytes": 152,
+        "unusedPercent": 80
+      }
+    ],
+    "totalBytes": 127977,
+    "usedBytes": 13076,
+    "unusedBytes": 114901,
+    "unusedPercent": 90,
+    "importantCount": 97,
+    "duplicates": 2098,
+    "vendorPrefixes": {
+      "webkit": 47,
+      "moz": 6,
+      "ms": 3,
+      "o": 0
+    },
+    "keyframes": [
+      {
+        "name": "spin",
+        "steps": 2
+      }
+    ],
+    "specificity": {
+      "max": [
+        1,
+        6,
+        24
+      ],
+      "average": [
+        0,
+        1.39,
+        0.25
+      ],
+      "count": 1590
+    },
+    "issues": [
+      "97 !important rules",
+      "2098 duplicate declarations",
+      "90% unused CSS"
+    ]
+  }
+}

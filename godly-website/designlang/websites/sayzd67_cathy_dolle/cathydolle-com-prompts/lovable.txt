@@ -1,0 +1,9 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: Title Case
+Primary palette: #e5e7eb, #000000, #171717, #ffffff.
+Typography: [object Object].
+Corner radius vocabulary: (none).
+Shadow vocabulary: (none).
+Use: Use plain Tailwind CSS without a component library.
+Page structure:
+- footer

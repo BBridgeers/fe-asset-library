@@ -1,0 +1,64 @@
+{
+  "openGraph": {
+    "title": "Advertising",
+    "url": "https://business.x.com/en/advertising",
+    "site_name": "X Business",
+    "locale": "en_US",
+    "image": "https://cdn.sanity.io/images/kjy2lb0k/production/6fc8749bcfe7cf25e27b77d9999cafb68eceeba2-1200x630.png?w=1200&h=630",
+    "image:width": "1200",
+    "image:height": "630",
+    "locale:alternate": "ja_JP",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Advertising",
+    "image": "https://cdn.sanity.io/images/kjy2lb0k/production/6fc8749bcfe7cf25e27b77d9999cafb68eceeba2-1200x630.png?w=1200&h=630",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "description": null,
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://business.x.com/favicon.ico?favicon.2ys98vgwt4gn1.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "WebSite",
+      "name": "X Business",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"X Business\",\"url\":\"https://business.x.com\",\"description\":\"Reach high-intent audiences, participate in real-time conversations, and drive measurable business results with X Ads.\"}"
+    },
+    {
+      "type": "Organization",
+      "name": "X Business",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"X Business\",\"url\":\"https://business.x.com\",\"description\":\"Reach high-intent audiences, participate in real-time conversations, and drive measurable business results with X Ads.\"}"
+    },
+    {
+      "type": "WebPage",
+      "name": "Advertising",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Advertising\",\"url\":\"https://business.x.com/en/advertising\",\"image\":\"https://cdn.sanity.io/images/kjy2lb0k/production/6fc8749bcfe7cf25e27b77d9999cafb68eceeba2-1200x630.png?w=1200&h=630\",\"dateModified\":\"2026-07-03T01:18:37Z\"}"
+    },
+    {
+      "type": "BreadcrumbList",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://business.x.com/en\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Advertising\",\"item\":\"https://business.x.com/en/advertising\"}]}"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": false,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

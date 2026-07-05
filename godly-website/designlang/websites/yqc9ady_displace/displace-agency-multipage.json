@@ -1,0 +1,31 @@
+{
+  "targets": [
+    {
+      "type": "about",
+      "url": "https://displace.agency/notes",
+      "anchor": "About"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://displace.agency/notes",
+      "type": "about",
+      "intent": {
+        "type": "unknown",
+        "confidence": 0,
+        "path": "/notes",
+        "title": "About · Displace OS",
+        "description": "",
+        "signals": [],
+        "alternates": [],
+        "needsSmart": true
+      },
+      "error": null
+    }
+  ],
+  "consistency": {
+    "pairwise": [],
+    "drift": {},
+    "shared": {}
+  }
+}

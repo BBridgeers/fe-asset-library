@@ -1,0 +1,97 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#f7f8f9",
+        "rgb": {
+          "r": 247,
+          "g": 248,
+          "b": 249,
+          "a": 1
+        },
+        "hsl": {
+          "h": 210,
+          "s": 14,
+          "l": 97
+        },
+        "count": 179,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#080808",
+        "rgb": {
+          "r": 8,
+          "g": 8,
+          "b": 8,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 3
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [],
+  "componentClusters": [],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&display=swap",
+        "totalBytes": 1747,
+        "usedBytes": 0,
+        "unusedBytes": 1747,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://astrodither.robertborghesi.is/_astro/index.pdvcenzl.css",
+        "totalBytes": 25142,
+        "usedBytes": 20790,
+        "unusedBytes": 4352,
+        "unusedPercent": 17
+      }
+    ],
+    "totalBytes": 26889,
+    "usedBytes": 20790,
+    "unusedBytes": 6099,
+    "unusedPercent": 23,
+    "importantCount": 2,
+    "duplicates": 419,
+    "vendorPrefixes": {
+      "webkit": 57,
+      "moz": 6,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        0,
+        4,
+        6
+      ],
+      "average": [
+        0,
+        0.81,
+        0.36
+      ],
+      "count": 343
+    },
+    "issues": [
+      "2 !important rules",
+      "419 duplicate declarations"
+    ]
+  }
+}

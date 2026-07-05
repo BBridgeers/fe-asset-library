@@ -1,0 +1,12 @@
+{
+  "cms": [
+    "shopify",
+    "wordpress"
+  ],
+  "analytics": [],
+  "experimentation": [],
+  "signals": {
+    "scriptCount": 13,
+    "metaCount": 15
+  }
+}

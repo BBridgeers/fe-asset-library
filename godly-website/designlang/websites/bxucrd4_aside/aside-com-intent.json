@@ -1,0 +1,241 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Aside | The browser built to do real work for you",
+    "description": "A browser that gets complex work done across your websites, accounts, and history.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "The most intelligent AI assistant,\nbut it’s a browser.",
+        "bounds": {
+          "x": 0,
+          "y": -3007,
+          "w": 1280,
+          "h": 6632
+        },
+        "buttonCount": 17,
+        "cardCount": 111,
+        "slots": {
+          "heading": "The most intelligent AI assistant,\nbut it’s a browser.",
+          "subheadings": [
+            "Anything you do in a browser,\nAside can do for you.",
+            "The SOTA browser agent.",
+            "Memory that knows what you’re working on.",
+            "Password that works with AI."
+          ],
+          "ctaCount": 17
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 16,
+          "y": -2991,
+          "w": 1248,
+          "h": 56
+        },
+        "buttonCount": 5,
+        "cardCount": 7,
+        "slots": {
+          "ctaCount": 5,
+          "lede": "Features\nUse cases\nResources\nPricing\nDownload"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "header",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "The most intelligent AI assistant,\nbut it’s a browser.",
+        "bounds": {
+          "x": 16,
+          "y": -2935,
+          "w": 1248,
+          "h": 345
+        },
+        "buttonCount": 1,
+        "cardCount": 2,
+        "slots": {
+          "heading": "The most intelligent AI assistant,\nbut it’s a browser.",
+          "ctaCount": 1,
+          "lede": "Backed by Y Combinator\nThe most intelligent AI assistant,\nbut it’s a browser.\nDownload"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 57
+        },
+        "buttonCount": 5,
+        "cardCount": 9,
+        "slots": {
+          "ctaCount": 5,
+          "lede": "Features\nUse cases\nResources\nPricing\nDownload"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Anything you do in a browser,\nAside can do for you.",
+        "bounds": {
+          "x": 0,
+          "y": -1559,
+          "w": 1280,
+          "h": 2793
+        },
+        "buttonCount": 3,
+        "cardCount": 26,
+        "slots": {
+          "heading": "Anything you do in a browser,\nAside can do for you.",
+          "subheadings": [
+            "The SOTA browser agent.",
+            "Memory that knows what you’re working on."
+          ],
+          "ctaCount": 3,
+          "lede": "Unlimited capability"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "features",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Password that works with AI.",
+        "bounds": {
+          "x": 0,
+          "y": 1234,
+          "w": 1280,
+          "h": 1406
+        },
+        "buttonCount": 1,
+        "cardCount": 5,
+        "slots": {
+          "heading": "Password that works with AI.",
+          "subheadings": [
+            "Aside Password Manager\nThe first password manager built for agents."
+          ],
+          "ctaCount": 1,
+          "lede": "Password Manager"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 4189,
+          "w": 1280,
+          "h": 505
+        },
+        "buttonCount": 0,
+        "cardCount": 27,
+        "slots": {
+          "lede": "Features"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 4694,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      }
+    ],
+    "counts": {
+      "feature-grid": 1,
+      "nav": 2,
+      "hero": 1,
+      "content": 2,
+      "features": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "feature-grid",
+      "nav",
+      "hero",
+      "content",
+      "nav",
+      "features",
+      "footer",
+      "content"
+    ]
+  }
+}

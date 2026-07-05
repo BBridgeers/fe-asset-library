@@ -1,0 +1,42 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "product",
+      "count": 1
+    },
+    {
+      "value": "subscribed",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "product",
+      "count": 1
+    },
+    {
+      "value": "subscribed",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Ship software that \nnever breaks",
+    "Interfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.",
+    "Broken password reset link",
+    "Interfere finds01issues in your app, understands02what's happening, and owns resolution03from first signal to production.",
+    "Interfere finds\n01issues in your app, understands\n02what's happening, and owns resolution\n03from first signal to production.",
+    "Ship software that \nnever breaks",
+    "Interfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.",
+    "Broken password reset link",
+    "Interfere finds01issues in your app, understands02what's happening, and owns resolution03from first signal to production.",
+    "Interfere finds\n01issues in your app, understands\n02what's happening, and owns resolution\n03from first signal to production."
+  ],
+  "stats": {
+    "buttons": 2,
+    "headings": 20
+  }
+}

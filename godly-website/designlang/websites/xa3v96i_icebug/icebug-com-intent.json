@@ -1,0 +1,582 @@
+{
+  "pageIntent": {
+    "type": "legal",
+    "confidence": 0.26,
+    "path": "/en-GB",
+    "title": "Icebug Webshop – Largest selection of Icebug shoes | Webshop",
+    "description": "Explore Icebug's innovative outdoor shoes designed for all terrains. Discover unmatched traction and durability for hiking, running, and more. Shop now!",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+footer"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      },
+      {
+        "type": "landing",
+        "score": 0.3
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "role": "faq",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "This website uses cookies",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 13,
+        "cardCount": 10,
+        "slots": {
+          "heading": "This website uses cookies",
+          "subheadings": [
+            "Strictly necessary",
+            "Marketing",
+            "Unclassified",
+            "Cookie Policy"
+          ],
+          "ctaCount": 13
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 680,
+          "y": 620,
+          "w": 600,
+          "h": 180
+        },
+        "buttonCount": 4,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 4,
+          "lede": "STRICTLY NECESSARY\nACCEPT ALL"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 2,
+        "tag": "div",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 3,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Settings\n                           Accept all"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 52
+        },
+        "buttonCount": 8,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 8,
+          "lede": "WOMEN\nMEN\nIMPACT\nSHOE FINDER\nSEARCH\nLOGIN\nCART 0"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 52
+        },
+        "buttonCount": 8,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 8,
+          "lede": "WOMEN\nMEN\nIMPACT\nSHOE FINDER\nSEARCH\nLOGIN\nCART 0"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "One Shoe for Every Summer Plan",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 7357.375
+        },
+        "buttonCount": 10,
+        "cardCount": 107,
+        "slots": {
+          "heading": "One Shoe for Every Summer Plan",
+          "subheadings": [
+            "SPRING NEWS",
+            "Run with a great traction",
+            "TRAIL RUNNING SHOES",
+            "SHOE FINDER"
+          ],
+          "ctaCount": 10,
+          "lede": "ELI RB9X"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "One Shoe for Every Summer Plan",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "One Shoe for Every Summer Plan",
+          "ctaCount": 1,
+          "lede": "ELI RB9X"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "One Shoe for Every Summer Plan",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "One Shoe for Every Summer Plan",
+          "ctaCount": 1,
+          "lede": "ELI RB9X"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "gallery",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "SPRING NEWS",
+        "bounds": {
+          "x": 0,
+          "y": 980,
+          "w": 1280,
+          "h": 376.78125
+        },
+        "buttonCount": 2,
+        "cardCount": 36,
+        "slots": {
+          "heading": "SPRING NEWS",
+          "ctaCount": 2,
+          "lede": "SPRING NEWS\nSHOP ALL\nPrev\nNext"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 1536.78125,
+          "w": 1280,
+          "h": 322.75
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "Superior traction. Built to last. Business as a force for good."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "gallery",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 2039.53125,
+          "w": 1280,
+          "h": 254.78125
+        },
+        "buttonCount": 2,
+        "cardCount": 9,
+        "slots": {
+          "ctaCount": 2,
+          "lede": "EXPLORE BY CATEGORY\nSHOP ALL\nPrev\nNext\nNew Arrivals\nWalking Shoes\nSneakers\nTrail Running Shoes\nHiking Shoes\nWaterproof Shoes\nOutlet"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Run with a great traction",
+        "bounds": {
+          "x": 0,
+          "y": 2474.3125,
+          "w": 1280,
+          "h": 640
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Run with a great traction",
+          "ctaCount": 1,
+          "lede": "TRAIL RUNNING SHOES"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "gallery",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "TRAIL RUNNING SHOES",
+        "bounds": {
+          "x": 0,
+          "y": 3294.3125,
+          "w": 1280,
+          "h": 394.78125
+        },
+        "buttonCount": 2,
+        "cardCount": 36,
+        "slots": {
+          "heading": "TRAIL RUNNING SHOES",
+          "ctaCount": 2,
+          "lede": "TRAIL RUNNING SHOES\nSHOP ALL\nPrev\nNext\nNew"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "SHOE FINDER",
+        "bounds": {
+          "x": 0,
+          "y": 3869.09375,
+          "w": 1280,
+          "h": 558.75
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "SHOE FINDER"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "ROVER 2 MID RB9X GTX",
+        "bounds": {
+          "x": 0,
+          "y": 4607.84375,
+          "w": 1280,
+          "h": 616
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "ROVER 2 MID RB9X GTX"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "gallery",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "HIKING SHOES",
+        "bounds": {
+          "x": 0,
+          "y": 5403.84375,
+          "w": 1280,
+          "h": 394.78125
+        },
+        "buttonCount": 2,
+        "cardCount": 26,
+        "slots": {
+          "heading": "HIKING SHOES",
+          "ctaCount": 2,
+          "lede": "HIKING SHOES\nSHOP ALL\nPrev\nNext\nNew"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "OUR PROMISE TO YOU",
+        "bounds": {
+          "x": 0,
+          "y": 5978.625,
+          "w": 1280,
+          "h": 558.75
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "OUR PROMISE TO YOU",
+          "lede": "It's not about being perfect but about doing the right thing when we know what the right thing is."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "WE’RE IN IT FOR THE LONG RUN. AND SO IS OUR GEAR.",
+        "bounds": {
+          "x": 0,
+          "y": 6717.375,
+          "w": 1280,
+          "h": 640
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "WE’RE IN IT FOR THE LONG RUN. AND SO IS OUR GEAR."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 18,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "INFO",
+        "bounds": {
+          "x": 0,
+          "y": 7357.375,
+          "w": 1280,
+          "h": 689.796875
+        },
+        "buttonCount": 7,
+        "cardCount": 25,
+        "slots": {
+          "heading": "INFO",
+          "subheadings": [
+            "SOCIAL MEDIA",
+            "ICEBUG"
+          ],
+          "ctaCount": 7
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 19,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "INFO",
+        "bounds": {
+          "x": 24,
+          "y": 7393.375,
+          "w": 211.5,
+          "h": 242.796875
+        },
+        "buttonCount": 2,
+        "cardCount": 8,
+        "slots": {
+          "heading": "INFO",
+          "ctaCount": 2,
+          "lede": "INFO\nFAQ\nShoe care\nPrivacy Policy\nShipping & Terms\nCreate Return\nWithdraw purchase\nCookie Policy\nCookie Settings"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 20,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "SOCIAL MEDIA",
+        "bounds": {
+          "x": 259.5,
+          "y": 7393.375,
+          "w": 211.5,
+          "h": 158.796875
+        },
+        "buttonCount": 0,
+        "cardCount": 5,
+        "slots": {
+          "heading": "SOCIAL MEDIA",
+          "lede": "SOCIAL MEDIA\nThis external link will open in a new tab:\nInstagram\nThis external link will open in a new tab:\nFacebook\nThis external link will open in a new tab:\nLinkedIn\nThis external link will open in a new tab:\nYouTube\nThis external link will open in a new tab:\nPinterest"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 21,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "ICEBUG",
+        "bounds": {
+          "x": 495,
+          "y": 7393.375,
+          "w": 211.5,
+          "h": 354.796875
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {
+          "heading": "ICEBUG",
+          "lede": "ICEBUG\nAbout Icebug\nExplore Icebug\nImpact\nTraction Technology\nWork at Icebug\nContact\nStories\nIcebug Xperience\nIcebug Stores\nStore Locator\nThis external link will open in a new tab:\nPress\nThis external link will open in a new tab:\nMedia"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 22,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": null,
+        "bounds": {
+          "x": 809,
+          "y": 7393.375,
+          "w": 447,
+          "h": 176.1875
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Get updates on climate action and essential products, and let us inspire you to get out more - all year round."
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "faq": 1,
+      "nav": 7,
+      "content": 4,
+      "hero": 3,
+      "gallery": 4,
+      "pricing": 1,
+      "testimonials": 1,
+      "footer": 1,
+      "cta": 1
+    },
+    "readingOrder": [
+      "faq",
+      "nav",
+      "nav",
+      "nav",
+      "content",
+      "hero",
+      "hero",
+      "nav",
+      "gallery",
+      "content",
+      "gallery",
+      "hero",
+      "gallery",
+      "content",
+      "pricing",
+      "gallery",
+      "content",
+      "testimonials",
+      "footer",
+      "nav",
+      "nav",
+      "nav",
+      "cta"
+    ]
+  }
+}

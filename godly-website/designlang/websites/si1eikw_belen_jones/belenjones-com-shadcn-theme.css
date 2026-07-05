@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://www.belenjones.com/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 40 13% 95%;
+    --foreground: 0 0% 0%;
+    --primary: 21 100% 81%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 57 100% 50%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 342 51% 82%;
+    --accent-foreground: 0 0% 0%;
+    --muted: 40 13% 95%;
+    --muted-foreground: 0 0% 0%;
+    --border: 0 1% 45%;
+    --radius: 20px;
+  }
+}

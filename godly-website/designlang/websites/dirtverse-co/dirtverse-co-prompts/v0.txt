@@ -1,0 +1,21 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #000000
+  #0000ee
+  #ffffff
+  #f2f2ef
+  #352e22
+  #808080
+  #ebff00
+FONTS: [object Object], [object Object], [object Object], [object Object]
+SPACING: 2, 15, 18, 24, 30, 40, 48, 100
+RADIUS: 3, 8, 999
+SHADOWS: rgba(0, 0, 0, 0) 0px 0px 0px 1px inset
+MATERIAL LANGUAGE: material-you
+VOICE: Tone: friendly · Headings: Title Case
+LIBRARY: Use Vuetify 3 components with a custom theme object.
+SECTIONS (in order):
+- testimonial — heading: "Dirt is a global creative studio building for the deeply invested, the sick star"
+- testimonial — heading: "Campaign Brief sits down with Dirt"
+- footer
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

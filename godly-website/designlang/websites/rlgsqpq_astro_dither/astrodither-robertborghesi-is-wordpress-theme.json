@@ -1,0 +1,82 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "neutral-1",
+          "color": "#f7f8f9",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#080808",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "bg-080808",
+          "color": "#080808",
+          "name": "Background #080808"
+        }
+      ],
+      "gradients": []
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Azeret Mono",
+          "slug": "azeret-mono",
+          "name": "Azeret Mono"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "11.9467px",
+          "slug": "size-11.9467",
+          "name": "11.9467px"
+        },
+        {
+          "size": "10.24px",
+          "slug": "size-10.24",
+          "name": "10.24px"
+        },
+        {
+          "size": "8.53333px",
+          "slug": "size-8.53333",
+          "name": "8.53333px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "4px",
+          "slug": "spacing-4",
+          "name": "4px"
+        },
+        {
+          "size": "26px",
+          "slug": "spacing-26",
+          "name": "26px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "409.6px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#080808",
+      "text": "#f7f8f9"
+    },
+    "typography": {
+      "fontSize": "11.9467px",
+      "lineHeight": "17.92px",
+      "fontFamily": "Azeret Mono"
+    },
+    "spacing": {}
+  }
+}

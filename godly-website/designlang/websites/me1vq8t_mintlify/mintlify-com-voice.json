@@ -1,0 +1,74 @@
+{
+  "tone": "neutral",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "products",
+      "count": 1
+    },
+    {
+      "value": "solutions",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "reject",
+      "count": 1
+    },
+    {
+      "value": "accept",
+      "count": 1
+    },
+    {
+      "value": "customize",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "products",
+      "count": 1
+    },
+    {
+      "value": "solutions",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "reject all",
+      "count": 1
+    },
+    {
+      "value": "accept all",
+      "count": 1
+    },
+    {
+      "value": "customize",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "The knowledge infrastructure agents build on",
+    "Join 20,000+ of the world's most ambitious companies building for agents.",
+    "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.",
+    "Agent-native platform",
+    "Self-updating knowledge",
+    "The knowledge infrastructure agents build on",
+    "Join 20,000+ of the world's most ambitious companies building for agents.",
+    "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.",
+    "Agent-native platform",
+    "Self-updating knowledge"
+  ],
+  "stats": {
+    "buttons": 6,
+    "headings": 33
+  }
+}

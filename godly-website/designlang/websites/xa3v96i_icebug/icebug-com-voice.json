@@ -1,0 +1,126 @@
+{
+  "tone": "neutral",
+  "pronoun": "we→you",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "prev",
+      "count": 4
+    },
+    {
+      "value": "next",
+      "count": 4
+    },
+    {
+      "value": "strictly",
+      "count": 3
+    },
+    {
+      "value": "hide",
+      "count": 1
+    },
+    {
+      "value": "marketing",
+      "count": 1
+    },
+    {
+      "value": "unclassified",
+      "count": 1
+    },
+    {
+      "value": "accept",
+      "count": 1
+    },
+    {
+      "value": "women",
+      "count": 1
+    },
+    {
+      "value": "men",
+      "count": 1
+    },
+    {
+      "value": "impact",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "prev",
+      "count": 4
+    },
+    {
+      "value": "next",
+      "count": 4
+    },
+    {
+      "value": "strictly necessary",
+      "count": 2
+    },
+    {
+      "value": "hide details",
+      "count": 1
+    },
+    {
+      "value": "marketing",
+      "count": 1
+    },
+    {
+      "value": "unclassified",
+      "count": 1
+    },
+    {
+      "value": "strictly necessary\naccept all",
+      "count": 1
+    },
+    {
+      "value": "accept all",
+      "count": 1
+    },
+    {
+      "value": "women",
+      "count": 1
+    },
+    {
+      "value": "men",
+      "count": 1
+    },
+    {
+      "value": "impact",
+      "count": 1
+    },
+    {
+      "value": "search",
+      "count": 1
+    },
+    {
+      "value": "login",
+      "count": 1
+    },
+    {
+      "value": "cart 0",
+      "count": 1
+    },
+    {
+      "value": "read more\nshop now",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "This website uses cookies",
+    "Strictly necessary",
+    "Marketing",
+    "Unclassified",
+    "Cookie Policy",
+    "One Shoe for Every Summer Plan",
+    "SPRING NEWS",
+    "Run with a great traction",
+    "TRAIL RUNNING SHOES",
+    "SHOE FINDER"
+  ],
+  "stats": {
+    "buttons": 30,
+    "headings": 26
+  }
+}

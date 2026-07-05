@@ -1,0 +1,19 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: neutral · Headings: Sentence case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #000000, #ffffff, #121715, #969e9b, #faf8f5.
+Typography: [object Object], [object Object], [object Object].
+Corner radius vocabulary: 2, 6, 12, 23.
+Shadow vocabulary: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0) 0px 169px 47px 0px, rgba(0, 0, 0, 0.01) 0px 108px 43px 0px, rgba(0, 0, 0, 0.02) 0px 61px 37px 0px, rgba(0, 0, 0, 0.03) 0px 27px 27px 0px, rgba(0, 0, 0, 0.04) 0px 7px 15px 0px.
+Use: Use shadcn/ui components (Button, Card, Dialog, Input, Sheet, Tabs). Pair with Tailwind.
+Page structure:
+- cta
+- steps — heading: "The knowledge infrastructure agents build on"
+- cta — heading: "The knowledge infrastructure agents build on"
+- testimonials — heading: "Join 20,000+ of the world's most ambitious companies building for agents."
+- steps — heading: "One platform for your entire knowledge stack.
+Agents that keep work moving 24/7."
+- hero — heading: "Enabling the next generation of startups.
+Powering a quarter of the last YC batc"
+- testimonial — heading: "Trusted by teams building for agents."
+- cta — heading: "The knowledge platform built for agents"
+- footer — heading: "Explore"

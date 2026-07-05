@@ -1,0 +1,102 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "neutral-1",
+          "color": "#0c0c0c",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#000000",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#f5f3f0",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "bg-f5f3f0",
+          "color": "#f5f3f0",
+          "name": "Background #f5f3f0"
+        }
+      ],
+      "gradients": []
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Neue Rational",
+          "slug": "neue-rational",
+          "name": "Neue Rational"
+        },
+        {
+          "fontFamily": "Arial",
+          "slug": "arial",
+          "name": "Arial"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "70.4px",
+          "slug": "size-70.4",
+          "name": "70.4px"
+        },
+        {
+          "size": "43.52px",
+          "slug": "size-43.52",
+          "name": "43.52px"
+        },
+        {
+          "size": "32px",
+          "slug": "size-32",
+          "name": "32px"
+        },
+        {
+          "size": "12.8px",
+          "slug": "size-12.8",
+          "name": "12.8px"
+        },
+        {
+          "size": "10px",
+          "slug": "size-10",
+          "name": "10px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "8px",
+          "slug": "spacing-8",
+          "name": "8px"
+        },
+        {
+          "size": "64px",
+          "slug": "spacing-64",
+          "name": "64px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#f5f3f0",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "43.52px",
+      "lineHeight": "normal",
+      "fontFamily": "Neue Rational"
+    },
+    "spacing": {}
+  }
+}

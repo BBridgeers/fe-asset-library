@@ -1,0 +1,13 @@
+/* shadcn/ui Theme — extracted from https://nothing-to-watch.port80.ch/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 0%;
+    --muted: 240 5% 67%;
+    --muted-foreground: 0 0% 15%;
+    --border: 0 0% 4%;
+    --radius: 10px;
+  }
+}

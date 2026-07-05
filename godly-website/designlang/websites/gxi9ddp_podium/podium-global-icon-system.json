@@ -1,0 +1,29 @@
+{
+  "library": "unknown",
+  "confidence": 0,
+  "alternates": [],
+  "stats": {
+    "count": 2,
+    "strokeOnly": 0,
+    "fillOnly": 0,
+    "mixed": 0,
+    "avgStrokeWidth": 0.56,
+    "gridDistribution": {},
+    "roundedCapsFraction": 0
+  },
+  "signals": [],
+  "icons": [
+    {
+      "class": "block h-full w-full",
+      "grid": null,
+      "strokeWidth": 0.56249,
+      "style": "mixed"
+    },
+    {
+      "class": "c-icon-scroll-bar text-black",
+      "grid": null,
+      "strokeWidth": null,
+      "style": "mixed"
+    }
+  ]
+}

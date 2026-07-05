@@ -1,0 +1,13 @@
+/* shadcn/ui Theme — extracted from https://www.shopify.com/editions/spring2026 */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 100%;
+    --muted: 220 10% 46%;
+    --muted-foreground: 0 0% 100%;
+    --border: 0 0% 93%;
+    --radius: 6px;
+  }
+}

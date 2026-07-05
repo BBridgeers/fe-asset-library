@@ -1,0 +1,186 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#e5e7eb",
+        "rgb": {
+          "r": 229,
+          "g": 231,
+          "b": 235,
+          "a": 1
+        },
+        "hsl": {
+          "h": 220,
+          "s": 13,
+          "l": 91
+        },
+        "count": 147,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 108,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#171717",
+        "rgb": {
+          "r": 23,
+          "g": 23,
+          "b": 23,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 9
+        },
+        "count": 40,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.9
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 6,
+        "contexts": [
+          "background",
+          "border",
+          "text"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 30.71875
+      },
+      "heading": "CATHY DOLLE",
+      "buttonCount": 0,
+      "cardCount": 4,
+      "className": "fixed top-0 left-0 w-screen z-[52] padding-1"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 855.71875,
+        "y": 7.109375,
+        "w": 417.171875,
+        "h": 16.5
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 3,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 27,
+      "className": "max-h-screen overflow-hidden span-w-screen span-ml-2 justify-center bg-white "
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 774.78125,
+        "w": 1280,
+        "h": 25.21875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "fixed bottom-0 left-0 w-screen flex  padding-1 z-50 items-center\n      justify-end\n    "
+    }
+  ],
+  "componentClusters": [],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.cathydolle.com/_next/static/css/21f8f44c187e8876.css?dpl=dpl_7zkDE9Ck4K5TqW7LdV2QUKm7WpyX",
+        "totalBytes": 21646,
+        "usedBytes": 8498,
+        "unusedBytes": 13148,
+        "unusedPercent": 61
+      }
+    ],
+    "totalBytes": 21646,
+    "usedBytes": 8498,
+    "unusedBytes": 13148,
+    "unusedPercent": 61,
+    "importantCount": 9,
+    "duplicates": 224,
+    "vendorPrefixes": {
+      "webkit": 13,
+      "moz": 4,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        4,
+        5
+      ],
+      "average": [
+        0,
+        1.1,
+        0.23
+      ],
+      "count": 355
+    },
+    "issues": [
+      "9 !important rules",
+      "224 duplicate declarations",
+      "61% unused CSS"
+    ]
+  }
+}

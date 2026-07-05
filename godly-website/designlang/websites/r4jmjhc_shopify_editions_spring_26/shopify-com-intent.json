@@ -1,0 +1,793 @@
+{
+  "pageIntent": {
+    "type": "blog-post",
+    "confidence": 0.23,
+    "path": "/editions/spring2026",
+    "title": "Shopify Editions | Spring ’26",
+    "description": "Sell face to face, online, in social channels, and AI chats with 150+ updates to Shopify. The only platform you need to sell everywhere. ",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+footer"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "landing",
+        "score": 0.3
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Shopify Editions\nSpring ’26",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1265,
+          "h": 50
+        },
+        "buttonCount": 13,
+        "cardCount": 71,
+        "slots": {
+          "heading": "Shopify Editions\nSpring ’26",
+          "ctaCount": 13,
+          "lede": "Skip to main content\nShopify Editions\nSpring ’26\nEditions\nSearch\nCLEAR\nSearch\nShopify.com\nStart for free"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Shopify Editions\nSpring ’26",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1265,
+          "h": 50
+        },
+        "buttonCount": 13,
+        "cardCount": 70,
+        "slots": {
+          "heading": "Shopify Editions\nSpring ’26",
+          "ctaCount": 13,
+          "lede": "Skip to main content\nShopify Editions\nSpring ’26\nEditions\nSearch\nCLEAR\nSearch\nShopify.com\nStart for free"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 10,
+        "slots": {
+          "lede": "AgenticSidekickOnlineRetailMarketingOperationsShop appPaymentsFinanceDeveloper"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 537.5,
+          "y": 755,
+          "w": 190,
+          "h": 35
+        },
+        "buttonCount": 1,
+        "cardCount": 52,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "A\ng\ne\nn\nt\ni\nc\nS\ni\nd\ne\nk\ni\nc\nk\nO\nn\nl\ni\nn\ne\nR\ne\nt\na\ni\nl\nM\na\nr\nk\ne\nt\ni\nn\ng\nO\np\ne\nr\na\nt\ni\no\nn\ns\nS\nh\no\np\n \na\np\np\nP\na\ny\nm\ne\nn\nt\ns\nF\ni\nn\na\nn\nc\ne\nD\ne\nv\ne\nl\no\np\ne\nr\nAgentic\nSidekick\nOnline\nRetail\nMarketing\nOperations\nShop app\nPayments\nFinance\nDeveloper"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "main",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "E\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne",
+        "bounds": {
+          "x": 0,
+          "y": -12378,
+          "w": 1265,
+          "h": 37002.5
+        },
+        "buttonCount": 23,
+        "cardCount": 333,
+        "slots": {
+          "heading": "E\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne",
+          "subheadings": [
+            "Agentic",
+            "Your products optimized for AI",
+            "Product data structured for agents",
+            "Checkout on more surfaces"
+          ],
+          "ctaCount": 23
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "E\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne",
+        "bounds": {
+          "x": 0,
+          "y": -12378,
+          "w": 1265,
+          "h": 1280
+        },
+        "buttonCount": 0,
+        "cardCount": 12,
+        "slots": {
+          "heading": "E\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 632.765625,
+          "y": 684,
+          "w": 267.234375,
+          "h": 96
+        },
+        "buttonCount": 0,
+        "cardCount": 10,
+        "slots": {
+          "lede": "Agentic\nA\ng\ne\nn\nt\ni\nc\nSidekick\nS\ni\nd\ne\nk\ni\nc\nk\nOnline\nO\nn\nl\ni\nn\ne\nRetail\nR\ne\nt\na\ni\nl\nMarketing\nM\na\nr\nk\ne\nt\ni\nn\ng\nOperations\nO\np\ne\nr\na\nt\ni\no\nn\ns\nShop app\nS\nh\no\np\n \na\np\np\nPayments\nP\na\ny\nm\ne\nn\nt\ns\nFinance\nF\ni\nn\na\nn\nc\ne\nDeveloper\nD\ne\nv\ne\nl\no\np\ne\nr"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Agentic",
+        "bounds": {
+          "x": 0,
+          "y": -11098,
+          "w": 1265,
+          "h": 3849.734375
+        },
+        "buttonCount": 3,
+        "cardCount": 49,
+        "slots": {
+          "heading": "Agentic",
+          "subheadings": [
+            "Your products optimized for AI",
+            "Product data structured for agents",
+            "Checkout on more surfaces",
+            "Agentic plan"
+          ],
+          "ctaCount": 3
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Your products optimized for AI",
+        "bounds": {
+          "x": 0,
+          "y": -10298,
+          "w": 1265,
+          "h": 2953.734375
+        },
+        "buttonCount": 3,
+        "cardCount": 48,
+        "slots": {
+          "heading": "Your products optimized for AI",
+          "subheadings": [
+            "Product data structured for agents",
+            "Checkout on more surfaces",
+            "Agentic plan",
+            "The open protocol for agentic commerce"
+          ],
+          "ctaCount": 3
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Sidekick",
+        "bounds": {
+          "x": 0,
+          "y": -7248.265625,
+          "w": 1265,
+          "h": 2445.546875
+        },
+        "buttonCount": 1,
+        "cardCount": 13,
+        "slots": {
+          "heading": "Sidekick",
+          "subheadings": [
+            "Sidekick works with your apps",
+            "Actionable guidance from Sidekick",
+            "Sidekick on Apple Watch",
+            "Follow-up questions from Sidekick"
+          ],
+          "ctaCount": 1,
+          "lede": "Sidekick\nSidekick works with your apps"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Sidekick works with your apps",
+        "bounds": {
+          "x": 0,
+          "y": -6448.265625,
+          "w": 1265,
+          "h": 1549.546875
+        },
+        "buttonCount": 1,
+        "cardCount": 12,
+        "slots": {
+          "heading": "Sidekick works with your apps",
+          "subheadings": [
+            "Actionable guidance from Sidekick",
+            "Sidekick on Apple Watch",
+            "Follow-up questions from Sidekick",
+            "Multi-task with Sidekick"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Online",
+        "bounds": {
+          "x": 0,
+          "y": -4802.71875,
+          "w": 1265,
+          "h": 3935
+        },
+        "buttonCount": 2,
+        "cardCount": 30,
+        "slots": {
+          "heading": "Online",
+          "subheadings": [
+            "Your AI sales associate",
+            "Storefront search delivers more results",
+            "AI-powered store analysis on any theme",
+            "A/B tests on online store and checkout"
+          ],
+          "ctaCount": 2,
+          "lede": "Online\nYour AI sales associate"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Your AI sales associate",
+        "bounds": {
+          "x": 0,
+          "y": -4002.71875,
+          "w": 1265,
+          "h": 3039
+        },
+        "buttonCount": 2,
+        "cardCount": 29,
+        "slots": {
+          "heading": "Your AI sales associate",
+          "subheadings": [
+            "Storefront search delivers more results",
+            "AI-powered store analysis on any theme",
+            "A/B tests on online store and checkout",
+            "Visualized markets graph"
+          ],
+          "ctaCount": 2
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Retail",
+        "bounds": {
+          "x": 0,
+          "y": -867.71875,
+          "w": 1265,
+          "h": 2905.78125
+        },
+        "buttonCount": 8,
+        "cardCount": 31,
+        "slots": {
+          "heading": "Retail",
+          "subheadings": [
+            "Our fastest-ever POS",
+            "Rebuilt POS checkout in action",
+            "Scannable discounts in Shopify POS",
+            "Verifone Victa Mobile for Shopify POS"
+          ],
+          "ctaCount": 8,
+          "lede": "Retail\nGet the Everywhere Cap\nOur fastest-ever POS"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Our fastest-ever POS",
+        "bounds": {
+          "x": 0,
+          "y": -67.71875,
+          "w": 1265,
+          "h": 2009.78125
+        },
+        "buttonCount": 6,
+        "cardCount": 30,
+        "slots": {
+          "heading": "Our fastest-ever POS",
+          "subheadings": [
+            "Rebuilt POS checkout in action",
+            "Scannable discounts in Shopify POS",
+            "Verifone Victa Mobile for Shopify POS",
+            "Faster search in Shopify POS"
+          ],
+          "ctaCount": 6
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Marketing",
+        "bounds": {
+          "x": 0,
+          "y": 2038.0625,
+          "w": 1265,
+          "h": 2578.28125
+        },
+        "buttonCount": 1,
+        "cardCount": 16,
+        "slots": {
+          "heading": "Marketing",
+          "subheadings": [
+            "Introducing Campaign Autopilot",
+            "Shop Campaigns on more channels",
+            "Simplified setup and bidding in Shop Campaigns",
+            "WhatsApp marketing channel"
+          ],
+          "ctaCount": 1,
+          "lede": "Marketing\nIntroducing Campaign Autopilot"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Introducing Campaign Autopilot",
+        "bounds": {
+          "x": 0,
+          "y": 2838.0625,
+          "w": 1265,
+          "h": 1682.28125
+        },
+        "buttonCount": 1,
+        "cardCount": 15,
+        "slots": {
+          "heading": "Introducing Campaign Autopilot",
+          "subheadings": [
+            "Shop Campaigns on more channels",
+            "Simplified setup and bidding in Shop Campaigns",
+            "WhatsApp marketing channel",
+            "SMS and marketing automations"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "section",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "Operations",
+        "bounds": {
+          "x": 0,
+          "y": 4616.34375,
+          "w": 1265,
+          "h": 6626.96875
+        },
+        "buttonCount": 3,
+        "cardCount": 69,
+        "slots": {
+          "heading": "Operations",
+          "subheadings": [
+            "Plugins",
+            "Admin",
+            "Inventory",
+            "Shipping"
+          ],
+          "ctaCount": 3,
+          "lede": "Operations\nPlugins\nMore vibe-coding partners"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 18,
+        "tag": "section",
+        "role": "comparison",
+        "subrole": null,
+        "confidence": 0.7,
+        "heading": "Plugins",
+        "bounds": {
+          "x": 0,
+          "y": 5416.34375,
+          "w": 1265,
+          "h": 5730.96875
+        },
+        "buttonCount": 3,
+        "cardCount": 68,
+        "slots": {
+          "heading": "Plugins",
+          "subheadings": [
+            "Admin",
+            "Inventory",
+            "Shipping",
+            "Global"
+          ],
+          "ctaCount": 3,
+          "lede": "Plugins\nMore vibe-coding partners"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 19,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Shop app",
+        "bounds": {
+          "x": 0,
+          "y": 11243.3125,
+          "w": 1265,
+          "h": 2481.921875
+        },
+        "buttonCount": 2,
+        "cardCount": 17,
+        "slots": {
+          "heading": "Shop app",
+          "subheadings": [
+            "Search designed around shoppers",
+            "Online to in person with the Shop app",
+            "Shop skill for personal AI agents",
+            "Blocks in Shop Editor"
+          ],
+          "ctaCount": 2,
+          "lede": "Shop app\nSearch designed around shoppers"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 20,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Search designed around shoppers",
+        "bounds": {
+          "x": 0,
+          "y": 12043.3125,
+          "w": 1265,
+          "h": 1585.921875
+        },
+        "buttonCount": 2,
+        "cardCount": 16,
+        "slots": {
+          "heading": "Search designed around shoppers",
+          "subheadings": [
+            "Online to in person with the Shop app",
+            "Shop skill for personal AI agents",
+            "Blocks in Shop Editor",
+            "Demand indicators and inventory alerts"
+          ],
+          "ctaCount": 2
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 21,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Payments",
+        "bounds": {
+          "x": 0,
+          "y": 13725.234375,
+          "w": 1265,
+          "h": 2976.546875
+        },
+        "buttonCount": 1,
+        "cardCount": 26,
+        "slots": {
+          "heading": "Payments",
+          "subheadings": [
+            "Shop Pay available to any brand on any platform",
+            "Managed payment methods",
+            "Ship and pick up in one checkout",
+            "Deeper dispute insights"
+          ],
+          "ctaCount": 1,
+          "lede": "Payments\nShop Pay available to any brand on any platform"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 22,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Shop Pay available to any brand on any platform",
+        "bounds": {
+          "x": 0,
+          "y": 14525.234375,
+          "w": 1265,
+          "h": 2080.546875
+        },
+        "buttonCount": 1,
+        "cardCount": 25,
+        "slots": {
+          "heading": "Shop Pay available to any brand on any platform",
+          "subheadings": [
+            "Managed payment methods",
+            "Ship and pick up in one checkout",
+            "Deeper dispute insights",
+            "Shop Pay includes more local payment methods"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 23,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Finance",
+        "bounds": {
+          "x": 0,
+          "y": 16701.78125,
+          "w": 1265,
+          "h": 2349.171875
+        },
+        "buttonCount": 1,
+        "cardCount": 11,
+        "slots": {
+          "heading": "Finance",
+          "subheadings": [
+            "Cashback on ad spend from Shopify Balance",
+            "Shopify Tax available in Canada",
+            "Cash in Shopify Balance",
+            "Funding paid with Shopify Payments"
+          ],
+          "ctaCount": 1,
+          "lede": "Finance\nCashback on ad spend from Shopify Balance"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 24,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Cashback on ad spend from Shopify Balance",
+        "bounds": {
+          "x": 0,
+          "y": 17501.78125,
+          "w": 1265,
+          "h": 1453.171875
+        },
+        "buttonCount": 1,
+        "cardCount": 10,
+        "slots": {
+          "heading": "Cashback on ad spend from Shopify Balance",
+          "subheadings": [
+            "Shopify Tax available in Canada",
+            "Cash in Shopify Balance",
+            "Funding paid with Shopify Payments",
+            "Repayment control for Shopify Capital flex account"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 25,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Developer",
+        "bounds": {
+          "x": 0,
+          "y": 19050.953125,
+          "w": 1265,
+          "h": 5573.546875
+        },
+        "buttonCount": 1,
+        "cardCount": 59,
+        "slots": {
+          "heading": "Developer",
+          "subheadings": [
+            "Platform",
+            "Apps + Extensions"
+          ],
+          "ctaCount": 1,
+          "lede": "Developer\nPlatform\nCommerce skills for your favorite agent"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 26,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Platform",
+        "bounds": {
+          "x": 0,
+          "y": 19850.953125,
+          "w": 1265,
+          "h": 4677.546875
+        },
+        "buttonCount": 1,
+        "cardCount": 58,
+        "slots": {
+          "heading": "Platform",
+          "subheadings": [
+            "Apps + Extensions"
+          ],
+          "ctaCount": 1,
+          "lede": "Platform\nCommerce skills for your favorite agent"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 27,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0.5,
+          "y": 24623.5,
+          "w": 1264,
+          "h": 93
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "lede": "© Shopify Inc"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 5,
+      "testimonials": 7,
+      "hero": 1,
+      "pricing": 2,
+      "feature-grid": 6,
+      "comparison": 2,
+      "pricing-table": 2,
+      "content": 2,
+      "footer": 1
+    },
+    "readingOrder": [
+      "testimonials",
+      "hero",
+      "pricing",
+      "pricing",
+      "testimonials",
+      "testimonials",
+      "feature-grid",
+      "feature-grid",
+      "testimonials",
+      "testimonials",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "nav",
+      "testimonials",
+      "testimonials",
+      "comparison",
+      "comparison",
+      "feature-grid",
+      "feature-grid",
+      "feature-grid",
+      "feature-grid",
+      "pricing-table",
+      "pricing-table",
+      "content",
+      "content",
+      "footer"
+    ]
+  }
+}

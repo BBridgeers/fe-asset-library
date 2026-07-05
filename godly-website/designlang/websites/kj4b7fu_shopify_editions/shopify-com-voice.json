@@ -1,0 +1,118 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "try",
+      "count": 19
+    },
+    {
+      "value": "back",
+      "count": 12
+    },
+    {
+      "value": "play",
+      "count": 5
+    },
+    {
+      "value": "create",
+      "count": 5
+    },
+    {
+      "value": "search",
+      "count": 2
+    },
+    {
+      "value": "editions",
+      "count": 1
+    },
+    {
+      "value": "clear",
+      "count": 1
+    },
+    {
+      "value": "build",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "back to navigation",
+      "count": 12
+    },
+    {
+      "value": "play video",
+      "count": 5
+    },
+    {
+      "value": "search",
+      "count": 2
+    },
+    {
+      "value": "editions",
+      "count": 1
+    },
+    {
+      "value": "clear",
+      "count": 1
+    },
+    {
+      "value": "create an app that recommends which products i need to reorder.",
+      "count": 1
+    },
+    {
+      "value": "create a task tracker for my whole team.",
+      "count": 1
+    },
+    {
+      "value": "create an app that checks returns and cancellation eligibility for orders.",
+      "count": 1
+    },
+    {
+      "value": "create an event prep app that generates discounted checkout links for selected products.",
+      "count": 1
+    },
+    {
+      "value": "create a bulk b2b company importer that uploads companies from a csv file.",
+      "count": 1
+    },
+    {
+      "value": "1/editionswalk me through the latest editions updates most relevant to my store.try it with sidekick",
+      "count": 1
+    },
+    {
+      "value": "1/seo-optimizationtake my top-selling product and optimize it for seo.try it with sidekick",
+      "count": 1
+    },
+    {
+      "value": "1/monthly-snapshotanalyze my store's performance for the last 30 days.try it with sidekick",
+      "count": 1
+    },
+    {
+      "value": "1/promo-setupset up a complete promotion campaign.try it with sidekick",
+      "count": 1
+    },
+    {
+      "value": "1/retention-checkhelp me understand my customer retention and repeat purchase patterns.try it with sidekick",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Shopify Editions\nWinter ’26",
+    "Shopify Editions\nWinter ’26",
+    "The Renaissance Edition",
+    "Sidekick",
+    "The Renaissance Edition",
+    "The Renaissance Edition",
+    "Sidekick",
+    "Agentic",
+    "Online",
+    "Retail"
+  ],
+  "stats": {
+    "buttons": 46,
+    "headings": 18
+  }
+}

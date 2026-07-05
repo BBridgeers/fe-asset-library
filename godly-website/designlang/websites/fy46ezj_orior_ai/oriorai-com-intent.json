@@ -1,0 +1,191 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "Orior AI — Create Photorealistic UGC Characters & Post Everywhere",
+    "description": "Generate photorealistic AI characters with precise pose control. Create images, videos with lip-sync, and auto-post to Instagram, X, TikTok, Threads, YouTube & Snapchat. Used by 10,000+ creators. Star",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -6727,
+          "w": 1280,
+          "h": 84
+        },
+        "buttonCount": 1,
+        "cardCount": 8,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Community\nPricing\nBlog\nStart creating"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -6727,
+          "w": 1280,
+          "h": 84
+        },
+        "buttonCount": 1,
+        "cardCount": 7,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Community\nPricing\nBlog\nStart creating"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "One character. Endless content.",
+        "bounds": {
+          "x": 0,
+          "y": -4327,
+          "w": 1280,
+          "h": 5127.375
+        },
+        "buttonCount": 0,
+        "cardCount": 15,
+        "slots": {
+          "heading": "One character. Endless content.",
+          "subheadings": [
+            "See them in motion.",
+            "One character. Endless content.",
+            "See them in motion.",
+            "Create anywhere.\nPost everywhere."
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "One character. Endless content.",
+        "bounds": {
+          "x": 0,
+          "y": -4327,
+          "w": 1280,
+          "h": 4480
+        },
+        "buttonCount": 0,
+        "cardCount": 11,
+        "slots": {
+          "heading": "One character. Endless content.",
+          "subheadings": [
+            "See them in motion.",
+            "One character. Endless content.",
+            "See them in motion."
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Create anywhere.\nPost everywhere.",
+        "bounds": {
+          "x": 0,
+          "y": 153,
+          "w": 1280,
+          "h": 571.375
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Create anywhere.\nPost everywhere."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 724.375,
+          "w": 1280,
+          "h": 76
+        },
+        "buttonCount": 0,
+        "cardCount": 3,
+        "slots": {
+          "lede": "About\nBlog\nPrivacy\nTerms\n© 2026 Orior"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 40,
+          "y": 752.375,
+          "w": 240,
+          "h": 20
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "About\nBlog\nPrivacy\nTerms"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 3,
+      "testimonial": 2,
+      "content": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "nav",
+      "testimonial",
+      "testimonial",
+      "content",
+      "footer",
+      "nav"
+    ]
+  }
+}

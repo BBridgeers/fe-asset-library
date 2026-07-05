@@ -1,0 +1,101 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #0c0c0c;
+  --color-neutral-100: #000000;
+  --color-neutral-200: #f5f3f0;
+
+  /* Colors — Backgrounds */
+  --color-bg: #f5f3f0;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #0c0c0c;
+
+  /* Typography — Families */
+  --font-body: 'Neue Rational', sans-serif;
+  --font-body: 'Arial', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-70.4: 70.4px;
+  --font-size-43.52: 43.52px;
+  --font-size-32: 32px;
+  --font-size-12.8: 12.8px;
+  --font-size-10: 10px;
+
+  /* Spacing */
+  --spacing-8: 8px;
+  --spacing-64: 64px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --color-dark: #0C0C0C;
+  --color-light: #f5f3f0;
+  /* — spacing — */
+  --font-size-h1: clamp(36px, 5.5vw, 82px);
+  --font-size-h2: clamp(36px, 5.5vw, 82px);
+  --font-size-h3: clamp(21px, 3.4vw, 44px);
+  --font-size-h4: clamp(19px, 3.2vw, 32px);
+  --font-size-h5: clamp(18px, 2.0vw, 21px);
+  --font-size-h6: clamp(16px, 1.6vw, 18px);
+  --font-size-medium: clamp(15px, 1.2vw, 16px);
+  --font-size-small: clamp(13px, 1vw, 15px);
+  --font-size-mini: clamp(12px, 1vw, 13px);
+  --font-size-micro: clamp(11px, 1vw, 11px);
+  --space-base: 0.4rem;
+  --space-0_5: calc(var(--space-base) * 0.5);
+  --space-1: calc(var(--space-base) * 1);
+  --space-1_5: calc(var(--space-base) * 1.5);
+  --space-2: calc(var(--space-base) * 2);
+  --space-3: calc(var(--space-base) * 3);
+  --space-4: calc(var(--space-base) * 4);
+  --space-6: calc(var(--space-base) * 6);
+  --space-8: calc(var(--space-base) * 8);
+  --space-12: calc(var(--space-base) * 12);
+  --space-16: calc(var(--space-base) * 16);
+  --space-20: calc(var(--space-base) * 20);
+  --space-24: calc(var(--space-base) * 24);
+  --space-32: calc(var(--space-base) * 32);
+  --grid-gap: calc(var(--space-base) * 3);
+  --sidebar-padding: calc(var(--space-base) * 8);
+  --top-bottom-padding: var(--space-4);
+  /* — typography — */
+  --font-family-heading: "Neue Rational", "Helvetica";
+  --font-family-body: "Neue Rational", "Helvetica";
+  --font-family-button: "Neue Rational", "Helvetica";
+  --font-family-nav: "Neue Rational", "Helvetica";
+  --font-family-input: "Neue Rational", "Helvetica";
+  /* — radii — */
+  --radius: var(--space-base);
+  /* — other — */
+  --sidebar-width: calc(var(--space-base) * 88);
+  --top-bottom-lheight: 32px;
+  --cubic: cubic-bezier(.77,0,.175,1);
+  --cubic-2: cubic-bezier(.5,0,.5,1);
+  /* — dependencies — */
+  --space-0_5: --space-base;
+  --space-1: --space-base;
+  --space-1_5: --space-base;
+  --space-2: --space-base;
+  --space-3: --space-base;
+  --space-4: --space-base;
+  --space-6: --space-base;
+  --space-8: --space-base;
+  --space-12: --space-base;
+  --space-16: --space-base;
+  --space-20: --space-base;
+  --space-24: --space-base;
+  --space-32: --space-base;
+  --radius: --space-base;
+  --grid-gap: --space-base;
+  --sidebar-width: --space-base;
+  --sidebar-padding: --space-base;
+  --top-bottom-padding: --space-4;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

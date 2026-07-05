@@ -1,0 +1,64 @@
+{
+  "openGraph": {
+    "type": "website",
+    "site_name": "Interfere",
+    "locale": "en_US",
+    "title": "Production visibility for teams that ship fast › Interfere",
+    "description": "Interfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.",
+    "image": "https://interfere.com/og/opengraph-image.png",
+    "image:width": "1200",
+    "image:height": "630",
+    "image:alt": "Production visibility for teams that ship fast"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "creator": "@interfere_"
+  },
+  "description": "Interfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.",
+  "canonical": null,
+  "themeColor": "#fff",
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://interfere.com/icons/favicon/favicon.ico",
+      "sizes": "32x32 48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://interfere.com/icons/favicon/light.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://interfere.com/icons/favicon/dark.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://interfere.com/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": ""
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "WebPage",
+      "name": "Production visibility for teams that ship fast",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Production visibility for teams that ship fast\",\"description\":\"Interfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.\",\"url\":\"https://interfere.com/\",\"inLanguage\":\"en-US\",\"isPartOf\":{\"@type\":\"WebSite\",\"name\":\"Interfere\",\"url\":\"https://interfere.com\"},\"publisher\":{\"@ty"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "neutral-1",
+          "color": "#262626",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#fafafa",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#000000",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#c8c8c8",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#0a0a0a",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-0a0a0a",
+          "color": "#0a0a0a",
+          "name": "Background #0a0a0a"
+        }
+      ],
+      "gradients": []
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "DM Sans",
+          "slug": "dm-sans",
+          "name": "DM Sans"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "38.4px",
+          "slug": "size-38.4",
+          "name": "38.4px"
+        },
+        {
+          "size": "16px",
+          "slug": "size-16",
+          "name": "16px"
+        },
+        {
+          "size": "14.4px",
+          "slug": "size-14.4",
+          "name": "14.4px"
+        },
+        {
+          "size": "12.8px",
+          "slug": "size-12.8",
+          "name": "12.8px"
+        },
+        {
+          "size": "11.2px",
+          "slug": "size-11.2",
+          "name": "11.2px"
+        },
+        {
+          "size": "8px",
+          "slug": "size-8",
+          "name": "8px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "2px",
+          "slug": "spacing-2",
+          "name": "2px"
+        },
+        {
+          "size": "13px",
+          "slug": "spacing-13",
+          "name": "13px"
+        },
+        {
+          "size": "26px",
+          "slug": "spacing-26",
+          "name": "26px"
+        },
+        {
+          "size": "38px",
+          "slug": "spacing-38",
+          "name": "38px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#0a0a0a",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "38.4px",
+      "lineHeight": "38.4px",
+      "fontFamily": "DM Sans"
+    },
+    "spacing": {}
+  }
+}

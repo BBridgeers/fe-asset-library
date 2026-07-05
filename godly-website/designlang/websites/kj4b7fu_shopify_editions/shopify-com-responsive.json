@@ -1,0 +1,48 @@
+{
+  "count": 3,
+  "shots": [
+    {
+      "breakpoint": "mobile",
+      "scheme": "light",
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+    },
+    {
+      "breakpoint": "mobile",
+      "scheme": "dark",
+      "error": "page.screenshot: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /root/.cache/ms-playwright/chromium_headless_shell-1223/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-kaLpBQ --remote-debugging-pipe --no-startup-window\n<launched> pid=2606635\n[pid=2606635][err] [0705/061305.031622:WARNING:sandbox/policy/linux/sandbox_linux.cc:404] InitializeSandbox() called with multiple threads in process gpu-process.\n[pid=2606635][err] [0705/061305.682884:INFO:CONSOLE:52] \"%c\n[pid=2606635][err]               ....  ...-....... . . .\n[pid=2606635][err]               . ..:====++====+:.....\n[pid=2606635][err]          ......:=====+=+==**++==++.     .\n[pid=2606635][err]            ..:-=+*-.+++==*=...:===+:.    .\n[pid=2606635][err]           ..:==*-.  . . ....  ...==++.\n[pid=2606635][err]          ..:-+#:.   ...      .....-=+:...\n[pid=2606635][err]           .--*+  .:==+.. ...:++=+:.++*.\n[pid=2606635][err]         . .-=++.  ..+=*:...-+*+:=..+++=-=-. .       .\n[pid=2606635][err]     ....-======+-:-==++.. .-++-...-++=++++.    ..      .                                           .\n[pid=2606635][err]      .-==+++=+=+*=:-:... . .-+=+===+#*#....   ......                           ..\n[pid=2606635][err] ...-====+*.....:..          ..:=+*+===+*-.-+=-=*++**=-........................:-+=..................:-=. ..\n[pid=2606635][err] ..--==++++.. .  .           .... .---+*#*+=*#+=++***+****+++++++++=========---==+#*++++============-=+**=..\n[pid=2606635][err] ..:-===+**:.   .. .          . ...---+*##+=***=****++******+++++++=========---==+#*+++++=========---=+#%%#-\n[pid=2606635][err]  ..---==+*.  ..:.   .      . ..::-*===+*+:-++==+*+**++=---==--=----------------=+**++++++=============**-.\n[pid=2606635][err] .   ..-===+-:=++*:::....    .=+====+##@+  ... ..:.....  ..   ......  .  .... . .::.---===========++..--. ..\n[pid=2606635][err]       ..:======++=-===-. ..:++#:.-====+=+:.                                      ..==--==========++...\n[pid=2606635][err]        . ..==+*.....==+:. .-+*:....+==*+=*..                                   .  .==-=-========+=+...\n[pid=2606635][err]     ..  ...--++. .:===+.....-*+=+*.==*-....                                    .. . ..=-=======-.  ...\n[pid=2606635][err]           ..-=*.. ....       ..=-..=+#. .                                        ..==:==+====-=+::=.. .\n[pid=2606635][err]           ...==*:. .. ..     .  .:==*..                                         . .=-==+**:...===-+.  .\n[pid=2606635][err]             ..-=++:.:==:=-.. ..:+==*..                                           ..=-==+*+....:===+....\n[pid=2606635][err]               .:-=====++==++=+===+=.                                              .:===++++. :===++.\n[pid=2606635][err]          . .... ..:==========+++:..                                            .  .... ...   ..... .. .\n[pid=2606635][err]                    ....=-...... .\n[pid=2606635][err] %c\n[pid=2606635][err] \n[pid=2606635][err] \n[pid=2606635][err]            ***\n[pid=2606635][err]             ***                              *                                                                                           *\n[pid=2606635][err]              **               **            ***                                                                                         **\n[pid=2606635][err]              **               **             *                                                                                          **\n[pid=2606635][err]              **                **    ***              ****       ***  ****                 ****              ***  ****                ********\n[pid=2606635][err]    ****      **       ****      **    ***  ***       * **** *     **** **** *    ***      * **** *    ***     **** **** *    ****    ********\n[pid=2606635][err]   * ***  *   **      * ***  *   **     ***  ***     **  ****       **   ****    * ***    **  ****    * ***     **   ****    * ***  *    **\n[pid=2606635][err]  *   ****    **     *   ****    **      **   **    ****            **          *   ***  ****        *   ***    **          *   ****     **\n[pid=2606635][err] **           **    **    **     **      **   **      ***           **         **    ***   ***      **    ***   **         **    **      **\n[pid=2606635][err] **           **    **    **     **      **   **        ***         **         ********      ***    ********    **         **    **      **\n[pid=2606635][err] **           **    **    **     **      **   **          ***       **         *******         ***  *******     **         **    **      **\n[pid=2606635][err] **           **    **    **     **      *    **     ****  **       **         **         ****  **  **          **         **    **      **\n[pid=2606635][err] ***     *    **    **    **      *******     **    * **** *        ***        ****    * * **** *   ****    *   ***        **    **      **\n[pid=2606635][err]  *******     *** *  ***** **      *****      *** *    ****          ***        *******     ****     *******     ***        ***** **      **\n[pid=2606635][err]   *****       ***    ***   **                 ***                               *****                *****                  ***   **\n[pid=2606635][err] \n[pid=2606635][err] \n[pid=2606635][err] \n[pid=2606635][err] \n[pid=2606635][err] \n[pid=2606635][err]  font-family:monospace; font-size: 8px; color: #ffffff; font-family:monospace; font-size: 7px; color: #ffffff;\", source: https://cdn.shopify.com/oxygen-v2/47215/49013/102837/3833933/assets/(_locale).editions.winter2026-cWvCD4qi.js (52)\n[pid=2606635][err] [0705/061307.741962:ERROR:gpu/command_buffer/service/gl_utils.cc:430] [.WebGL-0xb1403ccce00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+    },
+    {
+      "breakpoint": "tablet",
+      "scheme": "light",
+      "width": 768,
+      "path": "screenshots/responsive/tablet-light.png"
+    },
+    {
+      "breakpoint": "tablet",
+      "scheme": "dark",
+      "width": 768,
+      "path": "screenshots/responsive/tablet-dark.png"
+    },
+    {
+      "breakpoint": "desktop",
+      "scheme": "light",
+      "error": "page.screenshot: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+    },
+    {
+      "breakpoint": "desktop",
+      "scheme": "dark",
+      "error": "page.screenshot: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+    },
+    {
+      "breakpoint": "wide",
+      "scheme": "light",
+      "width": 1920,
+      "path": "screenshots/responsive/wide-light.png"
+    },
+    {
+      "breakpoint": "wide",
+      "scheme": "dark",
+      "error": "page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+    }
+  ]
+}

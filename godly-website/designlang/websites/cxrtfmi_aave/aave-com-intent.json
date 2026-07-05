@@ -1,0 +1,359 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.27,
+    "path": "/",
+    "title": "Aave",
+    "description": "Aave is an Open Source Protocol to create Non-Custodial Liquidity Markets to earn interest on supplying and borrowing assets with a variable interest rate. The protocol is designed for easy integratio",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "docs",
+        "weight": 0.44999999999999996,
+        "detail": "sidebar=false article=2000"
+      },
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "docs",
+        "score": 0.45
+      },
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "faq",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": -23.961923599243164,
+          "w": 1280,
+          "h": 81
+        },
+        "buttonCount": 6,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 6,
+          "lede": "Products\nResources\nDevelopers\nAbout"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 608.5625,
+          "y": 12.178701400756836,
+          "w": 524.4375,
+          "h": 32.703125
+        },
+        "buttonCount": 5,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 5,
+          "lede": "Products\nResources\nDevelopers\nAbout"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Savings for Everyone",
+        "bounds": {
+          "x": 0,
+          "y": -4047,
+          "w": 1280,
+          "h": 7267.90625
+        },
+        "buttonCount": 16,
+        "cardCount": 122,
+        "slots": {
+          "heading": "Savings for Everyone",
+          "subheadings": [
+            "The Full Power of DeFi",
+            "Markets for every strategy.",
+            "Main • Core",
+            "Bluechip • Prime"
+          ],
+          "ctaCount": 16,
+          "lede": "Aave App\nSavings for Everyone"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Savings for Everyone",
+        "bounds": {
+          "x": 24,
+          "y": -4047,
+          "w": 1232,
+          "h": 1061.453125
+        },
+        "buttonCount": 6,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Savings for Everyone",
+          "ctaCount": 6,
+          "lede": "Aave App\nSavings for Everyone"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "The Full Power of DeFi",
+        "bounds": {
+          "x": 24,
+          "y": -2961.546875,
+          "w": 1232,
+          "h": 1634.71875
+        },
+        "buttonCount": 1,
+        "cardCount": 16,
+        "slots": {
+          "heading": "The Full Power of DeFi",
+          "subheadings": [
+            "Markets for every strategy.",
+            "Main • Core",
+            "Bluechip • Prime",
+            "Ethena • Plus"
+          ],
+          "ctaCount": 1,
+          "lede": "Aave Pro\nThe Full Power of DeFi"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Build with Aave",
+        "bounds": {
+          "x": 24,
+          "y": -1302.828125,
+          "w": 1232,
+          "h": 1941.734375
+        },
+        "buttonCount": 1,
+        "cardCount": 54,
+        "slots": {
+          "heading": "Build with Aave",
+          "subheadings": [
+            "The best build with Aave."
+          ],
+          "ctaCount": 1,
+          "lede": "Aave Kit\nBuild with Aave"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "pricing-table",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Trusted by Default",
+        "bounds": {
+          "x": 24,
+          "y": 662.90625,
+          "w": 1232,
+          "h": 978.234375
+        },
+        "buttonCount": 1,
+        "cardCount": 25,
+        "slots": {
+          "heading": "Trusted by Default",
+          "subheadings": [
+            "6+ Years",
+            "$3.46T",
+            "$1T",
+            "$88.44B"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "pricing",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "FAQs",
+        "bounds": {
+          "x": 0,
+          "y": 1665.140625,
+          "w": 1280,
+          "h": 657
+        },
+        "buttonCount": 4,
+        "cardCount": 0,
+        "slots": {
+          "heading": "FAQs",
+          "subheadings": [
+            "What is Aave?",
+            "Where are supplied tokens stored?",
+            "Does Aave have risks?",
+            "What is the Aave token?"
+          ],
+          "ctaCount": 4,
+          "lede": "FAQs\nWhat is Aave?"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "Be the first to hear about Aave Labs news.",
+        "bounds": {
+          "x": 0,
+          "y": 2323.140625,
+          "w": 1280,
+          "h": 334
+        },
+        "buttonCount": 3,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Be the first to hear about Aave Labs news.",
+          "ctaCount": 3,
+          "lede": "Be the first to hear about Aave Labs news.\nEmail\nSign Up"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "faq",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 99,
+          "y": 2658.140625,
+          "w": 1082,
+          "h": 562.765625
+        },
+        "buttonCount": 0,
+        "cardCount": 27,
+        "slots": {
+          "lede": "Products"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 10,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 147,
+          "y": 2730.140625,
+          "w": 986,
+          "h": 418.765625
+        },
+        "buttonCount": 0,
+        "cardCount": 27,
+        "slots": {
+          "lede": "Products"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 11,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 147,
+          "y": 2730.140625,
+          "w": 986,
+          "h": 207.703125
+        },
+        "buttonCount": 0,
+        "cardCount": 27,
+        "slots": {
+          "lede": "Products"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "faq": 2,
+      "nav": 2,
+      "pricing-table": 3,
+      "hero": 1,
+      "content": 1,
+      "pricing": 1,
+      "cta": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "pricing-table",
+      "hero",
+      "content",
+      "pricing-table",
+      "faq",
+      "nav",
+      "pricing-table",
+      "pricing",
+      "cta",
+      "faq",
+      "footer",
+      "nav"
+    ]
+  }
+}

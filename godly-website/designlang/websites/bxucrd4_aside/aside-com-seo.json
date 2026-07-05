@@ -1,0 +1,57 @@
+{
+  "openGraph": {
+    "title": "Aside | The browser built to do real work for you",
+    "description": "A browser that gets complex work done across your websites, accounts, and history.",
+    "url": "https://aside.com",
+    "site_name": "Aside",
+    "image": "https://aside.com/opengraph-image.png?opengraph-image.22u2ka3hybz6_.png?dpl=dpl_ESHfqBVwCSny1HzMJKyRsifHrQZn",
+    "image:type": "image/png",
+    "image:width": "1200",
+    "image:height": "630",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Aside",
+    "description": "A browser that gets complex work done across your websites, accounts, and history.",
+    "image": "https://aside.com/opengraph-image.png?opengraph-image.22u2ka3hybz6_.png?dpl=dpl_ESHfqBVwCSny1HzMJKyRsifHrQZn",
+    "image:type": "image/png",
+    "image:width": "1200",
+    "image:height": "630"
+  },
+  "description": "A browser that gets complex work done across your websites, accounts, and history.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://aside.com/favicon.ico?favicon.09i0cb8mnrb9p.ico?dpl=dpl_ESHfqBVwCSny1HzMJKyRsifHrQZn",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://aside.com/icon.png?icon.3lutevsksc-lm.png?dpl=dpl_ESHfqBVwCSny1HzMJKyRsifHrQZn",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Thing",
+      "name": null,
+      "sample": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"name\":\"Aside\",\"legalName\":\"Aside Computer Inc.\",\"url\":\"https://aside.com\",\"logo\":\"https://aside.com/icon.png\",\"sameAs\":[\"https://x.com/AsideAI\",\"https://www.linkedin.com/showcase/asidehq\",\"https://www.ycombinator.com/companies/aside\"]},{\"@type\":\"WebSite\",\"name\":\"Aside\",\"url\":\"https://aside.com\"},{\"@type\":\"SoftwareApplication\",\"nam"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

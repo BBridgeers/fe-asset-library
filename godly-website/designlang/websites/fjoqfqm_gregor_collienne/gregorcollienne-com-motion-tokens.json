@@ -1,0 +1,57 @@
+{
+  "$description": "Motion tokens extracted by designlang",
+  "duration": {
+    "instant": {
+      "$value": "10ms",
+      "$type": "duration",
+      "ms": 10
+    },
+    "xs": {
+      "$value": "90ms",
+      "$type": "duration",
+      "ms": 90
+    },
+    "sm": {
+      "$value": "200ms",
+      "$type": "duration",
+      "ms": 200
+    },
+    "md": {
+      "$value": "300ms",
+      "$type": "duration",
+      "ms": 300
+    },
+    "lg": {
+      "$value": "490ms",
+      "$type": "duration",
+      "ms": 490
+    },
+    "xl": {
+      "$value": "790ms",
+      "$type": "duration",
+      "ms": 790
+    },
+    "xxl": {
+      "$value": "1.25s",
+      "$type": "duration",
+      "ms": 1250
+    }
+  },
+  "easing": {
+    "custom-65": {
+      "$value": "cubic-bezier(0.77, 0, 0.175, 1)",
+      "$type": "cubicBezier",
+      "family": "custom"
+    },
+    "custom-904": {
+      "$value": "cubic-bezier(0.5, 0, 0.5, 1)",
+      "$type": "cubicBezier",
+      "family": "custom"
+    }
+  },
+  "spring": {},
+  "$meta": {
+    "feel": "mixed",
+    "scrollLinked": true
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "components": [
+    {
+      "cluster": "button--default",
+      "variant": 0,
+      "path": "screenshots/button-default-0.png",
+      "bounds": {
+        "w": 92,
+        "h": 34
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--default",
+      "variant": 1,
+      "path": "screenshots/button-default-1.png",
+      "bounds": {
+        "w": 85,
+        "h": 34
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--default",
+      "variant": 2,
+      "path": "screenshots/button-default-2.png",
+      "bounds": {
+        "w": 126,
+        "h": 45
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "input--outline",
+      "variant": 0,
+      "path": "screenshots/input-outline-0.png",
+      "bounds": {
+        "w": 480,
+        "h": 46
+      },
+      "kind": "input",
+      "variantHint": "outline",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--default--lg",
+      "variant": 0,
+      "path": "screenshots/button-default-lg-0.png",
+      "bounds": {
+        "w": 32,
+        "h": 32
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline",
+      "variant": 0,
+      "path": "screenshots/button-outline-0.png",
+      "bounds": {
+        "w": 1200,
+        "h": 675
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline",
+      "variant": 1,
+      "path": "screenshots/button-outline-1.png",
+      "bounds": {
+        "w": 1200,
+        "h": 675
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline",
+      "variant": 2,
+      "path": "screenshots/button-outline-2.png",
+      "bounds": {
+        "w": 379,
+        "h": 284
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--md",
+      "variant": 0,
+      "path": "screenshots/card-default-md-0.png",
+      "bounds": {
+        "w": 1200,
+        "h": 69
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--md",
+      "variant": 1,
+      "path": "screenshots/card-default-md-1.png",
+      "bounds": {
+        "w": 1200,
+        "h": 165
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--md",
+      "variant": 2,
+      "path": "screenshots/card-default-md-2.png",
+      "bounds": {
+        "w": 1200,
+        "h": 394
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "md",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--small",
+      "variant": 0,
+      "path": "screenshots/button-outline-small-0.png",
+      "bounds": {
+        "w": 120,
+        "h": 23
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "small",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--lg",
+      "variant": 0,
+      "path": "screenshots/button-outline-lg-0.png",
+      "bounds": {
+        "w": 90,
+        "h": 12
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--lg",
+      "variant": 1,
+      "path": "screenshots/button-outline-lg-1.png",
+      "bounds": {
+        "w": 120,
+        "h": 12
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "button--outline--lg",
+      "variant": 2,
+      "path": "screenshots/button-outline-lg-2.png",
+      "bounds": {
+        "w": 101,
+        "h": 12
+      },
+      "kind": "button",
+      "variantHint": "outline",
+      "sizeHint": "lg",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 15
+}

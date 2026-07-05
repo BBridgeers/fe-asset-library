@@ -1,0 +1,480 @@
+{
+  "pageIntent": {
+    "type": "legal",
+    "confidence": 0.4,
+    "path": "/editions/winter2026",
+    "title": "Shopify Editions | Winter '26",
+    "description": "The commerce renaissance is here. Explore 150+ product updates across AI, retail, and more.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Shopify Editions\nWinter ’26",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 50
+        },
+        "buttonCount": 13,
+        "cardCount": 87,
+        "slots": {
+          "heading": "Shopify Editions\nWinter ’26",
+          "ctaCount": 13,
+          "lede": "Skip to main content\nShopify Editions\nWinter ’26\nEditions\nSearch\nCLEAR\nSearch\nShopify.com\nStart for free"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "Shopify Editions\nWinter ’26",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 50
+        },
+        "buttonCount": 13,
+        "cardCount": 86,
+        "slots": {
+          "heading": "Shopify Editions\nWinter ’26",
+          "ctaCount": 13,
+          "lede": "Skip to main content\nShopify Editions\nWinter ’26\nEditions\nSearch\nCLEAR\nSearch\nShopify.com\nStart for free"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "The Renaissance Edition",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 50400.71875
+        },
+        "buttonCount": 57,
+        "cardCount": 663,
+        "slots": {
+          "heading": "The Renaissance Edition",
+          "subheadings": [
+            "Sidekick",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 57
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "aside",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "The Renaissance Edition",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 25,
+        "slots": {
+          "heading": "The Renaissance Edition"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": "The Renaissance Edition",
+        "bounds": {
+          "x": 470,
+          "y": 168,
+          "w": 340,
+          "h": 464
+        },
+        "buttonCount": 0,
+        "cardCount": 25,
+        "slots": {
+          "heading": "The Renaissance Edition"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Sidekick",
+        "bounds": {
+          "x": 0,
+          "y": 1200,
+          "w": 1280,
+          "h": 8089.515625
+        },
+        "buttonCount": 34,
+        "cardCount": 265,
+        "slots": {
+          "heading": "Sidekick",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 34
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Agentic",
+        "bounds": {
+          "x": 0,
+          "y": 9289.515625,
+          "w": 1280,
+          "h": 2449.0625
+        },
+        "buttonCount": 4,
+        "cardCount": 9,
+        "slots": {
+          "heading": "Agentic",
+          "subheadings": [
+            ""
+          ],
+          "ctaCount": 4
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Online",
+        "bounds": {
+          "x": 0,
+          "y": 11738.578125,
+          "w": 1280,
+          "h": 5420.046875
+        },
+        "buttonCount": 4,
+        "cardCount": 44,
+        "slots": {
+          "heading": "Online",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 4
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Retail",
+        "bounds": {
+          "x": 0,
+          "y": 17158.625,
+          "w": 1280,
+          "h": 7430.921875
+        },
+        "buttonCount": 1,
+        "cardCount": 46,
+        "slots": {
+          "heading": "Retail",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Marketing",
+        "bounds": {
+          "x": 0,
+          "y": 24589.546875,
+          "w": 1280,
+          "h": 3820.75
+        },
+        "buttonCount": 4,
+        "cardCount": 34,
+        "slots": {
+          "heading": "Marketing",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 4
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "logo-wall",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Checkout",
+        "bounds": {
+          "x": 0,
+          "y": 28410.296875,
+          "w": 1280,
+          "h": 2045.890625
+        },
+        "buttonCount": 1,
+        "cardCount": 18,
+        "slots": {
+          "heading": "Checkout",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Operations",
+        "bounds": {
+          "x": 0,
+          "y": 30456.1875,
+          "w": 1280,
+          "h": 2753.609375
+        },
+        "buttonCount": 1,
+        "cardCount": 34,
+        "slots": {
+          "heading": "Operations",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Shop app",
+        "bounds": {
+          "x": 0,
+          "y": 33209.796875,
+          "w": 1280,
+          "h": 2196.703125
+        },
+        "buttonCount": 1,
+        "cardCount": 18,
+        "slots": {
+          "heading": "Shop app",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "B2B",
+        "bounds": {
+          "x": 0,
+          "y": 35406.5,
+          "w": 1280,
+          "h": 2704.859375
+        },
+        "buttonCount": 1,
+        "cardCount": 30,
+        "slots": {
+          "heading": "B2B",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Finance",
+        "bounds": {
+          "x": 0,
+          "y": 38111.359375,
+          "w": 1280,
+          "h": 2245.171875
+        },
+        "buttonCount": 1,
+        "cardCount": 24,
+        "slots": {
+          "heading": "Finance",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 15,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Shipping",
+        "bounds": {
+          "x": 0,
+          "y": 40356.53125,
+          "w": 1280,
+          "h": 2064.15625
+        },
+        "buttonCount": 1,
+        "cardCount": 15,
+        "slots": {
+          "heading": "Shipping",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Developer",
+        "bounds": {
+          "x": 0,
+          "y": 42420.6875,
+          "w": 1280,
+          "h": 7980.03125
+        },
+        "buttonCount": 4,
+        "cardCount": 101,
+        "slots": {
+          "heading": "Developer",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 4
+        },
+        "needsSmart": true
+      }
+    ],
+    "counts": {
+      "nav": 3,
+      "testimonials": 1,
+      "feature-grid": 1,
+      "content": 11,
+      "logo-wall": 1
+    },
+    "readingOrder": [
+      "nav",
+      "nav",
+      "testimonials",
+      "feature-grid",
+      "nav",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "logo-wall",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content"
+    ]
+  }
+}

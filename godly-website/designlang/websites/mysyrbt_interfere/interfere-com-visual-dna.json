@@ -1,0 +1,59 @@
+{
+  "materialLanguage": {
+    "label": "skeuomorphic",
+    "confidence": 0.35,
+    "signals": [
+      {
+        "label": "skeuomorphic",
+        "weight": 0.35,
+        "detail": "heavy gradient usage"
+      }
+    ],
+    "metrics": {
+      "saturation": 0.795,
+      "shadowProfile": "soft",
+      "avgShadowBlur": 0,
+      "maxShadowBlur": 0,
+      "insetShadows": 0,
+      "avgRadius": 66.8,
+      "maxRadius": 300,
+      "hasPill": false,
+      "hasBackdropBlur": false,
+      "gradientCount": 14
+    },
+    "alternates": []
+  },
+  "imageryStyle": {
+    "label": "icon-only",
+    "confidence": 0.087,
+    "counts": {
+      "total": 23,
+      "svg": 2,
+      "icon": 22,
+      "hero": 0,
+      "screenshot": 0,
+      "photoLike": 0
+    },
+    "dominantAspect": "square-ish",
+    "radiusProfile": "full",
+    "alternates": [],
+    "signals": []
+  },
+  "backgroundPatterns": {
+    "labels": [
+      "plain"
+    ],
+    "counts": {
+      "noise": 0,
+      "dotGrid": 0,
+      "lineGrid": 0,
+      "meshCount": 0,
+      "svgPattern": 0
+    },
+    "gradientTotals": {
+      "radial": 0,
+      "linear": 38
+    },
+    "samples": []
+  }
+}

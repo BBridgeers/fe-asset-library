@@ -1,0 +1,24 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://dirtverse.co/",
+  "generated": "2026-07-04T21:08:43.183Z",
+  "count": 1,
+  "gradients": [
+    {
+      "raw": "linear-gradient(rgba(255, 255, 255, 0) 70%, rgba(0, 0, 0, 0.39) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(255, 255, 255, 0)",
+          "position": "70%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0.39)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

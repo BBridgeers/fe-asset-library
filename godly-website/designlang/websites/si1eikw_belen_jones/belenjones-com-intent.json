@@ -1,0 +1,73 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.45,
+    "path": "/",
+    "title": "Belen Jones",
+    "description": "Belen Jones ~ Creative Web Developer / Software Engineer based in Berlin.",
+    "signals": [
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "",
+          "ctaCount": 1,
+          "lede": "SENSE\nASAP ROCKY\nBVLGARI\nGANT\nTRIDENT\nNOT IN MIAMI\nGEMINI\nKSAWERY\nPANDA EXPRESS"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1079,
+          "h": 814.34375
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "SENSE\nASAP ROCKY\nBVLGARI\nGANT\nTRIDENT\nNOT IN MIAMI\nGEMINI\nKSAWERY\nPANDA EXPRESS"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "hero": 1,
+      "nav": 1
+    },
+    "readingOrder": [
+      "hero",
+      "nav"
+    ]
+  }
+}

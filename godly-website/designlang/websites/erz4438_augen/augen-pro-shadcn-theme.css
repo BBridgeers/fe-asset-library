@@ -1,0 +1,15 @@
+/* shadcn/ui Theme — extracted from https://augen.pro/?ref=godly */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 94%;
+    --foreground: 0 0% 0%;
+    --primary: 210 100% 45%;
+    --primary-foreground: 0 0% 100%;
+    --muted: 220 5% 12%;
+    --muted-foreground: 220 9% 6%;
+    --border: 0 0% 100%;
+    --radius: 10px;
+  }
+}

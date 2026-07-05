@@ -1,0 +1,14 @@
+{
+  "library": "tailwindcss",
+  "confidence": 0.354,
+  "evidence": [
+    "tailwind-like class density 39%"
+  ],
+  "alternates": [],
+  "signals": {
+    "tailwindLike": 0.395,
+    "radixAttrCount": 0,
+    "classSampleSize": 499
+  },
+  "needsSmart": true
+}

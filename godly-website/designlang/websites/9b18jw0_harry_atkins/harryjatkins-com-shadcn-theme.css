@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://harryjatkins.com/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --primary: 240 100% 47%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 358 100% 94%;
+    --secondary-foreground: 0 0% 0%;
+    --accent: 1 94% 57%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 133 6% 54%;
+    --muted-foreground: 0 0% 16%;
+    --border: 0 0% 97%;
+    --radius: 6px;
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#0a0a0a",
+        "rgb": {
+          "r": 10,
+          "g": 10,
+          "b": 10,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 4
+        },
+        "count": 238,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 116,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#b2b2b2",
+        "rgb": {
+          "r": 178,
+          "g": 178,
+          "b": 178,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 70
+        },
+        "count": 20,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ff0000",
+        "rgb": {
+          "r": 255,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 100,
+          "l": 50
+        },
+        "count": 12,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 9,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#f6f6f6",
+        "rgb": {
+          "r": 246,
+          "g": 246,
+          "b": 246,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 96
+        },
+        "count": 5,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#e6e6e6",
+        "rgb": {
+          "r": 230,
+          "g": 230,
+          "b": 230,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 90
+        },
+        "count": 1,
+        "contexts": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 1622.796875
+      },
+      "heading": "COLLECTION",
+      "buttonCount": 11,
+      "cardCount": 0,
+      "className": "Root_wrapper__7t_4w composition_base__XQo6f ready"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 20,
+        "y": 20,
+        "w": 310,
+        "h": 86
+      },
+      "heading": null,
+      "buttonCount": 5,
+      "cardCount": 0,
+      "className": "Header_wrapper__SKB6q"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 20,
+        "y": 821,
+        "w": 1240,
+        "h": 27.796875
+      },
+      "heading": null,
+      "buttonCount": 5,
+      "cardCount": 0,
+      "className": "Footer_bars__O9FLM"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "a>span>span",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(10, 10, 10)",
+            "fontSize": "8px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>button>button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(10, 10, 10)",
+            "fontSize": "8px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(10, 10, 10)",
+            "fontSize": "8px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>video",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "1px",
+            "border": "0px none rgb(10, 10, 10)",
+            "fontSize": "8px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a>span",
+      "instanceCount": 5,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)",
+            "padding": "10px 10px 9px 10px",
+            "borderRadius": "0px",
+            "border": "0px 1px 0px 0px none solid none none rgb(10, 10, 10) rgb(230, 230, 230) rgb(10, 10, 10) rgb(10, 10, 10)",
+            "fontSize": "8px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 5
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.becaneparis.com/_next/static/css/3c743a733d1e20a7.css?dpl=dpl_AjWST2SLbkNeHCmu9s8qgVoezWpL",
+        "totalBytes": 5009,
+        "usedBytes": 1470,
+        "unusedBytes": 3539,
+        "unusedPercent": 71
+      },
+      {
+        "url": "https://www.becaneparis.com/_next/static/css/d46fe88670450214.css?dpl=dpl_AjWST2SLbkNeHCmu9s8qgVoezWpL",
+        "totalBytes": 34695,
+        "usedBytes": 11245,
+        "unusedBytes": 23450,
+        "unusedPercent": 68
+      }
+    ],
+    "totalBytes": 39704,
+    "usedBytes": 12715,
+    "unusedBytes": 26989,
+    "unusedPercent": 68,
+    "importantCount": 9,
+    "duplicates": 538,
+    "vendorPrefixes": {
+      "webkit": 18,
+      "moz": 6,
+      "ms": 1,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        4
+      ],
+      "average": [
+        0.05,
+        1.32,
+        0.46
+      ],
+      "count": 361
+    },
+    "issues": [
+      "9 !important rules",
+      "538 duplicate declarations",
+      "68% unused CSS"
+    ]
+  }
+}

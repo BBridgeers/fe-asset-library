@@ -1,0 +1,282 @@
+{
+  "components": [
+    {
+      "cluster": "button--default",
+      "variant": 0,
+      "path": "screenshots/button-default-0.png",
+      "bounds": {
+        "w": 160,
+        "h": 32
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--default",
+      "variant": 1,
+      "path": "screenshots/button-default-1.png",
+      "bounds": {
+        "w": 160,
+        "h": 32
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--default",
+      "variant": 2,
+      "path": "screenshots/button-default-2.png",
+      "bounds": {
+        "w": 160,
+        "h": 32
+      },
+      "kind": "button",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--solid",
+      "variant": 0,
+      "path": "screenshots/button-solid-0.png",
+      "bounds": {
+        "w": 76,
+        "h": 32
+      },
+      "kind": "button",
+      "variantHint": "solid",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--solid",
+      "variant": 1,
+      "path": "screenshots/button-solid-1.png",
+      "bounds": {
+        "w": 103,
+        "h": 32
+      },
+      "kind": "button",
+      "variantHint": "solid",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary",
+      "variant": 0,
+      "path": "screenshots/button-primary-0.png",
+      "bounds": {
+        "w": 99,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary",
+      "variant": 1,
+      "path": "screenshots/button-primary-1.png",
+      "bounds": {
+        "w": 110,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--primary",
+      "variant": 2,
+      "path": "screenshots/button-primary-2.png",
+      "bounds": {
+        "w": 120,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--secondary",
+      "variant": 0,
+      "path": "screenshots/button-secondary-0.png",
+      "bounds": {
+        "w": 159,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "secondary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--secondary",
+      "variant": 1,
+      "path": "screenshots/button-secondary-1.png",
+      "bounds": {
+        "w": 159,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "secondary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--secondary",
+      "variant": 2,
+      "path": "screenshots/button-secondary-2.png",
+      "bounds": {
+        "w": 159,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "secondary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--lg",
+      "variant": 0,
+      "path": "screenshots/card-default-lg-0.png",
+      "bounds": {
+        "w": 1040,
+        "h": 862
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--lg",
+      "variant": 1,
+      "path": "screenshots/card-default-lg-1.png",
+      "bounds": {
+        "w": 248,
+        "h": 281
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "card--default--lg",
+      "variant": 2,
+      "path": "screenshots/card-default-lg-2.png",
+      "bounds": {
+        "w": 248,
+        "h": 281
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "card--default",
+      "variant": 0,
+      "path": "screenshots/card-default-0.png",
+      "bounds": {
+        "w": 1040,
+        "h": 72
+      },
+      "kind": "card",
+      "variantHint": "default",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "input--primary",
+      "variant": 0,
+      "path": "screenshots/input-primary-0.png",
+      "bounds": {
+        "w": 250,
+        "h": 40
+      },
+      "kind": "input",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "input--primary",
+      "variant": 1,
+      "path": "screenshots/input-primary-1.png",
+      "bounds": {
+        "w": 250,
+        "h": 40
+      },
+      "kind": "input",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "input--primary",
+      "variant": 2,
+      "path": "screenshots/input-primary-2.png",
+      "bounds": {
+        "w": 250,
+        "h": 40
+      },
+      "kind": "input",
+      "variantHint": "primary",
+      "sizeHint": "",
+      "retina": true
+    },
+    {
+      "cluster": "button--secondary--lg",
+      "variant": 0,
+      "path": "screenshots/button-secondary-lg-0.png",
+      "bounds": {
+        "w": 24,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "secondary",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "button--secondary--lg",
+      "variant": 1,
+      "path": "screenshots/button-secondary-lg-1.png",
+      "bounds": {
+        "w": 24,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "secondary",
+      "sizeHint": "lg",
+      "retina": true
+    },
+    {
+      "cluster": "button--secondary--lg",
+      "variant": 2,
+      "path": "screenshots/button-secondary-lg-2.png",
+      "bounds": {
+        "w": 24,
+        "h": 24
+      },
+      "kind": "button",
+      "variantHint": "secondary",
+      "sizeHint": "lg",
+      "retina": true
+    }
+  ],
+  "fullPage": {
+    "path": "screenshots/full-page.png",
+    "retina": true
+  },
+  "count": 21
+}

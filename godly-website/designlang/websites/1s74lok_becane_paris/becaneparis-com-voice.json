@@ -1,0 +1,81 @@
+{
+  "tone": "friendly",
+  "pronoun": "third-person",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "cart",
+      "count": 2
+    },
+    {
+      "value": "all",
+      "count": 1
+    },
+    {
+      "value": "stories",
+      "count": 1
+    },
+    {
+      "value": "terms",
+      "count": 1
+    },
+    {
+      "value": "shipping",
+      "count": 1
+    },
+    {
+      "value": "size",
+      "count": 1
+    },
+    {
+      "value": "hello",
+      "count": 1
+    },
+    {
+      "value": "instagram",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "cart\n00",
+      "count": 2
+    },
+    {
+      "value": "all\n27",
+      "count": 1
+    },
+    {
+      "value": "stories\n04",
+      "count": 1
+    },
+    {
+      "value": "terms of service",
+      "count": 1
+    },
+    {
+      "value": "shipping policy",
+      "count": 1
+    },
+    {
+      "value": "size guide",
+      "count": 1
+    },
+    {
+      "value": "hello@becaneparis.com",
+      "count": 1
+    },
+    {
+      "value": "instagram",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "COLLECTION"
+  ],
+  "stats": {
+    "buttons": 9,
+    "headings": 1
+  }
+}

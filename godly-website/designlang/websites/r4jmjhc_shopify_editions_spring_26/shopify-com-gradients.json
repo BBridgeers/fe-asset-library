@@ -1,0 +1,72 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://www.shopify.com/editions/spring2026",
+  "generated": "2026-07-05T06:48:01.655Z",
+  "count": 4,
+  "gradients": [
+    {
+      "raw": "linear-gradient(oklab(0 0 0 / 0.3) 0%, rgba(0, 0, 0, 0) 100%)",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "oklab(0 0 0 / 0.3)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "100%"
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(rgba(9, 9, 9, 0.4), rgba(9, 9, 9, 0.4))",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(9, 9, 9, 0.4)",
+          "position": null
+        },
+        {
+          "color": "rgba(9, 9, 9, 0.4)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6))",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgba(255, 255, 255, 0.6)",
+          "position": null
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.6)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "linear-gradient(to top, rgb(9, 9, 9) 0%, rgba(0, 0, 0, 0) 34%)",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "rgb(9, 9, 9)",
+          "position": "0%"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "34%"
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

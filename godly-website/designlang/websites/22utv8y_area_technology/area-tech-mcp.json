@@ -1,0 +1,124 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 149,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#8696a4",
+        "rgb": {
+          "r": 134,
+          "g": 150,
+          "b": 164,
+          "a": 1
+        },
+        "hsl": {
+          "h": 208,
+          "s": 14,
+          "l": 58
+        },
+        "count": 6,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 9,
+      "className": "w-full flex-grow flex"
+    }
+  ],
+  "componentClusters": [],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.area.tech/_next/static/css/fa5ec37aeda139f2.css?dpl=dpl_3fEEUB6gMDk5146meEAd2oRGZqAC",
+        "totalBytes": 20152,
+        "usedBytes": 15832,
+        "unusedBytes": 4320,
+        "unusedPercent": 21
+      }
+    ],
+    "totalBytes": 20152,
+    "usedBytes": 15832,
+    "unusedBytes": 4320,
+    "unusedPercent": 21,
+    "importantCount": 2,
+    "duplicates": 168,
+    "vendorPrefixes": {
+      "webkit": 30,
+      "moz": 6,
+      "ms": 0,
+      "o": 1
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        5,
+        6
+      ],
+      "average": [
+        0.03,
+        1.11,
+        0.21
+      ],
+      "count": 307
+    },
+    "issues": [
+      "2 !important rules",
+      "168 duplicate declarations"
+    ]
+  }
+}

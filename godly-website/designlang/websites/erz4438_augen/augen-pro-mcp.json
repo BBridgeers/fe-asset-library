@@ -1,0 +1,644 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#0f1012",
+        "rgb": {
+          "r": 15,
+          "g": 16,
+          "b": 18,
+          "a": 1
+        },
+        "hsl": {
+          "h": 220,
+          "s": 9,
+          "l": 6
+        },
+        "count": 463,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#f2f2f4",
+        "rgb": {
+          "r": 242,
+          "g": 242,
+          "b": 244,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 8,
+          "l": 95
+        },
+        "count": 356,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#0071e3",
+        "rgb": {
+          "r": 0,
+          "g": 113,
+          "b": 227,
+          "a": 1
+        },
+        "hsl": {
+          "h": 210,
+          "s": 100,
+          "l": 45
+        },
+        "count": 198,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 176,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#5e5e5e",
+        "rgb": {
+          "r": 94,
+          "g": 94,
+          "b": 94,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 37
+        },
+        "count": 14,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.3
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 12,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#787878",
+        "rgb": {
+          "r": 120,
+          "g": 120,
+          "b": 120,
+          "a": 0.1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 47
+        },
+        "count": 11,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#1d1e20",
+        "rgb": {
+          "r": 29,
+          "g": 30,
+          "b": 32,
+          "a": 0.5
+        },
+        "hsl": {
+          "h": 220,
+          "s": 5,
+          "l": 12
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 413.875,
+        "y": 34,
+        "w": 502.234375,
+        "h": 45
+      },
+      "heading": null,
+      "buttonCount": 8,
+      "cardCount": 65,
+      "className": "nav"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "Beyond Humanware.",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "home-hero"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 800,
+        "w": 1280,
+        "h": 4475.21875
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 38,
+      "className": "main"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 800,
+        "w": 1280,
+        "h": 559.765625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section bg-grey-light home-intro"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 1359.765625,
+        "w": 1280,
+        "h": 1038.125
+      },
+      "heading": "At Augen Pro\nWe make humans better",
+      "buttonCount": 0,
+      "cardCount": 34,
+      "className": "section bg-off-black home-company-details"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2397.890625,
+        "w": 1280,
+        "h": 930.96875
+      },
+      "heading": "Invisible Approach",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section bg-off-white home-products"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3328.859375,
+        "w": 1280,
+        "h": 1091.34375
+      },
+      "heading": "Our Progress",
+      "buttonCount": 0,
+      "cardCount": 2,
+      "className": "section bg-off-black home-about"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4420.203125,
+        "w": 1280,
+        "h": 427.03125
+      },
+      "heading": "Scientific Evidence",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "section bg-blue home-master-plan"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4847.234375,
+        "w": 1280,
+        "h": 427.984375
+      },
+      "heading": "Driven by People",
+      "buttonCount": 0,
+      "cardCount": 2,
+      "className": "section bg-off-white text-block blue"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 5275.21875,
+        "w": 1280,
+        "h": 567.96875
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": "footer"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(15, 16, 18)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(15, 16, 18)",
+            "fontSize": "14px",
+            "fontWeight": "350"
+          },
+          "instanceCount": 3
+        },
+        {
+          "css": {
+            "background": "rgba(255, 255, 255, 0.3)",
+            "color": "rgb(15, 16, 18)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(15, 16, 18)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(12, 13, 15, 0.05)",
+            "color": "rgb(2, 2, 1)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "26px",
+            "border": "0px none rgb(2, 2, 1)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://augen.pro/_nuxt/ProductIcon.D8VsLObu.css",
+        "totalBytes": 1374,
+        "usedBytes": 0,
+        "unusedBytes": 1374,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://augen.pro/_nuxt/useSeo.CydMObx6.css",
+        "totalBytes": 18904,
+        "usedBytes": 8179,
+        "unusedBytes": 10725,
+        "unusedPercent": 57
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 658,
+        "usedBytes": 58,
+        "unusedBytes": 600,
+        "unusedPercent": 91
+      },
+      {
+        "url": "https://augen.pro/_nuxt/SectionHead.CFMXe9wq.css",
+        "totalBytes": 1396,
+        "usedBytes": 660,
+        "unusedBytes": 736,
+        "unusedPercent": 53
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 3084,
+        "usedBytes": 2062,
+        "unusedBytes": 1022,
+        "unusedPercent": 33
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 2044,
+        "usedBytes": 323,
+        "unusedBytes": 1721,
+        "unusedPercent": 84
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 817,
+        "usedBytes": 256,
+        "unusedBytes": 561,
+        "unusedPercent": 69
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 18786,
+        "usedBytes": 5827,
+        "unusedBytes": 12959,
+        "unusedPercent": 69
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 1184,
+        "usedBytes": 525,
+        "unusedBytes": 659,
+        "unusedPercent": 56
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 586,
+        "usedBytes": 41,
+        "unusedBytes": 545,
+        "unusedPercent": 93
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 1127,
+        "usedBytes": 425,
+        "unusedBytes": 702,
+        "unusedPercent": 62
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 1375,
+        "usedBytes": 417,
+        "unusedBytes": 958,
+        "unusedPercent": 70
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 4048,
+        "usedBytes": 2650,
+        "unusedBytes": 1398,
+        "unusedPercent": 35
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 2453,
+        "usedBytes": 1548,
+        "unusedBytes": 905,
+        "unusedPercent": 37
+      },
+      {
+        "url": "https://augen.pro/_nuxt/entry.Chk8IHzY.css",
+        "totalBytes": 849,
+        "usedBytes": 227,
+        "unusedBytes": 622,
+        "unusedPercent": 73
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 2492,
+        "usedBytes": 1497,
+        "unusedBytes": 995,
+        "unusedPercent": 40
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 2248,
+        "usedBytes": 1315,
+        "unusedBytes": 933,
+        "unusedPercent": 42
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 5951,
+        "usedBytes": 4558,
+        "unusedBytes": 1393,
+        "unusedPercent": 23
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 2372,
+        "usedBytes": 1395,
+        "unusedBytes": 977,
+        "unusedPercent": 41
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 604,
+        "usedBytes": 59,
+        "unusedBytes": 545,
+        "unusedPercent": 90
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 1373,
+        "usedBytes": 0,
+        "unusedBytes": 1373,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 3007,
+        "usedBytes": 1728,
+        "unusedBytes": 1279,
+        "unusedPercent": 43
+      },
+      {
+        "url": "https://augen.pro/_nuxt/index.DogSZ0T6.css",
+        "totalBytes": 23512,
+        "usedBytes": 16006,
+        "unusedBytes": 7506,
+        "unusedPercent": 32
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 1404,
+        "usedBytes": 660,
+        "unusedBytes": 744,
+        "unusedPercent": 53
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 743,
+        "usedBytes": 198,
+        "unusedBytes": 545,
+        "unusedPercent": 73
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 4397,
+        "usedBytes": 3287,
+        "unusedBytes": 1110,
+        "unusedPercent": 25
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 2195,
+        "usedBytes": 692,
+        "unusedBytes": 1503,
+        "unusedPercent": 68
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 848,
+        "usedBytes": 227,
+        "unusedBytes": 621,
+        "unusedPercent": 73
+      },
+      {
+        "url": "https://augen.pro/?ref=godly",
+        "totalBytes": 3501,
+        "usedBytes": 2621,
+        "unusedBytes": 880,
+        "unusedPercent": 25
+      },
+      {
+        "url": "https://augen.pro/_nuxt/Menu.DFx8rLpn.css",
+        "totalBytes": 18525,
+        "usedBytes": 5741,
+        "unusedBytes": 12784,
+        "unusedPercent": 69
+      },
+      {
+        "url": "https://augen.pro/_nuxt/_slug_.DQKEsLBC.css",
+        "totalBytes": 3717,
+        "usedBytes": 0,
+        "unusedBytes": 3717,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://augen.pro/_nuxt/News.GLThfIud.css",
+        "totalBytes": 4566,
+        "usedBytes": 0,
+        "unusedBytes": 4566,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://augen.pro/_nuxt/updates.Dm0ApC-u.css",
+        "totalBytes": 8333,
+        "usedBytes": 0,
+        "unusedBytes": 8333,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://augen.pro/_nuxt/programs.BpOwsGK3.css",
+        "totalBytes": 11933,
+        "usedBytes": 0,
+        "unusedBytes": 11933,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://augen.pro/_nuxt/CategoryTitle.BcSi1vyk.css",
+        "totalBytes": 1968,
+        "usedBytes": 0,
+        "unusedBytes": 1968,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://augen.pro/_nuxt/_slug_.CObsuI8u.css",
+        "totalBytes": 40711,
+        "usedBytes": 0,
+        "unusedBytes": 40711,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 203085,
+    "usedBytes": 63182,
+    "unusedBytes": 139903,
+    "unusedPercent": 69,
+    "importantCount": 28,
+    "duplicates": 3104,
+    "vendorPrefixes": {
+      "webkit": 18,
+      "moz": 81,
+      "ms": 1,
+      "o": 4
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        0,
+        5,
+        2
+      ],
+      "average": [
+        0,
+        2.47,
+        0.13
+      ],
+      "count": 1200
+    },
+    "issues": [
+      "28 !important rules",
+      "3104 duplicate declarations",
+      "69% unused CSS"
+    ]
+  }
+}

@@ -1,0 +1,795 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 6196,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#090909",
+        "rgb": {
+          "r": 9,
+          "g": 9,
+          "b": 9,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 4
+        },
+        "count": 494,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 36,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#8c8c8c",
+        "rgb": {
+          "r": 140,
+          "g": 140,
+          "b": 140,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 55
+        },
+        "count": 16,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ececec",
+        "rgb": {
+          "r": 236,
+          "g": 236,
+          "b": 236,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 93
+        },
+        "count": 14,
+        "contexts": [
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#2a2a2a",
+        "rgb": {
+          "r": 42,
+          "g": 42,
+          "b": 42,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 16
+        },
+        "count": 8,
+        "contexts": [
+          "border",
+          "text"
+        ]
+      },
+      {
+        "hex": "#c9c9c9",
+        "rgb": {
+          "r": 201,
+          "g": 201,
+          "b": 201,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 79
+        },
+        "count": 6,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#6a7282",
+        "rgb": {
+          "r": 106,
+          "g": 114,
+          "b": 130,
+          "a": 1
+        },
+        "hsl": {
+          "h": 220,
+          "s": 10,
+          "l": 46
+        },
+        "count": 2,
+        "contexts": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 50
+      },
+      "heading": "Shopify Editions\nSpring ’26",
+      "buttonCount": 13,
+      "cardCount": 71,
+      "className": "antialiased relative transition-[background-color] navDark bg-b100 text-g1 duration-0 [&_.back-to-top]:transition-colors [&_.back-to-top]:duration-300 max-[430px]:[html[lang=\"fr\"]_&_a[data-component-name=\"start-free-trial\"]]:w-115!"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 50
+      },
+      "heading": "Shopify Editions\nSpring ’26",
+      "buttonCount": 13,
+      "cardCount": 70,
+      "className": "max-w-1680 flex items-center mx-auto px-10 global-sm:px-20 py-10 global-lg:px-12 global-lg:py-8 h-60 global-lg:h-50"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": "py-40 px-16 sm:py-64 sm:px-32 t4"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 537.5,
+        "y": 755,
+        "w": 190,
+        "h": 35
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 52,
+      "className": "pill relative grid w-190 content-end overflow-hidden text-b100"
+    },
+    {
+      "role": "testimonials",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -12378,
+        "w": 1265,
+        "h": 37002.5
+      },
+      "heading": "E\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne",
+      "buttonCount": 23,
+      "cardCount": 333,
+      "className": null
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -12378,
+        "w": 1265,
+        "h": 1280
+      },
+      "heading": "E\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne\nE\nv\ne\nr\ny\nw\nh\ne\nr\ne",
+      "buttonCount": 0,
+      "cardCount": 12,
+      "className": "relative h-hero-scroll"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 632.765625,
+        "y": 684,
+        "w": 267.234375,
+        "h": 96
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 10,
+      "className": "pointer-events-auto w-full sm:w-auto"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -11098,
+        "w": 1265,
+        "h": 3849.734375
+      },
+      "heading": "Agentic",
+      "buttonCount": 3,
+      "cardCount": 49,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -10298,
+        "w": 1265,
+        "h": 2953.734375
+      },
+      "heading": "Your products optimized for AI",
+      "buttonCount": 3,
+      "cardCount": 48,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -7248.265625,
+        "w": 1265,
+        "h": 2445.546875
+      },
+      "heading": "Sidekick",
+      "buttonCount": 1,
+      "cardCount": 13,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -6448.265625,
+        "w": 1265,
+        "h": 1549.546875
+      },
+      "heading": "Sidekick works with your apps",
+      "buttonCount": 1,
+      "cardCount": 12,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -4802.71875,
+        "w": 1265,
+        "h": 3935
+      },
+      "heading": "Online",
+      "buttonCount": 2,
+      "cardCount": 30,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -4002.71875,
+        "w": 1265,
+        "h": 3039
+      },
+      "heading": "Your AI sales associate",
+      "buttonCount": 2,
+      "cardCount": 29,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -867.71875,
+        "w": 1265,
+        "h": 2905.78125
+      },
+      "heading": "Retail",
+      "buttonCount": 8,
+      "cardCount": 31,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -67.71875,
+        "w": 1265,
+        "h": 2009.78125
+      },
+      "heading": "Our fastest-ever POS",
+      "buttonCount": 6,
+      "cardCount": 30,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2038.0625,
+        "w": 1265,
+        "h": 2578.28125
+      },
+      "heading": "Marketing",
+      "buttonCount": 1,
+      "cardCount": 16,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2838.0625,
+        "w": 1265,
+        "h": 1682.28125
+      },
+      "heading": "Introducing Campaign Autopilot",
+      "buttonCount": 1,
+      "cardCount": 15,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4616.34375,
+        "w": 1265,
+        "h": 6626.96875
+      },
+      "heading": "Operations",
+      "buttonCount": 3,
+      "cardCount": 69,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5416.34375,
+        "w": 1265,
+        "h": 5730.96875
+      },
+      "heading": "Plugins",
+      "buttonCount": 3,
+      "cardCount": 68,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 11243.3125,
+        "w": 1265,
+        "h": 2481.921875
+      },
+      "heading": "Shop app",
+      "buttonCount": 2,
+      "cardCount": 17,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 12043.3125,
+        "w": 1265,
+        "h": 1585.921875
+      },
+      "heading": "Search designed around shoppers",
+      "buttonCount": 2,
+      "cardCount": 16,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 13725.234375,
+        "w": 1265,
+        "h": 2976.546875
+      },
+      "heading": "Payments",
+      "buttonCount": 1,
+      "cardCount": 26,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 14525.234375,
+        "w": 1265,
+        "h": 2080.546875
+      },
+      "heading": "Shop Pay available to any brand on any platform",
+      "buttonCount": 1,
+      "cardCount": 25,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 16701.78125,
+        "w": 1265,
+        "h": 2349.171875
+      },
+      "heading": "Finance",
+      "buttonCount": 1,
+      "cardCount": 11,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 17501.78125,
+        "w": 1265,
+        "h": 1453.171875
+      },
+      "heading": "Cashback on ad spend from Shopify Balance",
+      "buttonCount": 1,
+      "cardCount": 10,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 19050.953125,
+        "w": 1265,
+        "h": 5573.546875
+      },
+      "heading": "Developer",
+      "buttonCount": 1,
+      "cardCount": 59,
+      "className": "relative outline-none"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 19850.953125,
+        "w": 1265,
+        "h": 4677.546875
+      },
+      "heading": "Platform",
+      "buttonCount": 1,
+      "cardCount": 58,
+      "className": "relative pt-24"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0.5,
+        "y": 24623.5,
+        "w": 1264,
+        "h": 93
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 1,
+      "className": "content-container pb-40"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 12,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "5px 8px 5px 8px",
+            "borderRadius": "4px",
+            "border": "0px solid rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 12
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(106, 114, 130)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 12,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(236, 236, 236)",
+            "color": "rgb(42, 42, 42)",
+            "padding": "0px 8px 0px 8px",
+            "borderRadius": "4px",
+            "border": "0px solid rgb(42, 42, 42)",
+            "fontSize": "11px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(9, 9, 9)",
+            "padding": "8px 16px 8px 16px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(9, 9, 9)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 11
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>span",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "8px",
+            "border": "0px solid rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(9, 9, 9)",
+            "padding": "0px 12px 0px 12px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(9, 9, 9)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>article>article>article",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgba(255, 255, 255, 0.1)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>article>article>article>article>article",
+      "instanceCount": 13,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgba(255, 255, 255, 0.1)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 13
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(9, 9, 9)",
+            "padding": "7px 8px 7px 8px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(9, 9, 9)",
+            "fontSize": "13px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://cdn.shopify.com/oxygen-v2/51271/91735/189252/3885019/assets/tailwind-CM6tYmGD.css",
+        "totalBytes": 124387,
+        "usedBytes": 100388,
+        "unusedBytes": 23999,
+        "unusedPercent": 19
+      },
+      {
+        "url": "https://www.shopify.com/editions/spring2026",
+        "totalBytes": 107,
+        "usedBytes": 107,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://www.shopify.com/editions/spring2026",
+        "totalBytes": 397,
+        "usedBytes": 0,
+        "unusedBytes": 397,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://cdn.shopify.com/oxygen-v2/51271/91735/189252/3885019/assets/fonts-latin-CynPsvio.css",
+        "totalBytes": 717,
+        "usedBytes": 0,
+        "unusedBytes": 717,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://www.shopify.com/editions/spring2026",
+        "totalBytes": 1569,
+        "usedBytes": 0,
+        "unusedBytes": 1569,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 127177,
+    "usedBytes": 100495,
+    "unusedBytes": 26682,
+    "unusedPercent": 21,
+    "importantCount": 40,
+    "duplicates": 1326,
+    "vendorPrefixes": {
+      "webkit": 71,
+      "moz": 14,
+      "ms": 1,
+      "o": 0
+    },
+    "keyframes": [
+      {
+        "name": "page-loading-loader-reveal",
+        "steps": 2
+      },
+      {
+        "name": "page-loading-rain-rise",
+        "steps": 2
+      }
+    ],
+    "specificity": {
+      "max": [
+        1,
+        6,
+        6
+      ],
+      "average": [
+        0.01,
+        1.35,
+        0.19
+      ],
+      "count": 1461
+    },
+    "issues": [
+      "40 !important rules",
+      "1326 duplicate declarations"
+    ]
+  }
+}

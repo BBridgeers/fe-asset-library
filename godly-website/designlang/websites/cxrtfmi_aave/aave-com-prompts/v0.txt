@@ -1,0 +1,28 @@
+Build a landing page with this exact visual language.
+COLORS:
+  #0000ee
+  #ffffff
+  #636161
+  #f6f7f4
+  #211d1d
+  #000000
+  #0f0f10
+  #808080
+  #978eff
+FONTS: [object Object], [object Object], [object Object]
+SPACING: 0, 32, 48, 56, 64, 72, 80, 99
+RADIUS: 6, 10, 16, 20, 24, 50
+SHADOWS: rgba(0, 0, 0, 0.06) 0px 0px 0px 1.5px | rgba(0, 0, 0, 0.06) 0px 1px 0px 0px | rgba(0, 0, 0, 0.05) 0px 6px 20px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px
+MATERIAL LANGUAGE: flat
+VOICE: Tone: friendly · Headings: Title Case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+SECTIONS (in order):
+- faq
+- pricing-table — heading: "Savings for Everyone"
+- hero — heading: "Savings for Everyone"
+- pricing-table — heading: "Build with Aave"
+- pricing-table — heading: "Trusted by Default"
+- pricing — heading: "FAQs"
+- cta — heading: "Be the first to hear about Aave Labs news."
+- faq
+- footer
+Use Tailwind. Match these tokens exactly. Keep the material language consistent.

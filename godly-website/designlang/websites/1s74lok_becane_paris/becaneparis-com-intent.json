@@ -1,0 +1,106 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.29,
+    "path": "/",
+    "title": "Bécane",
+    "description": "Born on the road, made for the city. Technical, protective and unapologetically feminine, our pieces give women the confidence to move freely. A call to carve your own path, with no compromise and no ",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "main",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "COLLECTION",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 1622.796875
+        },
+        "buttonCount": 11,
+        "cardCount": 0,
+        "slots": {
+          "heading": "COLLECTION",
+          "ctaCount": 11,
+          "lede": "ALL\n27\nSTORIES\n04\nCART\n00\nCOLLECTION\n01 / 01\n14 PRODUCTS\nDISCOVER\nCOLLECTION 01 / 01\nCOLLECTION\nPRODUCTS\n14\nBORN ON THE ROAD, MADE FOR THE CITY. TECHNICAL, PROTECTIVE AND UNAPOLOGETICALLY FEMININE, OUR PIECES GIVE WOMEN THE CONFIDENCE TO MOVE FREELY. A CALL TO CARVE YOUR OWN PATH, WITH NO COMPROMISE AND NO CONCESSION.\nTERMS OF SERVICE\nSHIPPING POLICY\nSIZE GUIDE\nHELLO@BECANEPARIS.COM\nINSTAGRAM"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 20,
+          "y": 20,
+          "w": 310,
+          "h": 86
+        },
+        "buttonCount": 5,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 5,
+          "lede": "ALL\n27\nSTORIES\n04\nCART\n00"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 2,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 20,
+          "y": 821,
+          "w": 1240,
+          "h": 27.796875
+        },
+        "buttonCount": 5,
+        "cardCount": 0,
+        "slots": {
+          "ctaCount": 5,
+          "lede": "TERMS OF SERVICE\nSHIPPING POLICY\nSIZE GUIDE\nHELLO@BECANEPARIS.COM\nINSTAGRAM"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "hero": 1,
+      "nav": 2
+    },
+    "readingOrder": [
+      "hero",
+      "nav",
+      "nav"
+    ]
+  }
+}

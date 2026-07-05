@@ -1,0 +1,248 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#262626",
+        "rgb": {
+          "r": 38,
+          "g": 38,
+          "b": 38,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 15
+        },
+        "count": 113,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#fafafa",
+        "rgb": {
+          "r": 250,
+          "g": 250,
+          "b": 250,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 98
+        },
+        "count": 68,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 43,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#c8c8c8",
+        "rgb": {
+          "r": 200,
+          "g": 200,
+          "b": 200,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 78
+        },
+        "count": 12,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#0a0a0a",
+        "rgb": {
+          "r": 10,
+          "g": 10,
+          "b": 10,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 4
+        },
+        "count": 3,
+        "contexts": [
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#171717",
+        "rgb": {
+          "r": 23,
+          "g": 23,
+          "b": 23,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 9
+        },
+        "count": 1,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#a8a8b0",
+        "rgb": {
+          "r": 168,
+          "g": 168,
+          "b": 176,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 5,
+          "l": 67
+        },
+        "count": 1,
+        "contexts": [
+          "text"
+        ]
+      }
+    ]
+  },
+  "regions": [],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(250, 250, 250)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(38, 38, 38)",
+            "fontSize": "11.2px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>a",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(250, 250, 250)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(38, 38, 38)",
+            "fontSize": "11.2px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(250, 250, 250)",
+            "color": "rgb(23, 23, 23)",
+            "padding": "0px 25.6px 0px 25.6px",
+            "borderRadius": "4.8px",
+            "border": "0px solid rgb(38, 38, 38)",
+            "fontSize": "14.4px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap",
+        "totalBytes": 1697,
+        "usedBytes": 0,
+        "unusedBytes": 1697,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://nothing-to-watch.port80.ch/assets/app-a4JMfFs2.css",
+        "totalBytes": 69706,
+        "usedBytes": 59701,
+        "unusedBytes": 10005,
+        "unusedPercent": 14
+      }
+    ],
+    "totalBytes": 71403,
+    "usedBytes": 59701,
+    "unusedBytes": 11702,
+    "unusedPercent": 16,
+    "importantCount": 48,
+    "duplicates": 715,
+    "vendorPrefixes": {
+      "webkit": 59,
+      "moz": 4,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        0,
+        6,
+        7
+      ],
+      "average": [
+        0,
+        1.43,
+        0.16
+      ],
+      "count": 858
+    },
+    "issues": [
+      "48 !important rules",
+      "715 duplicate declarations"
+    ]
+  }
+}

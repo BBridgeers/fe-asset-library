@@ -1,0 +1,101 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #fafafa;
+  --color-neutral-100: #0a0a0a;
+
+  /* Colors — Backgrounds */
+  --color-bg: #0a0a0a;
+
+  /* Colors — Text */
+  --color-text: #fafafa;
+  --color-text-1: #0a0a0a;
+
+  /* Typography — Families */
+  --font-body: 'Indivisible Variable', sans-serif;
+  --font-body: 'Indivisible', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-81.2: 81.2px;
+  --font-size-80: 80px;
+  --font-size-24: 24px;
+  --font-size-18: 18px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-1: 1px;
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-14: 14px;
+  --spacing-20: 20px;
+  --spacing-45: 45px;
+  --spacing-490: 490px;
+
+  /* Border Radius */
+  --radius-xl: 20px;
+  --radius-xl: 24px;
+  --radius-full: 50px;
+  --radius-full: 100px;
+
+  /* Box Shadows */
+  --shadow-md: rgba(0, 0, 0, 0.2) 0px 4px 8px 0px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --color-black: #0a0a0a;
+  --color-white: #fafafa;
+  --color-white20: #fafafa20;
+  --color-bg-dark: #0a0a0a;
+  --color-bg-dark20: #0a0a0a20;
+  --color-bg-dark40: #0a0a0a40;
+  --color-bg-dark60: #0a0a0a60;
+  --color-bg-dark-transparent: #0a0a0a00;
+  --color-bg-grey: #171717;
+  --color-pop-green: #21ffc0;
+  --color-grey: #e6e6e6;
+  --ease-spring: linear(0,.0014,.0055 1.03%,.0239,.053 3.44%,.0961 4.81%,.1957 7.39%,.4354 12.88%,.5484,.6494,.7362,.8083 23.88%,.8696,.9168 29.72%,.9368,.9536 32.81%,.9793 35.9%,.997 39.17%,1.0084 42.77%,1.0142 47.07%,1.0144 53.43%,1.0054 68.37%,1.0019 77.3%,.9998 99.98%);
+  /* — spacing — */
+  --grid-margin: 30rem;
+  --gap-xs: 10rem;
+  --gap-s: 15rem;
+  --gap-m: 30rem;
+  --gap-l: 60rem;
+  --gap-xl: 90rem;
+  --gap-xxl: 120rem;
+  --gap-xxxl: 180rem;
+  --gap-20: 20rem;
+  --gap-45: 45rem;
+  --padding: 10rem;
+  /* — typography — */
+  --main-font-name: "Indivisible Variable";
+  --display-font-name: "Indivisible Variable";
+  --main-font: var(--main-font-name),"Helvetica Neue","Arial",sans-serif;
+  --display-font: var(--display-font-name),"Helvetica Neue","Arial",sans-serif;
+  /* — radii — */
+  --radius-xs: 4rem;
+  --radius-s: 8rem;
+  --radius-m: 12rem;
+  --radius-l: 16rem;
+  --radius-xl: 20rem;
+  --radius-full: 9999px;
+  /* — other — */
+  --vw: 100vw;
+  --vh: 100vh;
+  --ivh: 100dvh;
+  --rem: 1px;
+  --grid-gutter: 16rem;
+  --grid-column: calc(var(--vw)/12 - var(--grid-gutter)*11/12 - var(--grid-margin)*2/12);
+  --ease-quad-in-out: cubic-bezier(.455,.03,.515,.955);
+  --ease-expo-out: cubic-bezier(.19,1,.22,1);
+  /* — dependencies — */
+  --main-font: --main-font-name;
+  --display-font: --display-font-name;
+  --grid-column: --vw,--grid-gutter,--grid-margin;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

@@ -1,0 +1,391 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Production visibility for teams that ship fast › Interfere",
+    "description": "Interfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 64
+        },
+        "buttonCount": 1,
+        "cardCount": 22,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Product\nCareers\nChangelog\nDocs\nContact\nLogin\nL\nRequest a demo\nD"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 466.5,
+          "y": 17.5,
+          "w": 347,
+          "h": 28
+        },
+        "buttonCount": 1,
+        "cardCount": 11,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "Product\nCareers\nChangelog\nDocs\nContact"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Ship software that \nnever breaks",
+        "bounds": {
+          "x": 0,
+          "y": 64,
+          "w": 1280,
+          "h": 6006
+        },
+        "buttonCount": 5,
+        "cardCount": 396,
+        "slots": {
+          "heading": "Ship software that \nnever breaks",
+          "subheadings": [
+            "Interfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.",
+            "Broken password reset link",
+            "Interfere finds01issues in your app, understands02what's happening, and owns resolution03from first signal to production.",
+            "Interfere finds\n01issues in your app, understands\n02what's happening, and owns resolution\n03from first signal to production."
+          ],
+          "ctaCount": 5,
+          "lede": "Ship software that \nnever breaks\nInterfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.\nGet Early Access\nRequest a demo"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Ship software that \nnever breaks",
+        "bounds": {
+          "x": 0,
+          "y": 64,
+          "w": 1280,
+          "h": 1168
+        },
+        "buttonCount": 3,
+        "cardCount": 122,
+        "slots": {
+          "heading": "Ship software that \nnever breaks",
+          "subheadings": [
+            "Interfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.",
+            "Broken password reset link"
+          ],
+          "ctaCount": 3,
+          "lede": "Ship software that \nnever breaks\nInterfere empowers engineers, product managers and designers with real-time understanding of previously unseen bugs and issues.\nGet Early Access\nRequest a demo"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 1232,
+          "w": 1280,
+          "h": 157
+        },
+        "buttonCount": 0,
+        "cardCount": 5,
+        "slots": {
+          "lede": "Trusted and funded by"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Interfere finds01issues in your app, understands02what's happening, and owns resolution03from first signal to production.",
+        "bounds": {
+          "x": 0,
+          "y": 1389,
+          "w": 1280,
+          "h": 802
+        },
+        "buttonCount": 0,
+        "cardCount": 54,
+        "slots": {
+          "heading": "Interfere finds01issues in your app, understands02what's happening, and owns resolution03from first signal to production.",
+          "subheadings": [
+            "Interfere finds\n01issues in your app, understands\n02what's happening, and owns resolution\n03from first signal to production.",
+            "Learn about issues before your customers do",
+            "Understand what's going wrong",
+            "Fix problems with confidence"
+          ],
+          "lede": "Interfere finds\n01issues in your app, understands\n02what's happening, and owns resolution\n03from first signal to production.\nRESET PASSWORD LINK\n01\nLearn about issues before your customers do"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 2191,
+          "w": 1280,
+          "h": 492
+        },
+        "buttonCount": 0,
+        "cardCount": 3,
+        "slots": {
+          "lede": "“Every hour spent chasing bugs is time away from building features that users actually want. Interfere gives your team time to focus on what actually matters.”"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Learn about issues before your customers do",
+        "bounds": {
+          "x": 0,
+          "y": 2683,
+          "w": 1280,
+          "h": 832
+        },
+        "buttonCount": 0,
+        "cardCount": 66,
+        "slots": {
+          "heading": "Learn about issues before your customers do",
+          "lede": "01\nLearn about issues before your customers do"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Understand what's going wrong",
+        "bounds": {
+          "x": 0,
+          "y": 3516,
+          "w": 1280,
+          "h": 832
+        },
+        "buttonCount": 0,
+        "cardCount": 78,
+        "slots": {
+          "heading": "Understand what's going wrong",
+          "subheadings": [
+            "Broken password reset link"
+          ],
+          "lede": "02\nUnderstand what's going wrong"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Fix problems with confidence",
+        "bounds": {
+          "x": 0,
+          "y": 4349,
+          "w": 1280,
+          "h": 832
+        },
+        "buttonCount": 0,
+        "cardCount": 56,
+        "slots": {
+          "heading": "Fix problems with confidence",
+          "lede": "03\nFix problems with confidence"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Secure by design.\nSafe by default.",
+        "bounds": {
+          "x": 0,
+          "y": 5181,
+          "w": 1280,
+          "h": 328
+        },
+        "buttonCount": 0,
+        "cardCount": 7,
+        "slots": {
+          "heading": "Secure by design.\nSafe by default.",
+          "lede": "SECURITY\nSecure by design.\nSafe by default.\nLearn more"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "The Latest",
+        "bounds": {
+          "x": 0,
+          "y": 5509,
+          "w": 1280,
+          "h": 561
+        },
+        "buttonCount": 2,
+        "cardCount": 5,
+        "slots": {
+          "heading": "The Latest",
+          "ctaCount": 2,
+          "lede": "CHANGELOG\nThe Latest\nMAR 12, 2026"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 12,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Ship software that\nnever breaks",
+        "bounds": {
+          "x": 0,
+          "y": 6070,
+          "w": 1280,
+          "h": 1312
+        },
+        "buttonCount": 5,
+        "cardCount": 30,
+        "slots": {
+          "heading": "Ship software that\nnever breaks",
+          "ctaCount": 5,
+          "lede": "Ship software that\nnever breaks\nGet Early Access\nRequest a demo"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 13,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 7382,
+          "w": 1280,
+          "h": 0
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 466.5,
+          "y": 55.5,
+          "w": 480,
+          "h": 232
+        },
+        "buttonCount": 0,
+        "cardCount": 8,
+        "slots": {
+          "lede": "For Engineers"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 3,
+      "testimonial": 5,
+      "content": 3,
+      "feature-grid": 2,
+      "testimonials": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "nav",
+      "nav",
+      "nav",
+      "testimonial",
+      "testimonial",
+      "content",
+      "testimonial",
+      "feature-grid",
+      "testimonials",
+      "testimonial",
+      "testimonial",
+      "content",
+      "feature-grid",
+      "footer",
+      "content"
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://harryjatkins.com/",
+    "generatedAt": "2026-07-04T22:15:00.860Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#0000ee",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "#ffe0e1",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#292929",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#999999",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#c4c4c4",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#f7f7f7",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#ebebeb",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#808080",
+          "$type": "color"
+        },
+        "n800": {
+          "$value": "#afb2c0",
+          "$type": "color"
+        },
+        "n900": {
+          "$value": "#1b1c28",
+          "$type": "color"
+        },
+        "n1000": {
+          "$value": "#171717",
+          "$type": "color"
+        },
+        "n1100": {
+          "$value": "#666666",
+          "$type": "color"
+        },
+        "n1200": {
+          "$value": "#929e6b",
+          "$type": "color"
+        },
+        "n1300": {
+          "$value": "#839186",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#f7f7f7",
+          "$type": "color"
+        },
+        "bg2": {
+          "$value": "#afb2c0",
+          "$type": "color"
+        },
+        "bg3": {
+          "$value": "#949494",
+          "$type": "color"
+        },
+        "bg4": {
+          "$value": "#f82e2a",
+          "$type": "color"
+        },
+        "bg5": {
+          "$value": "#379ab9",
+          "$type": "color"
+        },
+        "bg6": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "bg7": {
+          "$value": "#ebebeb",
+          "$type": "color"
+        },
+        "bg8": {
+          "$value": "#ae966f",
+          "$type": "color"
+        },
+        "bg9": {
+          "$value": "#eaeae1",
+          "$type": "color"
+        },
+        "bg10": {
+          "$value": "#1b1c28",
+          "$type": "color"
+        },
+        "bg11": {
+          "$value": "#ea602e",
+          "$type": "color"
+        },
+        "bg12": {
+          "$value": "#171717",
+          "$type": "color"
+        },
+        "bg13": {
+          "$value": "#eeeeec",
+          "$type": "color"
+        },
+        "bg14": {
+          "$value": "#666666",
+          "$type": "color"
+        },
+        "bg15": {
+          "$value": "#e4e7ec",
+          "$type": "color"
+        },
+        "bg16": {
+          "$value": "#929e6b",
+          "$type": "color"
+        },
+        "bg17": {
+          "$value": "#75291a",
+          "$type": "color"
+        },
+        "bg18": {
+          "$value": "#839186",
+          "$type": "color"
+        },
+        "bg19": {
+          "$value": "#ffe0e1",
+          "$type": "color"
+        },
+        "bg20": {
+          "$value": "#c3e5d5",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#292929",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#0000ee",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#999999",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#c4c4c4",
+          "$type": "color"
+        },
+        "text5": {
+          "$value": "#808080",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "8px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "21px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "32px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "120px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "221px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "6px",
+        "$type": "dimension"
+      },
+      "r1": {
+        "$value": "100px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {},
+    "fontFamily": {
+      "f0": {
+        "$value": "SoehneBuch",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "Times New Roman",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{primitive.color.brand.secondary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "SoehneBuch",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

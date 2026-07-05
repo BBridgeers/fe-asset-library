@@ -1,0 +1,51 @@
+{
+  "openGraph": {
+    "description": "Sell face to face, online, in social channels, and AI chats with 150+ updates to Shopify. The only platform you need to sell everywhere. ",
+    "site_name": "Shopify",
+    "title": "Shopify Editions | Spring ’26",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "Shopify",
+    "account_id": "17136315",
+    "title": "Shopify Editions | Spring ’26",
+    "description": "Sell face to face, online, in social channels, and AI chats with 150+ updates to Shopify. The only platform you need to sell everywhere. ",
+    "image": "https://cdn.shopify.com/s/files/1/0647/5176/3550/files/ShopifyEditions_S26_SocialShareCard_1200x630_EN_d827b4c8-631a-491e-8df9-cf3f561bbc3f.webp?v=1781705353"
+  },
+  "description": "Sell face to face, online, in social channels, and AI chats with 150+ updates to Shopify. The only platform you need to sell everywhere. ",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://cdn.shopify.com/s/files/1/0647/5176/3550/files/fav-16_a5618e5f-bd5c-468b-8420-6da0076976b5.png?v=1780498479",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://cdn.shopify.com/s/files/1/0647/5176/3550/files/fav-32_6a6f91e7-131c-49e1-9d44-adfb98fb9797.png?v=1780498479",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://cdn.shopify.com/s/files/1/0647/5176/3550/files/fav-180.png?v=1780498479",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

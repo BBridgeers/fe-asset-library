@@ -1,0 +1,34 @@
+{
+  "vitals": {
+    "lcp": 600,
+    "cls": 0,
+    "inp": 24,
+    "lcpGrade": "good",
+    "clsGrade": "good"
+  },
+  "ttfbApprox": 2330,
+  "bytes": {
+    "js": 123936,
+    "css": 5113,
+    "font": 0,
+    "image": 41600977,
+    "document": 0,
+    "other": 164986
+  },
+  "counts": {
+    "js": 11,
+    "css": 1,
+    "font": 0,
+    "image": 26,
+    "document": 0,
+    "other": 3
+  },
+  "thirdParty": {
+    "count": 28,
+    "bytes": 41765963
+  },
+  "requestsTotal": 41,
+  "fontLoading": {
+    "preloadCount": 0
+  }
+}

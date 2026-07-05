@@ -1,0 +1,43 @@
+{
+  "openGraph": {
+    "type": "website",
+    "title": "There's nothing to watch - Interactive Movie Discovery",
+    "description": "Discover movies through an interactive visualization. Explore tens of thousands of films in a unique force-directed voronoi diagram interface.",
+    "url": "https://nothing-to-watch.port80.ch/",
+    "site_name": "There's nothing to watch",
+    "image": "https://nothing-to-watch.port80.ch/og.jpg",
+    "image:width": "800",
+    "image:height": "800",
+    "image:alt": "Interactive movie discovery visualization interface"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "There's nothing to watch - Interactive Movie Discovery",
+    "description": "Discover movies through an interactive visualization. Explore tens of thousands of films in a unique force-directed voronoi diagram interface.",
+    "image": "https://nothing-to-watch.port80.ch/og.jpg",
+    "image:alt": "Interactive movie discovery visualization interface"
+  },
+  "description": "Discover movies through an interactive visualization. Explore tens of thousands of films in a unique force-directed voronoi diagram interface.",
+  "canonical": null,
+  "themeColor": "#000000",
+  "viewport": "width=device-width, initial-scale=1.0",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://nothing-to-watch.port80.ch/favicon.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

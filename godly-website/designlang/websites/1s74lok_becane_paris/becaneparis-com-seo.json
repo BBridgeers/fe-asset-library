@@ -1,0 +1,91 @@
+{
+  "openGraph": {
+    "type": "website",
+    "description": "Born on the road, made for the city. Technical, protective and unapologetically feminine, our pieces give women the confidence to move freely. A call to carve your own path, with no compromise and no concession.",
+    "image": "https://unemployedmag.com/wp-content/uploads/2016/12/unemployed_mag_logo_transparent_black_700-1.png",
+    "site_name": "Bécane",
+    "title": "Bécane"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "image": "https://unemployedmag.com/wp-content/uploads/2016/12/unemployed_mag_logo_transparent_black_700-1.png",
+    "title": "Bécane"
+  },
+  "description": "Born on the road, made for the city. Technical, protective and unapologetically feminine, our pieces give women the confidence to move freely. A call to carve your own path, with no compromise and no concession.",
+  "canonical": null,
+  "themeColor": "#ffffff",
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.becaneparis.com/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.becaneparis.com/icons/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.becaneparis.com/icons/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.becaneparis.com/icons/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "rel": "shortcut icon",
+      "href": "https://www.becaneparis.com/icons/favicon.ico",
+      "sizes": "",
+      "type": ""
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.becaneparis.com/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.becaneparis.com/icons/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.becaneparis.com/icons/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.becaneparis.com/icons/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "rel": "shortcut icon",
+      "href": "https://www.becaneparis.com/icons/favicon.ico",
+      "sizes": "",
+      "type": ""
+    }
+  ],
+  "manifest": "https://www.becaneparis.com/icons/site.webmanifest",
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

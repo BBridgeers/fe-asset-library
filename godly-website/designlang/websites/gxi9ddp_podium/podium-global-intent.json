@@ -1,0 +1,328 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.31,
+    "path": "/",
+    "title": "Podium | Creative Studio & Video Production for Sports",
+    "description": "Creative direction, film production and photography for sports brands worldwide.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 73.46875
+        },
+        "buttonCount": 4,
+        "cardCount": 5,
+        "slots": {
+          "ctaCount": 4,
+          "lede": "Podium — Home\nWORK\nABOUT\nCONTACT"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 1043.453125,
+          "y": 28.734375,
+          "w": 215.0625,
+          "h": 16
+        },
+        "buttonCount": 3,
+        "cardCount": 4,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "WORK\nABOUT\nCONTACT"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 6252.453125
+        },
+        "buttonCount": 2,
+        "cardCount": 112,
+        "slots": {
+          "heading": "",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ctaCount": 2,
+          "lede": "WE OFFER CREATIVE DIRECTION\n& PRODUCTION FOR ATHLETICISM."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "lede": "WE OFFER CREATIVE DIRECTION\n& PRODUCTION FOR ATHLETICISM."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 800,
+          "w": 1280,
+          "h": 1600
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {},
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 231.359375,
+          "y": 116,
+          "w": 817.265625,
+          "h": 625.34375
+        },
+        "buttonCount": 0,
+        "cardCount": 8,
+        "slots": {
+          "heading": "",
+          "subheadings": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "DEVIATE",
+        "bounds": {
+          "x": 0,
+          "y": 2400,
+          "w": 1280,
+          "h": 1063.21875
+        },
+        "buttonCount": 0,
+        "cardCount": 16,
+        "slots": {
+          "heading": "DEVIATE",
+          "subheadings": [
+            "80 WINTERS",
+            "MILIMANI",
+            "NOT QUITE GONE",
+            "WESTERN STATES"
+          ]
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "feature-grid",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "DEVIATE",
+        "bounds": {
+          "x": 0,
+          "y": 2400,
+          "w": 1280,
+          "h": 1063.21875
+        },
+        "buttonCount": 0,
+        "cardCount": 16,
+        "slots": {
+          "heading": "DEVIATE",
+          "subheadings": [
+            "80 WINTERS",
+            "MILIMANI",
+            "NOT QUITE GONE",
+            "WESTERN STATES"
+          ]
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 9,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "BEHIND THE SCENES",
+        "bounds": {
+          "x": 0,
+          "y": 3463.21875,
+          "w": 1280,
+          "h": 1989.234375
+        },
+        "buttonCount": 0,
+        "cardCount": 81,
+        "slots": {
+          "heading": "BEHIND THE SCENES",
+          "subheadings": [
+            "     WE'VE WORKED WITH SPORTS BRANDS AND ATHLETES WORLDWIDE.",
+            "SERVICES",
+            "CLIENTS",
+            "ATHLETES WE’VE WORKED WITH"
+          ],
+          "lede": "AVAILABLE WORLDWIDE"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 5452.453125,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 6,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "NOT THE FINISH LINE."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 6191.265625,
+          "w": 1280,
+          "h": 61.1875
+        },
+        "buttonCount": 1,
+        "cardCount": 2,
+        "slots": {
+          "ctaCount": 1,
+          "lede": "©PODIUM 2026"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "testimonial": 1,
+      "nav": 2,
+      "content": 7,
+      "feature-grid": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "testimonial",
+      "content",
+      "content",
+      "content",
+      "nav",
+      "nav",
+      "content",
+      "content",
+      "feature-grid",
+      "content",
+      "content",
+      "footer"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: Title Case · CTA verbs: [object Object], [object Object], [object Object]
+Primary palette: #0f1012, #f2f2f4, #0071e3, #000000, #5e5e5e.
+Typography: [object Object].
+Corner radius vocabulary: 2, 10, 26, 50, 54, 63.
+Shadow vocabulary: (none).
+Page structure:
+- hero — heading: "Beyond Humanware."
+- footer

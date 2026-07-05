@@ -1,0 +1,33 @@
+{
+  "openGraph": {
+    "type": "website",
+    "url": "https://gregorcollienne.com",
+    "title": "Gregor Collienne - Overview",
+    "image": "https://gregorcollienne.com/wp-content/themes/fstheme/assets/img/logo-symbole.svg",
+    "description": "Photographer working mainly in portrait,lifestyle, and commercial photography, either for advertising agencies ordirect clients of any size."
+  },
+  "twitter": {},
+  "description": "Photographer working mainly in portrait,lifestyle, and commercial photography, either for advertising agencies ordirect clients of any size.",
+  "canonical": null,
+  "themeColor": null,
+  "viewport": "width=device-width, initial-scale=1.0",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://gregorcollienne.com/wp-content/themes/fstheme/assets/img/favicon.svg",
+      "sizes": "",
+      "type": "image/svg+xml"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": false,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": false
+  }
+}

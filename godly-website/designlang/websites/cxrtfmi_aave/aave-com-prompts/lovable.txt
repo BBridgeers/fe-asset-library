@@ -1,0 +1,16 @@
+Clone the design language of this landing page and build a fresh equivalent.
+Visual feel: flat. Tone: friendly · Headings: Title Case · CTA verbs: [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]
+Primary palette: #0000ee, #ffffff, #636161, #f6f7f4, #211d1d.
+Typography: [object Object], [object Object], [object Object].
+Corner radius vocabulary: 6, 10, 16, 20, 24, 50.
+Shadow vocabulary: rgba(0, 0, 0, 0.06) 0px 0px 0px 1.5px | rgba(0, 0, 0, 0.06) 0px 1px 0px 0px | rgba(0, 0, 0, 0.05) 0px 6px 20px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px.
+Page structure:
+- faq
+- pricing-table — heading: "Savings for Everyone"
+- hero — heading: "Savings for Everyone"
+- pricing-table — heading: "Build with Aave"
+- pricing-table — heading: "Trusted by Default"
+- pricing — heading: "FAQs"
+- cta — heading: "Be the first to hear about Aave Labs news."
+- faq
+- footer

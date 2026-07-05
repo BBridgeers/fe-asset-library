@@ -1,0 +1,396 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 58,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#2c2c2c",
+        "rgb": {
+          "r": 44,
+          "g": 44,
+          "b": 44,
+          "a": 0.75
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 17
+        },
+        "count": 36,
+        "contexts": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.64
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 9,
+        "contexts": [
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#c8c8c8",
+        "rgb": {
+          "r": 200,
+          "g": 200,
+          "b": 200,
+          "a": 0.8
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 78
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#d0d6d8",
+        "rgb": {
+          "r": 208,
+          "g": 214,
+          "b": 216,
+          "a": 1
+        },
+        "hsl": {
+          "h": 195,
+          "s": 9,
+          "l": 83
+        },
+        "count": 1,
+        "contexts": [
+          "text"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "pricing",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -3007,
+        "w": 1280,
+        "h": 6632
+      },
+      "heading": "The most intelligent AI assistant,\nbut it’s a browser.",
+      "buttonCount": 17,
+      "cardCount": 111,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 16,
+        "y": -2991,
+        "w": 1248,
+        "h": 56
+      },
+      "heading": null,
+      "buttonCount": 5,
+      "cardCount": 7,
+      "className": "font-display relative z-30 flex h-14 items-center justify-between px-4"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 16,
+        "y": -2935,
+        "w": 1248,
+        "h": 345
+      },
+      "heading": "The most intelligent AI assistant,\nbut it’s a browser.",
+      "buttonCount": 1,
+      "cardCount": 2,
+      "className": "relative z-1 py-16 text-center max-sm:px-8 max-sm:text-left"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 57
+      },
+      "heading": null,
+      "buttonCount": 5,
+      "cardCount": 9,
+      "className": "font-display sticky top-0 left-0 isolate z-50 w-full transition-[opacity,transform] duration-150 bg-background border-b border-black/6"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -1559,
+        "w": 1280,
+        "h": 2793
+      },
+      "heading": "Anything you do in a browser,\nAside can do for you.",
+      "buttonCount": 3,
+      "cardCount": 26,
+      "className": "mx-auto w-full border-b border-black/6"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 1234,
+        "w": 1280,
+        "h": 1406
+      },
+      "heading": "Password that works with AI.",
+      "buttonCount": 1,
+      "cardCount": 5,
+      "className": "mx-auto w-full border-b border-black/6"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 4189,
+        "w": 1280,
+        "h": 505
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 27,
+      "className": "py-14 sm:py-16 xl:py-24"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4694,
+        "w": 1280,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": null
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 11,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(2.93655 -0.435196 -0.608262)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid lab(90.952 0 -0.0000119209)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 11
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg>span>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "lab(2.93655 -0.435196 -0.608262)",
+            "color": "lab(98.26 0 0)",
+            "padding": "0px 12px 0px 12px",
+            "borderRadius": "3.35544e+07px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "lab(48.496 0 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "16.8px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 2
+        },
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "lab(2.93655 -0.435196 -0.608262)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "3.35544e+07px",
+            "border": "1px solid oklab(0 0 0 / 0.06)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "a",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "lab(96.52 -0.0000298023 0.0000119209)",
+            "color": "lab(7.78201 -0.0000149012 0)",
+            "padding": "0px 12px 0px 12px",
+            "borderRadius": "16.8px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://aside.com/_next/static/chunks/2f2b4iqg8yjxb.css?dpl=dpl_ESHfqBVwCSny1HzMJKyRsifHrQZn",
+        "totalBytes": 137545,
+        "usedBytes": 121518,
+        "unusedBytes": 16027,
+        "unusedPercent": 12
+      },
+      {
+        "url": "https://aside.com/_next/static/chunks/41_gpy10860gb.css?dpl=dpl_ESHfqBVwCSny1HzMJKyRsifHrQZn",
+        "totalBytes": 4639,
+        "usedBytes": 272,
+        "unusedBytes": 4367,
+        "unusedPercent": 94
+      },
+      {
+        "url": "https://aside.com/",
+        "totalBytes": 51,
+        "usedBytes": 39,
+        "unusedBytes": 12,
+        "unusedPercent": 24
+      },
+      {
+        "url": "https://aside.com/",
+        "totalBytes": 162,
+        "usedBytes": 75,
+        "unusedBytes": 87,
+        "unusedPercent": 54
+      },
+      {
+        "url": "https://aside.com/",
+        "totalBytes": 162,
+        "usedBytes": 75,
+        "unusedBytes": 87,
+        "unusedPercent": 54
+      },
+      {
+        "url": "https://aside.com/",
+        "totalBytes": 162,
+        "usedBytes": 75,
+        "unusedBytes": 87,
+        "unusedPercent": 54
+      },
+      {
+        "url": "https://aside.com/",
+        "totalBytes": 162,
+        "usedBytes": 75,
+        "unusedBytes": 87,
+        "unusedPercent": 54
+      },
+      {
+        "url": "https://aside.com/",
+        "totalBytes": 162,
+        "usedBytes": 75,
+        "unusedBytes": 87,
+        "unusedPercent": 54
+      }
+    ],
+    "totalBytes": 143045,
+    "usedBytes": 122204,
+    "unusedBytes": 20841,
+    "unusedPercent": 15,
+    "importantCount": 105,
+    "duplicates": 1156,
+    "vendorPrefixes": {
+      "webkit": 87,
+      "moz": 4,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        2,
+        8,
+        2
+      ],
+      "average": [
+        0.01,
+        1.53,
+        0.18
+      ],
+      "count": 1630
+    },
+    "issues": [
+      "105 !important rules",
+      "1156 duplicate declarations"
+    ]
+  }
+}

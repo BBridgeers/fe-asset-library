@@ -1,0 +1,532 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.27,
+    "path": "/",
+    "title": "Mintlify - The Knowledge Platform Built for Agents",
+    "description": "Self-updating documentation for startups, enterprises, and agents.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "docs",
+        "weight": 0.44999999999999996,
+        "detail": "sidebar=false article=2000"
+      },
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "docs",
+        "score": 0.45
+      },
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1265,
+          "h": 65
+        },
+        "buttonCount": 3,
+        "cardCount": 16,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Products\nSolutions\nResources\nPricing\nSign in\nContact sales"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 88.5,
+          "y": 0,
+          "w": 1088,
+          "h": 64
+        },
+        "buttonCount": 3,
+        "cardCount": 14,
+        "slots": {
+          "ctaCount": 3,
+          "lede": "Products\nSolutions\nResources\nPricing\nSign in\nContact sales"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "buttonCount": 1,
+        "cardCount": 3,
+        "slots": {
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "main",
+        "role": "steps",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "The knowledge infrastructure agents build on",
+        "bounds": {
+          "x": 0,
+          "y": -2995,
+          "w": 1265,
+          "h": 7658.921875
+        },
+        "buttonCount": 4,
+        "cardCount": 746,
+        "slots": {
+          "heading": "The knowledge infrastructure agents build on",
+          "subheadings": [
+            "Join 20,000+ of the world's most ambitious companies building for agents.",
+            "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.",
+            "Agent-native platform",
+            "Self-updating knowledge"
+          ],
+          "ctaCount": 4,
+          "lede": "Agent traffic\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n.\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n%\nThe knowledge infrastructure agents build on"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "The knowledge infrastructure agents build on",
+        "bounds": {
+          "x": 0,
+          "y": -2995,
+          "w": 1265,
+          "h": 992.015625
+        },
+        "buttonCount": 0,
+        "cardCount": 67,
+        "slots": {
+          "heading": "The knowledge infrastructure agents build on",
+          "lede": "Agent traffic\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n.\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n%\nThe knowledge infrastructure agents build on"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "testimonials",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Join 20,000+ of the world's most ambitious companies building for agents.",
+        "bounds": {
+          "x": 0,
+          "y": -2002.984375,
+          "w": 1265,
+          "h": 608.15625
+        },
+        "buttonCount": 0,
+        "cardCount": 612,
+        "slots": {
+          "heading": "Join 20,000+ of the world's most ambitious companies building for agents."
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "steps",
+        "subrole": null,
+        "confidence": 0.75,
+        "heading": "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.",
+        "bounds": {
+          "x": 0,
+          "y": -1394.828125,
+          "w": 1265,
+          "h": 1660
+        },
+        "buttonCount": 0,
+        "cardCount": 8,
+        "slots": {
+          "heading": "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.",
+          "subheadings": [
+            "Agent-native platform",
+            "Self-updating knowledge",
+            "Control who has access",
+            "Connect with your systems"
+          ],
+          "lede": "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.\nGet started\nAgent-native platform\nSelf-updating knowledge\nControl who has access\nConnect with your systems\nCollaborate with your team & agents\nBuild on top of your existing setup"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 7,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.",
+        "bounds": {
+          "x": 135.40625,
+          "y": -1354.828125,
+          "w": 994.171875,
+          "h": 120
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.",
+          "lede": "One platform for your entire knowledge stack.\nAgents that keep work moving 24/7.\nGet started"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Powering businesses of all sizes.\nRun your business on a reliable platform that adapts to your needs.",
+        "bounds": {
+          "x": 0,
+          "y": 265.171875,
+          "w": 1265,
+          "h": 864
+        },
+        "buttonCount": 2,
+        "cardCount": 10,
+        "slots": {
+          "heading": "Powering businesses of all sizes.\nRun your business on a reliable platform that adapts to your needs.",
+          "subheadings": [
+            "See how Anthropic accelerates AI adoption with Mintlify",
+            "How Coinbase became agent-ready with Mintlify",
+            "How HubSpot powers next-gen developer experience with Mintlify",
+            "See how AT&T modernized their knowledge infrastructure with Mintlify"
+          ],
+          "ctaCount": 2,
+          "lede": "Powering businesses of all sizes.\nRun your business on a reliable platform that adapts to your needs.\nFor enterprises\nSee how Anthropic accelerates AI adoption with Mintlify"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Powering businesses of all sizes.\nRun your business on a reliable platform that adapts to your needs.",
+        "bounds": {
+          "x": 135.40625,
+          "y": 305.171875,
+          "w": 994.171875,
+          "h": 120
+        },
+        "buttonCount": 2,
+        "cardCount": 5,
+        "slots": {
+          "heading": "Powering businesses of all sizes.\nRun your business on a reliable platform that adapts to your needs.",
+          "ctaCount": 2,
+          "lede": "Powering businesses of all sizes.\nRun your business on a reliable platform that adapts to your needs.\nFor enterprises"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 10,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Built to scale with the agent web.\nBuilt for scale with enterprise-grade reliability and performance.",
+        "bounds": {
+          "x": 0,
+          "y": 1129.171875,
+          "w": 1265,
+          "h": 853
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "heading": "Built to scale with the agent web.\nBuilt for scale with enterprise-grade reliability and performance.",
+          "lede": "Built to scale with the agent web.\nBuilt for scale with enterprise-grade reliability and performance.\nFor enterprises"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 11,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Built to scale with the agent web.\nBuilt for scale with enterprise-grade reliability and performance.",
+        "bounds": {
+          "x": 135.40625,
+          "y": 1169.171875,
+          "w": 994.171875,
+          "h": 120
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Built to scale with the agent web.\nBuilt for scale with enterprise-grade reliability and performance.",
+          "lede": "Built to scale with the agent web.\nBuilt for scale with enterprise-grade reliability and performance.\nFor enterprises"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 12,
+        "tag": "section",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Enabling the next generation of startups.\nPowering a quarter of the last YC batch to 40% of the Forbes AI 50.",
+        "bounds": {
+          "x": 0,
+          "y": 1982.171875,
+          "w": 1265,
+          "h": 906.078125
+        },
+        "buttonCount": 2,
+        "cardCount": 13,
+        "slots": {
+          "heading": "Enabling the next generation of startups.\nPowering a quarter of the last YC batch to 40% of the Forbes AI 50.",
+          "ctaCount": 2,
+          "lede": "Enabling the next generation of startups.\nPowering a quarter of the last YC batch to 40% of the Forbes AI 50.\nFor startups"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 13,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Enabling the next generation of startups.\nPowering a quarter of the last YC batch to 40% of the Forbes AI 50.",
+        "bounds": {
+          "x": 135.40625,
+          "y": 2022.171875,
+          "w": 994.171875,
+          "h": 120
+        },
+        "buttonCount": 2,
+        "cardCount": 5,
+        "slots": {
+          "heading": "Enabling the next generation of startups.\nPowering a quarter of the last YC batch to 40% of the Forbes AI 50.",
+          "ctaCount": 2,
+          "lede": "Enabling the next generation of startups.\nPowering a quarter of the last YC batch to 40% of the Forbes AI 50.\nFor startups"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 14,
+        "tag": "section",
+        "role": "testimonial",
+        "subrole": null,
+        "confidence": 0.8,
+        "heading": "Trusted by teams building for agents.",
+        "bounds": {
+          "x": 0,
+          "y": 2888.25,
+          "w": 1265,
+          "h": 847
+        },
+        "buttonCount": 0,
+        "cardCount": 16,
+        "slots": {
+          "heading": "Trusted by teams building for agents."
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 15,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Trusted by teams building for agents.",
+        "bounds": {
+          "x": 135.40625,
+          "y": 2928.25,
+          "w": 994.171875,
+          "h": 46
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Trusted by teams building for agents.",
+          "lede": "Trusted by teams building for agents.\nRead more"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 16,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Latest updates",
+        "bounds": {
+          "x": 0,
+          "y": 3735.25,
+          "w": 1265,
+          "h": 789.671875
+        },
+        "buttonCount": 0,
+        "cardCount": 14,
+        "slots": {
+          "heading": "Latest updates",
+          "lede": "Latest updates\nAll posts\nVirtual Event\nJul 9, 2026"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 17,
+        "tag": "header",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "Latest updates",
+        "bounds": {
+          "x": 135.40625,
+          "y": 3775.25,
+          "w": 994.171875,
+          "h": 46
+        },
+        "buttonCount": 0,
+        "cardCount": 1,
+        "slots": {
+          "heading": "Latest updates",
+          "lede": "Latest updates\nAll posts"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 18,
+        "tag": "section",
+        "role": "cta",
+        "subrole": null,
+        "confidence": 0.4,
+        "heading": "The knowledge platform built for agents",
+        "bounds": {
+          "x": 0,
+          "y": 4524.921875,
+          "w": 1265,
+          "h": 139
+        },
+        "buttonCount": 0,
+        "cardCount": 4,
+        "slots": {
+          "heading": "The knowledge platform built for agents",
+          "lede": "The knowledge platform built for agents\nTalk to sales\nGet started"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 19,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": "Explore",
+        "bounds": {
+          "x": 0,
+          "y": 4663.921875,
+          "w": 1265,
+          "h": 677
+        },
+        "buttonCount": 3,
+        "cardCount": 36,
+        "slots": {
+          "heading": "Explore",
+          "subheadings": [
+            "Resources",
+            "Documentation",
+            "Company",
+            "Legal"
+          ],
+          "ctaCount": 3,
+          "lede": "All systems normal\nExplore\nStartups\nEnterprise\nSwitch\nOSS program\nLearn\nResources\nCustomers\nBlog\nPricing\nGuides\nFeature requests\nLibrary\nWiki\nAgent score\nDocumentation\nGetting started\nAPI reference\nComponents\nChangelog\nCompany\nCareers\nEvents\nWall of love\nLegal\nPrivacy policy\nResponsible disclosure\nTerms of service\nSecurity\nDSR/DSAR"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "cta": 3,
+      "nav": 8,
+      "steps": 2,
+      "testimonials": 1,
+      "content": 3,
+      "hero": 1,
+      "testimonial": 1,
+      "footer": 1
+    },
+    "readingOrder": [
+      "steps",
+      "cta",
+      "testimonials",
+      "steps",
+      "nav",
+      "cta",
+      "nav",
+      "nav",
+      "content",
+      "nav",
+      "content",
+      "nav",
+      "hero",
+      "nav",
+      "testimonial",
+      "nav",
+      "content",
+      "nav",
+      "cta",
+      "footer"
+    ]
+  }
+}

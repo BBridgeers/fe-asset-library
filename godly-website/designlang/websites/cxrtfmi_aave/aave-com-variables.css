@@ -1,0 +1,142 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #0000ee;
+  --color-secondary: #978eff;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #ffffff;
+  --color-neutral-100: #636161;
+  --color-neutral-200: #f6f7f4;
+  --color-neutral-300: #211d1d;
+  --color-neutral-400: #000000;
+  --color-neutral-500: #0f0f10;
+  --color-neutral-600: #808080;
+
+  /* Colors — Backgrounds */
+  --color-bg: #262228;
+  --color-bg-1: #ffffff;
+  --color-bg-2: #f6f7f4;
+  --color-bg-3: #f7f7f6;
+
+  /* Colors — Text */
+  --color-text: #221d1d;
+  --color-text-1: #686666;
+  --color-text-2: #0000ee;
+  --color-text-3: #211d1d;
+  --color-text-4: #636161;
+
+  /* Typography — Families */
+  --font-sans: 'Aave Repro', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-72: 72px;
+  --font-size-40: 40px;
+  --font-size-32: 32px;
+  --font-size-24: 24px;
+  --font-size-20: 20px;
+  --font-size-18: 18px;
+  --font-size-17: 17px;
+  --font-size-16: 16px;
+  --font-size-15: 15px;
+  --font-size-14: 14px;
+  --font-size-13.3333: 13.3333px;
+  --font-size-13: 13px;
+
+  /* Spacing */
+  --spacing-0: 0px;
+  --spacing-32: 32px;
+  --spacing-48: 48px;
+  --spacing-56: 56px;
+  --spacing-64: 64px;
+  --spacing-72: 72px;
+  --spacing-80: 80px;
+  --spacing-99: 99px;
+  --spacing-116: 116px;
+  --spacing-150: 150px;
+  --spacing-158: 158px;
+  --spacing-203: 203px;
+  --spacing-258: 258px;
+  --spacing-292: 292px;
+  --spacing-302: 302px;
+  --spacing-318: 318px;
+
+  /* Border Radius */
+  --radius-md: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-xl: 24px;
+  --radius-full: 50px;
+  --radius-full: 1584px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(0, 0, 0, 0.06) 0px 0px 0px 1.5px;
+  --shadow-xs: rgba(0, 0, 0, 0.06) 0px 1px 0px 0px;
+  --shadow-lg: rgba(0, 0, 0, 0.05) 0px 6px 20px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+  --shadow-lg: rgba(33, 29, 29, 0.05) 0px 8px 20px 0px, rgba(0, 0, 0, 0.08) 0px 0px 6px 0px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --bg-1: #ffffff;
+  --bg-2: #ffffff;
+  --bg-3: #fafaf9;
+  --bg-4: #f7f6f6;
+  --border-1: #f1f1f0;
+  --border-2: #e1e1e0;
+  --primary: var(--purple-1);
+  --primary-text: #fff;
+  /* — typography — */
+  --font-sans: "Aave Repro", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Aave Repro Mono", monospace;
+  --font-regola: "FT Regola Neue", var(--font-app);
+  --font-app: "Inter", sans-serif;
+  /* — other — */
+  --fg-1: #211d1d;
+  --fg-2: #636161;
+  --fg-3: #8f8e8e;
+  --fg-4: #bcbbbb;
+  --fr-1: #f24900;
+  --purple-1: #978eff;
+  --purple-2: #bcbbff;
+  --purple-3: #e5e5ff;
+  --purple-4: #faf9ff;
+  --yellow-1: #ffc42c;
+  --yellow-2: #ffd631;
+  --yellow-3: #fff7ae;
+  --blue-1: #1c4886;
+  --blue-2: #5d7eaa;
+  --blue-3: #e0eaf2;
+  --blue-4: #f6fcfe;
+  --gho-1: #28d358;
+  --focus: #9898ff;
+  --wallet: #018dff;
+  --account: #00c978;
+  --control-hover: color-mix(in srgb,var(--fg-1) 4.5%,transparent);
+  --menu-icon-surface: var(--bg-2);
+  --duration-snappy: 750ms;
+  --ease-snappy: cubic-bezier(0.175,0.885,0.32,1.1);
+  --duration-swift: 1800ms;
+  --ease-swift: cubic-bezier(0.19,1,0.22,1);
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --scrollbar-width: 6px;
+  --inset-highlight: rgb(255 255 255/0.15);
+  --_number-flow-d-opacity: 0;
+  --_number-flow-d: 0;
+  --_number-flow-dx: 0px;
+  --_number-flow-d-width: 0;
+  /* — dependencies — */
+  --font-regola: --font-app;
+  --primary: --purple-1;
+  --control-hover: --fg-1;
+  --menu-icon-surface: --bg-2;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

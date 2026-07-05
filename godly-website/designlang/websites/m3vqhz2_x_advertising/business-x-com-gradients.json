@@ -1,0 +1,64 @@
+{
+  "$schema": "https://designlang.app/schemas/gradients.json",
+  "source": "https://business.x.com/en/advertising",
+  "generated": "2026-07-05T06:26:26.338Z",
+  "count": 3,
+  "gradients": [
+    {
+      "raw": "linear-gradient(rgb(255, 255, 255), rgba(0, 0, 0, 0))",
+      "type": "linear",
+      "direction": null,
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    },
+    {
+      "raw": "repeating-linear-gradient(90deg, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 16px, rgba(0, 0, 0, 0) 16px, rgba(0, 0, 0, 0) 32px)",
+      "type": "repeating-linear",
+      "direction": "90deg",
+      "stops": [
+        {
+          "color": "rgb(0, 0, 0)",
+          "position": "0px"
+        },
+        {
+          "color": "rgb(0, 0, 0)",
+          "position": "16px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "16px"
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": "32px"
+        }
+      ],
+      "classification": "bold"
+    },
+    {
+      "raw": "linear-gradient(to top, rgb(255, 255, 255), rgba(0, 0, 0, 0))",
+      "type": "linear",
+      "direction": "to top",
+      "stops": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "position": null
+        },
+        {
+          "color": "rgba(0, 0, 0, 0)",
+          "position": null
+        }
+      ],
+      "classification": "brand"
+    }
+  ]
+}

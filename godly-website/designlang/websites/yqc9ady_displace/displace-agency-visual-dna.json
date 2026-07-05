@@ -1,0 +1,64 @@
+{
+  "materialLanguage": {
+    "label": "skeuomorphic",
+    "confidence": 0.35,
+    "signals": [
+      {
+        "label": "skeuomorphic",
+        "weight": 0.35,
+        "detail": "heavy gradient usage"
+      }
+    ],
+    "metrics": {
+      "saturation": 0.515,
+      "shadowProfile": "soft",
+      "avgShadowBlur": 0,
+      "maxShadowBlur": 0,
+      "insetShadows": 0,
+      "avgRadius": 12.8,
+      "maxRadius": 23,
+      "hasPill": false,
+      "hasBackdropBlur": false,
+      "gradientCount": 7
+    },
+    "alternates": []
+  },
+  "imageryStyle": {
+    "label": "3d-render",
+    "confidence": 0.105,
+    "counts": {
+      "total": 19,
+      "svg": 0,
+      "icon": 0,
+      "hero": 0,
+      "screenshot": 0,
+      "photoLike": 0
+    },
+    "dominantAspect": "square-ish",
+    "radiusProfile": "square",
+    "alternates": [],
+    "signals": []
+  },
+  "backgroundPatterns": {
+    "labels": [
+      "gradient-mesh"
+    ],
+    "counts": {
+      "noise": 0,
+      "dotGrid": 0,
+      "lineGrid": 0,
+      "meshCount": 1,
+      "svgPattern": 0
+    },
+    "gradientTotals": {
+      "radial": 5,
+      "linear": 1
+    },
+    "samples": [
+      {
+        "tag": "gradient-mesh",
+        "value": "radial-gradient(1440px 960px at 110% -10%, rgba(243, 53, 12, 0.45), rgba(0, 0, 0, 0) 60%), radial-gradient(1120px 800px at -10% 40%, rgba(86, 38, 118, 0.42), rgba(0, 0, 0, 0) 55%), radial-gradient(960"
+      }
+    ]
+  }
+}

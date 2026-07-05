@@ -1,0 +1,90 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "balanced",
+  "ctaVerbs": [
+    {
+      "value": "download",
+      "count": 4
+    },
+    {
+      "value": "features",
+      "count": 2
+    },
+    {
+      "value": "use",
+      "count": 2
+    },
+    {
+      "value": "resources",
+      "count": 2
+    },
+    {
+      "value": "online",
+      "count": 1
+    },
+    {
+      "value": "bu",
+      "count": 1
+    },
+    {
+      "value": "odyssey",
+      "count": 1
+    },
+    {
+      "value": "learn",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "download",
+      "count": 4
+    },
+    {
+      "value": "features",
+      "count": 2
+    },
+    {
+      "value": "use cases",
+      "count": 2
+    },
+    {
+      "value": "resources",
+      "count": 2
+    },
+    {
+      "value": "online-mind2web",
+      "count": 1
+    },
+    {
+      "value": "bu bench v1",
+      "count": 1
+    },
+    {
+      "value": "odyssey",
+      "count": 1
+    },
+    {
+      "value": "learn more",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "The most intelligent AI assistant,\nbut it’s a browser.",
+    "Anything you do in a browser,\nAside can do for you.",
+    "The SOTA browser agent.",
+    "Memory that knows what you’re working on.",
+    "Password that works with AI.",
+    "The most intelligent AI assistant,\nbut it’s a browser.",
+    "Anything you do in a browser,\nAside can do for you.",
+    "The SOTA browser agent.",
+    "Memory that knows what you’re working on.",
+    "Password that works with AI."
+  ],
+  "stats": {
+    "buttons": 14,
+    "headings": 11
+  }
+}

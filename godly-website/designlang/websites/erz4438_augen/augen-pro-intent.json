@@ -1,0 +1,290 @@
+{
+  "pageIntent": {
+    "type": "landing",
+    "confidence": 0.59,
+    "path": "/",
+    "title": "Augen Pro",
+    "description": "We design Pro-Human, AI-driven Invisible Computing that works effortlessly for you, enhancing life and unlocking limitless potential.",
+    "signals": [
+      {
+        "kind": "dom",
+        "type": "blog-post",
+        "weight": 0.35,
+        "detail": "byline|min-read"
+      },
+      {
+        "kind": "dom",
+        "type": "legal",
+        "weight": 0.4
+      },
+      {
+        "kind": "url",
+        "type": "landing",
+        "weight": 0.45,
+        "detail": "root-path"
+      },
+      {
+        "kind": "shape",
+        "type": "landing",
+        "weight": 0.3,
+        "detail": "features+hero+footer"
+      }
+    ],
+    "alternates": [
+      {
+        "type": "legal",
+        "score": 0.4
+      },
+      {
+        "type": "blog-post",
+        "score": 0.35
+      }
+    ],
+    "needsSmart": true
+  },
+  "sectionRoles": {
+    "sections": [
+      {
+        "index": 0,
+        "tag": "nav",
+        "role": "nav",
+        "subrole": null,
+        "confidence": 0.9,
+        "heading": null,
+        "bounds": {
+          "x": 413.875,
+          "y": 34,
+          "w": 502.234375,
+          "h": 45
+        },
+        "buttonCount": 8,
+        "cardCount": 65,
+        "slots": {
+          "ctaCount": 8,
+          "lede": "Wearable\nNeural\nPrograms\nUpdates\nSearch"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 1,
+        "tag": "header",
+        "role": "hero",
+        "subrole": null,
+        "confidence": 0.85,
+        "heading": "Beyond Humanware.",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 800
+        },
+        "buttonCount": 1,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Beyond Humanware.",
+          "ctaCount": 1,
+          "lede": "Discover the future in every update\nBeyond Humanware.\nExplore\nA¹ Sense\nB¹ Eye\nB¹ Eye\nA¹ Neuro\nA¹ Neuro"
+        },
+        "needsSmart": false
+      },
+      {
+        "index": 2,
+        "tag": "main",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 800,
+          "w": 1280,
+          "h": 4475.21875
+        },
+        "buttonCount": 1,
+        "cardCount": 38,
+        "slots": {
+          "heading": "",
+          "subheadings": [
+            "At Augen Pro\nWe make humans better",
+            "Invisible Approach",
+            "Our Progress",
+            "The new Method"
+          ],
+          "ctaCount": 1
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 800,
+          "w": 1280,
+          "h": 559.765625
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": ""
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "At Augen Pro\nWe make humans better",
+        "bounds": {
+          "x": 0,
+          "y": 1359.765625,
+          "w": 1280,
+          "h": 1038.125
+        },
+        "buttonCount": 0,
+        "cardCount": 34,
+        "slots": {
+          "heading": "At Augen Pro\nWe make humans better"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Invisible Approach",
+        "bounds": {
+          "x": 0,
+          "y": 2397.890625,
+          "w": 1280,
+          "h": 930.96875
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Invisible Approach",
+          "lede": "Meet Our\nInvisible Approach"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Our Progress",
+        "bounds": {
+          "x": 0,
+          "y": 3328.859375,
+          "w": 1280,
+          "h": 1091.34375
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "heading": "Our Progress",
+          "subheadings": [
+            "The new Method",
+            "Where the future is wearable",
+            "",
+            ""
+          ],
+          "lede": "Our Progress\nThe new Method\nGo to Updates\nWhere the future is wearable"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 7,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Scientific Evidence",
+        "bounds": {
+          "x": 0,
+          "y": 4420.203125,
+          "w": 1280,
+          "h": 427.03125
+        },
+        "buttonCount": 0,
+        "cardCount": 0,
+        "slots": {
+          "heading": "Scientific Evidence",
+          "lede": "1.0\nScientific Evidence"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 8,
+        "tag": "section",
+        "role": "content",
+        "subrole": null,
+        "confidence": 0.3,
+        "heading": "Driven by People",
+        "bounds": {
+          "x": 0,
+          "y": 4847.234375,
+          "w": 1280,
+          "h": 427.984375
+        },
+        "buttonCount": 0,
+        "cardCount": 2,
+        "slots": {
+          "heading": "Driven by People",
+          "subheadings": [
+            "Get in Touch"
+          ],
+          "lede": "2.0\nDriven by People"
+        },
+        "needsSmart": true
+      },
+      {
+        "index": 9,
+        "tag": "footer",
+        "role": "footer",
+        "subrole": null,
+        "confidence": 0.95,
+        "heading": null,
+        "bounds": {
+          "x": 0,
+          "y": 5275.21875,
+          "w": 1280,
+          "h": 567.96875
+        },
+        "buttonCount": 0,
+        "cardCount": 10,
+        "slots": {
+          "lede": "1.0\nPages\nA¹ Sense\nB¹ Eye\nA¹ Neuro\nPrograms\nUpdates\n2.0\nFollow\nLinkedIn\nX\nPrivacy Policy\nTerms of Use\nCookie Policy\nItaly"
+        },
+        "needsSmart": false
+      }
+    ],
+    "counts": {
+      "nav": 1,
+      "hero": 1,
+      "content": 7,
+      "footer": 1
+    },
+    "readingOrder": [
+      "hero",
+      "nav",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "content",
+      "footer"
+    ]
+  }
+}

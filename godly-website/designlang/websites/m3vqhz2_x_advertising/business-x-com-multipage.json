@@ -1,0 +1,42 @@
+{
+  "targets": [
+    {
+      "type": "blog",
+      "url": "https://business.x.com/en/blog",
+      "anchor": "Blog"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://business.x.com/en/blog",
+      "type": "blog",
+      "intent": {
+        "type": "blog",
+        "confidence": 1,
+        "path": "/en/blog",
+        "title": "Blog",
+        "description": "",
+        "signals": [
+          {
+            "kind": "url",
+            "type": "blog",
+            "weight": 0.85
+          },
+          {
+            "kind": "title",
+            "type": "blog",
+            "weight": 0.3
+          }
+        ],
+        "alternates": [],
+        "needsSmart": false
+      },
+      "error": null
+    }
+  ],
+  "consistency": {
+    "pairwise": [],
+    "drift": {},
+    "shared": {}
+  }
+}

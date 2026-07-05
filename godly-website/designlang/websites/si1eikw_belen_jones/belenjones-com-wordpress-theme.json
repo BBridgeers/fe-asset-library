@@ -1,0 +1,172 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#ffc09d",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#fff200",
+          "name": "Secondary"
+        },
+        {
+          "slug": "accent",
+          "color": "#e8b9c7",
+          "name": "Accent"
+        },
+        {
+          "slug": "neutral-1",
+          "color": "#000000",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#ffffff",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#a6aca1",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#e5e1e1",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#747272",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-f5f4f2",
+          "color": "#f5f4f2",
+          "name": "Background #f5f4f2"
+        },
+        {
+          "slug": "bg-dec4af",
+          "color": "#dec4af",
+          "name": "Background #dec4af"
+        },
+        {
+          "slug": "bg-a6aca1",
+          "color": "#a6aca1",
+          "name": "Background #a6aca1"
+        }
+      ],
+      "gradients": []
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Times New Roman",
+          "slug": "times-new-roman",
+          "name": "Times New Roman"
+        },
+        {
+          "fontFamily": "Robotomono Regular",
+          "slug": "robotomono-regular",
+          "name": "Robotomono Regular"
+        },
+        {
+          "fontFamily": "Monument Extended Ultrabold",
+          "slug": "monument-extended-ultrabold",
+          "name": "Monument Extended Ultrabold"
+        },
+        {
+          "fontFamily": "Monument Extended Regular",
+          "slug": "monument-extended-regular",
+          "name": "Monument Extended Regular"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "96px",
+          "slug": "size-96",
+          "name": "96px"
+        },
+        {
+          "size": "42px",
+          "slug": "size-42",
+          "name": "42px"
+        },
+        {
+          "size": "16px",
+          "slug": "size-16",
+          "name": "16px"
+        },
+        {
+          "size": "11.2px",
+          "slug": "size-11.2",
+          "name": "11.2px"
+        },
+        {
+          "size": "10.4px",
+          "slug": "size-10.4",
+          "name": "10.4px"
+        },
+        {
+          "size": "8.8px",
+          "slug": "size-8.8",
+          "name": "8.8px"
+        },
+        {
+          "size": "8px",
+          "slug": "size-8",
+          "name": "8px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "6px",
+          "slug": "spacing-6",
+          "name": "6px"
+        },
+        {
+          "size": "22px",
+          "slug": "spacing-22",
+          "name": "22px"
+        },
+        {
+          "size": "32px",
+          "slug": "spacing-32",
+          "name": "32px"
+        },
+        {
+          "size": "40px",
+          "slug": "spacing-40",
+          "name": "40px"
+        },
+        {
+          "size": "60px",
+          "slug": "spacing-60",
+          "name": "60px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#f5f4f2",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "11.2px",
+      "lineHeight": "14.4px",
+      "fontFamily": "Times New Roman"
+    },
+    "spacing": {}
+  }
+}

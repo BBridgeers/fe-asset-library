@@ -1,0 +1,686 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#f5f5f7",
+        "rgb": {
+          "r": 245,
+          "g": 245,
+          "b": 247,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 11,
+          "l": 96
+        },
+        "count": 1209,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0.05
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 162,
+        "contexts": [
+          "border",
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 100,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#0a84ff",
+        "rgb": {
+          "r": 10,
+          "g": 132,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 210,
+          "s": 100,
+          "l": 52
+        },
+        "count": 16,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#28282c",
+        "rgb": {
+          "r": 40,
+          "g": 40,
+          "b": 44,
+          "a": 0.8
+        },
+        "hsl": {
+          "h": 240,
+          "s": 5,
+          "l": 16
+        },
+        "count": 15,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#af52de",
+        "rgb": {
+          "r": 175,
+          "g": 82,
+          "b": 222,
+          "a": 1
+        },
+        "hsl": {
+          "h": 280,
+          "s": 68,
+          "l": 60
+        },
+        "count": 10,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f3350c",
+        "rgb": {
+          "r": 243,
+          "g": 53,
+          "b": 12,
+          "a": 1
+        },
+        "hsl": {
+          "h": 11,
+          "s": 91,
+          "l": 50
+        },
+        "count": 8,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#0d6efd",
+        "rgb": {
+          "r": 13,
+          "g": 110,
+          "b": 253,
+          "a": 1
+        },
+        "hsl": {
+          "h": 216,
+          "s": 98,
+          "l": 52
+        },
+        "count": 6,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#28cd41",
+        "rgb": {
+          "r": 40,
+          "g": 205,
+          "b": 65,
+          "a": 1
+        },
+        "hsl": {
+          "h": 129,
+          "s": 67,
+          "l": 48
+        },
+        "count": 5,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#18181c",
+        "rgb": {
+          "r": 24,
+          "g": 24,
+          "b": 28,
+          "a": 0.55
+        },
+        "hsl": {
+          "h": 240,
+          "s": 8,
+          "l": 10
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffd60a",
+        "rgb": {
+          "r": 255,
+          "g": 214,
+          "b": 10,
+          "a": 1
+        },
+        "hsl": {
+          "h": 50,
+          "s": 100,
+          "l": 52
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#5a51d6",
+        "rgb": {
+          "r": 90,
+          "g": 81,
+          "b": 214,
+          "a": 1
+        },
+        "hsl": {
+          "h": 244,
+          "s": 62,
+          "l": 58
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ff5f57",
+        "rgb": {
+          "r": 255,
+          "g": 95,
+          "b": 87,
+          "a": 1
+        },
+        "hsl": {
+          "h": 3,
+          "s": 100,
+          "l": 67
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#febc2e",
+        "rgb": {
+          "r": 254,
+          "g": 188,
+          "b": 46,
+          "a": 1
+        },
+        "hsl": {
+          "h": 41,
+          "s": 99,
+          "l": 59
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#0d0d0f",
+        "rgb": {
+          "r": 13,
+          "g": 13,
+          "b": 15,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 7,
+          "l": 5
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": -1,
+        "y": -1,
+        "w": 1,
+        "h": 1
+      },
+      "heading": "Displace OS, the Displace Agency portfolio as an operating system",
+      "buttonCount": 0,
+      "cardCount": 121,
+      "className": "sr-only"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": -7700,
+        "y": -2187,
+        "w": 1,
+        "h": 432
+      },
+      "heading": "Selected work",
+      "buttonCount": 0,
+      "cardCount": 17,
+      "className": null
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": -7700,
+        "y": -1755,
+        "w": 1,
+        "h": 1152
+      },
+      "heading": "About Displace",
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": -7700,
+        "y": -603,
+        "w": 1,
+        "h": 384
+      },
+      "heading": "Live client sites",
+      "buttonCount": 0,
+      "cardCount": 15,
+      "className": null
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": -7700,
+        "y": -219,
+        "w": 1,
+        "h": 192
+      },
+      "heading": "Journal",
+      "buttonCount": 0,
+      "cardCount": 7,
+      "className": null
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": -7700,
+        "y": -27,
+        "w": 1,
+        "h": 1416
+      },
+      "heading": "Open source apps we built",
+      "buttonCount": 0,
+      "cardCount": 54,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": -7700,
+        "y": 1389,
+        "w": 1,
+        "h": 48
+      },
+      "heading": "Contact",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": -7700,
+        "y": 1437,
+        "w": 1,
+        "h": 216
+      },
+      "heading": "Displace Agency",
+      "buttonCount": 0,
+      "cardCount": 8,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": -7700,
+        "y": 1653,
+        "w": 1,
+        "h": 384
+      },
+      "heading": "Apps",
+      "buttonCount": 0,
+      "cardCount": 15,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 28
+      },
+      "heading": null,
+      "buttonCount": 10,
+      "cardCount": 19,
+      "className": "fixed inset-x-0 top-0 z-[950] flex h-7 items-stretch justify-between border-b border-black/5 bg-(--menubar-bg) px-1.5 text-(--os-text) backdrop-blur-2xl dark:border-white/5"
+    },
+    {
+      "role": "sidebar",
+      "tag": "aside",
+      "bounds": {
+        "x": 90,
+        "y": 72,
+        "w": 208,
+        "h": 604
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 6,
+      "className": "flex w-52 shrink-0 flex-col border-r border-(--win-divider) bg-black/[0.03] dark:bg-white/[0.04]"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 90,
+        "y": 116,
+        "w": 207,
+        "h": 148
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 4,
+      "className": "space-y-0.5 p-2"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 728,
+        "w": 1280,
+        "h": 66
+      },
+      "heading": null,
+      "buttonCount": 12,
+      "cardCount": 1,
+      "className": "fixed inset-x-0 bottom-1.5 z-[900] flex justify-center"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>svg",
+      "instanceCount": 14,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(245, 245, 247)",
+            "padding": "0px 10px 0px 10px",
+            "borderRadius": "4px",
+            "border": "0px solid rgb(245, 245, 247)",
+            "fontSize": "13px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 9
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(245, 245, 247)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 5
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 13,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(245, 245, 247)",
+            "padding": "0px 10px 0px 10px",
+            "borderRadius": "4px",
+            "border": "0px solid rgb(245, 245, 247)",
+            "fontSize": "13px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        },
+        {
+          "css": {
+            "background": "oklab(0.999994 0.0000455678 0.0000200868 / 0.18)",
+            "color": "rgb(10, 132, 255)",
+            "padding": "5px 20px 5px 20px",
+            "borderRadius": "3.35544e+07px",
+            "border": "0px solid rgb(10, 132, 255)",
+            "fontSize": "13px",
+            "fontWeight": "700"
+          },
+          "instanceCount": 8
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(13, 110, 253)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(13, 110, 253)",
+            "fontSize": "11px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>svg>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(245, 245, 247)",
+            "padding": "0px 10px 0px 10px",
+            "borderRadius": "4px",
+            "border": "0px solid rgb(245, 245, 247)",
+            "fontSize": "13px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>span",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(245, 245, 247)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>p>p>p",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(245, 245, 247)",
+            "padding": "14px 14px 14px 14px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>p>div",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(245, 245, 247)",
+            "padding": "14px 14px 14px 14px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>span>span",
+      "instanceCount": 12,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(245, 245, 247)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px solid rgb(245, 245, 247)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 12
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://displace.agency/_next/static/chunks/23h9du5jcc4tm.css?dpl=dpl_6G8U8a5Z72ToYqg6QYfco7Wf8gsY",
+        "totalBytes": 89392,
+        "usedBytes": 78741,
+        "unusedBytes": 10651,
+        "unusedPercent": 12
+      }
+    ],
+    "totalBytes": 89392,
+    "usedBytes": 78741,
+    "unusedBytes": 10651,
+    "unusedPercent": 12,
+    "importantCount": 3,
+    "duplicates": 644,
+    "vendorPrefixes": {
+      "webkit": 42,
+      "moz": 6,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        6,
+        2
+      ],
+      "average": [
+        0.07,
+        1.28,
+        0.22
+      ],
+      "count": 1334
+    },
+    "issues": [
+      "3 !important rules",
+      "644 duplicate declarations"
+    ]
+  }
+}

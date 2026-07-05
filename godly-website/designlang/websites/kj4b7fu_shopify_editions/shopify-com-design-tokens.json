@@ -1,0 +1,298 @@
+{
+  "$metadata": {
+    "generator": "designlang",
+    "version": "7.0.0",
+    "spec": "https://design-tokens.github.io/community-group/format/",
+    "source": "https://www.shopify.com/editions/winter2026",
+    "generatedAt": "2026-07-05T05:55:51.015Z"
+  },
+  "primitive": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$value": "#f7f7ee",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "#292919",
+          "$type": "color"
+        }
+      },
+      "neutral": {
+        "n100": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "n200": {
+          "$value": "#dcdcd0",
+          "$type": "color"
+        },
+        "n300": {
+          "$value": "#909083",
+          "$type": "color"
+        },
+        "n400": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "n500": {
+          "$value": "#5c5c4e",
+          "$type": "color"
+        },
+        "n600": {
+          "$value": "#303030",
+          "$type": "color"
+        },
+        "n700": {
+          "$value": "#434343",
+          "$type": "color"
+        },
+        "n800": {
+          "$value": "#c9c9c9",
+          "$type": "color"
+        },
+        "n900": {
+          "$value": "#6a7282",
+          "$type": "color"
+        },
+        "n1000": {
+          "$value": "#9a9a92",
+          "$type": "color"
+        }
+      },
+      "background": {
+        "bg0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "bg1": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "bg2": {
+          "$value": "#f7f7ee",
+          "$type": "color"
+        },
+        "bg3": {
+          "$value": "#dcdcd0",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "text0": {
+          "$value": "#000000",
+          "$type": "color"
+        },
+        "text1": {
+          "$value": "#ffffff",
+          "$type": "color"
+        },
+        "text2": {
+          "$value": "#8c8c8c",
+          "$type": "color"
+        },
+        "text3": {
+          "$value": "#2a2a2a",
+          "$type": "color"
+        },
+        "text4": {
+          "$value": "#c9c9c9",
+          "$type": "color"
+        },
+        "text5": {
+          "$value": "#f7f7ee",
+          "$type": "color"
+        },
+        "text6": {
+          "$value": "#292919",
+          "$type": "color"
+        },
+        "text7": {
+          "$value": "#303030",
+          "$type": "color"
+        },
+        "text8": {
+          "$value": "#5c5c4e",
+          "$type": "color"
+        },
+        "text9": {
+          "$value": "#dcdcd0",
+          "$type": "color"
+        }
+      }
+    },
+    "spacing": {
+      "s0": {
+        "$value": "0px",
+        "$type": "dimension"
+      },
+      "s1": {
+        "$value": "30px",
+        "$type": "dimension"
+      },
+      "s2": {
+        "$value": "39px",
+        "$type": "dimension"
+      },
+      "s3": {
+        "$value": "50px",
+        "$type": "dimension"
+      },
+      "s4": {
+        "$value": "60px",
+        "$type": "dimension"
+      },
+      "s5": {
+        "$value": "80px",
+        "$type": "dimension"
+      },
+      "s6": {
+        "$value": "88px",
+        "$type": "dimension"
+      },
+      "s7": {
+        "$value": "100px",
+        "$type": "dimension"
+      },
+      "s8": {
+        "$value": "112px",
+        "$type": "dimension"
+      },
+      "s9": {
+        "$value": "120px",
+        "$type": "dimension"
+      },
+      "s10": {
+        "$value": "130px",
+        "$type": "dimension"
+      },
+      "s11": {
+        "$value": "152px",
+        "$type": "dimension"
+      },
+      "s12": {
+        "$value": "160px",
+        "$type": "dimension"
+      },
+      "s13": {
+        "$value": "200px",
+        "$type": "dimension"
+      },
+      "s14": {
+        "$value": "216px",
+        "$type": "dimension"
+      },
+      "s15": {
+        "$value": "230px",
+        "$type": "dimension"
+      },
+      "s16": {
+        "$value": "240px",
+        "$type": "dimension"
+      },
+      "s17": {
+        "$value": "256px",
+        "$type": "dimension"
+      },
+      "s18": {
+        "$value": "280px",
+        "$type": "dimension"
+      },
+      "s19": {
+        "$value": "400px",
+        "$type": "dimension"
+      }
+    },
+    "radius": {
+      "r0": {
+        "$value": "2px",
+        "$type": "dimension"
+      },
+      "r1": {
+        "$value": "6px",
+        "$type": "dimension"
+      },
+      "r2": {
+        "$value": "12px",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "sh0": {
+        "$value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+        "$type": "shadow"
+      },
+      "sh1": {
+        "$value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.13) 3px 6px 12px 0px",
+        "$type": "shadow"
+      }
+    },
+    "fontFamily": {
+      "f0": {
+        "$value": "NeueMontreal",
+        "$type": "fontFamily"
+      },
+      "f1": {
+        "$value": "HWCigars",
+        "$type": "fontFamily"
+      },
+      "f2": {
+        "$value": "Inter-Variable",
+        "$type": "fontFamily"
+      },
+      "f3": {
+        "$value": "PP Neue Montreal",
+        "$type": "fontFamily"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "action": {
+        "primary": {
+          "$value": "{primitive.color.brand.primary}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{primitive.color.brand.secondary}",
+          "$type": "color"
+        }
+      },
+      "surface": {
+        "default": {
+          "$value": "{primitive.color.background.bg0}",
+          "$type": "color"
+        }
+      },
+      "text": {
+        "body": {
+          "$value": "{primitive.color.text.text0}",
+          "$type": "color"
+        }
+      }
+    },
+    "typography": {
+      "body": {
+        "$value": {
+          "fontFamily": "NeueMontreal",
+          "fontSize": "176.14px",
+          "fontWeight": "700",
+          "lineHeight": "158.526px"
+        },
+        "$type": "typography"
+      }
+    },
+    "radius": {
+      "control": {
+        "$value": "{primitive.radius.r0}",
+        "$type": "dimension"
+      }
+    },
+    "shadow": {
+      "elevated": {
+        "$value": "{primitive.shadow.sh0}",
+        "$type": "shadow"
+      }
+    }
+  }
+}

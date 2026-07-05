@@ -1,0 +1,522 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#292929",
+        "rgb": {
+          "r": 41,
+          "g": 41,
+          "b": 41,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 16
+        },
+        "count": 528,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#999999",
+        "rgb": {
+          "r": 153,
+          "g": 153,
+          "b": 153,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 60
+        },
+        "count": 101,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#c4c4c4",
+        "rgb": {
+          "r": 196,
+          "g": 196,
+          "b": 196,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 77
+        },
+        "count": 64,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 43,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#0000ee",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 238,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 100,
+          "l": 47
+        },
+        "count": 40,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f7f7f7",
+        "rgb": {
+          "r": 247,
+          "g": 247,
+          "b": 247,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 97
+        },
+        "count": 34,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ebebeb",
+        "rgb": {
+          "r": 235,
+          "g": 235,
+          "b": 235,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 92
+        },
+        "count": 32,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#808080",
+        "rgb": {
+          "r": 128,
+          "g": 128,
+          "b": 128,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 50
+        },
+        "count": 2,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#afb2c0",
+        "rgb": {
+          "r": 175,
+          "g": 178,
+          "b": 192,
+          "a": 1
+        },
+        "hsl": {
+          "h": 229,
+          "s": 12,
+          "l": 72
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#f82e2a",
+        "rgb": {
+          "r": 248,
+          "g": 46,
+          "b": 42,
+          "a": 1
+        },
+        "hsl": {
+          "h": 1,
+          "s": 94,
+          "l": 57
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#379ab9",
+        "rgb": {
+          "r": 55,
+          "g": 154,
+          "b": 185,
+          "a": 1
+        },
+        "hsl": {
+          "h": 194,
+          "s": 54,
+          "l": 47
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ae966f",
+        "rgb": {
+          "r": 174,
+          "g": 150,
+          "b": 111,
+          "a": 1
+        },
+        "hsl": {
+          "h": 37,
+          "s": 28,
+          "l": 56
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#1b1c28",
+        "rgb": {
+          "r": 27,
+          "g": 28,
+          "b": 40,
+          "a": 1
+        },
+        "hsl": {
+          "h": 235,
+          "s": 19,
+          "l": 13
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ea602e",
+        "rgb": {
+          "r": 234,
+          "g": 96,
+          "b": 46,
+          "a": 1
+        },
+        "hsl": {
+          "h": 16,
+          "s": 82,
+          "l": 55
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#171717",
+        "rgb": {
+          "r": 23,
+          "g": 23,
+          "b": 23,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 9
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#666666",
+        "rgb": {
+          "r": 102,
+          "g": 102,
+          "b": 102,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 40
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#929e6b",
+        "rgb": {
+          "r": 146,
+          "g": 158,
+          "b": 107,
+          "a": 1
+        },
+        "hsl": {
+          "h": 74,
+          "s": 21,
+          "l": 52
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#75291a",
+        "rgb": {
+          "r": 117,
+          "g": 41,
+          "b": 26,
+          "a": 1
+        },
+        "hsl": {
+          "h": 10,
+          "s": 64,
+          "l": 28
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#839186",
+        "rgb": {
+          "r": 131,
+          "g": 145,
+          "b": 134,
+          "a": 1
+        },
+        "hsl": {
+          "h": 133,
+          "s": 6,
+          "l": 54
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffe0e1",
+        "rgb": {
+          "r": 255,
+          "g": 224,
+          "b": 225,
+          "a": 1
+        },
+        "hsl": {
+          "h": 358,
+          "s": 100,
+          "l": 94
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#c3e5d5",
+        "rgb": {
+          "r": 195,
+          "g": 229,
+          "b": 213,
+          "a": 1
+        },
+        "hsl": {
+          "h": 152,
+          "s": 40,
+          "l": 83
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 114
+      },
+      "heading": null,
+      "buttonCount": 8,
+      "cardCount": 3,
+      "className": "hide scrolled"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -65.421875,
+        "w": 1280,
+        "h": 2830.34375
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 26,
+      "className": null
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 2796.921875,
+        "w": 1280,
+        "h": 55.90625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": null
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button>span>span",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(153, 153, 153)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(153, 153, 153)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div",
+      "instanceCount": 26,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(247, 247, 247)",
+            "color": "rgb(41, 41, 41)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "6px",
+            "border": "0px none rgb(41, 41, 41)",
+            "fontSize": "14px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 26
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://harryjatkins.com/_astro/index.f8fd2cd6.css",
+        "totalBytes": 32889,
+        "usedBytes": 5513,
+        "unusedBytes": 27376,
+        "unusedPercent": 83
+      }
+    ],
+    "totalBytes": 32889,
+    "usedBytes": 5513,
+    "unusedBytes": 27376,
+    "unusedPercent": 83,
+    "importantCount": 9,
+    "duplicates": 585,
+    "vendorPrefixes": {
+      "webkit": 2,
+      "moz": 1,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        0,
+        4,
+        4
+      ],
+      "average": [
+        0,
+        1.77,
+        0.57
+      ],
+      "count": 285
+    },
+    "issues": [
+      "9 !important rules",
+      "585 duplicate declarations",
+      "83% unused CSS"
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+:root {
+  /* Colors — Primary */
+  --color-primary: #f7f7ee;
+  --color-secondary: #292919;
+  --color-accent: #8051ff;
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #dcdcd0;
+  --color-neutral-200: #909083;
+  --color-neutral-300: #ffffff;
+  --color-neutral-400: #5c5c4e;
+  --color-neutral-500: #303030;
+  --color-neutral-600: #434343;
+  --color-neutral-700: #c9c9c9;
+  --color-neutral-800: #6a7282;
+  --color-neutral-900: #9a9a92;
+
+  /* Colors — Backgrounds */
+  --color-bg: #000000;
+  --color-bg-1: #ffffff;
+  --color-bg-2: #f7f7ee;
+  --color-bg-3: #dcdcd0;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #ffffff;
+  --color-text-2: #8c8c8c;
+  --color-text-3: #2a2a2a;
+  --color-text-4: #c9c9c9;
+
+  /* Typography — Families */
+  --font-sans: 'NeueMontreal', sans-serif;
+  --font-heading: 'HWCigars', sans-serif;
+  --font-body: 'Inter-Variable', sans-serif;
+  --font-body: 'PP Neue Montreal', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-176.14: 176.14px;
+  --font-size-59.6141: 59.6141px;
+  --font-size-40.9825: 40.9825px;
+  --font-size-32: 32px;
+  --font-size-27.2456: 27.2456px;
+  --font-size-24: 24px;
+  --font-size-20: 20px;
+  --font-size-18: 18px;
+  --font-size-17: 17px;
+  --font-size-16: 16px;
+  --font-size-14: 14px;
+  --font-size-13: 13px;
+
+  /* Spacing */
+  --spacing-0: 0px;
+  --spacing-30: 30px;
+  --spacing-39: 39px;
+  --spacing-50: 50px;
+  --spacing-60: 60px;
+  --spacing-80: 80px;
+  --spacing-88: 88px;
+  --spacing-100: 100px;
+  --spacing-112: 112px;
+  --spacing-120: 120px;
+  --spacing-130: 130px;
+  --spacing-152: 152px;
+  --spacing-160: 160px;
+  --spacing-200: 200px;
+  --spacing-216: 216px;
+  --spacing-230: 230px;
+  --spacing-240: 240px;
+  --spacing-256: 256px;
+  --spacing-280: 280px;
+  --spacing-400: 400px;
+
+  /* Border Radius */
+  --radius-xs: 2px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+
+  /* Box Shadows */
+  --shadow-sm: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px;
+  --shadow-sm: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.13) 3px 6px 12px 0px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --color-gray-800: oklch(27.8% .033 256.848);
+  --color-red-300: oklch(80.8% .114 19.571);
+  --color-yellow-800: oklch(47.6% .114 61.907);
+  --color-green-100: oklch(96.2% .044 156.743);
+  --tw-inset-ring-shadow: 0 0 #0000;
+  --color-red-200: oklch(88.5% .062 18.334);
+  --color-yellow-400: oklch(85.2% .199 91.936);
+  --color-green-800: oklch(44.8% .119 151.328);
+  --color-red-700: oklch(50.5% .213 27.518);
+  --color-green-400: oklch(79.2% .209 151.711);
+  --color-blue-500: oklch(62.3% .214 259.815);
+  --color-gray-900: oklch(21% .034 264.665);
+  --tw-ring-offset-color: #fff;
+  --color-red-400: oklch(70.4% .191 22.216);
+  --color-white: #fff;
+  --color-yellow-200: oklch(94.5% .129 101.54);
+  --color-red-100: oklch(93.6% .032 17.717);
+  --color-blue-600: oklch(54.6% .245 262.881);
+  --color-yellow-300: oklch(90.5% .182 98.111);
+  --color-green-200: oklch(92.5% .084 155.995);
+  --tw-border-style: solid;
+  --color-gray-100: oklch(96.7% .003 264.542);
+  --color-red-800: oklch(44.4% .177 26.899);
+  --color-red-600: oklch(57.7% .245 27.325);
+  --color-green-300: oklch(87.1% .15 154.449);
+  --tw-ring-offset-width: 0px;
+  --color-red-500: oklch(63.7% .237 25.331);
+  --color-black: #000;
+  --color-yellow-100: oklch(97.3% .071 103.193);
+  /* — spacing — */
+  --spacing: .25rem;
+  --spacing-grid-spacing: 12px;
+  --spacing-grid-spacing-md: clamp(12px, 1vw, 16px);
+  --tw-space-x-reverse: 0;
+  --tw-space-y-reverse: 0;
+  /* — typography — */
+  --text-base--line-height: 1.5;
+  --tracking-wider: .05em;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-weight-semibold: 600;
+  --text-sm: .875rem;
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-weight-bold: 700;
+  --text-sm--line-height: calc(1.25 / .875);
+  --text-xs--line-height: calc(1 / .75);
+  --default-font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --text-xs: .75rem;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --text-base: 1rem;
+  --default-mono-font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  /* — shadows — */
+  --tw-inset-shadow-alpha: 100%;
+  --tw-drop-shadow-alpha: 100%;
+  --tw-inset-shadow: 0 0 #0000;
+  --tw-shadow-alpha: 100%;
+  --tw-shadow: 0 0 #0000;
+  /* — radii — */
+  --radius-sm: .25rem;
+  --radius-xs: .125rem;
+  --radius-xl: .75rem;
+  --radius-md: .375rem;
+  --radius-lg: .5rem;
+  /* — other — */
+  --orbital-dot-glow-blur: 20px;
+  --orbital-dot-focus-outline-offset: 4px;
+  --aspect-video: 16 / 9;
+  --orbital-dot-focus-outline-width: 2px;
+  --default-transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+  --tw-outline-style: solid;
+  --ease-in: cubic-bezier(.4, 0, 1, 1);
+  --tw-translate-z: 0;
+  --orbital-dot-glow-opacity: .8;
+  --tw-gradient-via: rgba(0, 0, 0, 0);
+  --tw-scale-y: 1;
+  --tw-translate-y: 0;
+  --ease-out: cubic-bezier(0, 0, .2, 1);
+  --orbital-dot-focus-outline-opacity: .5;
+  --container-4xl: 56rem;
+  --tw-content: "";
+  --tw-gradient-from: rgba(0, 0, 0, 0);
+  --orbital-dot-z-behind: 10;
+  --tw-gradient-to: rgba(0, 0, 0, 0);
+  --tw-scale-z: 1;
+  --container-2xl: 42rem;
+  --tw-translate-x: 0;
+  --tw-gradient-via-position: 50%;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-scale-x: 1;
+  --tw-gradient-to-position: 100%;
+  --orbital-dot-z-front: 16;
+  --default-transition-duration: .15s;
+  --tw-gradient-from-position: 0%;
+  --blur-sm: 8px;
+  --ease-in-out: cubic-bezier(.4, 0, .2, 1);
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

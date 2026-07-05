@@ -1,0 +1,39 @@
+{
+  "tone": "neutral",
+  "pronoun": "third-person",
+  "headingStyle": "unknown",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "text",
+      "count": 1
+    },
+    {
+      "value": "dark",
+      "count": 1
+    },
+    {
+      "value": "monochrome",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "text mode\n( n )",
+      "count": 1
+    },
+    {
+      "value": "dark mode\n( n )",
+      "count": 1
+    },
+    {
+      "value": "monochrome\n( n )",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [],
+  "stats": {
+    "buttons": 3,
+    "headings": 0
+  }
+}

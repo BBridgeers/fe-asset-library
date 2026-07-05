@@ -1,0 +1,12 @@
+/* shadcn/ui Theme — extracted from https://gregorcollienne.com/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 36 20% 95%;
+    --foreground: 0 0% 0%;
+    --muted: 36 20% 95%;
+    --muted-foreground: 0 0% 5%;
+    --border: 36 20% 95%;
+  }
+}

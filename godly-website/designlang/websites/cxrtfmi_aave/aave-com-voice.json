@@ -1,0 +1,126 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "accept",
+      "count": 2
+    },
+    {
+      "value": "download",
+      "count": 2
+    },
+    {
+      "value": "what",
+      "count": 2
+    },
+    {
+      "value": "sign",
+      "count": 2
+    },
+    {
+      "value": "deny",
+      "count": 1
+    },
+    {
+      "value": "products",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "developers",
+      "count": 1
+    },
+    {
+      "value": "about",
+      "count": 1
+    },
+    {
+      "value": "use",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "sign up",
+      "count": 2
+    },
+    {
+      "value": "accept all\ndeny all",
+      "count": 1
+    },
+    {
+      "value": "accept all",
+      "count": 1
+    },
+    {
+      "value": "deny all",
+      "count": 1
+    },
+    {
+      "value": "products",
+      "count": 1
+    },
+    {
+      "value": "resources",
+      "count": 1
+    },
+    {
+      "value": "developers",
+      "count": 1
+    },
+    {
+      "value": "about",
+      "count": 1
+    },
+    {
+      "value": "use aave",
+      "count": 1
+    },
+    {
+      "value": "download on ios\nlearn more",
+      "count": 1
+    },
+    {
+      "value": "download on ios",
+      "count": 1
+    },
+    {
+      "value": "get started\nlearn more",
+      "count": 1
+    },
+    {
+      "value": "start building\ntalk to sales",
+      "count": 1
+    },
+    {
+      "value": "whop\n\n21m+ users\n\nwith yield powered by aave.",
+      "count": 1
+    },
+    {
+      "value": "metamask\n\n100m+ users\n\nwith access to aave-powered yield.",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Savings for Everyone",
+    "The Full Power of DeFi",
+    "Markets for every strategy.",
+    "Main • Core",
+    "Bluechip • Prime",
+    "Savings for Everyone",
+    "The Full Power of DeFi",
+    "Markets for every strategy.",
+    "Main • Core",
+    "Bluechip • Prime"
+  ],
+  "stats": {
+    "buttons": 25,
+    "headings": 24
+  }
+}

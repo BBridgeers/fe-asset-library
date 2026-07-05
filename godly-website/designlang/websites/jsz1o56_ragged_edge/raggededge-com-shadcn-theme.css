@@ -1,0 +1,19 @@
+/* shadcn/ui Theme — extracted from https://raggededge.com/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+    --primary: 161 46% 91%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 180 13% 11%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 183 24% 16%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 216 12% 84%;
+    --muted-foreground: 0 0% 100%;
+    --border: 216 12% 84%;
+    --radius: 4px;
+  }
+}

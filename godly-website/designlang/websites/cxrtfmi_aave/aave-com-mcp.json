@@ -1,0 +1,973 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#0000ee",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 238,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 100,
+          "l": 47
+        },
+        "count": 476,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 87,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#636161",
+        "rgb": {
+          "r": 99,
+          "g": 97,
+          "b": 97,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 1,
+          "l": 38
+        },
+        "count": 82,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f6f7f4",
+        "rgb": {
+          "r": 246,
+          "g": 247,
+          "b": 244,
+          "a": 1
+        },
+        "hsl": {
+          "h": 80,
+          "s": 16,
+          "l": 96
+        },
+        "count": 82,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#211d1d",
+        "rgb": {
+          "r": 33,
+          "g": 29,
+          "b": 29,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 6,
+          "l": 12
+        },
+        "count": 53,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 44,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#0f0f10",
+        "rgb": {
+          "r": 15,
+          "g": 15,
+          "b": 16,
+          "a": 1
+        },
+        "hsl": {
+          "h": 240,
+          "s": 3,
+          "l": 6
+        },
+        "count": 7,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#808080",
+        "rgb": {
+          "r": 128,
+          "g": 128,
+          "b": 128,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 50
+        },
+        "count": 4,
+        "contexts": [
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#978eff",
+        "rgb": {
+          "r": 151,
+          "g": 142,
+          "b": 255,
+          "a": 0.1
+        },
+        "hsl": {
+          "h": 245,
+          "s": 100,
+          "l": 78
+        },
+        "count": 3,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": -23.961923599243164,
+        "w": 1280,
+        "h": 81
+      },
+      "heading": null,
+      "buttonCount": 6,
+      "cardCount": 0,
+      "className": "styles_header__fpulf "
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 608.5625,
+        "y": 12.178701400756836,
+        "w": 524.4375,
+        "h": 32.703125
+      },
+      "heading": null,
+      "buttonCount": 5,
+      "cardCount": 0,
+      "className": "styles_nav__UhczD"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -4047,
+        "w": 1280,
+        "h": 7267.90625
+      },
+      "heading": "Savings for Everyone",
+      "buttonCount": 16,
+      "cardCount": 122,
+      "className": "styles_main__XsB95"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 24,
+        "y": -4047,
+        "w": 1232,
+        "h": 1061.453125
+      },
+      "heading": "Savings for Everyone",
+      "buttonCount": 6,
+      "cardCount": 0,
+      "className": "styles_section__ZlvVq styles_section__DYAms styles_flushBottom__CxTdt"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 24,
+        "y": -2961.546875,
+        "w": 1232,
+        "h": 1634.71875
+      },
+      "heading": "The Full Power of DeFi",
+      "buttonCount": 1,
+      "cardCount": 16,
+      "className": "styles_section__ZlvVq styles_section__DYAms "
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 24,
+        "y": -1302.828125,
+        "w": 1232,
+        "h": 1941.734375
+      },
+      "heading": "Build with Aave",
+      "buttonCount": 1,
+      "cardCount": 54,
+      "className": "styles_section__ZlvVq styles_section__DYAms "
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 24,
+        "y": 662.90625,
+        "w": 1232,
+        "h": 978.234375
+      },
+      "heading": "Trusted by Default",
+      "buttonCount": 1,
+      "cardCount": 25,
+      "className": "styles_section__ZlvVq styles_section__DYAms "
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 1665.140625,
+        "w": 1280,
+        "h": 657
+      },
+      "heading": "FAQs",
+      "buttonCount": 4,
+      "cardCount": 0,
+      "className": "styles_section__ZlvVq styles_section__SyNeT"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2323.140625,
+        "w": 1280,
+        "h": 334
+      },
+      "heading": "Be the first to hear about Aave Labs news.",
+      "buttonCount": 3,
+      "cardCount": 0,
+      "className": "styles_section__ZlvVq styles_section__7zEIffalse"
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 99,
+        "y": 2658.140625,
+        "w": 1082,
+        "h": 562.765625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 27,
+      "className": "styles_section__UnXri"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 147,
+        "y": 2730.140625,
+        "w": 986,
+        "h": 418.765625
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 27,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 147,
+        "y": 2730.140625,
+        "w": 986,
+        "h": 207.703125
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 27,
+      "className": null
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "div>button>button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "color(display-p3 0.129412 0.113725 0.113725)",
+            "color": "color(display-p3 1 1 1)",
+            "padding": "0px 16px 0px 16px",
+            "borderRadius": "50px",
+            "border": "0px none color(display-p3 1 1 1)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 4
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 29, 29)",
+            "padding": "0px 16px 0px 16px",
+            "borderRadius": "50px",
+            "border": "0px none rgb(34, 29, 29)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "color(display-p3 0.1255 0.1137 0.1137)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "9px 16px 9px 16px",
+            "borderRadius": "50px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.388235 0.380392 0.380392)",
+            "padding": "9px 16px 9px 16px",
+            "borderRadius": "50px",
+            "border": "0px none color(display-p3 0.388235 0.380392 0.380392)",
+            "fontSize": "14px",
+            "fontWeight": "450"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>button>a",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "16px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "color(display-p3 0.592157 0.556863 1)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "14px 24px 14px 24px",
+            "borderRadius": "1584px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "17px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>a>a",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "16px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>div>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>span>h2>p",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(255, 255, 255, 0.03)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "32px 24px 32px 24px",
+            "borderRadius": "24px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "span",
+      "instanceCount": 12,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.592157 0.556863 1)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.592157 0.556863 1)",
+            "fontSize": "14px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 9
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "18px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "h2>span",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "18px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "p",
+      "instanceCount": 21,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(255, 255, 255, 0.7)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgba(255, 255, 255, 0.7)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 29, 29)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(34, 29, 29)",
+            "fontSize": "32px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 6
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.560784 0.556863 0.556863)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.560784 0.556863 0.556863)",
+            "fontSize": "15px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 12
+        }
+      ]
+    },
+    {
+      "kind": "link",
+      "structuralHash": "a>div>div",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(255, 255, 255, 0.65)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "24px 24px 24px 24px",
+            "borderRadius": "20px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>span>span",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>img",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "20px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "img",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgba(0, 0, 0, 0)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgba(0, 0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "span>svg",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(99, 97, 97)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(99, 97, 97)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>p>p",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>div>div>div>div",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "80px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>div>h3>p",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(246, 247, 244)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "32px 24px 32px 24px",
+            "borderRadius": "24px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "div>svg",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(246, 247, 244)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(246, 247, 244)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "structuralHash": "h3",
+      "instanceCount": 6,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "24px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 6
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>h3>svg",
+      "instanceCount": 4,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "20px 0px 12px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "13.3333px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 4
+        }
+      ]
+    },
+    {
+      "kind": "input",
+      "structuralHash": "input",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "color(display-p3 0.129412 0.113725 0.113725)",
+            "padding": "10px 16px 10px 16px",
+            "borderRadius": "20px",
+            "border": "0px none color(display-p3 0.129412 0.113725 0.113725)",
+            "fontSize": "16px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span>svg",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "color(display-p3 0.129412 0.113725 0.113725)",
+            "color": "color(display-p3 1 1 1)",
+            "padding": "0px 16px 0px 16px",
+            "borderRadius": "6px",
+            "border": "0px none color(display-p3 1 1 1)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "span",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 1 1 1)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 1 1 1)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "other",
+      "structuralHash": "svg>path",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "color(display-p3 1 1 1)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none color(display-p3 1 1 1)",
+            "fontSize": "16px",
+            "fontWeight": "500"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://aave.com/_next/static/css/19f12c81707100ab.css",
+        "totalBytes": 57986,
+        "usedBytes": 17543,
+        "unusedBytes": 40443,
+        "unusedPercent": 70
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap",
+        "totalBytes": 4942,
+        "usedBytes": 0,
+        "unusedBytes": 4942,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://aave.com/",
+        "totalBytes": 1305,
+        "usedBytes": 244,
+        "unusedBytes": 1061,
+        "unusedPercent": 81
+      },
+      {
+        "url": "https://aave.com/_next/static/css/738bd84852528b18.css",
+        "totalBytes": 33505,
+        "usedBytes": 0,
+        "unusedBytes": 33505,
+        "unusedPercent": 100
+      }
+    ],
+    "totalBytes": 97738,
+    "usedBytes": 17787,
+    "unusedBytes": 79951,
+    "unusedPercent": 82,
+    "importantCount": 327,
+    "duplicates": 1742,
+    "vendorPrefixes": {
+      "webkit": 43,
+      "moz": 7,
+      "ms": 0,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        0,
+        5,
+        4
+      ],
+      "average": [
+        0,
+        1.62,
+        0.46
+      ],
+      "count": 784
+    },
+    "issues": [
+      "327 !important rules",
+      "1742 duplicate declarations",
+      "82% unused CSS"
+    ]
+  }
+}

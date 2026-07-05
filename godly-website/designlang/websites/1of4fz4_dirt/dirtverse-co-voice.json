@@ -1,0 +1,22 @@
+{
+  "tone": "friendly",
+  "pronoun": "you-only",
+  "headingStyle": "Title Case",
+  "headingLengthClass": "verbose",
+  "ctaVerbs": [],
+  "buttonPatterns": [],
+  "sampleHeadings": [
+    "Dirt is a global creative studio building for the deeply invested, the sick start-ups and the cool giants.",
+    "Campaign Brief sits down with Dirt",
+    "Dirt unveils Bace for Move With Nicole",
+    "Female-led studio Dirt launches after a year in stealth",
+    "Dirt is a global creative studio building for the deeply invested, the sick start-ups and the cool giants.",
+    "Campaign Brief sits down with Dirt",
+    "Dirt unveils Bace for Move With Nicole",
+    "Female-led studio Dirt launches after a year in stealth"
+  ],
+  "stats": {
+    "buttons": 0,
+    "headings": 8
+  }
+}

@@ -1,0 +1,12 @@
+/* shadcn/ui Theme — extracted from https://astrodither.robertborghesi.is/ */
+/* Paste into your globals.css */
+
+@layer base {
+  :root {
+    --background: 0 0% 3%;
+    --foreground: 210 14% 97%;
+    --muted: 0 0% 3%;
+    --muted-foreground: 210 14% 97%;
+    --border: 0 0% 3%;
+  }
+}

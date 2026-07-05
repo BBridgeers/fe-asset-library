@@ -1,0 +1,132 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#ff0000",
+          "name": "Primary"
+        },
+        {
+          "slug": "neutral-1",
+          "color": "#0a0a0a",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#000000",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#b2b2b2",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#ffffff",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "neutral-5",
+          "color": "#f6f6f6",
+          "name": "Neutral 5"
+        },
+        {
+          "slug": "bg-f6f6f6",
+          "color": "#f6f6f6",
+          "name": "Background #f6f6f6"
+        },
+        {
+          "slug": "bg-ff0000",
+          "color": "#ff0000",
+          "name": "Background #ff0000"
+        }
+      ],
+      "gradients": []
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Eurostile Becane",
+          "slug": "eurostile-becane",
+          "name": "Eurostile Becane"
+        },
+        {
+          "fontFamily": "Times New Roman",
+          "slug": "times-new-roman",
+          "name": "Times New Roman"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "30px",
+          "slug": "size-30",
+          "name": "30px"
+        },
+        {
+          "size": "16px",
+          "slug": "size-16",
+          "name": "16px"
+        },
+        {
+          "size": "12px",
+          "slug": "size-12",
+          "name": "12px"
+        },
+        {
+          "size": "8px",
+          "slug": "size-8",
+          "name": "8px"
+        },
+        {
+          "size": "1px",
+          "slug": "size-1",
+          "name": "1px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "2px",
+          "slug": "spacing-2",
+          "name": "2px"
+        },
+        {
+          "size": "86px",
+          "slug": "spacing-86",
+          "name": "86px"
+        },
+        {
+          "size": "100px",
+          "slug": "spacing-100",
+          "name": "100px"
+        },
+        {
+          "size": "443px",
+          "slug": "spacing-443",
+          "name": "443px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "100%",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#f6f6f6",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "8px",
+      "lineHeight": "8.8px",
+      "fontFamily": "Eurostile Becane"
+    },
+    "spacing": {}
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "collections": [
+    {
+      "name": "Brand",
+      "modes": [
+        "light"
+      ],
+      "variables": [
+        {
+          "name": "color/neutral/50",
+          "type": "COLOR",
+          "values": {
+            "light": {
+              "r": 0.9686274509803922,
+              "g": 0.9725490196078431,
+              "b": 0.9764705882352941,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "color/neutral/100",
+          "type": "COLOR",
+          "values": {
+            "light": {
+              "r": 0.03137254901960784,
+              "g": 0.03137254901960784,
+              "b": 0.03137254901960784,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "color/background/default",
+          "type": "COLOR",
+          "values": {
+            "light": {
+              "r": 0.03137254901960784,
+              "g": 0.03137254901960784,
+              "b": 0.03137254901960784,
+              "a": 1
+            }
+          }
+        },
+        {
+          "name": "color/text/default",
+          "type": "COLOR",
+          "values": {
+            "light": {
+              "r": 0.9686274509803922,
+              "g": 0.9725490196078431,
+              "b": 0.9764705882352941,
+              "a": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Typography",
+      "modes": [
+        "default"
+      ],
+      "variables": [
+        {
+          "name": "font/size/11.9467",
+          "type": "FLOAT",
+          "values": {
+            "default": 11.9467
+          }
+        },
+        {
+          "name": "font/weight/11.9467",
+          "type": "FLOAT",
+          "values": {
+            "default": 400
+          }
+        },
+        {
+          "name": "font/lineHeight/11.9467",
+          "type": "FLOAT",
+          "values": {
+            "default": 17.92
+          }
+        },
+        {
+          "name": "font/size/10.24",
+          "type": "FLOAT",
+          "values": {
+            "default": 10.24
+          }
+        },
+        {
+          "name": "font/weight/10.24",
+          "type": "FLOAT",
+          "values": {
+            "default": 400
+          }
+        },
+        {
+          "name": "font/lineHeight/10.24",
+          "type": "FLOAT",
+          "values": {
+            "default": 15.36
+          }
+        },
+        {
+          "name": "font/size/8.53333",
+          "type": "FLOAT",
+          "values": {
+            "default": 8.53333
+          }
+        },
+        {
+          "name": "font/weight/8.53333",
+          "type": "FLOAT",
+          "values": {
+            "default": 400
+          }
+        },
+        {
+          "name": "font/lineHeight/8.53333",
+          "type": "FLOAT",
+          "values": {
+            "default": 12.8
+          }
+        }
+      ]
+    },
+    {
+      "name": "Spacing",
+      "modes": [
+        "default"
+      ],
+      "variables": [
+        {
+          "name": "spacing/4",
+          "type": "FLOAT",
+          "values": {
+            "default": 4
+          }
+        },
+        {
+          "name": "spacing/26",
+          "type": "FLOAT",
+          "values": {
+            "default": 26
+          }
+        }
+      ]
+    }
+  ]
+}

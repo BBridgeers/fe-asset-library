@@ -1,0 +1,68 @@
+:root {
+  /* Colors — Primary */
+
+  /* Colors — Neutrals */
+  --color-neutral-50: #000000;
+  --color-neutral-100: #666666;
+  --color-neutral-200: #ffffff;
+  --color-neutral-300: #707070;
+  --color-neutral-400: #362e3d;
+  --color-neutral-500: #222222;
+  --color-neutral-600: #5b5b5b;
+
+  /* Colors — Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-1: #616161;
+
+  /* Colors — Text */
+  --color-text: #000000;
+  --color-text-1: #ffffff;
+  --color-text-2: #222222;
+  --color-text-3: #666666;
+  --color-text-4: #707070;
+
+  /* Typography — Families */
+  --font-body: 'Kantumruy Pro Variable', sans-serif;
+  --font-body: 'Times New Roman', sans-serif;
+
+  /* Typography — Scale */
+  --font-size-96: 96px;
+  --font-size-64: 64px;
+  --font-size-56: 56px;
+  --font-size-48: 48px;
+  --font-size-40: 40px;
+  --font-size-24: 24px;
+  --font-size-16: 16px;
+  --font-size-10: 10px;
+  --font-size-7.68: 7.68px;
+  --font-size-0: 0px;
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-80: 80px;
+  --spacing-100: 100px;
+  --spacing-192: 192px;
+  --spacing-373: 373px;
+  --spacing-392: 392px;
+  --spacing-403: 403px;
+  --spacing-420: 420px;
+
+  /* Original Site Variables */
+  /* — colors — */
+  --swiper-theme-color: #007aff;
+  /* — spacing — */
+  --swiper-navigation-size: 44px;
+  /* — other — */
+  --gray_200: #666;
+  --gray_300: #616161;
+  --white: white;
+  --gray_100: #707070;
+  --gray_400: #5b5b5b;
+  --black: black;
+  /* — semantic — */
+  success: [object Object];
+  warning: [object Object];
+  error: [object Object];
+  info: [object Object];
+
+}

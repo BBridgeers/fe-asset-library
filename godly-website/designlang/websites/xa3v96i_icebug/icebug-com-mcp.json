@@ -1,0 +1,743 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#262626",
+        "rgb": {
+          "r": 38,
+          "g": 38,
+          "b": 38,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 15
+        },
+        "count": 2355,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 540,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#ececec",
+        "rgb": {
+          "r": 236,
+          "g": 236,
+          "b": 236,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 93
+        },
+        "count": 64,
+        "contexts": [
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#808080",
+        "rgb": {
+          "r": 128,
+          "g": 128,
+          "b": 128,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 50
+        },
+        "count": 58,
+        "contexts": [
+          "border"
+        ]
+      },
+      {
+        "hex": "#444444",
+        "rgb": {
+          "r": 68,
+          "g": 68,
+          "b": 68,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 27
+        },
+        "count": 8,
+        "contexts": [
+          "text",
+          "border",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 0.5
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 3,
+        "contexts": [
+          "background",
+          "text",
+          "border"
+        ]
+      },
+      {
+        "hex": "#cecece",
+        "rgb": {
+          "r": 206,
+          "g": 206,
+          "b": 206,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 81
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#f6f6f6",
+        "rgb": {
+          "r": 246,
+          "g": 246,
+          "b": 246,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 96
+        },
+        "count": 1,
+        "contexts": [
+          "background"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "div",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "This website uses cookies",
+      "buttonCount": 13,
+      "cardCount": 10,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "div",
+      "bounds": {
+        "x": 680,
+        "y": 620,
+        "w": 600,
+        "h": 180
+      },
+      "heading": null,
+      "buttonCount": 4,
+      "cardCount": 0,
+      "className": "coi-banner__page-footer"
+    },
+    {
+      "role": "nav",
+      "tag": "div",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "heading": null,
+      "buttonCount": 3,
+      "cardCount": 0,
+      "className": "coi-banner__page-footer"
+    },
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 52
+      },
+      "heading": null,
+      "buttonCount": 8,
+      "cardCount": 0,
+      "className": "Header-module-scss-module__wS1-Va__header   "
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 52
+      },
+      "heading": null,
+      "buttonCount": 8,
+      "cardCount": 0,
+      "className": "Header-module-scss-module__wS1-Va__nav"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 7357.375
+      },
+      "heading": "One Shoe for Every Summer Plan",
+      "buttonCount": 10,
+      "cardCount": 107,
+      "className": null
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "One Shoe for Every Summer Plan",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": null
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 800
+      },
+      "heading": "One Shoe for Every Summer Plan",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "ModuleHighlight-module-scss-module__bb5lda__container"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 980,
+        "w": 1280,
+        "h": 376.78125
+      },
+      "heading": "SPRING NEWS",
+      "buttonCount": 2,
+      "cardCount": 36,
+      "className": "ModuleProductSlider-module-scss-module__-mgnqq__container"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 1536.78125,
+        "w": 1280,
+        "h": 322.75
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "ModuleHeadlineText-module-scss-module__nK7aXq__container"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2039.53125,
+        "w": 1280,
+        "h": 254.78125
+      },
+      "heading": null,
+      "buttonCount": 2,
+      "cardCount": 9,
+      "className": "ModuleFeatureSlider-module-scss-module__qjw4WG__container"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 2474.3125,
+        "w": 1280,
+        "h": 640
+      },
+      "heading": "Run with a great traction",
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "ModuleHighlight-module-scss-module__bb5lda__container"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3294.3125,
+        "w": 1280,
+        "h": 394.78125
+      },
+      "heading": "TRAIL RUNNING SHOES",
+      "buttonCount": 2,
+      "cardCount": 36,
+      "className": "ModuleProductSlider-module-scss-module__-mgnqq__container"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 3869.09375,
+        "w": 1280,
+        "h": 558.75
+      },
+      "heading": "SHOE FINDER",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "ModuleTwoColumnHighlight-module-scss-module__rtfZJG__article ModuleTwoColumnHighlight-module-scss-module__rtfZJG__reverse ModuleTwoColumnHighlight-module-scss-module__rtfZJG__noCaption"
+    },
+    {
+      "role": "pricing",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 4607.84375,
+        "w": 1280,
+        "h": 616
+      },
+      "heading": "ROVER 2 MID RB9X GTX",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "ModuleProductHighlight-module-scss-module__ucK7qa__container"
+    },
+    {
+      "role": "hero",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5403.84375,
+        "w": 1280,
+        "h": 394.78125
+      },
+      "heading": "HIKING SHOES",
+      "buttonCount": 2,
+      "cardCount": 26,
+      "className": "ModuleProductSlider-module-scss-module__-mgnqq__container"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 5978.625,
+        "w": 1280,
+        "h": 558.75
+      },
+      "heading": "OUR PROMISE TO YOU",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "ModuleTwoColumnHighlight-module-scss-module__rtfZJG__article  "
+    },
+    {
+      "role": "testimonials",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 6717.375,
+        "w": 1280,
+        "h": 640
+      },
+      "heading": "WE’RE IN IT FOR THE LONG RUN. AND SO IS OUR GEAR.",
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "ModuleEditorialHighlight-module-scss-module__q0naQq__container"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 7357.375,
+        "w": 1280,
+        "h": 689.796875
+      },
+      "heading": "INFO",
+      "buttonCount": 7,
+      "cardCount": 25,
+      "className": "Footer-module-scss-module__wcgw9G__container"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 24,
+        "y": 7393.375,
+        "w": 211.5,
+        "h": 242.796875
+      },
+      "heading": "INFO",
+      "buttonCount": 2,
+      "cardCount": 8,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 259.5,
+        "y": 7393.375,
+        "w": 211.5,
+        "h": 158.796875
+      },
+      "heading": "SOCIAL MEDIA",
+      "buttonCount": 0,
+      "cardCount": 5,
+      "className": null
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 495,
+        "y": 7393.375,
+        "w": 211.5,
+        "h": 354.796875
+      },
+      "heading": "ICEBUG",
+      "buttonCount": 0,
+      "cardCount": 12,
+      "className": null
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 809,
+        "y": 7393.375,
+        "w": 447,
+        "h": 176.1875
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 0,
+      "className": "KlaviyoNewsletter-module-scss-module__9afj2W__container"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 23,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(38, 38, 38)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(38, 38, 38)",
+            "fontSize": "15px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 10
+        },
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(38, 38, 38)",
+            "padding": "19px 24px 19px 24px",
+            "borderRadius": "0px",
+            "border": "1px solid rgb(38, 38, 38)",
+            "fontSize": "15px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgb(38, 38, 38)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 24px 20px 24px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "15px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 11
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>div>h3",
+      "instanceCount": 3,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(38, 38, 38)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(38, 38, 38)",
+            "fontSize": "15px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 3
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>button>button>button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(38, 38, 38)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(38, 38, 38)",
+            "fontSize": "15px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "div>a>a",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "13px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 2
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "structuralHash": "button>span",
+      "instanceCount": 2,
+      "variants": [
+        {
+          "css": {
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(60, 76, 61)",
+            "padding": "0px 12px 0px 12px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        },
+        {
+          "css": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 0px 0px 0px",
+            "borderRadius": "0px",
+            "border": "0px none rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "fontWeight": "400"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.icebug.com/_next/static/chunks/0otg0u~uxdv7c.css?dpl=dpl_59vhSZpWjYTK8stuhC8pcRv8psy1",
+        "totalBytes": 116339,
+        "usedBytes": 28084,
+        "unusedBytes": 88255,
+        "unusedPercent": 76
+      },
+      {
+        "url": "https://www.icebug.com/_next/static/chunks/10.j-1hh2ipgc.css?dpl=dpl_59vhSZpWjYTK8stuhC8pcRv8psy1",
+        "totalBytes": 17785,
+        "usedBytes": 3426,
+        "unusedBytes": 14359,
+        "unusedPercent": 81
+      },
+      {
+        "url": "https://www.icebug.com/_next/static/chunks/15f-p4ggplz86.css?dpl=dpl_59vhSZpWjYTK8stuhC8pcRv8psy1",
+        "totalBytes": 122364,
+        "usedBytes": 14575,
+        "unusedBytes": 107789,
+        "unusedPercent": 88
+      },
+      {
+        "url": "https://www.icebug.com/_next/static/chunks/0h5ix3w5-r1v6.css?dpl=dpl_59vhSZpWjYTK8stuhC8pcRv8psy1",
+        "totalBytes": 117624,
+        "usedBytes": 6212,
+        "unusedBytes": 111412,
+        "unusedPercent": 95
+      },
+      {
+        "url": "https://www.icebug.com/_next/static/chunks/031a1n8y~_1o2.css?dpl=dpl_59vhSZpWjYTK8stuhC8pcRv8psy1",
+        "totalBytes": 25786,
+        "usedBytes": 9931,
+        "unusedBytes": 15855,
+        "unusedPercent": 61
+      },
+      {
+        "url": "https://www.icebug.com/en-GB?ref=minimal.gallery",
+        "totalBytes": 15,
+        "usedBytes": 15,
+        "unusedBytes": 0,
+        "unusedPercent": 0
+      },
+      {
+        "url": "https://widget-launcher.imbox.io/client.ec6efe1ccaee2eb23589.css",
+        "totalBytes": 6069,
+        "usedBytes": 1549,
+        "unusedBytes": 4520,
+        "unusedPercent": 74
+      },
+      {
+        "url": "https://files.imbox.io/app/static/roboto.css",
+        "totalBytes": 31754,
+        "usedBytes": 0,
+        "unusedBytes": 31754,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://widget.imbox.io/client.b2a4d3368bf1502f8fc1.css",
+        "totalBytes": 1430,
+        "usedBytes": 434,
+        "unusedBytes": 996,
+        "unusedPercent": 70
+      },
+      {
+        "url": "https://files.imbox.io/app/static/roboto.css",
+        "totalBytes": 31754,
+        "usedBytes": 0,
+        "unusedBytes": 31754,
+        "unusedPercent": 100
+      },
+      {
+        "url": "https://pay.google.com/gp/p/",
+        "totalBytes": 114,
+        "usedBytes": 46,
+        "unusedBytes": 68,
+        "unusedPercent": 60
+      }
+    ],
+    "totalBytes": 471034,
+    "usedBytes": 64272,
+    "unusedBytes": 406762,
+    "unusedPercent": 86,
+    "importantCount": 286,
+    "duplicates": 5703,
+    "vendorPrefixes": {
+      "webkit": 85,
+      "moz": 4,
+      "ms": 9,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        2,
+        7,
+        4
+      ],
+      "average": [
+        0.03,
+        2.03,
+        0.63
+      ],
+      "count": 1889
+    },
+    "issues": [
+      "286 !important rules",
+      "5703 duplicate declarations",
+      "86% unused CSS"
+    ]
+  }
+}

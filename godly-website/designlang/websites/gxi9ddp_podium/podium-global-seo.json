@@ -1,0 +1,57 @@
+{
+  "openGraph": {
+    "title": "Podium | Creative Studio & Video Production for Sports",
+    "description": "Creative direction, film production and photography for sports brands worldwide.",
+    "image": "https://www.datocms-assets.com/170228/1776225176-podium_socials2.png",
+    "image:width": "1200",
+    "image:height": "627",
+    "image:alt": "Podium | Creative Studio & Video Production for Sports"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Podium | Creative Studio & Video Production for Sports",
+    "description": "Creative direction, film production and photography for sports brands worldwide.",
+    "image": "https://www.datocms-assets.com/170228/1776225176-podium_socials2.png"
+  },
+  "description": "Creative direction, film production and photography for sports brands worldwide.",
+  "canonical": null,
+  "themeColor": "#ffffff",
+  "viewport": "width=device-width, initial-scale=1",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://podium.global/favicon.ico?favicon.02nx82djzan0o.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://podium.global/icon.png?icon.06d-qow2kji.0.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://podium.global/icon.svg?icon.040vy6-g-8k0i.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://podium.global/apple-icon.png?apple-icon.0~7ff3.m13fw8.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": false,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

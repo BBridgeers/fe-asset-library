@@ -1,0 +1,126 @@
+{
+  "tone": "neutral",
+  "pronoun": "we→you",
+  "headingStyle": "Sentence case",
+  "headingLengthClass": "tight",
+  "ctaVerbs": [
+    {
+      "value": "get",
+      "count": 5
+    },
+    {
+      "value": "try",
+      "count": 3
+    },
+    {
+      "value": "journal",
+      "count": 2
+    },
+    {
+      "value": "file",
+      "count": 1
+    },
+    {
+      "value": "edit",
+      "count": 1
+    },
+    {
+      "value": "window",
+      "count": 1
+    },
+    {
+      "value": "help",
+      "count": 1
+    },
+    {
+      "value": "k",
+      "count": 1
+    },
+    {
+      "value": "projects",
+      "count": 1
+    },
+    {
+      "value": "readme",
+      "count": 1
+    }
+  ],
+  "buttonPatterns": [
+    {
+      "value": "get",
+      "count": 5
+    },
+    {
+      "value": "try",
+      "count": 3
+    },
+    {
+      "value": "file",
+      "count": 1
+    },
+    {
+      "value": "edit",
+      "count": 1
+    },
+    {
+      "value": "window",
+      "count": 1
+    },
+    {
+      "value": "help",
+      "count": 1
+    },
+    {
+      "value": "9.0k/m",
+      "count": 1
+    },
+    {
+      "value": "projects",
+      "count": 1
+    },
+    {
+      "value": "journal",
+      "count": 1
+    },
+    {
+      "value": "readme.txt",
+      "count": 1
+    },
+    {
+      "value": "sunday\n\n5\n\nbook a 30 min call",
+      "count": 1
+    },
+    {
+      "value": "journal · latest\n\nsecurity is a feature\n\n2026-06-17 · 3 min",
+      "count": 1
+    },
+    {
+      "value": "portfolio\n\n17\n\nprojects shipped",
+      "count": 1
+    },
+    {
+      "value": "open source\n\n5\n\napps, free on github",
+      "count": 1
+    },
+    {
+      "value": "discover",
+      "count": 1
+    }
+  ],
+  "sampleHeadings": [
+    "Displace OS, the Displace Agency portfolio as an operating system",
+    "Selected work",
+    "About Displace",
+    "About Displace",
+    "How we work",
+    "Selected work",
+    "About Displace",
+    "About Displace",
+    "How we work",
+    "Services"
+  ],
+  "stats": {
+    "buttons": 37,
+    "headings": 19
+  }
+}

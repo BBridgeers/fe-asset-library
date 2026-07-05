@@ -1,0 +1,94 @@
+{
+  "openGraph": {
+    "title": "Displace Agency - Web experiences that move, Madrid & Miami",
+    "description": "Websites that move. Fast, custom sites and platforms in Next.js and TypeScript, from Madrid and Miami. The portfolio is a working macOS you can actually use.",
+    "image": "https://displace.agency/opengraph-image"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Displace Agency - Web experiences that move, Madrid & Miami",
+    "description": "Websites that move. Fast, custom sites and platforms in Next.js and TypeScript, from Madrid and Miami. The portfolio is a working macOS you can actually use.",
+    "image": "https://displace.agency/opengraph-image"
+  },
+  "description": "Websites that move. Displace is a web engineering studio in Madrid and Miami building fast, custom sites and platforms in Next.js and TypeScript.",
+  "canonical": null,
+  "themeColor": "#1d1d1f",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "favicons": [
+    {
+      "rel": "icon",
+      "href": "https://displace.agency/favicon.ico?favicon.20pu0l_7tyeo0.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://displace.agency/icon.svg?icon.349erhch7szz-.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://displace.agency/apple-icon.png?apple-icon.1092t_jzoerow.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "manifest": null,
+  "structuredData": [
+    {
+      "type": "Organization",
+      "name": "Displace Agency",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://displace.agency#organization\",\"name\":\"Displace Agency\",\"alternateName\":\"Displace\",\"slogan\":\"Websites that move\",\"url\":\"https://displace.agency\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://displace.agency#logo\",\"url\":\"https://displace.agency/images/displace-logo.png\",\"contentUrl\":\"https://displace.agency/images/displace-logo.pn"
+    },
+    {
+      "type": "WebSite",
+      "name": "Displace Agency",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://displace.agency#website\",\"name\":\"Displace Agency\",\"url\":\"https://displace.agency\",\"description\":\"The Displace Agency portfolio, built as a working operating system. Premium websites from Madrid and Miami.\",\"inLanguage\":\"en\",\"publisher\":{\"@id\":\"https://displace.agency#organization\"}}"
+    },
+    {
+      "type": "ProfessionalService",
+      "name": "Displace Agency",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"ProfessionalService\",\"@id\":\"https://displace.agency#miami\",\"name\":\"Displace Agency\",\"description\":\"Web design and engineering studio. Custom websites, ecommerce, and platforms built in Next.js and TypeScript, serving Miami and clients worldwide.\",\"url\":\"https://displace.agency\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://displace.agency#logo\",\"url\":\"https"
+    },
+    {
+      "type": "SiteNavigationElement",
+      "name": "Work",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SiteNavigationElement\",\"position\":1,\"name\":\"Work\",\"url\":\"https://displace.agency/finder\"}"
+    },
+    {
+      "type": "SiteNavigationElement",
+      "name": "Journal",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SiteNavigationElement\",\"position\":2,\"name\":\"Journal\",\"url\":\"https://displace.agency/journal\"}"
+    },
+    {
+      "type": "SiteNavigationElement",
+      "name": "Services",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SiteNavigationElement\",\"position\":3,\"name\":\"Services\",\"url\":\"https://displace.agency/notes\"}"
+    },
+    {
+      "type": "SiteNavigationElement",
+      "name": "Open Source",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SiteNavigationElement\",\"position\":4,\"name\":\"Open Source\",\"url\":\"https://displace.agency/appstore\"}"
+    },
+    {
+      "type": "SiteNavigationElement",
+      "name": "Contact",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SiteNavigationElement\",\"position\":5,\"name\":\"Contact\",\"url\":\"https://displace.agency/mail\"}"
+    },
+    {
+      "type": "SiteNavigationElement",
+      "name": "Book a Call",
+      "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"SiteNavigationElement\",\"position\":6,\"name\":\"Book a Call\",\"url\":\"https://displace.agency/calendar\"}"
+    }
+  ],
+  "score": {
+    "hasOg": true,
+    "hasTwitter": true,
+    "hasDescription": true,
+    "hasCanonical": false,
+    "hasStructuredData": true,
+    "hasFavicon": true,
+    "hasThemeColor": true
+  }
+}

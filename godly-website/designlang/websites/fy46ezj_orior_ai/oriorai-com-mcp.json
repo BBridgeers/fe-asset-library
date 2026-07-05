@@ -1,0 +1,237 @@
+{
+  "colors": {
+    "all": [
+      {
+        "hex": "#ffffff",
+        "rgb": {
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        },
+        "count": 161,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      },
+      {
+        "hex": "#f5f5f2",
+        "rgb": {
+          "r": 245,
+          "g": 245,
+          "b": 242,
+          "a": 1
+        },
+        "hsl": {
+          "h": 60,
+          "s": 13,
+          "l": 95
+        },
+        "count": 136,
+        "contexts": [
+          "text",
+          "background"
+        ]
+      },
+      {
+        "hex": "#000000",
+        "rgb": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 1
+        },
+        "hsl": {
+          "h": 0,
+          "s": 0,
+          "l": 0
+        },
+        "count": 48,
+        "contexts": [
+          "text",
+          "background",
+          "border"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "role": "nav",
+      "tag": "header",
+      "bounds": {
+        "x": 0,
+        "y": -6727,
+        "w": 1280,
+        "h": 84
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 8,
+      "className": "absolute top-0 inset-x-0 z-50"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 0,
+        "y": -6727,
+        "w": 1280,
+        "h": 84
+      },
+      "heading": null,
+      "buttonCount": 1,
+      "cardCount": 7,
+      "className": "flex w-full items-center justify-between px-6 py-5 sm:px-10"
+    },
+    {
+      "role": "content",
+      "tag": "main",
+      "bounds": {
+        "x": 0,
+        "y": -4327,
+        "w": 1280,
+        "h": 5127.375
+      },
+      "heading": "One character. Endless content.",
+      "buttonCount": 0,
+      "cardCount": 15,
+      "className": "relative z-10"
+    },
+    {
+      "role": "features",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": -4327,
+        "w": 1280,
+        "h": 4480
+      },
+      "heading": "One character. Endless content.",
+      "buttonCount": 0,
+      "cardCount": 11,
+      "className": "relative bg-black"
+    },
+    {
+      "role": "content",
+      "tag": "section",
+      "bounds": {
+        "x": 0,
+        "y": 153,
+        "w": 1280,
+        "h": 571.375
+      },
+      "heading": "Create anywhere.\nPost everywhere.",
+      "buttonCount": 0,
+      "cardCount": 1,
+      "className": "relative overflow-hidden bg-[#F7F6F3] py-28 md:py-36"
+    },
+    {
+      "role": "footer",
+      "tag": "footer",
+      "bounds": {
+        "x": 0,
+        "y": 724.375,
+        "w": 1280,
+        "h": 76
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 3,
+      "className": "bg-[#F7F6F3] py-7"
+    },
+    {
+      "role": "nav",
+      "tag": "nav",
+      "bounds": {
+        "x": 40,
+        "y": 752.375,
+        "w": 240,
+        "h": 20
+      },
+      "heading": null,
+      "buttonCount": 0,
+      "cardCount": 0,
+      "className": "flex flex-wrap items-center justify-center gap-x-6 gap-y-2"
+    }
+  ],
+  "componentClusters": [
+    {
+      "kind": "button",
+      "structuralHash": "button",
+      "instanceCount": 1,
+      "variants": [
+        {
+          "css": {
+            "background": "lab(84.92 0 -0.0000119209)",
+            "color": "lab(7.78201 -0.0000149012 0)",
+            "padding": "0px 20px 0px 20px",
+            "borderRadius": "3.35544e+07px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "instanceCount": 1
+        }
+      ]
+    }
+  ],
+  "accessibility": {
+    "remediation": []
+  },
+  "cssHealth": {
+    "sheets": [
+      {
+        "url": "https://www.oriorai.com/_next/static/chunks/4c6450de86992463.css",
+        "totalBytes": 1681,
+        "usedBytes": 81,
+        "unusedBytes": 1600,
+        "unusedPercent": 95
+      },
+      {
+        "url": "https://www.oriorai.com/_next/static/chunks/c1146f34f92ccfcb.css",
+        "totalBytes": 243917,
+        "usedBytes": 233370,
+        "unusedBytes": 10547,
+        "unusedPercent": 4
+      }
+    ],
+    "totalBytes": 245598,
+    "usedBytes": 233451,
+    "unusedBytes": 12147,
+    "unusedPercent": 5,
+    "importantCount": 13,
+    "duplicates": 1866,
+    "vendorPrefixes": {
+      "webkit": 82,
+      "moz": 4,
+      "ms": 2,
+      "o": 0
+    },
+    "keyframes": [],
+    "specificity": {
+      "max": [
+        1,
+        10,
+        2
+      ],
+      "average": [
+        0.02,
+        1.54,
+        0.23
+      ],
+      "count": 3135
+    },
+    "issues": [
+      "13 !important rules",
+      "1866 duplicate declarations"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "neutral-1",
+          "color": "#000000",
+          "name": "Neutral 1"
+        },
+        {
+          "slug": "neutral-2",
+          "color": "#ffffff",
+          "name": "Neutral 2"
+        },
+        {
+          "slug": "neutral-3",
+          "color": "#c4c4c4",
+          "name": "Neutral 3"
+        },
+        {
+          "slug": "neutral-4",
+          "color": "#d9d9d9",
+          "name": "Neutral 4"
+        },
+        {
+          "slug": "bg-000000",
+          "color": "#000000",
+          "name": "Background #000000"
+        },
+        {
+          "slug": "bg-fdf7f7",
+          "color": "#fdf7f7",
+          "name": "Background #fdf7f7"
+        },
+        {
+          "slug": "bg-dddddd",
+          "color": "#dddddd",
+          "name": "Background #dddddd"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "gradient-1",
+          "gradient": "linear-gradient(rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.22) 28%, rgba(0, 0, 0, 0.7) 68%, rgb(0, 0, 0) 100%)",
+          "name": "Gradient 1"
+        },
+        {
+          "slug": "gradient-2",
+          "gradient": "repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0px, rgba(255, 255, 255, 0.5) 3px, rgba(0, 0, 0, 0) 3px, rgba(0, 0, 0, 0) 6px)",
+          "name": "Gradient 2"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Futura",
+          "slug": "futura",
+          "name": "Futura"
+        },
+        {
+          "fontFamily": "Univers Condensed",
+          "slug": "univers-condensed",
+          "name": "Univers Condensed"
+        },
+        {
+          "fontFamily": "Times New Roman",
+          "slug": "times-new-roman",
+          "name": "Times New Roman"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "60px",
+          "slug": "size-60",
+          "name": "60px"
+        },
+        {
+          "size": "57.408px",
+          "slug": "size-57.408",
+          "name": "57.408px"
+        },
+        {
+          "size": "50.992px",
+          "slug": "size-50.992",
+          "name": "50.992px"
+        },
+        {
+          "size": "24px",
+          "slug": "size-24",
+          "name": "24px"
+        },
+        {
+          "size": "20px",
+          "slug": "size-20",
+          "name": "20px"
+        },
+        {
+          "size": "18.8px",
+          "slug": "size-18.8",
+          "name": "18.8px"
+        },
+        {
+          "size": "16px",
+          "slug": "size-16",
+          "name": "16px"
+        },
+        {
+          "size": "14px",
+          "slug": "size-14",
+          "name": "14px"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "size": "3px",
+          "slug": "spacing-3",
+          "name": "3px"
+        },
+        {
+          "size": "30px",
+          "slug": "spacing-30",
+          "name": "30px"
+        },
+        {
+          "size": "46px",
+          "slug": "spacing-46",
+          "name": "46px"
+        },
+        {
+          "size": "81px",
+          "slug": "spacing-81",
+          "name": "81px"
+        },
+        {
+          "size": "107px",
+          "slug": "spacing-107",
+          "name": "107px"
+        },
+        {
+          "size": "115px",
+          "slug": "spacing-115",
+          "name": "115px"
+        },
+        {
+          "size": "124px",
+          "slug": "spacing-124",
+          "name": "124px"
+        },
+        {
+          "size": "315px",
+          "slug": "spacing-315",
+          "name": "315px"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "100%",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#000000",
+      "text": "#000000"
+    },
+    "typography": {
+      "fontSize": "12px",
+      "lineHeight": "13.2px",
+      "fontFamily": "Futura"
+    },
+    "spacing": {}
+  }
+}
