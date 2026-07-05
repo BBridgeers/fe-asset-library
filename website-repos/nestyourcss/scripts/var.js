@@ -1,0 +1,15 @@
+window.scrollWrapper = document.getElementById('siteWrapper');
+window.mainElement = window.scrollWrapper.querySelector('main');
+window.editorSection = document.getElementById('groupingStylesTogether');
+window.mainSettings = document.getElementById('mainSettings');
+window.mainContent = document.getElementById('mainContent');
+window.cursor = document.getElementById('nycssCursor');
+window.cssBadge = document.getElementById('nycssBadge');
+window.splashTextElem = document.getElementById("splashText");
+window.miniEditor = document.getElementById('miniEditor');
+window.errorTable = document.getElementById('errors');
+window.nestBtn = document.getElementById('nestBtn');
+window.codeEditorElem = document.getElementById('codeEditor');
+window.textSideElem = document.getElementById('textSide');
+window.editorSideElem = document.getElementById('editorSide');
+window.toggleBtn = document.getElementById('nestingToggleBtn');

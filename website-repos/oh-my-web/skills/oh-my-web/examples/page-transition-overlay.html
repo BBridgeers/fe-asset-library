@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Maison Helix — A studio for ambitious brands</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Maison Helix — a Berlin studio for brand systems, motion, and editorial sites that age well.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=boska@500,700,500i,700i&f[]=cabinet-grotesk@400,500,700&f[]=jetbrains-mono@400&display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+     Maison Helix — Pole A Restraint, Luxury direction
+     - Single primary surface (forest), one atmosphere (film grain), one accent (gold)
+     - OKLCH-tokenized palette with relative-color derivations
+     - View Transitions API as PRIMARY navigation mechanism
+     - GSAP gold-strip overlay is the graceful fallback only
+     - Scroll-driven CSS for in-page reveals (compositor thread)
+     - Full prefers-reduced-motion coverage
+     ============================================================ */
+  :root {
+    color-scheme: dark;
+
+    /* Brand colors expressed in OKLCH so we can derive shades */
+    --forest:      oklch(24% 0.025 152);   /* #142019 in OKLCH */
+    --forest-warm: oklch(from var(--forest) calc(l + 0.035) c h);   /* hover wash, derived */
+    --gold:        oklch(76% 0.115 78);    /* #D4A862 */
+    --gold-deep:   oklch(from var(--gold) calc(l - 0.10) c h);      /* alternating strip */
+    --gold-soft:   color-mix(in oklch, var(--gold) 70%, var(--forest));
+    --bone:        oklch(94% 0.018 80);    /* #F0EAE0 */
+    --bone-dim:    color-mix(in oklch, var(--bone) 78%, transparent);
+    --muted:       color-mix(in oklch, var(--bone) 42%, transparent);
+    --rule:        color-mix(in oklch, var(--bone) 14%, transparent);
+
+    /* Legacy alias so existing rules keep reading */
+    --bg: var(--forest);
+    --bg-warm: var(--forest-warm);
+
+    --serif: 'Boska', ui-serif, Georgia, serif;
+    --sans: 'Cabinet Grotesk', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    /* Easings */
+    --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+    --ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg); color: var(--bone);
+    font-family: var(--sans);
+    min-height: 100vh; overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    hanging-punctuation: first last;
+  }
+  /* Luxury micro-detail: gold-tinted selection */
+  ::selection { background: var(--gold); color: var(--bg); }
+
+  /* paragraphs get pretty wrap (no orphans), body text feels typeset */
+  p, .lede, .signoff { text-wrap: pretty; }
+
+  /* Atmosphere: film grain (~4% opacity, sits above background, behind content) */
+  body::before {
+    content: ''; position: fixed; inset: 0; z-index: 1; pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    mix-blend-mode: overlay;
+  }
+
+  /* ============ MASTHEAD ============ */
+  .masthead {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 50;
+    display: grid; grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 22px 5vw;
+    background: linear-gradient(to bottom,
+      color-mix(in oklch, var(--forest) 92%, transparent),
+      color-mix(in oklch, var(--forest) 55%, transparent) 70%,
+      transparent);
+    backdrop-filter: blur(6px);
+    /* The masthead persists across page transitions — it gets its own VT name. */
+    view-transition-name: helix-masthead;
+  }
+  .masthead .brand {
+    font-family: var(--serif); font-weight: 500; font-style: italic;
+    font-size: 19px; letter-spacing: -0.005em;
+    display: inline-flex; align-items: baseline; gap: 0.5ch;
+  }
+  .masthead .brand em { color: var(--gold); font-style: italic; font-weight: 700; }
+  /* Tiny ornamental diamond — luxury micro-detail */
+  .masthead .brand::after {
+    content: '◆';
+    color: var(--gold); font-size: 7px; font-style: normal;
+    transform: translateY(-3px);
+    opacity: 0.7;
+  }
+  .masthead nav {
+    justify-self: center;
+    display: flex; gap: 2.2rem;
+    font-family: var(--sans); font-size: 12px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+  }
+  .masthead nav a {
+    color: var(--muted); text-decoration: none;
+    position: relative; padding: 4px 0;
+    transition: color 0.4s var(--ease-out-quart);
+  }
+  .masthead nav a.active { color: var(--bone); }
+  .masthead nav a.active::after {
+    content: ''; position: absolute; left: 50%; bottom: -2px;
+    width: 5px; height: 5px; background: var(--gold);
+    border-radius: 50%; transform: translateX(-50%);
+  }
+  .masthead nav a:hover { color: var(--bone); }
+  .masthead .meta {
+    justify-self: end;
+    font-family: var(--mono); font-size: 11px;
+    color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase;
+    display: flex; gap: 0.9rem; align-items: center;
+  }
+  .masthead .meta .gps { color: var(--bone-dim); }
+  .masthead .meta .sep {
+    width: 1px; height: 10px; background: var(--rule); display: inline-block;
+  }
+  .masthead .meta .dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--gold);
+    position: relative;
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+  /* Outer halo ring on availability dot */
+  .masthead .meta .dot::after {
+    content: ''; position: absolute; inset: -4px;
+    border: 1px solid var(--gold); border-radius: 50%;
+    animation: halo 1.8s ease-out infinite;
+  }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  @keyframes halo {
+    0%   { transform: scale(0.6); opacity: 0.8; }
+    100% { transform: scale(1.8); opacity: 0; }
+  }
+
+  /* ============ PAGES — VT state machine ============ */
+  /* Pages stack but only one is "is-active". Between transitions both can be
+     present briefly — visibility is controlled, not display, so VT can see them. */
+  .page { display: none; padding-top: 100px; }
+  .page.is-active { display: block; }
+  main { position: relative; z-index: 2; }
+
+  /* The active page's content root gets a VT name so the swap is named —
+     defined on .page.is-active so only one element ever claims the name. */
+  .page.is-active { view-transition-name: helix-page; }
+
+  /* The hero region of each page is also named so it gets a positional crossfade.
+     This is what gives the transition its premium feel. */
+  .page.is-active .hero-region { view-transition-name: helix-hero; }
+  .page.is-active .section-numeral { view-transition-name: helix-numeral; }
+
+  /* ============ VIEW TRANSITIONS — the choreography ============ */
+  /* Default duration / easing for the page-root crossfade (kept very short;
+     the gold-strip group below is the actual gesture). */
+  ::view-transition-group(helix-page),
+  ::view-transition-old(helix-page),
+  ::view-transition-new(helix-page) {
+    animation-duration: 0.85s;
+    animation-timing-function: var(--ease-in-out-expo);
+  }
+  ::view-transition-old(helix-page) {
+    animation-name: page-out;
+  }
+  ::view-transition-new(helix-page) {
+    animation-name: page-in;
+    animation-delay: 0.35s; /* hold under the gold sheet */
+    animation-fill-mode: both;
+  }
+  @keyframes page-out {
+    to { opacity: 0; transform: translateY(-12px); }
+  }
+  @keyframes page-in {
+    from { opacity: 0; transform: translateY(18px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* The masthead is shared — let it just hold position with a tiny soft fade.
+     Without this the entire masthead would crossfade with the rest. */
+  ::view-transition-group(helix-masthead) {
+    animation-duration: 0.85s;
+    animation-timing-function: var(--ease-in-out-expo);
+  }
+  ::view-transition-old(helix-masthead),
+  ::view-transition-new(helix-masthead) {
+    animation: none; /* element is shared — browser morphs it; we don't fade it */
+  }
+
+  /* The hero region morphs between pages — positional crossfade */
+  ::view-transition-group(helix-hero) {
+    animation-duration: 0.9s;
+    animation-timing-function: var(--ease-in-out-expo);
+  }
+  ::view-transition-old(helix-hero) {
+    animation: hero-out 0.45s var(--ease-in-out-expo) both;
+  }
+  ::view-transition-new(helix-hero) {
+    animation: hero-in 0.7s var(--ease-out-quart) 0.4s both;
+  }
+  @keyframes hero-out {
+    to { opacity: 0; transform: translateY(-8px); }
+  }
+  @keyframes hero-in {
+    from { opacity: 0; transform: translateY(20px); clip-path: inset(0 0 100% 0); }
+    to   { opacity: 1; transform: translateY(0); clip-path: inset(0 0 0% 0); }
+  }
+
+  /* Section numeral animates between e.g. § 01 and § 02 — same VT name, the
+     numeral element itself morphs and the text-content change feels deliberate. */
+  ::view-transition-group(helix-numeral) {
+    animation-duration: 0.8s;
+    animation-timing-function: var(--ease-in-out-expo);
+  }
+
+  /* The gold sheet — implemented as a pure-CSS pseudo-element on ::backdrop
+     of the view transition. This is the gesture: a gold panel rises from below,
+     holds, then retracts upward. */
+  /* The 'helix-sheet' name is on a pseudo (.vt-sheet) we mount only during
+     a transition — see JS. */
+  ::view-transition-group(helix-sheet) {
+    animation-duration: 1.6s;
+  }
+  ::view-transition-old(helix-sheet),
+  ::view-transition-new(helix-sheet) {
+    /* The element itself is the visual; we only need the in/out timing */
+    animation: sheet-rise 0.85s var(--ease-in-out-expo) both,
+               sheet-retract 0.85s var(--ease-in-out-expo) 0.7s both;
+    mix-blend-mode: normal;
+  }
+  /* Defensive: keep transitions on compositor properties only */
+  ::view-transition-group(*) {
+    will-change: transform, opacity, clip-path;
+  }
+
+  /* shared eyebrow */
+  .eyebrow {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--gold);
+    display: inline-flex; align-items: center; gap: 0.8rem;
+    margin-bottom: 2rem;
+  }
+  .eyebrow::before {
+    content: ''; width: 26px; height: 1px; background: var(--gold);
+  }
+  /* Section-numeral chip — gets the shared VT name so it morphs across pages */
+  .section-numeral {
+    position: fixed;
+    top: 86px; left: 5vw;
+    z-index: 40;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.24em; text-transform: uppercase;
+    color: var(--gold);
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    pointer-events: none;
+  }
+  .section-numeral .diamond { color: var(--gold); font-size: 6px; }
+
+  /* ============ HOME ============ */
+  .home { padding: 8vh 5vw 6vh; }
+  .home h1 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2.8rem, 9.5vw, 11rem);
+    line-height: 0.94; letter-spacing: -0.035em;
+    max-width: 14ch;
+    margin-bottom: 8vh;
+    text-wrap: balance;
+  }
+  .home h1 .italic { font-style: italic; color: var(--gold); }
+  .home .signature {
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem; padding-top: 5vh;
+    border-top: 1px solid var(--rule);
+  }
+  .home .signature h4 {
+    font-family: var(--sans); font-weight: 500;
+    font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 0.6rem;
+  }
+  .home .signature p { font-size: 14px; line-height: 1.55; max-width: 28ch; }
+  .home .signature p strong { color: var(--gold); font-weight: 700; }
+
+  .home .features {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-top: 12vh;
+    border-top: 1px solid var(--rule);
+  }
+  .home .features > div {
+    padding: 5vh 2vw;
+    border-right: 1px solid var(--rule);
+    position: relative;
+  }
+  .home .features > div:last-child { border-right: 0; }
+  /* Ornamental top diamond on each feature column */
+  .home .features > div::before {
+    content: '◆';
+    position: absolute; top: -7px; left: 50%; transform: translateX(-50%);
+    color: var(--gold); font-size: 9px;
+    background: var(--bg); padding: 0 8px;
+  }
+  .home .features .num {
+    font-family: var(--mono); font-size: 12px;
+    color: var(--gold); letter-spacing: 0.2em; margin-bottom: 1.5rem;
+  }
+  .home .features h3 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+    line-height: 1.15; letter-spacing: -0.015em;
+    margin-bottom: 1rem;
+    text-wrap: balance;
+  }
+  .home .features p { font-size: 14px; line-height: 1.55; color: var(--bone-dim); }
+
+  /* ============ WORK ============ */
+  .work { padding: 6vh 5vw; }
+  .work__head {
+    display: grid; grid-template-columns: 2fr 3fr; gap: 4vw;
+    padding-bottom: 6vh; border-bottom: 1px solid var(--rule);
+    margin-bottom: 6vh;
+  }
+  .work__head h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2.2rem, 5.5vw, 5rem);
+    line-height: 0.98; letter-spacing: -0.025em;
+    max-width: 14ch;
+    text-wrap: balance;
+  }
+  .work__head h2 em { font-style: italic; color: var(--gold); }
+  .work__head p {
+    font-family: var(--serif); font-size: clamp(1.05rem, 1.5vw, 1.35rem);
+    line-height: 1.5; color: var(--bone-dim);
+    max-width: 45ch;
+  }
+
+  .work__list { display: flex; flex-direction: column; }
+  .work__item {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    gap: 2rem; align-items: center;
+    padding: 2.8rem 0;
+    border-bottom: 1px solid var(--rule);
+    cursor: pointer;
+    transition: background 0.4s var(--ease-out-quart),
+                padding 0.5s var(--ease-out-quart);
+    position: relative;
+  }
+  .work__item:hover { background: var(--bg-warm); padding-left: 2rem; padding-right: 2rem; }
+  .work__item .num {
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.15em; color: var(--gold);
+    font-weight: 500;
+  }
+  .work__item h3 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(1.6rem, 3vw, 2.6rem);
+    line-height: 1.1; letter-spacing: -0.015em;
+    transition: color 0.4s var(--ease-out-quart);
+  }
+  .work__item:hover h3 { color: var(--gold); }
+  .work__item h3 em { font-style: italic; }
+  .work__item .meta {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--muted);
+    text-align: right; line-height: 1.6;
+  }
+  .work__item .arrow {
+    width: 32px; height: 32px;
+    border-radius: 50%; border: 1px solid var(--rule);
+    display: grid; place-items: center;
+    color: var(--bone);
+    transition: background 0.4s var(--ease-out-quart),
+                color 0.4s var(--ease-out-quart),
+                transform 0.4s var(--ease-out-quart);
+  }
+  .work__item:hover .arrow { background: var(--gold); color: var(--bg); border-color: var(--gold); transform: rotate(-45deg); }
+
+  /* ============ ABOUT ============ */
+  .about { padding: 6vh 5vw 10vh; }
+  .about__head {
+    display: grid; grid-template-columns: 2fr 3fr; gap: 4vw;
+    padding-bottom: 8vh; border-bottom: 1px solid var(--rule);
+    margin-bottom: 8vh;
+  }
+  .about__head h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2.4rem, 6vw, 5.5rem);
+    line-height: 0.98; letter-spacing: -0.025em;
+    max-width: 16ch;
+    text-wrap: balance;
+  }
+  .about__head h2 em { font-style: italic; color: var(--gold); }
+  .about__head .lede {
+    font-family: var(--serif); font-size: clamp(1.1rem, 1.6vw, 1.45rem);
+    line-height: 1.5; color: var(--bone-dim);
+    max-width: 50ch;
+  }
+  .about__lists { display: grid; grid-template-columns: 1fr 2fr; gap: 4vw; }
+  .about__lists h4 { font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.2rem; }
+  .about__lists .team-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem;
+  }
+  .about__lists .team-grid .person h5 {
+    font-family: var(--serif); font-weight: 500; font-size: 22px;
+    line-height: 1.15; margin-bottom: 0.35rem;
+  }
+  .about__lists .team-grid .person h5 em { font-style: italic; color: var(--gold); }
+  .about__lists .team-grid .person p {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  /* Footnote marker — micro-detail */
+  .fn { font-family: var(--mono); font-size: 0.7em; color: var(--gold); vertical-align: super; margin-left: 0.15em; }
+
+  .about__values {
+    margin-top: 8vh; padding-top: 6vh;
+    border-top: 1px solid var(--rule);
+  }
+  .about__values h4 { font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; }
+  .about__values .v {
+    display: grid; grid-template-columns: auto 1fr 1fr;
+    gap: 3rem; padding: 2.2rem 0;
+    border-bottom: 1px solid var(--rule);
+    align-items: start;
+  }
+  .about__values .v:first-of-type { border-top: 1px solid var(--rule); }
+  .about__values .v .num {
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.15em; color: var(--gold);
+    padding-top: 0.5rem;
+  }
+  .about__values .v h3 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    line-height: 1.1; letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  .about__values .v h3 em { font-style: italic; color: var(--gold); }
+  .about__values .v p { font-size: 14.5px; line-height: 1.55; color: var(--bone-dim); }
+
+  /* ============ FOOTER ============ */
+  .page-footer {
+    padding: 6vh 5vw; border-top: 1px solid var(--rule);
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2rem;
+    font-size: 12.5px; color: var(--muted);
+    position: relative;
+  }
+  .page-footer::before {
+    content: '◆'; position: absolute; top: -7px; left: 50%; transform: translateX(-50%);
+    color: var(--gold); font-size: 9px; background: var(--bg); padding: 0 8px;
+  }
+  .page-footer h4 { font-family: var(--sans); font-weight: 700; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--bone); margin-bottom: 1rem; }
+  .page-footer p { line-height: 1.55; }
+  .page-footer a { color: var(--bone); text-decoration: none; position: relative; }
+  .page-footer a::after {
+    content: ''; position: absolute; left: 0; bottom: -2px;
+    width: 100%; height: 1px; background: var(--gold);
+    transform: scaleX(0); transform-origin: right;
+    transition: transform 0.4s var(--ease-out-quart);
+  }
+  .page-footer a:hover { color: var(--gold); }
+  .page-footer a:hover::after { transform: scaleX(1); transform-origin: left; }
+  .page-footer .signoff { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--bone); max-width: 32ch; line-height: 1.4; }
+
+  /* ============ SCROLL-DRIVEN REVEALS (CSS-native, compositor-thread) ============ */
+  /* Items inside an active page fade up as they enter the viewport.
+     Wrapped in @supports so non-supporting browsers see the static page
+     immediately rather than blank space (graceful default). */
+  @supports (animation-timeline: view()) {
+    .page.is-active .reveal,
+    .page.is-active .signature > div,
+    .page.is-active .features > div,
+    .page.is-active .work__item,
+    .page.is-active .about__values .v,
+    .page.is-active .team-grid .person,
+    .page.is-active .page-footer > div {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+    }
+    @keyframes reveal-up {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  }
+
+  /* ============ TRANSITION OVERLAY (GSAP fallback only) ============
+     This element is only used when document.startViewTransition is undefined.
+     In supporting browsers, the gold-strip aesthetic is provided by the VT
+     pseudo-elements above (the `helix-sheet` pseudo, mounted dynamically). */
+  .overlay {
+    position: fixed; inset: 0; z-index: 9999;
+    display: flex;
+    pointer-events: none;
+  }
+  .overlay__strip {
+    flex: 1;
+    background: var(--gold);
+    transform: scaleY(0);
+    transform-origin: top;
+    will-change: transform;
+  }
+  .overlay__strip:nth-child(2) { background: var(--gold-deep); }
+  .overlay__strip:nth-child(4) { background: var(--gold-deep); }
+  .overlay__strip:nth-child(6) { background: var(--gold-deep); }
+  .overlay__label {
+    position: fixed; inset: 0;
+    z-index: 10000;
+    display: grid; place-items: center;
+    pointer-events: none;
+    opacity: 0;
+  }
+  .overlay__label .inner { text-align: center; }
+  .overlay__label .small {
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--bg);
+    margin-bottom: 1rem;
+    display: block;
+  }
+  .overlay__label .big {
+    font-family: var(--serif); font-weight: 500;
+    font-style: italic;
+    font-size: clamp(3rem, 9vw, 9rem);
+    line-height: 0.92; letter-spacing: -0.025em;
+    color: var(--bg);
+  }
+
+  /* ============ VT GOLD SHEET (for VT-supporting browsers) ============
+     A full-bleed gold panel that rises from below and retracts up. It only
+     exists *during* a view transition because JS adds .vt-active to body. */
+  .vt-sheet {
+    position: fixed; inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    display: none;
+    /* Three vertical strips so the gold-strip aesthetic is preserved.
+       Each strip is its own element so the VT engine can name them. */
+    flex-direction: row;
+  }
+  body.vt-active .vt-sheet { display: flex; }
+  .vt-sheet > div {
+    flex: 1;
+    background: var(--gold);
+    transform: translateY(100%);
+    /* Each strip claims its own VT name so the snapshot tweens it */
+    will-change: transform;
+  }
+  .vt-sheet > div:nth-child(2) { background: var(--gold-deep); }
+  .vt-sheet > div:nth-child(4) { background: var(--gold-deep); }
+  .vt-sheet > div:nth-child(6) { background: var(--gold-deep); }
+
+  /* When the body has .vt-active, sheet strips animate up to cover, then off.
+     We name them all helix-sheet-N for the VT engine. */
+  .vt-sheet > div:nth-child(1) { view-transition-name: helix-sheet-1; }
+  .vt-sheet > div:nth-child(2) { view-transition-name: helix-sheet-2; }
+  .vt-sheet > div:nth-child(3) { view-transition-name: helix-sheet-3; }
+  .vt-sheet > div:nth-child(4) { view-transition-name: helix-sheet-4; }
+  .vt-sheet > div:nth-child(5) { view-transition-name: helix-sheet-5; }
+  .vt-sheet > div:nth-child(6) { view-transition-name: helix-sheet-6; }
+  /* The strips are present in BOTH old and new snapshots while .vt-active is
+     set. The VT engine snapshots their initial position (translateY 100%) in
+     the old frame, and we move them to the cover position in the new frame
+     using the body.vt-cover class swap — so the morph reads as "rise to cover". */
+  body.vt-cover .vt-sheet > div { transform: translateY(0); }
+
+  /* Stagger the strips via per-name delays */
+  ::view-transition-group(helix-sheet-1) { animation-delay: 0.00s; }
+  ::view-transition-group(helix-sheet-2) { animation-delay: 0.04s; }
+  ::view-transition-group(helix-sheet-3) { animation-delay: 0.08s; }
+  ::view-transition-group(helix-sheet-4) { animation-delay: 0.12s; }
+  ::view-transition-group(helix-sheet-5) { animation-delay: 0.16s; }
+  ::view-transition-group(helix-sheet-6) { animation-delay: 0.20s; }
+  ::view-transition-group(helix-sheet-1),
+  ::view-transition-group(helix-sheet-2),
+  ::view-transition-group(helix-sheet-3),
+  ::view-transition-group(helix-sheet-4),
+  ::view-transition-group(helix-sheet-5),
+  ::view-transition-group(helix-sheet-6) {
+    animation-duration: 0.7s;
+    animation-timing-function: var(--ease-in-out-expo);
+  }
+
+  /* The numeral flash that lives in the gold sheet — only present during VT */
+  .vt-flash {
+    position: fixed; inset: 0;
+    z-index: 10000;
+    display: none;
+    place-items: center;
+    pointer-events: none;
+    text-align: center;
+    view-transition-name: helix-flash;
+  }
+  body.vt-cover .vt-flash { display: grid; }
+  .vt-flash .small {
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--bg); margin-bottom: 1rem; display: block;
+  }
+  .vt-flash .big {
+    font-family: var(--serif); font-weight: 500; font-style: italic;
+    font-size: clamp(3rem, 9vw, 9rem);
+    line-height: 0.92; letter-spacing: -0.025em;
+    color: var(--bg);
+  }
+  ::view-transition-group(helix-flash) {
+    animation-duration: 0.85s;
+    animation-timing-function: var(--ease-out-quart);
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 760px) {
+    .home .signature, .home .features { grid-template-columns: 1fr; }
+    .home .features > div { border-right: 0; border-bottom: 1px solid var(--rule); }
+    .work__head, .about__head, .about__lists, .about__values .v { grid-template-columns: 1fr; gap: 1.5rem; }
+    .work__item { grid-template-columns: auto 1fr; }
+    .work__item .meta, .work__item .arrow { display: none; }
+    .page-footer { grid-template-columns: 1fr 1fr; }
+    .masthead nav { gap: 1.2rem; }
+    .section-numeral { display: none; }
+  }
+
+  /* ============ REDUCED MOTION — full coverage ============ */
+  @media (prefers-reduced-motion: reduce) {
+    /* Halt the availability dot but keep it visually present (designed static) */
+    .masthead .meta .dot { animation: none; opacity: 1; }
+    .masthead .meta .dot::after { animation: none; opacity: 0.3; transform: scale(1); }
+
+    /* Collapse scroll-driven reveals to instant-on */
+    .page.is-active .reveal,
+    .page.is-active .signature > div,
+    .page.is-active .features > div,
+    .page.is-active .work__item,
+    .page.is-active .about__values .v,
+    .page.is-active .team-grid .person,
+    .page.is-active .page-footer > div {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    /* View Transitions collapse to instant (or a near-instant crossfade) */
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+      animation-duration: 1ms !important;
+      animation-delay: 0ms !important;
+    }
+
+    /* Generic transition disable */
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="brand">Maison <em>Helix</em></div>
+  <nav>
+    <a href="#home" data-nav="home" class="active">Index</a>
+    <a href="#work" data-nav="work">Work</a>
+    <a href="#about" data-nav="about">Studio</a>
+  </nav>
+  <div class="meta">
+    <span class="gps">52.4994°N · 13.4376°E</span>
+    <span class="sep"></span>
+    <span id="local-clock">— : —</span>
+    <span class="sep"></span>
+    <span class="dot" aria-hidden="true"></span>
+    <span>Available — Q3 2026</span>
+  </div>
+</header>
+
+<!-- Section numeral chip — shared VT element, morphs across pages -->
+<div class="section-numeral" id="section-numeral" aria-hidden="true">
+  <span class="diamond">◆</span>
+  <span id="numeral-text">§ 01 / 03 — Index</span>
+</div>
+
+<main>
+
+  <!-- ============ HOME ============ -->
+  <section class="page is-active" data-page="home">
+    <div class="home">
+      <div class="hero-region">
+        <div class="eyebrow">— Maison Helix · MMXIX → ∞ · Vol. VII</div>
+        <h1>A studio for<br>ambitious brands<br>and the people<br><span class="italic">behind</span> them.</h1>
+      </div>
+
+      <div class="signature">
+        <div><h4>— Discipline</h4><p>Brand, motion systems, editorial, the occasional <strong>shader</strong>.</p></div>
+        <div><h4>— Practice</h4><p>Six people. Berlin + Lisbon. <strong>Five clients</strong> a year, sometimes four.</p></div>
+        <div><h4>— Years</h4><p>Founded 2019. <strong>Sixty-three</strong> projects shipped, <strong>nine</strong> published.</p></div>
+        <div><h4>— Now</h4><p>Open for inquiries beginning <strong>Q3 2026</strong>. Long calendars only.</p></div>
+      </div>
+
+      <div class="features">
+        <div>
+          <div class="num">— 01</div>
+          <h3>Identity, made to be lived in.</h3>
+          <p>Wordmarks that don&rsquo;t break in a one-color reprint. Color systems that work in light, dark, and print. Logos as a tertiary problem.</p>
+        </div>
+        <div>
+          <div class="num">— 02</div>
+          <h3>Motion that respects the metronome.</h3>
+          <p>Every reveal is choreographed. We obsess over the half-second of stillness that separates considered from clever.</p>
+        </div>
+        <div>
+          <div class="num">— 03</div>
+          <h3>Editorial sites, built to last.</h3>
+          <p>No CMS-template look. No bento boxes. No &ldquo;Why choose us.&rdquo; Just craft, performance, and the writing that paid for it.</p>
+        </div>
+      </div>
+    </div>
+    <footer class="page-footer">
+      <div><h4>— Signoff</h4><p class="signoff">The slowest thing on the page is the one we remember.</p></div>
+      <div><h4>— Studio</h4><p>Maison Helix<br>Görlitzer Str. 51<br>10997 Berlin</p></div>
+      <div><h4>— Reach</h4><p><a href="#">hello@helix.studio</a><br><a href="#">+49 30 — TBD</a></p></div>
+      <div><h4>— Indices</h4><p><a href="#">Instagram</a><br><a href="#">Are.na</a><br><a href="#">Newsletter</a></p></div>
+    </footer>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="page" data-page="work">
+    <div class="work">
+      <div class="hero-region">
+        <div class="eyebrow">— Index of selected works · 2022 — 2026</div>
+        <div class="work__head">
+          <h2>Twelve <em>chosen</em>, the rest live in the archive.</h2>
+          <p>What follows is the public face of the studio. Each item is the version we are proud to be remembered by. There is also a private archive for clients on request<span class="fn">†</span>; ask if it interests you.</p>
+        </div>
+      </div>
+
+      <ul class="work__list" style="list-style:none;">
+        <li class="work__item">
+          <span class="num">— 01</span>
+          <h3>Aurora <em>Capital</em></h3>
+          <div class="meta">Identity · 2025<br>Editorial site</div>
+          <div class="arrow">↗</div>
+        </li>
+        <li class="work__item">
+          <span class="num">— 02</span>
+          <h3>Helix <em>Furniture</em></h3>
+          <div class="meta">Web · 3D · 2025<br>Copenhagen</div>
+          <div class="arrow">↗</div>
+        </li>
+        <li class="work__item">
+          <span class="num">— 03</span>
+          <h3>Migra <em>Foundation</em></h3>
+          <div class="meta">Identity · 2024<br>Editorial book</div>
+          <div class="arrow">↗</div>
+        </li>
+        <li class="work__item">
+          <span class="num">— 04</span>
+          <h3>Form &amp; <em>Foundry</em></h3>
+          <div class="meta">Wordmark · 2024<br>Type design</div>
+          <div class="arrow">↗</div>
+        </li>
+        <li class="work__item">
+          <span class="num">— 05</span>
+          <h3>Quartz <em>Records</em></h3>
+          <div class="meta">Identity + Site · 2023<br>Lisbon</div>
+          <div class="arrow">↗</div>
+        </li>
+        <li class="work__item">
+          <span class="num">— 06</span>
+          <h3>The <em>Quarterly</em></h3>
+          <div class="meta">Publication · 2022 → now<br>Sixteen issues</div>
+          <div class="arrow">↗</div>
+        </li>
+      </ul>
+    </div>
+    <footer class="page-footer">
+      <div><h4>— Signoff</h4><p class="signoff">We are slow because slow is what works.</p></div>
+      <div><h4>— Studio</h4><p>Maison Helix<br>Görlitzer Str. 51<br>10997 Berlin</p></div>
+      <div><h4>— Reach</h4><p><a href="#">hello@helix.studio</a></p></div>
+      <div><h4>— Indices</h4><p><a href="#">Instagram</a><br><a href="#">Are.na</a></p></div>
+    </footer>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="page" data-page="about">
+    <div class="about">
+      <div class="hero-region">
+        <div class="eyebrow">— Studio note</div>
+        <div class="about__head">
+          <h2>Eight people,<br>one <em>room</em>,<br>no department names.</h2>
+          <p class="lede">We are a small studio of designers, type-setters, and one developer who used to teach mathematics. Founded in 2019, profitable since 2021, never raised money, no plans to. Every project is staffed by a partner; there is no account layer between you and the people making the thing.</p>
+        </div>
+      </div>
+
+      <div class="about__lists">
+        <div><h4>— Roster</h4></div>
+        <div class="team-grid">
+          <div class="person"><h5>Mira <em>Sandoval</em></h5><p>Partner · Brand</p></div>
+          <div class="person"><h5>Yannick <em>Falkenberg</em></h5><p>Partner · Type</p></div>
+          <div class="person"><h5>Joon <em>Park</em></h5><p>Partner · Code</p></div>
+          <div class="person"><h5>Asha <em>Devi</em></h5><p>Designer · Editorial</p></div>
+          <div class="person"><h5>Théo <em>Marchand</em></h5><p>Designer · Motion</p></div>
+          <div class="person"><h5>Liina <em>Tamm</em></h5><p>Studio manager</p></div>
+        </div>
+      </div>
+
+      <div class="about__values">
+        <h4>— Operating principles</h4>
+        <div class="v">
+          <div class="num">— 01</div>
+          <h3>The brief is half the <em>work</em>.</h3>
+          <p>The first month of any engagement is interrogation. By the time we open Figma, we have removed at least one of your stated requirements and added one you did not know you needed.</p>
+        </div>
+        <div class="v">
+          <div class="num">— 02</div>
+          <h3>No <em>account</em> layer.</h3>
+          <p>You speak to the partners. We are a small studio. If you need an account manager, we are not the right studio for you, and we will say so on day one.</p>
+        </div>
+        <div class="v">
+          <div class="num">— 03</div>
+          <h3>One <em>direction</em> in, one out.</h3>
+          <p>We do not present three concepts. We present the one we believe in, with the reasoning, and then we discuss. This makes us slower up front and faster afterward.</p>
+        </div>
+      </div>
+    </div>
+    <footer class="page-footer">
+      <div><h4>— Signoff</h4><p class="signoff">Hire the studio you want to be answerable to in five years.</p></div>
+      <div><h4>— Studio</h4><p>Maison Helix<br>Görlitzer Str. 51<br>10997 Berlin</p></div>
+      <div><h4>— Reach</h4><p><a href="#">hello@helix.studio</a></p></div>
+      <div><h4>— Indices</h4><p><a href="#">Instagram</a><br><a href="#">Are.na</a></p></div>
+    </footer>
+  </section>
+
+</main>
+
+<!-- VT gold sheet (used by View Transitions API path) -->
+<div class="vt-sheet" aria-hidden="true">
+  <div></div><div></div><div></div><div></div><div></div><div></div>
+</div>
+<div class="vt-flash" aria-hidden="true">
+  <div class="inner">
+    <span class="small" id="vt-flash-small">§ 01 / 03</span>
+    <span class="big" id="vt-flash-big">Index</span>
+  </div>
+</div>
+
+<!-- GSAP fallback overlay (only used in browsers without startViewTransition) -->
+<div class="overlay" aria-hidden="true">
+  <div class="overlay__strip"></div>
+  <div class="overlay__strip"></div>
+  <div class="overlay__strip"></div>
+  <div class="overlay__strip"></div>
+  <div class="overlay__strip"></div>
+  <div class="overlay__strip"></div>
+</div>
+<div class="overlay__label" id="overlay-label">
+  <div class="inner">
+    <span class="small" id="overlay-num">§ 01 / 03</span>
+    <span class="big" id="overlay-title">Index</span>
+  </div>
+</div>
+
+<script type="module">
+import { gsap } from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm';
+
+/* ============================================================
+   Maison Helix — Navigation
+   - VT API is the PRIMARY engine (document.startViewTransition)
+   - The gold-strip aesthetic is delivered via the .vt-sheet element
+     that gets named VT pseudo-elements during the transition window
+   - GSAP overlay is the FALLBACK for browsers without VT support
+   - prefers-reduced-motion collapses both paths to an instant swap
+   ============================================================ */
+
+const pageMeta = {
+  home:  { num: '§ 01 / 03', title: 'Index',  short: 'Index'  },
+  work:  { num: '§ 02 / 03', title: 'Work',   short: 'Work'   },
+  about: { num: '§ 03 / 03', title: 'Studio', short: 'Studio' },
+};
+
+const $strips = document.querySelectorAll('.overlay__strip');
+const $label = document.getElementById('overlay-label');
+const $labelTitle = document.getElementById('overlay-title');
+const $labelNum = document.getElementById('overlay-num');
+const $flashSmall = document.getElementById('vt-flash-small');
+const $flashBig = document.getElementById('vt-flash-big');
+const $numeral = document.getElementById('numeral-text');
+
+const prefersReduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const supportsVT = typeof document.startViewTransition === 'function';
+
+let busy = false;
+
+/** Update the DOM state — pages, nav, numeral, scroll — but no animation. */
+function commitState(name) {
+  const current = document.querySelector('.page.is-active');
+  if (current) current.classList.remove('is-active');
+  const next = document.querySelector(`.page[data-page="${name}"]`);
+  next.classList.add('is-active');
+  document.querySelectorAll('[data-nav]').forEach(a =>
+    a.classList.toggle('active', a.dataset.nav === name));
+  const meta = pageMeta[name];
+  $numeral.textContent = `${meta.num} — ${meta.short}`;
+  document.title = `Maison Helix — ${meta.title}`;
+  window.scrollTo(0, 0);
+}
+
+/** Primary path: View Transitions API. */
+async function navigateVT(name) {
+  const meta = pageMeta[name];
+  $flashSmall.textContent = meta.num;
+  $flashBig.textContent = meta.title;
+
+  // Mount the gold sheet for the transition window only
+  document.body.classList.add('vt-active');
+
+  // Force layout so the VT engine sees the starting (translateY 100%) state
+  // before we toggle the "cover" class inside the callback.
+  // Without this, the snapshot would already see the cover position.
+  void document.body.offsetHeight;
+
+  const transition = document.startViewTransition(() => {
+    // This callback synchronously moves the DOM to the target state.
+    // VT snapshots the OLD frame before this runs and the NEW frame after.
+    document.body.classList.add('vt-cover'); // strips at translateY(0) in NEW snapshot
+    commitState(name);
+  });
+
+  try {
+    await transition.finished;
+  } finally {
+    // Tear down the sheet after the transition resolves
+    document.body.classList.remove('vt-active', 'vt-cover');
+  }
+}
+
+/** Fallback path: GSAP staggered gold-strip overlay. */
+async function navigateGSAP(name) {
+  const meta = pageMeta[name];
+  $labelNum.textContent = meta.num;
+  $labelTitle.textContent = meta.title;
+
+  // 1. strips rise from top, staggered
+  await gsap.to($strips, {
+    scaleY: 1,
+    duration: 0.7,
+    ease: 'power3.inOut',
+    stagger: { each: 0.06, from: 'start' },
+    transformOrigin: 'top',
+  });
+
+  // 2. label flash
+  gsap.to($label, { opacity: 1, duration: 0.35, ease: 'power2.out' });
+  gsap.fromTo($label.querySelector('.inner'),
+    { y: 30, opacity: 0 },
+    { y: 0, opacity: 1, duration: 0.55, ease: 'power3.out' });
+
+  // 3. swap (covered)
+  commitState(name);
+
+  // 4. hold
+  await new Promise(r => setTimeout(r, 480));
+
+  // 5. label exits
+  gsap.to($label.querySelector('.inner'), { y: -20, opacity: 0, duration: 0.35, ease: 'power2.in' });
+  gsap.to($label, { opacity: 0, duration: 0.4, ease: 'power2.in', delay: 0.1 });
+
+  // 6. strips retract from bottom (deliberate asymmetry)
+  gsap.set($strips, { transformOrigin: 'bottom' });
+  await gsap.to($strips, {
+    scaleY: 0,
+    duration: 0.7,
+    ease: 'power3.inOut',
+    stagger: { each: 0.06, from: 'end' },
+  });
+  gsap.set($strips, { transformOrigin: 'top' });
+}
+
+/** Reduced-motion path: instant swap, no overlay. */
+function navigateInstant(name) {
+  commitState(name);
+}
+
+/** Public entry point. */
+async function transitionTo(name) {
+  if (busy) return;
+  const current = document.querySelector('.page.is-active');
+  if (current?.dataset.page === name) return;
+  busy = true;
+
+  try {
+    if (prefersReduced) {
+      navigateInstant(name);
+    } else if (supportsVT) {
+      await navigateVT(name);
+    } else {
+      await navigateGSAP(name);
+    }
+  } finally {
+    busy = false;
+  }
+}
+
+// Nav bindings
+document.querySelectorAll('[data-nav]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const name = a.dataset.nav;
+    history.replaceState(null, '', `#${name}`);
+    transitionTo(name);
+  });
+});
+
+// Hash-based deep-linking (so refresh/landing on #work works)
+function syncFromHash() {
+  const hash = location.hash.replace('#', '');
+  if (hash && pageMeta[hash]) {
+    const current = document.querySelector('.page.is-active');
+    if (current?.dataset.page !== hash) commitState(hash);
+  }
+}
+syncFromHash();
+window.addEventListener('hashchange', syncFromHash);
+
+// Local clock (Berlin) — micro-detail
+function tickClock() {
+  const now = new Date();
+  const opts = { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit', hour12: false };
+  const text = new Intl.DateTimeFormat('en-GB', opts).format(now);
+  const el = document.getElementById('local-clock');
+  if (el) el.textContent = `${text} CET`;
+}
+tickClock();
+setInterval(tickClock, 30 * 1000);
+
+// Initial numeral state
+$numeral.textContent = `${pageMeta.home.num} — ${pageMeta.home.short}`;
+
+// Opening reveal — restrained, only runs if motion is allowed
+if (!prefersReduced) {
+  gsap.from('.masthead > *', { y: -16, opacity: 0, duration: 0.7, ease: 'power3.out', stagger: 0.08 });
+  gsap.from('.page.is-active .eyebrow, .page.is-active h1', {
+    y: 40, opacity: 0, duration: 1.1, ease: 'power3.out', stagger: 0.1, delay: 0.3
+  });
+  gsap.from('.section-numeral', { opacity: 0, x: -12, duration: 0.8, ease: 'power3.out', delay: 0.9 });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>On Choreography — The Quarterly, Issue №07</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=erode@400,500,700,400i,500i,700i&f[]=cabinet-grotesk@400,500,700&f[]=jetbrains-mono@400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    /* ---- OKLCH color tokens ---- */
+    --ink:          oklch(0.13 0.014 60);     /* warm near-black, was #0F0D0A */
+    --bg:           oklch(0.96 0.008 88);     /* cream, was #F2EFE6 */
+    --bg-warm:      oklch(0.93 0.010 85);     /* warm cream, was #ECE7DA */
+    --cobalt:       oklch(0.42 0.22 268);     /* cobalt blue, was #2841D4 */
+    /* derived via relative color syntax */
+    --cobalt-soft:  oklch(from var(--cobalt) 0.96 calc(c * 0.18) h);  /* ~#E8EBFB */
+    --cobalt-dim:   oklch(from var(--cobalt) calc(l + 0.06) c h);     /* hover state */
+    --grey:         oklch(0.48 0.016 60);     /* muted ink, was #6B6660 */
+    --rule:         oklch(from var(--ink) l c h / 0.16);
+    /* aliases */
+    --accent:       var(--cobalt);
+    --accent-soft:  var(--cobalt-soft);
+    /* typography */
+    --serif: 'Erode', ui-serif, Georgia, serif;
+    --sans:  'Cabinet Grotesk', system-ui, sans-serif;
+    --mono:  'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: var(--bg); color: var(--ink);
+    font-family: var(--serif);
+    -webkit-font-smoothing: antialiased;
+    /* CJK-safe: keep tracking at 0, generous line-height */
+    letter-spacing: 0;
+    line-height: 1.65;
+    /* editorial micro-detail: optical kerning + ligatures + variable optical sizing */
+    font-optical-sizing: auto;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+    text-rendering: optimizeLegibility;
+  }
+  body { overflow-x: hidden; }
+
+  ::selection { background: var(--cobalt); color: var(--bg); }
+
+  /* ---- subtle paper grain ---- */
+  body::before {
+    content: ''; position: fixed; inset: 0; z-index: 1;
+    pointer-events: none; opacity: 0.05;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.92' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    mix-blend-mode: multiply;
+  }
+
+  /* ---- CSS-native reading progress bar (upgrade #1: zero JS) ---- */
+  .progress-bar {
+    position: fixed; top: 0; left: 0; z-index: 200;
+    height: 2px; width: 100%;
+    background: var(--cobalt);
+    transform-origin: 0 50%;
+    scale: 0 1;
+    animation: reading-progress linear;
+    animation-timeline: scroll(root);
+  }
+  @keyframes reading-progress { from { scale: 0 1; } to { scale: 1 1; } }
+
+  /* ---- sticky running head (upgrade #8) ---- */
+  .running-head {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 190;
+    height: 2px; /* sits right under the progress bar */
+  }
+  .running-head-label {
+    position: fixed; top: 6px; left: 50%; transform: translateX(-50%);
+    z-index: 190;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--grey);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+  .running-head-label.visible { opacity: 1; }
+
+  /* ---- masthead (upgrade #9: GPS + expanded fields) ---- */
+  .masthead {
+    position: relative; z-index: 2;
+    display: grid; grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 22px 6vw;
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--sans); font-size: 11px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--grey);
+  }
+  .masthead .title {
+    font-family: var(--serif); font-style: italic; font-weight: 500;
+    font-size: 18px; letter-spacing: 0; text-transform: none;
+    color: var(--ink);
+  }
+  .masthead-meta {
+    display: flex; flex-direction: column; gap: 4px;
+    text-align: right; font-size: 10px;
+  }
+  .masthead-coords {
+    color: color-mix(in oklch, var(--grey) 70%, transparent);
+    font-size: 10px;
+  }
+
+  /* ---- container ---- */
+  main { position: relative; z-index: 2; padding: 0 6vw; }
+
+  /* ---- hero ---- */
+  .hero {
+    padding: 14vh 0 12vh;
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    column-gap: 4vw;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero__meta {
+    font-family: var(--sans); font-size: 11px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--grey);
+  }
+  .hero__meta strong { display: block; color: var(--cobalt); font-weight: 700; margin-bottom: 0.5rem; }
+  .hero__body { grid-column: 2; }
+  .eyebrow {
+    font-family: var(--sans); font-size: 12px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--cobalt); margin-bottom: 2.5rem;
+    display: inline-flex; align-items: center; gap: 0.8rem;
+  }
+  .eyebrow::before {
+    content: ''; width: 24px; height: 1px; background: var(--cobalt);
+  }
+
+  /* ---- reading meta (upgrade #10) ---- */
+  .reading-meta {
+    display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap;
+    margin-top: 2.5rem;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--grey);
+  }
+  .reading-meta span { display: flex; align-items: center; gap: 0.5rem; }
+  .reading-meta span::before { content: '·'; opacity: 0.4; }
+  .reading-meta span:first-child::before { display: none; }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.6rem, 7.5vw, 8.5rem);
+    line-height: 0.96;
+    letter-spacing: -0.025em;
+    max-width: 18ch;
+    text-wrap: balance; /* upgrade #3 */
+  }
+  h1 .italic { font-style: italic; color: var(--cobalt); }
+
+  .byline {
+    margin-top: 3rem;
+    font-family: var(--sans); font-size: 12px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--grey);
+    display: flex; gap: 2.5rem; flex-wrap: wrap;
+  }
+  .byline span strong { color: var(--ink); }
+
+  /* ---- chapter rule ---- */
+  .chapter-rule {
+    display: flex; align-items: center; gap: 1.2rem;
+    margin: 10vh 0 6vh;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--grey);
+  }
+  .chapter-rule::before, .chapter-rule::after {
+    content: ''; flex: 1; height: 1px; background: var(--rule);
+  }
+  .chapter-rule .diamond {
+    width: 7px; height: 7px;
+    background: var(--cobalt);
+    transform: rotate(45deg);
+  }
+
+  /* ---- body ---- */
+  .body-section {
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    column-gap: 4vw;
+    padding-bottom: 8vh;
+  }
+  .body-section .col-aside {
+    font-family: var(--sans); font-size: 11px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--grey);
+    padding-top: 0.3rem;
+  }
+  .body-section > .body-content { grid-column: 2; max-width: 60ch; }
+
+  /* ---- CSS-native chapter reveals (upgrade #7: animation-timeline: view()) ---- */
+  @supports (animation-timeline: view()) {
+    .body-section {
+      animation: section-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+    @keyframes section-reveal {
+      from { opacity: 0; translate: 0 28px; }
+      to   { opacity: 1; translate: 0 0; }
+    }
+    .chapter-rule {
+      animation: section-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+
+  .lede {
+    font-family: var(--serif);
+    font-size: clamp(1.4rem, 2.1vw, 1.95rem);
+    line-height: 1.42;
+    letter-spacing: -0.005em;
+    margin-bottom: 2rem;
+    text-wrap: pretty; /* upgrade #3 */
+    hanging-punctuation: first last; /* upgrade #3 */
+  }
+
+  /* ---- drop cap via initial-letter (upgrade #5, replaces float hack) ---- */
+  .lede::first-letter {
+    initial-letter: 3 2;
+    font-family: var(--serif);
+    font-weight: 700;
+    color: var(--cobalt);
+    margin-right: 10px;
+  }
+
+  p {
+    font-size: 18px; line-height: 1.65; /* CJK-safe generous line-height */
+    margin-bottom: 1.4rem;
+    color: var(--ink);
+    text-wrap: pretty; /* upgrade #3 */
+    hanging-punctuation: first last; /* upgrade #3 */
+  }
+
+  /* ---- footnote markers with Anchor Positioning + popover (upgrade #2) ---- */
+  .footnote-ref {
+    display: inline-block;
+    font-family: var(--sans); font-size: 0.55em;
+    color: var(--cobalt); font-weight: 700;
+    vertical-align: super;
+    margin-left: 1px;
+    cursor: pointer;
+    /* anchor registered per-instance via inline style or data attr */
+  }
+
+  .footnote-pop {
+    position: absolute;
+    max-width: 280px; min-width: 200px;
+    padding: 10px 14px;
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    border-left: 2px solid var(--cobalt);
+    font-family: var(--sans); font-size: 12px;
+    line-height: 1.55;
+    color: var(--grey);
+    box-shadow: 0 4px 20px oklch(from var(--ink) l c h / 0.10);
+    border-radius: 2px;
+    /* entry animation via @starting-style */
+    opacity: 0;
+    translate: 0 -6px;
+    transition:
+      opacity 180ms ease,
+      translate 180ms ease,
+      overlay 180ms allow-discrete,
+      display 180ms allow-discrete;
+  }
+  .footnote-pop:popover-open {
+    opacity: 1;
+    translate: 0 0;
+  }
+  @starting-style {
+    .footnote-pop:popover-open { opacity: 0; translate: 0 -6px; }
+  }
+
+  /* anchor positioning per footnote (Chrome 125+, Firefox 132+, Safari 26+) */
+  #fn1-ref { anchor-name: --fn1; }
+  #fn2-ref { anchor-name: --fn2; }
+  #fn3-ref { anchor-name: --fn3; }
+
+  #fn1-pop { position-anchor: --fn1; top: anchor(bottom); left: anchor(center); translate: -50% 6px; position-try-fallbacks: --above; }
+  #fn2-pop { position-anchor: --fn2; top: anchor(bottom); left: anchor(center); translate: -50% 6px; position-try-fallbacks: --above; }
+  #fn3-pop { position-anchor: --fn3; top: anchor(bottom); left: anchor(center); translate: -50% 6px; position-try-fallbacks: --above; }
+  @position-try --above { top: auto; bottom: anchor(top); translate: -50% -6px; }
+
+  h2.section-title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2rem, 4.5vw, 4rem);
+    line-height: 1.02;
+    letter-spacing: -0.025em;
+    margin: 5vh 0 2.5rem;
+    max-width: 22ch;
+    text-wrap: balance; /* upgrade #3 */
+  }
+  h2.section-title .num {
+    display: block;
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.2em; color: var(--cobalt);
+    margin-bottom: 1rem;
+  }
+
+  /* ---- two-column body block ---- */
+  .two-col {
+    columns: 2;
+    column-gap: 3rem;
+    column-rule: 1px solid var(--rule);
+  }
+  .two-col p { font-size: 16px; line-height: 1.62; }
+
+  /* ---- inline pull quote (upgrade #6: bleeds past column with cobalt mark) ---- */
+  .inline-pull-quote {
+    position: relative;
+    margin: 4vh 0 4vh -2vw; /* bleed left past column edge */
+    padding: 0 0 0 2.5rem;
+    border-left: 2px solid var(--cobalt);
+  }
+  .inline-pull-quote .ipq-mark {
+    position: absolute;
+    top: -0.3em; left: -0.1em;
+    font-family: var(--serif);
+    font-size: 5rem;
+    line-height: 1;
+    color: var(--cobalt);
+    opacity: 0.35;
+    font-style: italic;
+    pointer-events: none;
+  }
+  .inline-pull-quote blockquote {
+    font-family: var(--serif); font-style: italic; font-weight: 500;
+    font-size: clamp(1.25rem, 2.2vw, 1.8rem);
+    line-height: 1.22;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    text-wrap: balance;
+    position: relative; z-index: 1;
+  }
+  .inline-pull-quote cite {
+    display: block; margin-top: 1rem;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--grey); font-style: normal;
+  }
+
+  /* ---- full pull quote (between sections) ---- */
+  .pull-quote {
+    margin: 10vh -6vw;
+    padding: 8vh 10vw;
+    background: var(--bg-warm);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+  .pull-quote blockquote {
+    font-family: var(--serif); font-style: italic; font-weight: 500;
+    font-size: clamp(1.8rem, 4.5vw, 4.2rem);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    max-width: 24ch;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--ink);
+    position: relative;
+    text-wrap: balance;
+  }
+  .pull-quote blockquote::before {
+    content: '"';
+    position: absolute;
+    top: -0.5em; left: -0.3em;
+    font-family: var(--serif);
+    font-size: 6em;
+    color: var(--cobalt);
+    opacity: 0.3;
+    line-height: 1;
+    font-style: italic;
+  }
+  .pull-quote cite {
+    display: block;
+    margin-top: 3rem;
+    text-align: center;
+    font-family: var(--sans); font-style: normal;
+    font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--grey);
+  }
+
+  /* ---- footer ---- */
+  .article-footer {
+    display: grid; grid-template-columns: 1fr 5fr 1fr;
+    column-gap: 4vw;
+    padding: 8vh 0;
+    border-top: 1px solid var(--rule);
+  }
+  .article-footer .footnotes {
+    grid-column: 2;
+    font-family: var(--sans); font-size: 12px;
+    line-height: 1.6;
+    color: var(--grey);
+    max-width: 60ch;
+  }
+  .article-footer h4 {
+    font-family: var(--sans); font-weight: 700;
+    font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ink); margin-bottom: 1.5rem;
+  }
+  .article-footer ol { padding-left: 1.4rem; }
+  .article-footer li { margin-bottom: 0.7rem; }
+  .article-footer li strong { color: var(--cobalt); }
+
+  /* ---- footer GPS + colophon (upgrade #9) ---- */
+  .colophon {
+    grid-column: 1 / -1;
+    padding-top: 4vh;
+    border-top: 1px solid var(--rule);
+    display: flex; align-items: center; justify-content: space-between;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--grey);
+  }
+
+  /* ---- subscribe CTA with magnetic effect (upgrade #9) ---- */
+  .subscribe-cta {
+    display: inline-flex; align-items: center; gap: 1rem;
+    padding: 14px 28px;
+    background: transparent;
+    border: 1px solid var(--cobalt);
+    color: var(--cobalt);
+    font-family: var(--sans); font-size: 12px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    cursor: pointer;
+    position: relative; overflow: hidden;
+    text-decoration: none;
+    transition: color 0.35s ease;
+    will-change: transform;
+  }
+  .subscribe-cta::before {
+    content: ''; position: absolute; inset: 0;
+    background: var(--cobalt);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.35s cubic-bezier(0.7, 0, 0.3, 1);
+    z-index: -1;
+  }
+  .subscribe-cta:hover { color: var(--bg); }
+  .subscribe-cta:hover::before { transform: scaleX(1); }
+
+  /* ---- end-mark ---- */
+  .end-mark {
+    display: block; width: 8px; height: 8px;
+    background: var(--ink); margin: 4rem 0;
+  }
+
+  /* ---- reveal mechanics (GSAP still used for intro choreography) ---- */
+  .reveal .line { overflow: hidden; padding-bottom: 0.12em; margin-bottom: -0.12em; }
+  .reveal .word { display: inline-block; }
+  .reveal .char { display: inline-block; }
+
+  /* ---- text-link with cobalt draw-on underline (upgrade #9) ---- */
+  a.link {
+    color: var(--cobalt); text-decoration: none;
+    position: relative; padding-bottom: 2px;
+  }
+  a.link::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: 0;
+    height: 1px; background: var(--cobalt);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.45s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  a.link:hover::after { transform: scaleX(1); transform-origin: left; }
+  a.link:not(:hover)::after { transform-origin: right; transform: scaleX(0); }
+
+  /* ---- prefers-reduced-motion: the static state is its own designed view ---- *
+   * - CSS view() reveals collapse to their settled "to" position
+   * - .reveal targets stay legible (SplitType still wraps, but JS shortcut below
+   *   ensures the chars/words never get yPercent-translated off-screen)
+   * - progress bar still tracks scroll (it's informational, not motion)
+   * - magnetic CTA + hover effects continue (pointer-driven, not autoplay)
+   */
+  @media (prefers-reduced-motion: reduce) {
+    @supports (animation-timeline: view()) {
+      .body-section, .chapter-rule {
+        animation: none;
+        opacity: 1;
+        translate: 0 0;
+      }
+    }
+    .progress-bar {
+      /* progress bar still useful but skip the implicit scroll animation timing curve */
+      animation-duration: 1ms;
+    }
+    .subscribe-cta, .subscribe-cta::before, a.link::after {
+      transition-duration: 1ms;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .hero, .body-section, .article-footer { grid-template-columns: 1fr; }
+    .body-section > .body-content { grid-column: 1; }
+    .article-footer .footnotes { grid-column: 1; }
+    .two-col { columns: 1; }
+    .pull-quote { margin: 6vh -6vw; padding: 6vh 8vw; }
+    .inline-pull-quote { margin-left: 0; }
+    .colophon { flex-direction: column; gap: 1rem; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<!-- CSS-native progress bar, zero JS -->
+<div class="progress-bar" aria-hidden="true"></div>
+
+<!-- sticky running head label (updated by small IO in JS) -->
+<div class="running-head-label" data-running aria-hidden="true">§ 01 — Premise</div>
+
+<header class="masthead">
+  <div>The Quarterly</div>
+  <div class="title">On Choreography</div>
+  <div class="masthead-meta">
+    <span>Vol. 04 · Issue №07 · Autumn 2026</span>
+    <span class="masthead-coords">48.8566° N · 2.3522° E</span>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero__meta">
+      <strong>Essay</strong>
+      Field notes<br>
+      14 min read
+    </div>
+    <div class="hero__body">
+      <div class="eyebrow">Chapter one</div>
+      <h1 class="reveal" data-split="lines,words">The slowest thing on the page is the one we <span class="italic">remember</span>.</h1>
+      <div class="byline">
+        <span>By <strong>Mira Sandoval</strong></span>
+        <span>Photography <strong>Atlas Studio</strong></span>
+        <span>14.10.2026</span>
+      </div>
+      <!-- Reading time meta (upgrade #10) -->
+      <div class="reading-meta">
+        <span>8 min read</span>
+        <span>1,847 words</span>
+        <span>14 May 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="chapter-rule"><span>§ 01</span><span class="diamond"></span><span>Premise</span></div>
+
+  <section class="body-section" data-name="§ 01 — Premise" id="section-01">
+    <div class="col-aside">— Premise</div>
+    <div class="body-content">
+      <!-- drop cap via initial-letter: 3 2 on .lede::first-letter (upgrade #5, no .dropcap span needed) -->
+      <p class="lede">There is a moment, after every reveal on a well-made site, when nothing happens for half a second. The cursor sits still. The page resists. Then — softly — the next element arrives, late by design.</p>
+      <p>That delay is the entire craft. It is what separates a website that has been animated from a website that has been <em>choreographed</em>. The difference, measured in milliseconds, is what readers feel as <a href="#" class="link">presence</a><sup><a href="#fn1" popovertarget="fn1-pop" id="fn1-ref" class="footnote-ref">1</a></sup> — the sense that somebody, somewhere, decided when each thing should arrive.</p>
+      <p>This essay is about that half-second.</p>
+
+      <!-- Footnote popovers (upgrade #2: Anchor Positioning + popover="hint") -->
+      <div id="fn1-pop" popover="hint" class="footnote-pop">
+        "Presence" is borrowed here from theatre criticism — the unmeasurable quality some performers carry onto an empty stage.
+      </div>
+    </div>
+  </section>
+
+  <div class="chapter-rule"><span>§ 02</span><span class="diamond"></span><span>The Hidden Grid</span></div>
+
+  <section class="body-section" data-name="§ 02 — The Hidden Grid" id="section-02">
+    <div class="col-aside">— Section two</div>
+    <div class="body-content">
+      <h2 class="section-title reveal" data-split="lines,words"><span class="num">02 — The Hidden Grid</span>Motion has a metre, the same way verse does.</h2>
+      <p>In music, a metronome enforces the beat that the music sits against. On the web, the metronome is invisible — it is the unspoken cadence of <a href="#" class="link">duration</a><sup><a href="#fn2" popovertarget="fn2-pop" id="fn2-ref" class="footnote-ref">2</a></sup>, <a href="#" class="link">easing</a><sup><a href="#fn3" popovertarget="fn3-pop" id="fn3-ref" class="footnote-ref">3</a></sup>, and the stagger between siblings. Three numbers. That is all.</p>
+
+      <!-- Inline pull quote (upgrade #6: bleeds past column edge with cobalt mark glyph) -->
+      <div class="inline-pull-quote">
+        <span class="ipq-mark">"</span>
+        <blockquote>The premium curves all share one trait: they begin slowly and end abruptly, as if every element were a thrown object.</blockquote>
+        <cite>— field notes, march</cite>
+      </div>
+
+      <div class="two-col">
+        <p>The first decision is duration. Too short and the eye reads the change as a jump-cut; too long and the user feels they are waiting. The brief window of taste runs from around six hundred milliseconds (for an element entering view) to twelve hundred (for the opening choreography of a page). Either side of that range, the spell breaks.</p>
+        <p>The second is easing. Linear is the sound of a metronome with no music played over it. The premium curves all share one trait: they begin slowly and end abruptly, as if every element were a thrown object that has been caught mid-flight, then settled. <em>power3.out</em>. <em>expo.inOut</em>. A custom cubic-bézier nobody else uses.</p>
+      </div>
+      <p>The third — and the one most often skipped — is the stagger. When three lines of a headline reveal together, the eye reads them as one event. When they reveal sixty milliseconds apart, the eye reads each line as a <em>decision</em>. The first version is design. The second is choreography.</p>
+
+      <!-- Footnote popovers for §02 -->
+      <div id="fn2-pop" popover="hint" class="footnote-pop">
+        Most defaults in CSS animation hover around 400ms. The premium range is wider on both ends.
+      </div>
+      <div id="fn3-pop" popover="hint" class="footnote-pop">
+        See Robert Penner's original easing equations (1999), now embedded in GSAP, after.js, and most browser engines as cubic-bezier presets.
+      </div>
+    </div>
+  </section>
+
+  <div class="pull-quote">
+    <blockquote class="reveal" data-split="lines,words">
+      A well-staggered reveal feels less like motion and more like the page remembering itself into view.
+    </blockquote>
+    <cite>— field notes, march</cite>
+  </div>
+
+  <div class="chapter-rule"><span>§ 03</span><span class="diamond"></span><span>Coda</span></div>
+
+  <section class="body-section" data-name="§ 03 — Coda" id="section-03">
+    <div class="col-aside">— Coda</div>
+    <div class="body-content">
+      <h2 class="section-title reveal" data-split="lines,words"><span class="num">03 — Coda</span>The thing we are actually animating.</h2>
+      <p>When everything sits properly, the user does not notice the motion. They notice that the site feels considered — that someone was here, that someone cared. The motion is the messenger, not the message.</p>
+      <p>This is, in the end, the only reason to bother. A well-choreographed reveal will not sell more product, win more awards, or convince anyone of anything they did not already half-believe. What it does is smaller and more important: it tells the reader, before they have read a word, that this place is <em>built by somebody who was paying attention</em>.</p>
+      <p>That, alone, is enough.</p>
+      <span class="end-mark"></span>
+    </div>
+  </section>
+
+  <footer class="article-footer">
+    <div></div>
+    <div class="footnotes">
+      <h4>— Footnotes</h4>
+      <ol>
+        <li id="fn1"><strong>1.</strong> "Presence" is borrowed here from theatre criticism — the unmeasurable quality some performers carry onto an empty stage.</li>
+        <li id="fn2"><strong>2.</strong> Most defaults in CSS animation hover around 400ms. The premium range is wider on both ends.</li>
+        <li id="fn3"><strong>3.</strong> See Robert Penner's original easing equations (1999), now embedded in GSAP, after.js, and most browser engines as cubic-bezier presets.</li>
+      </ol>
+    </div>
+    <div></div>
+    <!-- colophon with GPS coords (upgrade #9) -->
+    <div class="colophon">
+      <span>The Quarterly · Vol. 04 · Issue №07 · Autumn 2026</span>
+      <a href="#" class="subscribe-cta" data-magnetic>Subscribe to the issue</a>
+      <span>Paris · 48.8566° N · 2.3522° E</span>
+    </div>
+  </footer>
+
+</main>
+
+<script type="module">
+import { gsap } from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm';
+import ScrollTrigger from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js/+esm';
+import Lenis from 'https://cdn.jsdelivr.net/npm/lenis@1.1.13/+esm';
+import SplitType from 'https://cdn.jsdelivr.net/npm/split-type@0.3.4/+esm';
+
+gsap.registerPlugin(ScrollTrigger);
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- Lenis smooth scroll ---- */
+let lenis;
+if (!reduce) {
+  lenis = new Lenis({
+    duration: 1.25,
+    easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    smoothWheel: true, smoothTouch: false,
+  });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+}
+
+/* ---- Progress bar is now CSS-native (upgrade #1) — no JS needed ---- */
+
+/* ---- Sticky running head via IntersectionObserver with rootMargin (upgrade #8) ---- */
+const sections = document.querySelectorAll('section[data-name]');
+const headLabel = document.querySelector('[data-running]');
+if (headLabel && sections.length) {
+  // Show label only after first scroll past hero
+  const heroObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      headLabel.classList.toggle('visible', !e.isIntersecting);
+    });
+  }, { rootMargin: '0px 0px -80% 0px' });
+  const heroEl = document.querySelector('.hero');
+  if (heroEl) heroObs.observe(heroEl);
+
+  // Update running head text as sections pass the 30% mark from top
+  const sectionObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) headLabel.textContent = e.target.dataset.name;
+    });
+  }, { rootMargin: '-30% 0px -50% 0px' });
+  sections.forEach(s => sectionObs.observe(s));
+}
+
+/* ---- split + reveal (GSAP for intro hero only; body sections use CSS view()) ---- */
+document.fonts.ready.then(() => {
+  // Always split — the .line wrapping is part of the static design (overflow:hidden gutters).
+  // Under reduced motion we just skip the from-state and the timeline.
+  document.querySelectorAll('.reveal').forEach(el => {
+    const types = el.dataset.split || 'lines';
+    const split = new SplitType(el, { types, tagName: 'span' });
+
+    if (types.includes('lines')) {
+      split.lines.forEach(line => {
+        const wrap = document.createElement('div');
+        wrap.className = 'line';
+        line.parentNode.insertBefore(wrap, line);
+        wrap.appendChild(line);
+      });
+    }
+    const targets =
+      types.includes('chars') ? el.querySelectorAll('.char') :
+      types.includes('words') ? el.querySelectorAll('.word') :
+      el.querySelectorAll('.line');
+
+    if (reduce) return; // designed static state: type sits where it would land
+
+    gsap.set(targets, { yPercent: 110, opacity: 0 });
+
+    ScrollTrigger.create({
+      trigger: el,
+      start: 'top 88%',
+      onEnter: () => gsap.to(targets, {
+        yPercent: 0, opacity: 1,
+        duration: 1.1, ease: 'power4.out',
+        stagger: 0.055,
+      }),
+    });
+  });
+
+  if (!reduce) {
+    /* ---- drop cap entrance ---- */
+    gsap.from('.lede', {
+      y: 40, opacity: 0, duration: 1.0, ease: 'power3.out',
+      scrollTrigger: { trigger: '.lede', start: 'top 85%' },
+    });
+
+    /* pull-quote backdrop sweeps in */
+    gsap.from('.pull-quote', {
+      backgroundColor: 'oklch(0.96 0.008 88)',
+      duration: 1.5, ease: 'power2.out',
+      scrollTrigger: { trigger: '.pull-quote', start: 'top 70%' },
+    });
+  }
+
+  ScrollTrigger.refresh();
+});
+
+/* ---- magnetic CTA (upgrade #9) ---- */
+document.querySelectorAll('[data-magnetic]').forEach(el => {
+  const xTo = gsap.quickTo(el, 'x', { duration: 0.6, ease: 'elastic.out(1, 0.3)' });
+  const yTo = gsap.quickTo(el, 'y', { duration: 0.6, ease: 'elastic.out(1, 0.3)' });
+  el.addEventListener('mousemove', e => {
+    const r = el.getBoundingClientRect();
+    xTo((e.clientX - (r.left + r.width  / 2)) * 0.3);
+    yTo((e.clientY - (r.top  + r.height / 2)) * 0.3);
+  });
+  el.addEventListener('mouseleave', () => { xTo(0); yTo(0); });
+});
+
+/* ---- intro choreography (masthead + hero) — skipped under reduced motion ---- */
+if (!reduce) {
+  const intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
+  intro
+    .from('.masthead > *', { y: -15, opacity: 0, duration: 0.7, stagger: 0.08 })
+    .from('.hero__meta',   { x: -20, opacity: 0, duration: 0.8 }, '-=0.3')
+    .from('.eyebrow',      { x: -20, opacity: 0, duration: 0.7 }, '-=0.6');
+}
+</script>
+</body>
+</html>

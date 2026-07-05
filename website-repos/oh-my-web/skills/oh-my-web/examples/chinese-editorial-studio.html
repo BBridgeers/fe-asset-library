@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<title>砚行 — 一间做老派好东西的工作室</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="砚行（Yán Xíng）是一间位于上海的设计工作室，专注品牌识别、编辑设计与印刷物。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<!-- 中文：思源宋体 SC + 思源黑体 SC（Google Fonts 已对中文做 unicode-range 分片，国内部署需切 CDN） -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<!-- 拉丁：Erode（衬线 display） + Cabinet Grotesk（sans body） + JetBrains Mono（labels） -->
+<link href="https://api.fontshare.com/v2/css?f[]=erode@400,500,700,400i,500i&f[]=cabinet-grotesk@400,500,700&f[]=jetbrains-mono@400&display=swap" rel="stylesheet">
+<!-- 霞鹜文楷：作为「装饰性楷书」点睛，仅在 logo / 印章 / quote 处使用，控制体积 -->
+<style>
+  @font-face {
+    font-family: 'LXGW WenKai';
+    src: url('https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkai/dist/LXGWWenKai-Bold/LXGWWenKai-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+  }
+
+  :root {
+    color-scheme: light;
+    /* —— 调色板 · 宣纸 / 墨 / 真金 / 朱砂 ——
+       全部以 OKLCH 表达，感知均匀。`paper-warm` 与 `gold-deep`
+       由 brand token 经 relative color syntax 自动派生——改一处即全站更新。 */
+    --paper:     oklch(0.945 0.024 88);    /* 宣纸白 ≈ #F2EEDC */
+    --paper-warm: oklch(from var(--paper) calc(l - 0.035) calc(c * 1.15) h);  /* 米白，由宣纸 L-3.5% 派生 */
+    --ink:       oklch(0.198 0.008 50);    /* 墨色 ≈ #1A1612 */
+    --ink-soft:  oklch(from var(--ink) l c h / 0.7);
+    --gold:      oklch(0.665 0.105 78);    /* 真金 ≈ #B8923F */
+    --gold-deep: oklch(from var(--gold) calc(l - 0.13) c h);   /* 深金，由真金降 L 派生 */
+    --vermilion: oklch(0.480 0.150 32);    /* 朱砂（印章专用，全站仅出现在 seal 上）≈ #9E3A20 */
+    --muted:     oklch(from var(--ink) l c h / 0.5);
+    --rule:      oklch(from var(--ink) l c h / 0.18);
+    /* 暗底（studio 区）上的派生 token */
+    --paper-on-ink:      color-mix(in oklch, var(--paper) 85%, transparent);
+    --paper-on-ink-soft: color-mix(in oklch, var(--paper) 50%, transparent);
+    --rule-on-ink:       color-mix(in oklch, var(--paper) 16%, transparent);
+
+    /* —— 字体栈 · 中英文混排链 —— */
+    --cn-serif:    'Noto Serif SC', 'Source Han Serif SC',
+                   'Songti SC', 'STSong', serif;
+    --cn-sans:     'Noto Sans SC', 'Source Han Sans SC',
+                   'PingFang SC', 'Hiragino Sans GB',
+                   'Microsoft YaHei', sans-serif;
+    --cn-kai:      'LXGW WenKai', 'KaiTi', 'STKaiti', serif;
+    --en-serif:    'Erode', ui-serif, Georgia, serif;
+    --en-sans:     'Cabinet Grotesk', system-ui, sans-serif;
+    --mono:        'JetBrains Mono', ui-monospace, monospace;
+    /* 混排：英文/拉丁字符在前，中文在后 */
+    --mixed-serif: var(--en-serif), var(--cn-serif);
+    --mixed-sans:  var(--en-sans),  var(--cn-sans);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--mixed-serif);
+    /* —— CJK 排版三件套 —— */
+    line-height: 1.85;                     /* 中文正文 ≥ 1.7，这里取 1.85 —— 偏舒展 */
+    letter-spacing: 0;                     /* 中文不要负 tracking */
+    word-break: keep-all;                  /* 不在汉字中间断行 */
+    line-break: strict;                    /* 避头尾严格 */
+    hanging-punctuation: first allow-end;  /* 行首悬挂标点 */
+    text-spacing-trim: space-all;          /* CJK 标点压缩 */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body { cursor: none; }
+  a, button { cursor: none; }
+
+  ::selection { background: var(--ink); color: var(--paper); }
+
+  /* —— 宣纸质感 —— */
+  body::before {
+    content: ''; position: fixed; inset: 0; z-index: 1; pointer-events: none;
+    opacity: 0.07; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence baseFrequency='0.78' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  /* 所有标题平衡末行，所有正文段落避免孤字 */
+  h1, h2, h3, h4, h5 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+
+  /* —— 公共部件 —— */
+  .en { font-family: var(--en-sans); font-size: 0.94em; letter-spacing: 0.005em; }
+  .num { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 0.95em; }
+  .kai { font-family: var(--cn-kai); }
+
+  /* 印章 · 朱砂红方章，全站签名元素 */
+  .seal {
+    display: inline-grid; place-items: center;
+    width: 42px; height: 42px;
+    background: var(--vermilion);
+    color: var(--paper);
+    font-family: var(--cn-kai);
+    font-size: 19px; font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    transform: rotate(-3deg);
+    box-shadow: inset 0 0 0 2px var(--paper), inset 0 0 0 3px var(--vermilion);
+    position: relative;
+  }
+  .seal::after {
+    content: '';
+    position: absolute; inset: -2px;
+    border: 0.5px solid var(--vermilion);
+    /* 老旧印章边缘的"墨色不均"质感 */
+    background:
+      radial-gradient(ellipse at 20% 30%, rgba(255,255,255,0.18), transparent 40%),
+      radial-gradient(ellipse at 80% 70%, rgba(0,0,0,0.12), transparent 50%);
+    pointer-events: none;
+  }
+  .seal.large { width: 88px; height: 88px; font-size: 38px; }
+
+  /* 章节分隔线 · 含朱砂菱形 */
+  .chapter-rule {
+    display: flex; align-items: center; gap: 1.2rem;
+    margin: 8vh 0 4vh;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .chapter-rule::before, .chapter-rule::after {
+    content: ''; flex: 1; height: 1px; background: var(--rule);
+  }
+  .chapter-rule .diamond {
+    width: 6px; height: 6px;
+    background: var(--gold); transform: rotate(45deg);
+  }
+
+  /* —— 顶部 —— */
+  .masthead {
+    position: sticky; top: 0; z-index: 50;
+    display: grid; grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 18px 5vw;
+    border-bottom: 1px solid var(--rule);
+    background: rgba(242, 238, 220, 0.92);
+    backdrop-filter: blur(8px);
+  }
+  .masthead .brand {
+    display: flex; align-items: center; gap: 0.8rem;
+  }
+  .masthead .brand .name {
+    font-family: var(--cn-kai);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+  }
+  .masthead .brand .romanized {
+    font-family: var(--en-serif); font-style: italic; font-weight: 500;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+  .masthead nav {
+    justify-self: center;
+    display: flex; gap: 2.4rem;
+    font-family: var(--mixed-sans);
+    font-size: 13px;
+    letter-spacing: 0.12em;
+  }
+  .masthead nav a {
+    color: var(--ink-soft); text-decoration: none;
+    position: relative; padding-bottom: 3px;
+    transition: color 0.4s;
+  }
+  .masthead nav a::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: 0;
+    height: 1px; background: var(--gold);
+    transform: scaleX(0); transform-origin: right;
+    transition: transform 0.5s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  .masthead nav a:hover { color: var(--ink); }
+  .masthead nav a:hover::after { transform: scaleX(1); transform-origin: left; }
+  .masthead .meta {
+    justify-self: end;
+    display: flex; gap: 1.2rem; align-items: center;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.08em; color: var(--muted);
+  }
+  .masthead .meta .jq {
+    font-family: var(--cn-serif);
+    font-size: 12px; letter-spacing: 0.05em;
+    color: var(--gold-deep);
+  }
+
+  /* —— Hero —— */
+  .hero {
+    padding: 12vh 5vw 8vh;
+    display: grid; grid-template-columns: 1fr;
+    gap: 4vh;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+  .hero__eyebrow {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--gold-deep);
+    display: inline-flex; align-items: center; gap: 0.8rem;
+  }
+  .hero__eyebrow::before {
+    content: ''; width: 26px; height: 1px; background: var(--gold);
+  }
+  .hero__title {
+    font-family: var(--cn-serif);
+    font-weight: 700;
+    /* 中文 display 字号：clamp 给响应式，line-height 1.18 不能压到 0.9，letter-spacing 微展开 */
+    font-size: clamp(2.4rem, 7.6vw, 8.4rem);
+    line-height: 1.18;
+    letter-spacing: 0.015em;
+    color: var(--ink);
+    max-width: 18ch;
+    text-wrap: balance;                     /* 中文 display 同样吃 balance，避免末行单字 */
+  }
+  .hero__title .em {
+    /* "野心"这类关键词换楷书：编辑级笔意 */
+    font-family: var(--cn-kai);
+    color: var(--gold-deep);
+    font-weight: 700;
+  }
+  .hero__title .romanized {
+    display: block;
+    font-family: var(--en-serif); font-style: italic; font-weight: 500;
+    font-size: 0.22em;
+    letter-spacing: 0.01em;
+    color: var(--muted);
+    margin-top: 1.2rem;
+  }
+  .hero__bottom {
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 3vw; padding-top: 5vh;
+    border-top: 1px solid var(--rule);
+  }
+  .hero__signature {
+    font-family: var(--cn-serif);
+    font-size: clamp(1rem, 1.3vw, 1.2rem);
+    line-height: 1.7;
+    color: var(--ink-soft);
+    max-width: 36em;       /* 中文 36em ≈ 英文 60ch，最佳阅读宽度 */
+  }
+  .hero__signature em {
+    font-family: var(--cn-kai);
+    font-style: normal;
+    color: var(--ink);
+  }
+  .hero__col h4 {
+    font-family: var(--mixed-sans);
+    font-size: 10.5px; font-weight: 500;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 0.7rem;
+  }
+  .hero__col p { font-size: 14.5px; line-height: 1.7; color: var(--ink-soft); }
+  .hero__col p strong { color: var(--gold-deep); font-weight: 700; }
+
+  /* —— Manifesto —— */
+  .manifesto {
+    padding: 12vh 5vw;
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    gap: 4vw;
+    background: var(--paper-warm);
+    border-bottom: 1px solid var(--rule);
+  }
+  .manifesto__aside {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted);
+    padding-top: 0.4rem;
+  }
+  .manifesto__body {
+    grid-column: 2; max-width: 36em;
+  }
+  .manifesto__body h2 {
+    font-family: var(--cn-serif);
+    font-weight: 700;
+    font-size: clamp(1.9rem, 4vw, 3.4rem);
+    line-height: 1.22;
+    letter-spacing: 0.015em;
+    color: var(--ink);
+    margin-bottom: 3rem;
+    max-width: 16ch;
+    text-wrap: balance;
+  }
+  .manifesto__body h2 em { font-family: var(--cn-kai); font-style: normal; color: var(--gold-deep); }
+  .manifesto__lede {
+    font-family: var(--cn-serif);
+    font-size: clamp(1.15rem, 1.6vw, 1.5rem);
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    color: var(--ink);
+  }
+  .manifesto__lede .dropcap {
+    float: left;
+    font-family: var(--cn-kai);
+    font-weight: 700;
+    font-size: 4.6em;
+    line-height: 0.78;
+    margin: 0.05em 0.18em -0.05em -0.04em;
+    color: var(--gold-deep);
+  }
+  .manifesto__body p {
+    font-family: var(--cn-serif);
+    font-size: 17px; line-height: 1.85;
+    margin-bottom: 1.4rem;
+    color: var(--ink);
+    text-wrap: pretty;                     /* 长篇正文避免孤行末字 */
+  }
+  .manifesto__body p em {
+    font-family: var(--cn-kai); font-style: normal;
+    color: var(--ink);
+  }
+  .manifesto__body .quote {
+    font-family: var(--cn-kai);
+    font-size: clamp(1.4rem, 2.4vw, 2rem);
+    line-height: 1.5;
+    color: var(--gold-deep);
+    margin: 3rem 0;
+    padding: 0 0 0 1.8rem;
+    border-left: 2px solid var(--gold);
+    font-weight: 700;
+  }
+  .manifesto__signoff {
+    margin-top: 4rem;
+    display: flex; align-items: center; gap: 1.2rem;
+    padding-top: 2rem; border-top: 1px solid var(--rule);
+  }
+  .manifesto__signoff .name {
+    font-family: var(--cn-kai); font-size: 16px; font-weight: 700;
+    color: var(--ink);
+  }
+  .manifesto__signoff .role {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.15em; color: var(--muted); text-transform: uppercase;
+  }
+
+  /* —— 作品 —— */
+  .works { padding: 12vh 5vw 8vh; }
+  .works__head {
+    display: grid; grid-template-columns: 2fr 3fr; gap: 4vw;
+    padding-bottom: 6vh; border-bottom: 1px solid var(--rule);
+    margin-bottom: 4vh;
+  }
+  .works__head h2 {
+    font-family: var(--cn-serif); font-weight: 700;
+    font-size: clamp(2.2rem, 5vw, 4.5rem);
+    line-height: 1.18;
+    letter-spacing: 0.015em;
+    max-width: 14ch;
+    text-wrap: balance;
+  }
+  .works__head h2 em { font-family: var(--cn-kai); font-style: normal; color: var(--gold-deep); }
+  .works__head .desc {
+    font-family: var(--cn-serif);
+    font-size: clamp(1.05rem, 1.4vw, 1.3rem);
+    line-height: 1.7;
+    color: var(--ink-soft);
+    max-width: 36em;
+  }
+
+  .work-list { list-style: none; display: flex; flex-direction: column; }
+  .work-item {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    gap: 2rem; align-items: center;
+    padding: 2.4rem 0;
+    border-bottom: 1px solid var(--rule);
+    cursor: pointer;
+    transition: background 0.5s, padding 0.5s;
+  }
+  .work-item:hover {
+    background: linear-gradient(to right, var(--paper-warm), transparent);
+    padding-left: 1.5rem; padding-right: 1.5rem;
+  }
+  .work-item__num {
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.12em; color: var(--gold);
+    min-width: 3rem;
+  }
+  .work-item__title {
+    font-family: var(--cn-serif); font-weight: 700;
+    font-size: clamp(1.4rem, 2.6vw, 2.2rem);
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    transition: color 0.4s;
+  }
+  .work-item__title em {
+    font-family: var(--cn-kai); font-style: normal;
+  }
+  .work-item__romanized {
+    display: block;
+    font-family: var(--en-serif); font-style: italic; font-weight: 500;
+    font-size: 0.45em;
+    letter-spacing: 0.01em;
+    color: var(--muted);
+    margin-top: 0.3rem;
+  }
+  .work-item:hover .work-item__title { color: var(--gold-deep); }
+  .work-item__meta {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.12em; color: var(--muted);
+    text-align: right; line-height: 1.7;
+  }
+  .work-item__meta strong { color: var(--ink); font-weight: 700; }
+  .work-item__arrow {
+    width: 36px; height: 36px;
+    border-radius: 50%; border: 1px solid var(--rule);
+    display: grid; place-items: center;
+    font-family: var(--en-sans); font-size: 14px;
+    color: var(--ink);
+    transition: all 0.4s;
+  }
+  .work-item:hover .work-item__arrow {
+    background: var(--gold); color: var(--paper);
+    border-color: var(--gold); transform: rotate(-45deg);
+  }
+
+  /* —— 工作室 —— */
+  .studio {
+    padding: 12vh 5vw;
+    background: var(--ink); color: var(--paper);
+    border-bottom: 1px solid rgba(242, 238, 220, 0.16);
+  }
+  .studio .chapter-rule { color: rgba(242, 238, 220, 0.5); }
+  .studio .chapter-rule::before, .studio .chapter-rule::after { background: rgba(242, 238, 220, 0.2); }
+  .studio__head {
+    display: grid; grid-template-columns: 2fr 3fr; gap: 4vw;
+    padding-bottom: 6vh; border-bottom: 1px solid rgba(242, 238, 220, 0.16);
+    margin-bottom: 6vh;
+  }
+  .studio__head h2 {
+    font-family: var(--cn-serif); font-weight: 700;
+    font-size: clamp(2.2rem, 5.5vw, 5rem);
+    line-height: 1.18;
+    letter-spacing: 0.015em;
+    max-width: 16ch;
+    text-wrap: balance;
+  }
+  .studio__head h2 em { font-family: var(--cn-kai); font-style: normal; color: var(--gold); }
+  .studio__head .lede {
+    font-family: var(--cn-serif);
+    font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+    line-height: 1.7;
+    color: rgba(242, 238, 220, 0.85);
+    max-width: 38em;
+  }
+
+  .team-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 3vh 3vw;
+  }
+  .person h5 {
+    font-family: var(--cn-serif); font-weight: 700; font-size: 22px;
+    line-height: 1.2; margin-bottom: 0.4rem;
+    letter-spacing: 0.015em;
+  }
+  .person h5 em { font-family: var(--cn-kai); font-style: normal; color: var(--gold); }
+  .person .role {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: rgba(242, 238, 220, 0.5);
+    margin-bottom: 0.6rem;
+  }
+  .person .bio {
+    font-family: var(--cn-serif); font-size: 13.5px; line-height: 1.7;
+    color: rgba(242, 238, 220, 0.78);
+  }
+
+  .studio__values {
+    margin-top: 10vh; padding-top: 6vh;
+    border-top: 1px solid rgba(242, 238, 220, 0.16);
+  }
+  .studio__values h4 {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 2rem;
+  }
+  .studio__values .v {
+    display: grid; grid-template-columns: auto 1fr 1fr;
+    gap: 3rem; padding: 2.4rem 0;
+    border-bottom: 1px solid rgba(242, 238, 220, 0.16);
+    align-items: start;
+  }
+  .studio__values .v:first-of-type { border-top: 1px solid rgba(242, 238, 220, 0.16); }
+  .studio__values .v .num {
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.15em; color: var(--gold);
+    padding-top: 0.5rem;
+  }
+  .studio__values .v h3 {
+    font-family: var(--cn-serif); font-weight: 700;
+    font-size: clamp(1.4rem, 2.4vw, 2rem);
+    line-height: 1.25;
+    letter-spacing: 0.015em;
+  }
+  .studio__values .v h3 em { font-family: var(--cn-kai); font-style: normal; color: var(--gold); }
+  .studio__values .v p {
+    font-family: var(--cn-serif);
+    font-size: 14.5px; line-height: 1.7;
+    color: rgba(242, 238, 220, 0.78);
+  }
+
+  /* —— Footer —— */
+  .foot {
+    padding: 10vh 5vw 6vh;
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+  .foot h4 {
+    font-family: var(--mono); font-size: 10.5px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 1rem;
+    font-weight: 500;
+  }
+  .foot p, .foot a {
+    font-family: var(--cn-serif); font-size: 14px;
+    line-height: 1.7; color: var(--ink); text-decoration: none;
+    display: block; margin-bottom: 0.3rem;
+  }
+  .foot a:hover { color: var(--gold-deep); }
+  .foot .signoff {
+    font-family: var(--cn-kai); font-size: 18px;
+    line-height: 1.55; color: var(--ink);
+    max-width: 18ch;
+  }
+  .foot__bottom {
+    padding: 3vh 5vw 4vh;
+    border-top: 1px solid var(--rule);
+    display: grid; grid-template-columns: auto 1fr auto;
+    align-items: center; gap: 2rem;
+    font-family: var(--mono); font-size: 10.5px;
+    letter-spacing: 0.15em; color: var(--muted); text-transform: uppercase;
+  }
+  .foot__bottom .center { justify-self: center; }
+  .foot__bottom .typeset {
+    font-family: var(--cn-serif); font-size: 12px;
+    text-transform: none; letter-spacing: 0.02em;
+    color: var(--muted);
+  }
+
+  /* —— 自定义光标 —— */
+  .cursor, .cursor-ring {
+    position: fixed; top: 0; left: 0;
+    pointer-events: none; z-index: 9999;
+    will-change: transform;
+  }
+  /* 光标用墨色，不用朱砂——朱砂全站只留给印章。 */
+  .cursor {
+    width: 7px; height: 7px;
+    background: var(--ink);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    mix-blend-mode: multiply;
+  }
+  .cursor-ring {
+    width: 38px; height: 38px;
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    mix-blend-mode: multiply;
+    transition: width 0.4s cubic-bezier(0.7, 0, 0.3, 1), height 0.4s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  .cursor-ring.on-work { width: 90px; height: 90px; }
+  .studio .cursor, .studio .cursor-ring { mix-blend-mode: screen; }
+
+  /* —— hover 项目时浮出的预览图 ——
+     CSS 不预设 transform——交给 GSAP 完全管理；
+     GSAP 的 x/y 直接定位左上角，初始 scale/rotate 由 gsap.set 设置 */
+  .preview {
+    position: fixed; top: 0; left: 0;
+    width: 260px; height: 340px;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--paper-warm), var(--paper));
+    box-shadow: 0 20px 60px rgba(26, 22, 18, 0.18);
+    will-change: transform, opacity;
+  }
+  .preview img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(0.1) contrast(1.05); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cursor, .cursor-ring, .preview { display: none; }
+    body, a, button { cursor: auto; }
+    * { animation: none !important; transition: none !important; }
+  }
+  @media (hover: none) {
+    .cursor, .cursor-ring, .preview { display: none; }
+    body, a, button { cursor: auto; }
+  }
+
+  @media (max-width: 900px) {
+    .hero__bottom, .works__head, .studio__head, .manifesto { grid-template-columns: 1fr; gap: 2rem; }
+    .manifesto__body { grid-column: 1; }
+    .team-grid { grid-template-columns: 1fr 1fr; }
+    .work-item { grid-template-columns: auto 1fr; gap: 1rem; }
+    .work-item__meta, .work-item__arrow { display: none; }
+    .foot { grid-template-columns: 1fr 1fr; }
+    .masthead nav { display: none; }
+    .studio__values .v { grid-template-columns: 1fr; gap: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="brand">
+    <span class="seal">砚</span>
+    <span class="name">砚行</span>
+    <span class="romanized">Yán&nbsp;Xíng — Est. <span class="num">2020</span></span>
+  </div>
+  <nav>
+    <a href="#works">作品</a>
+    <a href="#studio">工作室</a>
+    <a href="#">见解</a>
+    <a href="#">联系</a>
+  </nav>
+  <div class="meta">
+    <span class="jq">季春 · 小满</span>
+    <span id="now">— : — : —</span>
+    <span>上海</span>
+  </div>
+</header>
+
+<!-- ======== HERO ======== -->
+<section class="hero">
+  <div class="hero__eyebrow">第 <span class="num">07</span> 期 · 工作室手记</div>
+  <h1 class="hero__title">
+    为有<em class="em">野心</em>的品牌<br>做老派的<em class="em">好东西</em>。
+    <span class="romanized">Building old-fashioned good things for ambitious brands.</span>
+  </h1>
+
+  <div class="hero__bottom">
+    <p class="hero__signature">
+      <em>砚行</em>是一间位于上海的设计工作室，专注品牌识别、编辑设计与印刷物。我们做事情慢，做得不多；每一年只接四到六个项目，做完留下能用十年的东西，而不是当季的好看。
+    </p>
+    <div class="hero__col">
+      <h4>— 现况</h4>
+      <p>开放 <strong>2026 Q4</strong> 起的项目咨询。长周期项目优先。</p>
+    </div>
+    <div class="hero__col">
+      <h4>— 学科</h4>
+      <p>品牌识别 / 编辑设计 / 印刷物 / 偶尔的网站</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======== MANIFESTO ======== -->
+<section class="manifesto">
+  <div class="manifesto__aside">— 引言</div>
+  <div class="manifesto__body">
+    <div class="chapter-rule" style="margin-top:0;"><span>§ 一</span><span class="diamond"></span><span>关于慢</span></div>
+    <h2>慢，是我们<em>唯一</em>真正擅长的事。</h2>
+
+    <p class="manifesto__lede">
+      <span class="dropcap">我</span>们这一行的速度，是被工具裹挟着推快的——更快的迭代、更快的反馈、更快的「上线」。但好东西，从来不是从这条传送带上下来的。它需要被搁置、被反复看、被一双眼睛在不同的早晨打量七遍以上。
+    </p>
+
+    <p>
+      这间工作室做的事很窄：<em>品牌识别</em>、<em>编辑设计</em>、<em>印刷物</em>，偶尔一个网站。我们不做 logo、视频、社交媒体运营，不接 pitch，不参加比稿。每年只接四到六个项目——多了就照顾不到。这是我们能做长久工作的唯一办法。
+    </p>
+
+    <div class="quote">
+      做设计像是养一棵树。<br>
+      你不能为了它长得更快，就拔它的根。
+    </div>
+
+    <p>
+      我们对客户的要求和客户对我们一样高。我们希望合作的人有<em>清晰的判断</em>，也有把判断<em>搁置一会儿</em>的耐心。在我们之间没有「初稿、二稿、终稿」这种节奏；只有「我们一起把这个问题想明白了，再来设计」。
+    </p>
+
+    <p>
+      如果你刚刚启动一个品牌、或者一个老牌子想再走十年——欢迎来谈。如果你需要的是下周三上线的东西，那我们大概不是合适的工作室。
+    </p>
+
+    <div class="manifesto__signoff">
+      <span class="seal">砚</span>
+      <div>
+        <div class="name">沈砚行</div>
+        <div class="role">创始 · 合伙人</div>
+      </div>
+    </div>
+  </div>
+  <div></div>
+</section>
+
+<!-- ======== WORKS ======== -->
+<section class="works" id="works">
+  <div class="chapter-rule"><span>§ 二</span><span class="diamond"></span><span>选录 · 二零二一至今</span></div>
+
+  <div class="works__head">
+    <h2>过去五年里，<em>留下来</em>的几件事。</h2>
+    <p class="desc">
+      作品按完成时间倒序，每件都附了简短的工作笔记。完整案例与未公开档案可写邮件索取。
+    </p>
+  </div>
+
+  <ul class="work-list">
+
+    <li class="work-item" data-img="https://images.unsplash.com/photo-1490604001847-b712b0c2f967?w=600&q=80">
+      <span class="work-item__num">— 06</span>
+      <h3 class="work-item__title">
+        <em>云栖</em>资本
+        <span class="work-item__romanized">Yúnqī Capital · Identity + Site</span>
+      </h3>
+      <div class="work-item__meta"><strong>2025</strong><br>品牌识别 · 网站</div>
+      <div class="work-item__arrow">↗</div>
+    </li>
+
+    <li class="work-item" data-img="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=600&q=80">
+      <span class="work-item__num">— 05</span>
+      <h3 class="work-item__title">
+        北山<em>制纸</em>
+        <span class="work-item__romanized">Běishān Paper Mill · Identity + Packaging</span>
+      </h3>
+      <div class="work-item__meta"><strong>2025</strong><br>包装 · 印刷物</div>
+      <div class="work-item__arrow">↗</div>
+    </li>
+
+    <li class="work-item" data-img="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80">
+      <span class="work-item__num">— 04</span>
+      <h3 class="work-item__title">
+        《<em>谷雨</em>》季刊
+        <span class="work-item__romanized">Gǔyǔ — Quarterly Magazine</span>
+      </h3>
+      <div class="work-item__meta"><strong>2024</strong><br>编辑设计 · 印刷</div>
+      <div class="work-item__arrow">↗</div>
+    </li>
+
+    <li class="work-item" data-img="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=600&q=80">
+      <span class="work-item__num">— 03</span>
+      <h3 class="work-item__title">
+        清谷<em>酱园</em>
+        <span class="work-item__romanized">Qīnggǔ — Soy Sauce Brewery</span>
+      </h3>
+      <div class="work-item__meta"><strong>2024</strong><br>品牌识别 · 包装</div>
+      <div class="work-item__arrow">↗</div>
+    </li>
+
+    <li class="work-item" data-img="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&q=80">
+      <span class="work-item__num">— 02</span>
+      <h3 class="work-item__title">
+        东泉<em>书院</em>
+        <span class="work-item__romanized">Dōngquán Academy · Identity</span>
+      </h3>
+      <div class="work-item__meta"><strong>2023</strong><br>品牌识别</div>
+      <div class="work-item__arrow">↗</div>
+    </li>
+
+    <li class="work-item" data-img="https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=600&q=80">
+      <span class="work-item__num">— 01</span>
+      <h3 class="work-item__title">
+        《<em>四时</em>》——节气物候图册
+        <span class="work-item__romanized">Sì Shí — A Book of Solar Terms</span>
+      </h3>
+      <div class="work-item__meta"><strong>2022</strong><br>书籍 · 印刷</div>
+      <div class="work-item__arrow">↗</div>
+    </li>
+
+  </ul>
+</section>
+
+<!-- ======== STUDIO ======== -->
+<section class="studio" id="studio">
+  <div class="chapter-rule"><span>§ 三</span><span class="diamond"></span><span>工作室</span></div>
+
+  <div class="studio__head">
+    <h2>七个人，一间工作室，<em>没有</em>部门。</h2>
+    <p class="lede">
+      我们在上海法租界的一栋老公寓楼里办公，三层楼，没有前台。每个项目至少有一位合伙人全程参与。如果你来过，会注意到我们桌上的纸比电脑多。
+    </p>
+  </div>
+
+  <div class="team-grid">
+    <div class="person">
+      <h5>沈<em>砚行</em></h5>
+      <div class="role">合伙人 · 品牌识别</div>
+      <p class="bio">前编辑设计师，十二年。喜欢看老活字印刷的样本册。</p>
+    </div>
+    <div class="person">
+      <h5>林<em>素白</em></h5>
+      <div class="role">合伙人 · 编辑设计</div>
+      <p class="bio">从出版社转来。负责《谷雨》季刊的全部内文设计。</p>
+    </div>
+    <div class="person">
+      <h5>陆<em>慎之</em></h5>
+      <div class="role">合伙人 · 网站 / 代码</div>
+      <p class="bio">前数学讲师。这间工作室唯一懂 <span class="en">GLSL</span> 的人。</p>
+    </div>
+    <div class="person">
+      <h5>姜<em>临川</em></h5>
+      <div class="role">设计师 · 包装 / 印刷物</div>
+      <p class="bio">在杭州读完美院后过来。痴迷于纸张克重和印刷油墨。</p>
+    </div>
+    <div class="person">
+      <h5>苏<em>怀玉</em></h5>
+      <div class="role">设计师 · 字体 / 排印</div>
+      <p class="bio">收藏中文活字字模。给我们做了三套定制中文字。</p>
+    </div>
+    <div class="person">
+      <h5>柳<em>承</em></h5>
+      <div class="role">设计师 · 动效</div>
+      <p class="bio">动效与剪辑双修。喜欢侯孝贤的镜头长度。</p>
+    </div>
+    <div class="person">
+      <h5>邵<em>知秋</em></h5>
+      <div class="role">工作室经理</div>
+      <p class="bio">守门人。无论你给谁写邮件，第一个看到的是她。</p>
+    </div>
+    <div class="person">
+      <h5><em>四只猫</em></h5>
+      <div class="role">驻地编辑</div>
+      <p class="bio">阿青、阿白、阿橘、阿黑。各有各的工位。</p>
+    </div>
+  </div>
+
+  <div class="studio__values">
+    <h4>— 做事的几条准则</h4>
+
+    <div class="v">
+      <div class="num">— 01</div>
+      <h3>先把<em>问题</em>说明白，再开始设计。</h3>
+      <p>每个项目的头一个月，我们用来反复访谈、写文件、把简报推翻重来。等到打开 Figma 的那一天，简报里至少有一项原始要求被我们移除了，并补上了一项客户原本不知道自己需要的。</p>
+    </div>
+    <div class="v">
+      <div class="num">— 02</div>
+      <h3>不<em>比稿</em>，不做 pitch deck。</h3>
+      <p>我们的合作方式是先聊，能聊到一处再开始。不做投机性提案。如果你需要看到三个方向再决定，我们不是合适的工作室。</p>
+    </div>
+    <div class="v">
+      <div class="num">— 03</div>
+      <h3>每年只接<em>四到六</em>个项目。</h3>
+      <p>多了我们就照顾不到细节。这是我们能做长久工作的唯一办法。已排期的合作通常会推到一两个季度之后开始。</p>
+    </div>
+    <div class="v">
+      <div class="num">— 04</div>
+      <h3>定稿前，我们把它<em>搁置</em>七天。</h3>
+      <p>放下七天，再用一双新眼睛回头看。九成的小瑕疵是在那个第八天的早晨被发现的。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======== FOOTER ======== -->
+<footer class="foot">
+  <div>
+    <h4>— 落款</h4>
+    <p class="signoff">愿你做的事，配得上把它做成的耐心。</p>
+  </div>
+  <div>
+    <h4>— 工作室</h4>
+    <p>砚行 Yán Xíng</p>
+    <p>上海市徐汇区<br>武康路 <span class="num">183</span> 号 <span class="num">3F</span></p>
+  </div>
+  <div>
+    <h4>— 联系</h4>
+    <p><a href="mailto:hello@yanxing.studio">hello@yanxing.studio</a></p>
+    <p><a href="#">+86 21 — 工作日 10:00–18:00</a></p>
+  </div>
+  <div>
+    <h4>— 索引</h4>
+    <p><a href="#">Instagram</a></p>
+    <p><a href="#">小红书</a></p>
+    <p><a href="#">Are.na</a></p>
+    <p><a href="#">通讯订阅</a></p>
+  </div>
+</footer>
+
+<div class="foot__bottom">
+  <div>© 砚行 <span class="num">2020 — 2026</span></div>
+  <div class="center"><span class="seal large">砚<br>行</span></div>
+  <div class="typeset right">本站以霞鹜文楷与思源宋体排印，混排 Erode 与 Cabinet Grotesk。</div>
+</div>
+
+<!-- 自定义光标 + 悬停预览 -->
+<div class="cursor"></div>
+<div class="cursor-ring"></div>
+<div class="preview"><img id="preview-img" alt=""></div>
+
+<script type="module">
+import { gsap } from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm';
+import ScrollTrigger from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js/+esm';
+import Lenis from 'https://cdn.jsdelivr.net/npm/lenis@1.1.13/+esm';
+import SplitType from 'https://cdn.jsdelivr.net/npm/split-type@0.3.4/+esm';
+
+gsap.registerPlugin(ScrollTrigger);
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let lenis;
+if (!reduce) {
+  lenis = new Lenis({
+    duration: 1.3,
+    easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    smoothWheel: true, smoothTouch: false,
+  });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+}
+
+/* —— 上海时间 —— */
+const nowEl = document.getElementById('now');
+function tick() {
+  const t = new Date().toLocaleString('zh-CN', {
+    timeZone: 'Asia/Shanghai',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+  });
+  nowEl.textContent = t;
+}
+setInterval(tick, 1000); tick();
+
+/* —— 自定义光标（朱砂红点 + 圆环） —— */
+const dot = document.querySelector('.cursor');
+const ring = document.querySelector('.cursor-ring');
+const dotX = gsap.quickTo(dot, 'x', { duration: 0.12, ease: 'power3' });
+const dotY = gsap.quickTo(dot, 'y', { duration: 0.12, ease: 'power3' });
+const ringX = gsap.quickTo(ring, 'x', { duration: 0.45, ease: 'power3' });
+const ringY = gsap.quickTo(ring, 'y', { duration: 0.45, ease: 'power3' });
+window.addEventListener('pointermove', e => {
+  dotX(e.clientX); dotY(e.clientY); ringX(e.clientX); ringY(e.clientY);
+});
+
+/* —— 悬停作品时浮出预览图 + 光标变大 ——
+   注意：因为用了 Lenis 平滑滚动，滚动时光标坐标不变但元素从下方滚走，
+   原生 mouseleave 不会触发，预览图就会"卡"在屏幕上。
+   解决：用 elementFromPoint(lastX, lastY) 作为 single source of truth，
+   pointermove 和 lenis scroll 都调用同一个 sync 函数。 */
+const preview = document.querySelector('.preview');
+const previewImg = document.getElementById('preview-img');
+/* 初始化：GSAP 完全接管 transform；x/y 定位左上角，scale/rotate 走 transform-only props */
+gsap.set(preview, { x: -9999, y: -9999, scale: 0.85, rotate: -3, opacity: 0 });
+const pxTo = gsap.quickTo(preview, 'x', { duration: 0.7, ease: 'power3' });
+const pyTo = gsap.quickTo(preview, 'y', { duration: 0.7, ease: 'power3' });
+
+let lastX = -1, lastY = -1;
+let currentHoverItem = null;
+
+function showPreview(item) {
+  if (currentHoverItem === item) return;
+  currentHoverItem = item;
+  previewImg.src = item.dataset.img;
+  ring.classList.add('on-work');
+  /* overwrite: 'auto' 只覆盖同名 prop（opacity/scale/rotate），不会杀掉 x/y 的 tween */
+  gsap.to(preview, { opacity: 1, scale: 1, rotate: 0, duration: 0.55, ease: 'power3.out', overwrite: 'auto' });
+}
+
+/* 任何一张图加载失败时：优雅隐藏预览图，不让它卡在 broken state；
+   也防止之前已经成功加载的图 cache 错乱。 */
+previewImg.addEventListener('error', () => {
+  hidePreview();
+  /* 把 src 清空，避免下次 hover 不同项目时仍然尝试加载这张失败的图 */
+  previewImg.removeAttribute('src');
+});
+function hidePreview() {
+  if (!currentHoverItem) return;
+  currentHoverItem = null;
+  ring.classList.remove('on-work');
+  gsap.to(preview, { opacity: 0, scale: 0.85, rotate: -3, duration: 0.4, ease: 'power3.out', overwrite: 'auto' });
+}
+
+function syncHoverAtCursor() {
+  if (lastX < 0) return;
+  const el = document.elementFromPoint(lastX, lastY);
+  const item = el && el.closest && el.closest('.work-item[data-img]');
+  if (item) showPreview(item); else hidePreview();
+}
+
+/* 预览图位置策略：x/y 直接定位左上角（GSAP 完全控制 transform）
+   ─ 默认放在光标右侧 50px 处
+   ─ 垂直方向放在光标上方 50px 处（top-left 在光标左上方，整张图盖住光标右下方区域）
+   ─ 当光标靠近右边时，整体翻到光标左侧
+   ─ 视口边缘有 24px 安全 margin */
+const PREV_W = 260, PREV_H = 340;
+const GAP = 50;        // 光标与预览图最近边缘之间的留白
+const MARGIN = 24;     // 视口边缘安全距离
+const Y_LIFT = -60;    // 预览图左上角相对光标的垂直偏移（负=上移）
+
+document.addEventListener('pointermove', e => {
+  lastX = e.clientX; lastY = e.clientY;
+
+  // 默认：预览图左上角 = 光标右下方 50px
+  let tx = e.clientX + GAP;
+  // 如果右侧放不下完整宽度，翻到左侧
+  if (tx + PREV_W > window.innerWidth - MARGIN) {
+    tx = e.clientX - GAP - PREV_W;
+  }
+  // clamp 进视口
+  tx = Math.max(MARGIN, Math.min(window.innerWidth - PREV_W - MARGIN, tx));
+
+  let ty = e.clientY + Y_LIFT;
+  ty = Math.max(MARGIN, Math.min(window.innerHeight - PREV_H - MARGIN, ty));
+
+  pxTo(tx); pyTo(ty);
+  syncHoverAtCursor();
+});
+
+/* 关键：把 Lenis 滚动也作为触发——元素从光标下滚走时强制 sync */
+if (lenis) lenis.on('scroll', syncHoverAtCursor);
+/* 兜底：原生 scroll（如果 reduced-motion 下 Lenis 没启用）*/
+window.addEventListener('scroll', syncHoverAtCursor, { passive: true });
+/* 鼠标离开窗口也要清掉 */
+document.addEventListener('mouseleave', hidePreview);
+document.addEventListener('pointerleave', hidePreview);
+
+/* —— 文字遮罩揭示 —— 中文用 lines 而非 chars（chars-by-chars 对编辑级中文太活泼）。
+   reduced-motion 时整段跳过——保留静态版式，不能让标题留在 yPercent: 110 看不见。 */
+document.fonts.ready.then(() => {
+  if (!reduce) {
+    /* 标题 lines reveal */
+    ['.hero__title', '.manifesto__body h2', '.works__head h2', '.studio__head h2'].forEach(sel => {
+      const el = document.querySelector(sel);
+      if (!el) return;
+      const split = new SplitType(el, { types: 'lines', tagName: 'span' });
+      split.lines.forEach(line => {
+        const wrap = document.createElement('div');
+        wrap.style.cssText = 'overflow:hidden; padding-bottom:0.1em; margin-bottom:-0.1em;';
+        line.parentNode.insertBefore(wrap, line);
+        wrap.appendChild(line);
+      });
+      gsap.set(split.lines, { yPercent: 110, opacity: 0 });
+
+      ScrollTrigger.create({
+        trigger: el, start: 'top 85%',
+        onEnter: () => gsap.to(split.lines, {
+          yPercent: 0, opacity: 1,
+          duration: 1.2, ease: 'power4.out',
+          stagger: 0.08,           /* 中文每行 stagger 比英文稍慢更稳重 */
+        }),
+      });
+    });
+  }
+
+  if (!reduce) {
+    /* 段落与小元素淡入 */
+    gsap.utils.toArray('.hero__signature, .hero__col, .manifesto__lede, .manifesto__body p, .quote, .manifesto__signoff, .works__head .desc, .studio__head .lede, .person, .studio__values .v, .foot > div').forEach(el => {
+      gsap.from(el, {
+        y: 30, opacity: 0,
+        duration: 0.9, ease: 'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 88%' },
+      });
+    });
+
+    /* drop cap 单独动 */
+    gsap.from('.dropcap', {
+      scale: 0.6, opacity: 0, rotation: -8,
+      duration: 1.0, ease: 'expo.out',
+      scrollTrigger: { trigger: '.dropcap', start: 'top 78%' },
+    });
+
+    /* 印章——hover 时盖章感（轻微 rotate + scale）*/
+    document.querySelectorAll('.seal').forEach(s => {
+      const baseRot = -3;
+      s.addEventListener('mouseenter', () => gsap.to(s, { rotate: baseRot - 6, scale: 1.08, duration: 0.5, ease: 'back.out(2)' }));
+      s.addEventListener('mouseleave', () => gsap.to(s, { rotate: baseRot, scale: 1, duration: 0.5, ease: 'power3.out' }));
+    });
+
+    /* 入场 choreography */
+    const intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    intro
+      .from('.masthead > *', { y: -16, opacity: 0, duration: 0.8, stagger: 0.08 })
+      .from('.hero__eyebrow', { x: -20, opacity: 0, duration: 0.7 }, '-=0.3')
+      .from('.hero__title .romanized', { y: 16, opacity: 0, duration: 0.8 }, '-=0.4');
+
+    ScrollTrigger.refresh();
+  }
+});
+</script>
+</body>
+</html>

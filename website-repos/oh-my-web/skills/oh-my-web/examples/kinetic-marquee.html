@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Signal / Noise — Vol. 04 · Available Q3 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=tanker@400&f[]=cabinet-grotesk@400,500,700&f[]=jetbrains-mono@400,500&display=swap" rel="stylesheet">
+<style>
+  /* =====================================================================
+     SIGNAL / NOISE — VOL. 04
+     Brutalist Pole B kinetic-marquee one-pager.
+     Palette: pure black + acid yellow (OKLCH derived).
+     Type:    Tanker (display) + Cabinet Grotesk (sans) + JetBrains Mono.
+     ===================================================================== */
+
+  :root {
+    color-scheme: dark;
+
+    /* --- color tokens (OKLCH-first, hex fallback) --- */
+    --black:        #000000;
+    --acid:         oklch(0.96 0.22 109);                                /* acid yellow #E8FF00 in OKLCH space */
+    --acid-dim:     oklch(from var(--acid) calc(l - 0.18) calc(c * 0.85) h);   /* slightly knocked back fill */
+    --acid-glow:    color-mix(in oklch, var(--acid) 45%, transparent);   /* halo / shadow color */
+    --acid-ink:     color-mix(in oklch, var(--acid) 18%, var(--black));  /* type-on-yellow shadow */
+    --cream:        oklch(0.95 0.012 84);                                /* #F2EFE6 */
+    --grey:         oklch(0.62 0.005 84);                                /* muted microtype */
+    --rule-light:   color-mix(in oklch, var(--cream) 18%, transparent);
+    --rule-bone:    color-mix(in oklch, var(--cream) 32%, transparent);
+
+    /* --- type --- */
+    --display: 'Tanker', ui-serif, Georgia, serif;
+    --sans:    'Cabinet Grotesk', system-ui, sans-serif;
+    --mono:    'JetBrains Mono', ui-monospace, monospace;
+
+    /* --- rhythm --- */
+    --gutter: 4vw;
+    --rule:   2px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scrollbar-color: var(--acid) var(--black); scrollbar-width: thin; }
+  html, body {
+    background: var(--black); color: var(--cream);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--acid); color: var(--black); }
+  a { color: inherit; }
+
+  /* ------------------------------------------------------------------
+     Atmosphere — film grain (Tier B, brutalist 7% opacity, gritty)
+     ------------------------------------------------------------------ */
+  body::before {
+    content: '';
+    position: fixed; inset: -10%;
+    pointer-events: none;
+    z-index: 999;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.55 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    opacity: 0.075;
+    mix-blend-mode: overlay;
+    animation: grain-shift 0.18s steps(6) infinite;
+    contain: strict;
+  }
+  @keyframes grain-shift {
+    0%   { transform: translate(0, 0); }
+    20%  { transform: translate(-2%, 1.2%); }
+    40%  { transform: translate(1.4%, -1.6%); }
+    60%  { transform: translate(-1%, -1%); }
+    80%  { transform: translate(1.8%, 1.4%); }
+    100% { transform: translate(0, 0); }
+  }
+
+  /* ------------------------------------------------------------------
+     Scroll progress bar (CSS scroll-driven — compositor thread)
+     ------------------------------------------------------------------ */
+  .progress {
+    position: fixed; top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--acid);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    z-index: 1000;
+    pointer-events: none;
+  }
+  @supports (animation-timeline: scroll()) {
+    .progress {
+      animation: progress-fill linear;
+      animation-timeline: scroll(root);
+      transform: none;
+    }
+    @keyframes progress-fill {
+      from { transform: scaleX(0); }
+      to   { transform: scaleX(1); }
+    }
+  }
+
+  /* ------------------------------------------------------------------
+     Masthead (frame-top)
+     ------------------------------------------------------------------ */
+  .frame-top {
+    display: grid; grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 20px var(--gutter);
+    border-bottom: var(--rule) solid var(--cream);
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--grey);
+  }
+  .frame-top .brand {
+    font-family: var(--display); font-size: 22px;
+    letter-spacing: 0.01em; text-transform: uppercase;
+    color: var(--cream);
+  }
+  .frame-top .brand em { color: var(--acid); font-style: normal; }
+  .frame-top .right { text-align: right; }
+  .frame-top .center { display: flex; gap: 1.2rem; justify-content: center; align-items: center; }
+  .availability {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    color: var(--cream);
+  }
+  .availability-dot {
+    width: 8px; height: 8px;
+    background: var(--acid);
+    box-shadow: 0 0 0 0 var(--acid-glow);
+    animation: pulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  @keyframes pulse {
+    0%   { box-shadow: 0 0 0 0 var(--acid-glow); }
+    65%  { box-shadow: 0 0 0 12px transparent; }
+    100% { box-shadow: 0 0 0 0 transparent; }
+  }
+
+  /* ------------------------------------------------------------------
+     Hero
+     ------------------------------------------------------------------ */
+  .hero {
+    padding: 8vh var(--gutter) 6vh;
+    display: grid; grid-template-columns: 1fr auto; gap: 4vw;
+    align-items: end;
+    border-bottom: var(--rule) solid var(--cream);
+    position: relative;
+  }
+  .hero__eyebrow {
+    position: absolute; top: 2.5rem; left: var(--gutter);
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--acid);
+  }
+  .hero__title {
+    font-family: var(--display);
+    font-size: clamp(3.5rem, 13vw, 16rem);
+    line-height: 0.88; letter-spacing: -0.02em;
+    text-transform: uppercase;
+    text-wrap: balance;
+  }
+  .hero__title em {
+    color: var(--acid); font-style: normal;
+  }
+
+  /* word-flip on hover (collapses to instant under reduced-motion) */
+  .flip {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+    line-height: 0.88;
+    cursor: pointer;
+    position: relative;
+  }
+  .flip__inner {
+    display: block;
+    transition: transform 0.55s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  .flip__inner i {
+    display: block; font-style: normal;
+  }
+  .flip:hover .flip__inner,
+  .flip:focus-visible .flip__inner { transform: translateY(-50%); }
+
+  .hero__meta {
+    text-align: right;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--grey);
+    max-width: 28ch;
+    line-height: 1.7;
+  }
+  .hero__meta strong { color: var(--cream); }
+  .hero__meta a { color: var(--acid); text-decoration: none; }
+  .hero__meta a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  /* ------------------------------------------------------------------
+     Marquee base
+     ------------------------------------------------------------------ */
+  .marquee {
+    overflow: hidden;
+    position: relative;
+    contain: layout paint;
+  }
+  .marquee__track {
+    display: inline-flex; white-space: nowrap;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+  }
+  .marquee__item {
+    display: inline-flex; align-items: center; gap: 2.4rem;
+    padding-right: 2.4rem;
+  }
+
+  /* M1 — black text on YELLOW band */
+  .m1 {
+    background: var(--acid); color: var(--black);
+    padding: 1.4rem 0;
+    border-top: var(--rule) solid var(--black);
+    border-bottom: var(--rule) solid var(--black);
+  }
+  .m1 .marquee__item {
+    font-family: var(--display);
+    font-size: clamp(3rem, 9vw, 8rem);
+    line-height: 0.92; letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  .m1 .glyph { display: inline-block; transform: translateY(-0.05em); font-size: 0.7em; }
+
+  /* M2 — yellow text on black, outline mixed */
+  .m2 {
+    background: var(--black);
+    padding: 1.6rem 0;
+    border-bottom: 1px solid var(--rule-light);
+  }
+  .m2 .marquee__item {
+    font-family: var(--display);
+    font-size: clamp(2.5rem, 8vw, 7.5rem);
+    line-height: 0.92; letter-spacing: -0.01em;
+    text-transform: uppercase;
+    color: var(--cream);
+  }
+  .m2 .yellow { color: var(--acid); }
+  .m2 .outline {
+    -webkit-text-stroke: 1.5px var(--cream);
+    color: transparent;
+  }
+  .m2 .dot { display: inline-block; width: 0.4em; height: 0.4em; background: var(--acid); border-radius: 50%; }
+
+  /* M3 — outline-only, slow */
+  .m3 {
+    background: var(--black);
+    padding: 1.2rem 0;
+    border-bottom: 1px solid var(--rule-light);
+  }
+  .m3 .marquee__item {
+    font-family: var(--display);
+    font-size: clamp(2rem, 6.5vw, 6rem);
+    line-height: 0.92; letter-spacing: 0.02em;
+    text-transform: uppercase;
+    -webkit-text-stroke: 1px var(--cream);
+    color: transparent;
+  }
+  .m3 .marquee__item .filled {
+    -webkit-text-stroke: 0;
+    color: var(--acid);
+  }
+
+  /* ------------------------------------------------------------------
+     Between-section blocks
+     ------------------------------------------------------------------ */
+  .block {
+    padding: 7vh var(--gutter);
+    display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 3vw;
+    align-items: start;
+    border-bottom: 1px solid var(--rule-light);
+    position: relative;
+  }
+  .block::before {
+    /* hard-edged left rule, brutalist filename marker */
+    content: attr(data-file);
+    position: absolute; top: 1.2rem; right: var(--gutter);
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--grey);
+  }
+  .block .num {
+    font-family: var(--mono); font-size: 12px;
+    letter-spacing: 0.2em; color: var(--acid);
+    padding-top: 0.3rem;
+  }
+  .block h2 {
+    font-family: var(--display);
+    font-size: clamp(2rem, 5.5vw, 5.5rem);
+    line-height: 0.95; letter-spacing: -0.01em;
+    text-transform: uppercase;
+    color: var(--cream);
+    text-wrap: balance;
+  }
+  .block h2 em { color: var(--acid); font-style: normal; }
+  .block aside {
+    font-family: var(--sans); font-size: 13px;
+    line-height: 1.55; color: var(--grey);
+    max-width: 36ch;
+    text-wrap: pretty;
+  }
+  .block aside strong { color: var(--cream); }
+  .block aside sup {
+    font-family: var(--mono); font-size: 9px; color: var(--acid);
+    vertical-align: super; letter-spacing: 0.15em; margin-left: 2px;
+  }
+
+  /* CSS scroll-driven reveal — compositor, no JS */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal {
+        animation: reveal-up linear both;
+        animation-timeline: view();
+        animation-range: entry 5% cover 35%;
+      }
+      @keyframes reveal-up {
+        from { opacity: 0; transform: translateY(40px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+    }
+  }
+
+  /* ------------------------------------------------------------------
+     Bottom CTA strip
+     ------------------------------------------------------------------ */
+  .cta-strip {
+    padding: 10vh var(--gutter);
+    display: grid; grid-template-columns: 1fr auto; gap: 3vw;
+    align-items: center;
+    background: var(--acid); color: var(--black);
+    border-top: var(--rule) solid var(--black);
+    position: relative;
+  }
+  .cta-strip h3 {
+    font-family: var(--display);
+    font-size: clamp(2.5rem, 8vw, 8rem);
+    line-height: 0.92; letter-spacing: -0.02em;
+    text-transform: uppercase;
+    text-wrap: balance;
+  }
+  .cta-strip .meta {
+    position: absolute; top: 1.4rem; left: var(--gutter);
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--acid-ink);
+  }
+  .cta-strip .btn {
+    display: inline-flex; align-items: center; gap: 0.8rem;
+    padding: 1.2rem 2rem;
+    background: var(--black); color: var(--acid);
+    text-decoration: none;
+    font-family: var(--sans); font-weight: 500; font-size: 13.5px;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    border: var(--rule) solid var(--black);
+    transition: background 0.35s, color 0.35s, transform 0.35s;
+  }
+  .cta-strip .btn:hover,
+  .cta-strip .btn:focus-visible {
+    background: var(--acid-dim); color: var(--black);
+    outline: none;
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0 0 var(--black);
+  }
+  .cta-strip .btn::after { content: '→'; transition: transform 0.4s; }
+  .cta-strip .btn:hover::after,
+  .cta-strip .btn:focus-visible::after { transform: translateX(4px); }
+
+  /* ------------------------------------------------------------------
+     Footer
+     ------------------------------------------------------------------ */
+  .foot {
+    padding: 4vh var(--gutter) 3vh;
+    display: grid; grid-template-columns: 1fr auto 1fr;
+    align-items: center; gap: 2rem;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--grey);
+    border-top: var(--rule) solid var(--cream);
+  }
+  .foot .center { text-align: center; }
+  .foot .right { text-align: right; }
+  .foot a { color: var(--cream); text-decoration: none; }
+  .foot a:hover { color: var(--acid); }
+  .foot .colophon { display: block; margin-top: 0.4rem; color: var(--grey); }
+
+  /* focus rings */
+  :focus-visible {
+    outline: 2px solid var(--acid);
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero__eyebrow { position: static; margin-bottom: 1rem; }
+    .block { grid-template-columns: 1fr; gap: 1rem; }
+    .block::before { position: static; margin-bottom: 0.5rem; }
+    .cta-strip { grid-template-columns: 1fr; }
+    .cta-strip .meta { position: static; margin-bottom: 1rem; }
+    .frame-top, .foot { grid-template-columns: 1fr; gap: 0.5rem; text-align: left; }
+    .frame-top .center, .foot .center { justify-content: flex-start; text-align: left; }
+    .foot .right { text-align: left; }
+  }
+
+  /* ==================================================================
+     REDUCED MOTION — the brutalist POSTER state
+     ------------------------------------------------------------------
+     When prefers-reduced-motion is set, this stops being a kinetic
+     site and becomes a printed broadside: marquees freeze (strings
+     just sit as if set in lead type), grain stops shimmering, the
+     word-flip collapses to a hard line break, the availability dot
+     stops pulsing, the progress bar disappears. The static state is
+     its own designed view — not a degraded one.
+     ================================================================== */
+  @media (prefers-reduced-motion: reduce) {
+    /* kill all animations/transitions globally */
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+
+    /* freeze grain in place */
+    body::before { animation: none !important; }
+
+    /* hide the live scroll progress bar — there's no scroll choreography to track */
+    .progress { display: none; }
+
+    /* marquees become POSTERS: tracks sit at home position, no scroll, no skew */
+    .marquee__track {
+      transform: none !important;
+      will-change: auto;
+      animation: none !important;
+    }
+    /* show ONE full item, hide the duplicate so it doesn't run off-screen visibly */
+    .marquee__item + .marquee__item { display: none; }
+    /* hard-edge clip the overflow into a brutalist banner */
+    .marquee {
+      border-left: var(--rule) solid var(--cream);
+      border-right: var(--rule) solid var(--cream);
+    }
+    .m1 {
+      border-left-color: var(--black);
+      border-right-color: var(--black);
+    }
+
+    /* word-flip — collapse to a hard line break (show BOTH stacked, printed) */
+    .flip { overflow: visible; cursor: default; }
+    .flip__inner { transform: none !important; }
+    .flip__inner i { display: block; }
+    /* second word sits BELOW first, in dim acid — like an alternate set in printed type */
+    .flip__inner i + i { color: var(--acid-dim); }
+
+    /* availability dot — solid, no pulse */
+    .availability-dot { box-shadow: none !important; }
+
+    /* CTA hover — no translate offset, no shadow */
+    .cta-strip .btn:hover,
+    .cta-strip .btn:focus-visible {
+      transform: none !important;
+      box-shadow: none !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- scroll progress bar, CSS scroll-driven (compositor) -->
+<div class="progress" aria-hidden="true"></div>
+
+<header class="frame-top">
+  <div class="brand">SIGNAL <em>/</em> NOISE</div>
+  <div class="center">
+    <span>VOL. 04</span>
+    <span>—</span>
+    <span>SS · MMXXVI</span>
+    <span>—</span>
+    <span class="availability"><span class="availability-dot" aria-hidden="true"></span><span>OPEN · Q3</span></span>
+  </div>
+  <div class="right">
+    <span data-clock-time>00:00:00</span> BER · 52.5200° N · 13.4050° E
+  </div>
+</header>
+
+<section class="hero">
+  <span class="hero__eyebrow">§ 00 — Masthead / Vol. 04 / Berlin · Lisbon</span>
+  <h1 class="hero__title">
+    Available<br>
+    <em>Q3 2026</em><br>
+    for <span class="flip" tabindex="0"><span class="flip__inner"><i>brands.</i><i>noise.</i></span></span>
+  </h1>
+  <div class="hero__meta">
+    <strong>— Roster</strong><br>
+    Brand systems, type design,<br>
+    motion. We work with five<br>
+    clients a year. <a href="#cta"><strong>↗ Apply.</strong></a>
+  </div>
+</section>
+
+<!-- Marquee 1 — black text on yellow band, scroll-velocity reactive -->
+<div class="marquee m1" data-marquee data-speed="1.2" aria-label="Open studio 2026, selected work, type x code, new">
+  <div class="marquee__track">
+    <span class="marquee__item">— OPEN STUDIO 2026 <span class="glyph">✱</span> SELECTED WORK <span class="glyph">✱</span> TYPE × CODE <span class="glyph">✱</span> NEW <span class="glyph">✱</span></span>
+    <span class="marquee__item" aria-hidden="true">— OPEN STUDIO 2026 <span class="glyph">✱</span> SELECTED WORK <span class="glyph">✱</span> TYPE × CODE <span class="glyph">✱</span> NEW <span class="glyph">✱</span></span>
+  </div>
+</div>
+
+<section class="block reveal" data-file="§ 01 / practice.md">
+  <div class="num">— 01</div>
+  <h2>We make <em>typographic</em> identity systems for brands who plan to outlive their CMO.</h2>
+  <aside><strong>Practice.</strong> Brand, motion, editorial, the occasional shader. Six people split between Berlin and Lisbon, eight time zones, one Figma.<sup>[01]</sup></aside>
+</section>
+
+<!-- Marquee 2 — mixed weights and colors -->
+<div class="marquee m2" data-marquee data-speed="-1.6" aria-label="Brand, type, code, motion, edit">
+  <div class="marquee__track">
+    <span class="marquee__item"><span class="yellow">BRAND</span> <span class="dot"></span> <span class="outline">TYPE</span> <span class="dot"></span> CODE <span class="dot"></span> <span class="yellow">MOTION</span> <span class="dot"></span> <span class="outline">EDIT</span> <span class="dot"></span></span>
+    <span class="marquee__item" aria-hidden="true"><span class="yellow">BRAND</span> <span class="dot"></span> <span class="outline">TYPE</span> <span class="dot"></span> CODE <span class="dot"></span> <span class="yellow">MOTION</span> <span class="dot"></span> <span class="outline">EDIT</span> <span class="dot"></span></span>
+  </div>
+</div>
+
+<section class="block reveal" data-file="§ 02 / kinesis.md">
+  <div class="num">— 02</div>
+  <h2>Marquees should react to the <em>velocity</em> of the page, not just play their canned loop.</h2>
+  <aside><strong>Detail.</strong> Each band above tilts and accelerates with your scroll. Stop scrolling and the lean unwinds. It is the easiest premium tell you can ship.<sup>[02]</sup></aside>
+</section>
+
+<!-- Marquee 3 — outlined type with selective fill -->
+<div class="marquee m3" data-marquee data-speed="0.7" aria-label="Slower, quieter, let it breathe">
+  <div class="marquee__track">
+    <span class="marquee__item">SLOWER &nbsp; <span class="filled">QUIETER</span> &nbsp; — &nbsp; LET &nbsp; <span class="filled">IT</span> &nbsp; BREATHE &nbsp; —</span>
+    <span class="marquee__item" aria-hidden="true">SLOWER &nbsp; <span class="filled">QUIETER</span> &nbsp; — &nbsp; LET &nbsp; <span class="filled">IT</span> &nbsp; BREATHE &nbsp; —</span>
+  </div>
+</div>
+
+<section class="cta-strip reveal" id="cta">
+  <span class="meta">§ 03 / cta.html — RSVP by 31 Aug</span>
+  <h3>Tell us<br>about it.</h3>
+  <a href="mailto:hello@signal-noise.studio" class="btn">Start a project</a>
+</section>
+
+<footer class="foot">
+  <div>
+    © SIGNAL / NOISE 2026
+    <span class="colophon">SET IN TANKER &amp; CABINET GROTESK</span>
+  </div>
+  <div class="center"><a href="#">Instagram</a> · <a href="#">Are.na</a> · <a href="#">RSS</a></div>
+  <div class="right">
+    <a href="mailto:hello@signal-noise.studio">hello@signal-noise.studio</a>
+    <span class="colophon">VOL. 04 / 002 OF 250</span>
+  </div>
+</footer>
+
+<script type="module">
+  /* ==================================================================
+     Reduced-motion gate — runs BEFORE any heavy import.
+     If the user prefers reduced motion, we never load GSAP/Lenis at
+     all; the page renders as the brutalist POSTER state defined in
+     CSS. Only the live clock keeps ticking.
+     ================================================================== */
+  const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- live clock (always on — micro-detail) ---- */
+  const clockEl = document.querySelector('[data-clock-time]');
+  if (clockEl) {
+    const fmt = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Europe/Berlin',
+      hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+    });
+    const tick = () => { clockEl.textContent = fmt.format(new Date()); };
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  if (REDUCE) {
+    /* Static poster state. No Lenis, no GSAP, no ticker. Done. */
+    document.documentElement.dataset.reducedMotion = 'true';
+  } else {
+    /* full kinetic experience */
+    const [{ gsap }, { default: ScrollTrigger }, { default: Lenis }] = await Promise.all([
+      import('https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm'),
+      import('https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js/+esm'),
+      import('https://cdn.jsdelivr.net/npm/lenis@1.1.13/+esm'),
+    ]);
+    gsap.registerPlugin(ScrollTrigger);
+
+    const lenis = new Lenis({ duration: 1.2 });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000));
+    gsap.ticker.lagSmoothing(0);
+
+    /* ---- scroll-velocity-reactive marquees ----
+       Velocity-driven (not progress-driven) so this stays JS rather
+       than CSS scroll-timeline. Only animates `transform` (compositor
+       property). Track widths cached and recomputed only on resize. */
+    const vState = { v: 0 };
+    lenis.on('scroll', ({ velocity }) => { vState.v = velocity; });
+
+    const tracks = [...document.querySelectorAll('[data-marquee]')].map(m => {
+      const track = m.querySelector('.marquee__track');
+      const base = parseFloat(m.dataset.speed || 1);
+      let paused = false;
+      m.addEventListener('pointerenter', () => paused = true);
+      m.addEventListener('pointerleave', () => paused = false);
+      return {
+        el: track, base, paused: () => paused, x: 0,
+        w: track.children[0].getBoundingClientRect().width,
+      };
+    });
+    const recalcWidths = () => {
+      tracks.forEach(t => { t.w = t.el.children[0].getBoundingClientRect().width; });
+    };
+    addEventListener('resize', recalcWidths, { passive: true });
+
+    gsap.ticker.add(() => {
+      const v = vState.v;
+      const skew = Math.max(-15, Math.min(15, v * 0.45));
+      for (const t of tracks) {
+        if (t.paused()) continue;
+        const boost = v * 0.45 * Math.sign(t.base);
+        t.x -= t.base + boost;
+        if (Math.abs(t.x) >= t.w) t.x = t.x % t.w;
+        /* single compositor write per track per frame */
+        gsap.set(t.el, { x: t.x, skewX: skew });
+      }
+    });
+
+    /* ---- intro reveals (kept in GSAP — choreographed timing) ---- */
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    tl.from('.frame-top > *', { y: -16, opacity: 0, duration: 0.7, stagger: 0.08 })
+      .from('.hero__eyebrow', { y: -8, opacity: 0, duration: 0.5 }, '-=0.4')
+      .from('.hero__title',   { y: 60, opacity: 0, duration: 1.2 }, '-=0.3')
+      .from('.hero__meta',    { x: 20, opacity: 0, duration: 0.9 }, '-=0.7');
+
+    /* Section-reveal: CSS scroll-driven where supported, GSAP fallback
+       (Firefox flag, older Safari). The CSS path runs on the compositor. */
+    const hasScrollTimeline = CSS.supports('animation-timeline: view()');
+    if (!hasScrollTimeline) {
+      gsap.utils.toArray('.reveal').forEach(el => {
+        gsap.from(el, {
+          y: 50, opacity: 0, duration: 1.0, ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 85%' },
+        });
+      });
+    }
+  }
+</script>
+</body>
+</html>

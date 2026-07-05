@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Archive — Atelier North, Plates 001–006</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://api.fontshare.com/v2/css?f[]=erode@400,500,700,500i&f[]=satoshi@400,500,700&f[]=jetbrains-mono@400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+
+    /* ---- OKLCH color tokens ----
+       One brand vermilion drives every derivative state via Relative Color Syntax.
+       Equivalents (sRGB anchors preserved):
+         cream  #F0EBE0  ≈ oklch(0.929 0.018 80)
+         warm   #E8E1D2  ≈ oklch(0.895 0.024 82)
+         ink    #161412  ≈ oklch(0.196 0.005 60)
+         verm   #D4441E  ≈ oklch(0.604 0.196 33)
+    */
+    --cream:     oklch(0.929 0.018 80);
+    --cream-warm: oklch(0.895 0.024 82);
+    --ink:       oklch(0.196 0.005 60);
+    --vermilion: oklch(0.604 0.196 33);
+
+    /* derived (relative color syntax + color-mix in oklch) */
+    --vermilion-dim:  oklch(from var(--vermilion) calc(l - 0.10) calc(c * 0.55) h);
+    --vermilion-soft: color-mix(in oklch, var(--vermilion) 12%, transparent);
+    --vermilion-tint: color-mix(in oklch, var(--vermilion) 6%, var(--cream));
+    --muted:          color-mix(in oklch, var(--ink) 50%, transparent);
+    --rule:           color-mix(in oklch, var(--ink) 16%, transparent);
+    --ink-soft:       color-mix(in oklch, var(--ink) 78%, transparent);
+    --ink-sub:        color-mix(in oklch, var(--ink) 70%, transparent);
+
+    /* legacy aliases (kept so unchanged rules read clean) */
+    --bg: var(--cream);
+    --bg-warm: var(--cream-warm);
+
+    --serif: 'Erode', ui-serif, Georgia, serif;
+    --sans: 'Satoshi', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg); color: var(--ink);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  body { cursor: none; }
+  a, button { cursor: none; }
+
+  /* vermilion-tinted selection — micro-detail #1 */
+  ::selection { background: var(--vermilion); color: var(--bg); }
+
+  /* premium text-wrap defaults */
+  h1, h2, h3, .item__title, .masthead .name { text-wrap: balance; }
+  p, .item__sub, .archive-footer p, .lede { text-wrap: pretty; }
+
+  /* ---- film-grain atmosphere (single atmosphere layer, ~4%) ---- */
+  body::before {
+    content: ''; position: fixed; inset: 0; z-index: 1; pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.92' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    mix-blend-mode: multiply;
+  }
+
+  /* ---- top scroll progress rail (scroll-driven CSS) ---- */
+  .progress-rail {
+    position: fixed; top: 0; left: 0; right: 0;
+    height: 2px; z-index: 30;
+    background: transparent; pointer-events: none;
+  }
+  .progress-rail::after {
+    content: '';
+    display: block; height: 100%;
+    background: var(--vermilion);
+    transform-origin: 0 50%;
+    scale: 0 1;
+    animation: progress linear;
+    animation-timeline: scroll(root block);
+  }
+  @keyframes progress { to { scale: 1 1; } }
+
+  /* ---- header (Pinned Eyebrow: masthead pins, fades subtly as gallery scrolls past) ---- */
+  .masthead {
+    position: sticky; top: 0; z-index: 5;
+    display: grid; grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 22px 5vw;
+    background: color-mix(in oklch, var(--cream) 88%, transparent);
+    backdrop-filter: blur(8px) saturate(1.05);
+    -webkit-backdrop-filter: blur(8px) saturate(1.05);
+    border-bottom: 1px solid var(--rule);
+    animation: masthead-settle linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 220px;
+  }
+  @keyframes masthead-settle {
+    from { padding-block: 22px; border-bottom-color: transparent; }
+    to   { padding-block: 14px; border-bottom-color: var(--rule); }
+  }
+  .masthead .name {
+    font-family: var(--serif); font-style: italic; font-weight: 500;
+    font-size: 19px; letter-spacing: -0.005em;
+  }
+  .masthead .name em { color: var(--vermilion); font-style: italic; font-weight: 700; }
+  .masthead nav {
+    display: flex; gap: 1.8rem; justify-content: center;
+    font-family: var(--sans); font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .masthead nav a {
+    color: inherit; text-decoration: none;
+    position: relative; padding-bottom: 3px;
+    transition: color 0.4s ease;
+  }
+  .masthead nav a.active { color: var(--ink); }
+  .masthead nav a.active::after { content: ''; position: absolute; left: 50%; bottom: 0; width: 4px; height: 4px; background: var(--vermilion); border-radius: 50%; transform: translateX(-50%); }
+  .masthead nav a:hover { color: var(--ink); }
+  .masthead .meta {
+    justify-self: end;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.12em; color: var(--muted);
+  }
+  .masthead .meta strong { color: var(--ink); font-weight: 700; margin-right: 0.5rem; }
+
+  /* ---- side rail: vertical labels (micro-detail) ---- */
+  .side-rail {
+    position: fixed; left: 14px; top: 0; bottom: 0; z-index: 4;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 100px 0 40px;
+    font-family: var(--mono); font-size: 9.5px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted); pointer-events: none;
+  }
+  .side-rail span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;
+  }
+  .side-rail .dot {
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--vermilion); align-self: center;
+    box-shadow: 0 0 0 4px color-mix(in oklch, var(--vermilion) 18%, transparent);
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 4px color-mix(in oklch, var(--vermilion) 18%, transparent); }
+    50%      { box-shadow: 0 0 0 7px color-mix(in oklch, var(--vermilion) 8%, transparent); }
+  }
+
+  /* ---- intro band ---- */
+  .intro {
+    padding: 8vh 5vw 6vh;
+    display: grid; grid-template-columns: 2fr 3fr;
+    gap: 4vw; align-items: end;
+    border-bottom: 1px solid var(--rule);
+  }
+  .intro .eyebrow {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--vermilion);
+    display: inline-flex; align-items: center; gap: 0.8rem;
+    margin-bottom: 1.5rem;
+  }
+  .intro .eyebrow::before { content: ''; width: 22px; height: 1px; background: var(--vermilion); }
+  .intro h1 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2.6rem, 6.5vw, 6.5rem);
+    line-height: 0.98; letter-spacing: -0.025em;
+    max-width: 14ch;
+  }
+  .intro h1 em { font-style: italic; color: var(--vermilion); }
+  .intro .lede {
+    font-family: var(--serif); font-size: clamp(1.05rem, 1.5vw, 1.4rem);
+    line-height: 1.5; color: var(--ink-soft);
+    max-width: 50ch;
+    margin-bottom: 1rem;
+  }
+  .intro .filters {
+    display: flex; gap: 0.5rem;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+  }
+  .intro .filters button {
+    background: none; border: 1px solid var(--rule);
+    color: var(--muted);
+    padding: 0.5rem 1rem; border-radius: 999px;
+    font: inherit;
+    transition: color 0.4s ease, border-color 0.4s ease, background 0.4s ease;
+  }
+  .intro .filters button.is-active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .intro .filters button:hover { color: var(--ink); border-color: var(--ink); }
+
+  /* ---- ornamental rule between intro and gallery ---- */
+  .ornament {
+    display: flex; align-items: center; gap: 1rem;
+    padding: 0 5vw; margin-top: 2vh;
+    font-family: var(--mono); font-size: 10px;
+    color: var(--muted); letter-spacing: 0.2em; text-transform: uppercase;
+  }
+  .ornament::before, .ornament::after {
+    content: ''; flex: 1; height: 1px; background: var(--rule);
+  }
+  .ornament .diamond {
+    width: 5px; height: 5px; background: var(--vermilion);
+    transform: rotate(45deg); flex: 0 0 auto;
+  }
+
+  /* ---- gallery layout — Asymmetric Grid Anchor + Pinned Eyebrow ---- */
+  .gallery {
+    padding: 8vh 5vw 12vh;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 4vw 2.5vw;
+  }
+
+  /* item bases — scroll-driven reveal via view() timeline */
+  .item {
+    position: relative;
+    opacity: 1;
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  @supports (animation-timeline: view()) {
+    .item {
+      animation: plate-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+    }
+    @keyframes plate-rise {
+      from { opacity: 0; translate: 0 48px; filter: blur(6px); }
+      to   { opacity: 1; translate: 0 0;   filter: blur(0);    }
+    }
+  }
+
+  /* per-plate eyebrow marker (Pinned Eyebrow micro-pattern) */
+  .item__numeral {
+    position: absolute; top: -1.6rem; left: 0;
+    font-family: var(--mono); font-size: 10.5px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted);
+    display: flex; align-items: center; gap: 0.6rem;
+  }
+  .item__numeral::before {
+    content: ''; width: 16px; height: 1px;
+    background: var(--vermilion);
+  }
+  .item__numeral em {
+    color: var(--vermilion); font-style: normal; font-weight: 500;
+  }
+
+  .item__media {
+    display: block; width: 100%;
+    background: oklch(0.20 0.005 60);
+    overflow: hidden;
+    position: relative;
+  }
+  .item__media canvas {
+    display: block; width: 100%; height: 100%;
+  }
+  .item__corner-tag {
+    position: absolute; top: 14px; left: 14px;
+    z-index: 2;
+    padding: 4px 10px;
+    background: color-mix(in oklch, var(--cream) 92%, transparent);
+    color: var(--ink);
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    backdrop-filter: blur(4px);
+  }
+  .item__corner-tag.featured { background: var(--vermilion); color: var(--bg); }
+
+  .item__caption {
+    display: grid; grid-template-columns: 1fr auto;
+    gap: 1rem; align-items: baseline;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+    margin-top: 1rem;
+  }
+  .item__title {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(1.3rem, 1.8vw, 1.8rem);
+    letter-spacing: -0.01em; line-height: 1.1;
+  }
+  .item__title em { font-style: italic; }
+  .item__meta {
+    font-family: var(--mono); font-size: 10.5px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--muted);
+    text-align: right; line-height: 1.6;
+  }
+  .item__meta strong { color: var(--ink); font-weight: 700; }
+  .item__sub {
+    grid-column: 1 / -1;
+    font-size: 13.5px; line-height: 1.55;
+    color: var(--ink-sub);
+    max-width: 60ch;
+    padding-top: 0.5rem;
+  }
+
+  /* asymmetric placement */
+  .item--large    { grid-column: 1 / 8;  aspect-ratio: 5 / 4; }
+  .item--portrait { grid-column: 8 / 13; aspect-ratio: 3 / 4; }
+  .item--wide     { grid-column: 1 / 6;  aspect-ratio: 4 / 5; }
+  .item--mid      { grid-column: 6 / 10; aspect-ratio: 1 / 1; margin-top: 6vh; }
+  .item--small    { grid-column: 10 / 13; aspect-ratio: 3 / 4; margin-top: 12vh; }
+  .item--banner   { grid-column: 1 / 13; aspect-ratio: 16 / 7; }
+  .item .item__media { aspect-ratio: inherit; }
+  .item--banner .item__media { aspect-ratio: 16/7; }
+  .item--large .item__media { aspect-ratio: 5/4; }
+  .item--portrait .item__media { aspect-ratio: 3/4; }
+  .item--wide .item__media { aspect-ratio: 4/5; }
+  .item--mid .item__media { aspect-ratio: 1/1; }
+  .item--small .item__media { aspect-ratio: 3/4; }
+
+  /* dim siblings on hover (stacked stack trick).
+     Uses derived --vermilion-dim only as opacity-mix on text via filter — main effect is opacity/scale. */
+  .gallery.is-hovering .item:not(.is-hovered) {
+    opacity: 0.32;
+    transform: scale(0.985);
+    filter: saturate(0.7);
+  }
+  .gallery.is-hovering .item.is-hovered { transform: scale(1.01); }
+
+  /* :has() fallback (no JS) when supported */
+  @supports selector(:has(*)) {
+    .gallery:has(.item:hover) .item:not(:hover) {
+      opacity: 0.32; transform: scale(0.985); filter: saturate(0.7);
+    }
+    .gallery:has(.item:hover) .item:hover { transform: scale(1.01); }
+  }
+
+  /* ---- footer ---- */
+  .archive-footer {
+    padding: 6vh 5vw; border-top: 1px solid var(--rule);
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 2rem;
+    font-family: var(--sans); font-size: 12.5px;
+    color: var(--muted);
+  }
+  .archive-footer h4 { font-family: var(--sans); font-weight: 700; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink); margin-bottom: 0.7rem; }
+  .archive-footer p { line-height: 1.55; }
+  .archive-footer a { color: var(--vermilion); text-decoration: none; }
+
+  /* framed credits strip */
+  .credits-frame {
+    margin: 0 5vw 4vh;
+    padding: 1rem 1.2rem;
+    border: 1px solid var(--rule);
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+    font-family: var(--mono); font-size: 10.5px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .credits-frame strong { color: var(--ink); font-weight: 700; margin-right: 0.4rem; }
+  .credits-frame .dot {
+    display: inline-block; width: 5px; height: 5px; border-radius: 50%;
+    background: var(--vermilion); margin: 0 0.6rem 0.05rem;
+    vertical-align: middle;
+  }
+
+  /* ---- custom cursor ---- */
+  .cursor, .cursor-ring {
+    position: fixed; top: 0; left: 0;
+    pointer-events: none; z-index: 9999;
+    will-change: transform;
+  }
+  .cursor {
+    width: 7px; height: 7px; background: var(--ink);
+    border-radius: 50%; transform: translate(-50%, -50%);
+    mix-blend-mode: difference;
+  }
+  .cursor-ring {
+    width: 36px; height: 36px;
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    display: grid; place-items: center;
+    font-family: var(--sans); font-weight: 500;
+    font-size: 9.5px; color: var(--bg);
+    background: transparent;
+    text-transform: uppercase; letter-spacing: 0.18em;
+    transition: width 0.4s cubic-bezier(0.7, 0, 0.3, 1), height 0.4s cubic-bezier(0.7, 0, 0.3, 1),
+                background 0.4s ease, border-color 0.4s ease;
+  }
+  .cursor-ring.on-image {
+    width: 88px; height: 88px;
+    background: var(--vermilion);
+    border-color: var(--vermilion);
+  }
+  .cursor-ring span { opacity: 0; transition: opacity 0.3s ease; }
+  .cursor-ring.on-image span { opacity: 1; }
+
+  /* ---- reduced-motion fallback — designed static view, not degraded ---- */
+  @media (prefers-reduced-motion: reduce) {
+    .cursor, .cursor-ring { display: none !important; }
+    html, body, a, button { cursor: auto; }
+
+    /* turn off scroll-driven anims, scale jitters, masthead-settle */
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+    .item { opacity: 1 !important; translate: 0 0 !important; filter: none !important; }
+    .masthead { animation: none; }
+    .progress-rail::after { animation: none; scale: 0 1; }
+
+    /* dim siblings still works — restraint-mode dim is gentler, no scale */
+    .gallery.is-hovering .item:not(.is-hovered),
+    .gallery:has(.item:hover) .item:not(:hover) {
+      opacity: 0.5 !important; transform: none !important; filter: saturate(0.85) !important;
+    }
+    .gallery.is-hovering .item.is-hovered,
+    .gallery:has(.item:hover) .item:hover {
+      transform: none !important;
+      outline: 1px solid var(--vermilion); outline-offset: 8px;
+    }
+  }
+
+  @media (hover: none) {
+    .cursor, .cursor-ring { display: none; }
+    body, a, button { cursor: auto; }
+    .gallery.is-hovering .item:not(.is-hovered) { opacity: 1; transform: none; }
+  }
+
+  @media (max-width: 900px) {
+    .side-rail { display: none; }
+    .gallery { grid-template-columns: 1fr; }
+    .item--large, .item--portrait, .item--wide, .item--mid, .item--small, .item--banner {
+      grid-column: 1 / -1; aspect-ratio: 4/5; margin-top: 0;
+    }
+    .archive-footer { grid-template-columns: 1fr 1fr; }
+    .intro { grid-template-columns: 1fr; }
+    .credits-frame { font-size: 9.5px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="progress-rail" aria-hidden="true"></div>
+
+<aside class="side-rail" aria-hidden="true">
+  <span>Atelier North — Archive · Vol. 02</span>
+  <div class="dot"></div>
+  <span>52.5200° N · 13.4050° E — Berlin</span>
+</aside>
+
+<header class="masthead">
+  <div class="name">Atelier <em>North</em> — Archive</div>
+  <nav>
+    <a href="#" class="active">All</a>
+    <a href="#">Identity</a>
+    <a href="#">Editorial</a>
+    <a href="#">Film</a>
+    <a href="#">Web</a>
+  </nav>
+  <div class="meta"><strong>Plates</strong>001 — 006</div>
+</header>
+
+<section class="intro">
+  <div>
+    <div class="eyebrow">§ Vol. 02 / 2024 — 2025</div>
+    <h1>Selected <em>works</em>, printed, made, screened.</h1>
+  </div>
+  <div>
+    <p class="lede">A working archive of pieces released in the past eighteen months. Hover any plate; the surface will respond. Numbers are issued in order of production, not significance.</p>
+    <div class="filters">
+      <button class="is-active">All — 06</button>
+      <button>2025 — 04</button>
+      <button>2024 — 02</button>
+      <button>Archive</button>
+    </div>
+  </div>
+</section>
+
+<div class="ornament">
+  <span>Plates 001 — 006</span>
+  <span class="diamond"></span>
+  <span>Vermilion ink on cream stock</span>
+</div>
+
+<section class="gallery">
+
+  <figure class="item item--large">
+    <div class="item__numeral"><em>Plate 01</em> — Featured</div>
+    <span class="item__corner-tag featured">— Plate 01 · Featured</span>
+    <canvas class="item__media" data-src="https://images.unsplash.com/photo-1490604001847-b712b0c2f967?w=1400&q=80"></canvas>
+    <figcaption class="item__caption">
+      <h3 class="item__title"><em>Aurora</em> Capital</h3>
+      <div class="item__meta"><strong>2025</strong><br>Identity · Editorial</div>
+      <p class="item__sub">A wealth manager rebuilt around photography of the places it funds.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="item item--portrait">
+    <div class="item__numeral"><em>Plate 02</em> — Editorial</div>
+    <span class="item__corner-tag">— Plate 02</span>
+    <canvas class="item__media" data-src="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=900&q=80"></canvas>
+    <figcaption class="item__caption">
+      <h3 class="item__title">North Light, <em>iii.</em></h3>
+      <div class="item__meta"><strong>2025</strong><br>Editorial</div>
+    </figcaption>
+  </figure>
+
+  <figure class="item item--wide">
+    <div class="item__numeral"><em>Plate 03</em> — Film</div>
+    <span class="item__corner-tag">— Plate 03</span>
+    <canvas class="item__media" data-src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1100&q=80"></canvas>
+    <figcaption class="item__caption">
+      <h3 class="item__title">Quiet <em>Edge</em></h3>
+      <div class="item__meta"><strong>2025</strong><br>Film</div>
+      <p class="item__sub">A nine-minute short shot on 16mm and recut for festival circulation.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="item item--mid">
+    <div class="item__numeral"><em>Plate 04</em> — Web</div>
+    <span class="item__corner-tag">— Plate 04</span>
+    <canvas class="item__media" data-src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=900&q=80"></canvas>
+    <figcaption class="item__caption">
+      <h3 class="item__title">Frame &amp; <em>Field</em></h3>
+      <div class="item__meta"><strong>2024</strong><br>Web</div>
+    </figcaption>
+  </figure>
+
+  <figure class="item item--small">
+    <div class="item__numeral"><em>Plate 05</em> — Identity</div>
+    <span class="item__corner-tag">— Plate 05</span>
+    <canvas class="item__media" data-src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=800&q=80"></canvas>
+    <figcaption class="item__caption">
+      <h3 class="item__title"><em>Migra</em></h3>
+      <div class="item__meta"><strong>2024</strong><br>Identity</div>
+    </figcaption>
+  </figure>
+
+  <figure class="item item--banner">
+    <div class="item__numeral"><em>Plate 06</em> — Final</div>
+    <span class="item__corner-tag">— Plate 06 · Final</span>
+    <canvas class="item__media" data-src="https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=2000&q=80"></canvas>
+    <figcaption class="item__caption">
+      <h3 class="item__title">Notes from a Long <em>Field</em></h3>
+      <div class="item__meta"><strong>2024</strong><br>Editorial · Book</div>
+      <p class="item__sub">A 96-page softcover, Riso-printed in Lisbon, issued in an edition of 800.</p>
+    </figcaption>
+  </figure>
+
+</section>
+
+<div class="credits-frame" aria-hidden="true">
+  <span><strong>MMXXV</strong>Vol. 02 · Plates 001 — 006</span>
+  <span>Berlin <span class="dot"></span> Lisbon</span>
+  <span><strong>Set in</strong>Erode · Satoshi · JetBrains Mono</span>
+  <span><strong>Stock</strong>Cream 120gsm · Vermilion ink</span>
+</div>
+
+<footer class="archive-footer">
+  <div><h4>— Studio</h4><p>Atelier North is a design studio based between Berlin and Lisbon. Six people. Selected work.</p></div>
+  <div><h4>— Index</h4><p>Plates 001 — 006 of an ongoing archive. Updated quarterly. <a href="#">Previous volume →</a></p></div>
+  <div><h4>— Contact</h4><p><a href="#">hello@atelier-north.studio</a><br><a href="#">+49 30 — TBD</a></p></div>
+  <div><h4>— Set in</h4><p>Erode by Indian Type Foundry. Satoshi by the same. JetBrains Mono for the marginalia.</p></div>
+</footer>
+
+<div class="cursor"></div>
+<div class="cursor-ring"><span>View</span></div>
+
+<script type="module">
+import { gsap } from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm';
+
+const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ===== shader: ripple displacement + chromatic aberration on hover ===== */
+const vs = `#version 300 es
+in vec2 a_position; out vec2 v_uv;
+void main() {
+  // fullscreen quad — passthrough UV with Y flipped to match image orientation
+  v_uv = a_position * 0.5 + 0.5;
+  v_uv.y = 1.0 - v_uv.y;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+const fs = `#version 300 es
+precision highp float;
+in vec2 v_uv; out vec4 outColor;
+uniform sampler2D u_tex;
+uniform vec2  u_mouse;
+uniform float u_hover;
+uniform float u_time;
+uniform float u_aspect;
+
+void main() {
+  // radial distance from cursor in aspect-corrected UV space
+  vec2 uv = v_uv;
+  vec2 toMouse = uv - u_mouse;
+  toMouse.x *= u_aspect;
+  float d = length(toMouse);
+
+  // smoothstep falloff: full strength at cursor, zero past r=0.5
+  float falloff = smoothstep(0.5, 0.0, d) * u_hover;
+
+  // animated sine ring outward from cursor — the "surface responds" gesture
+  float ripple = sin(d * 26.0 - u_time * 5.0) * 0.025 * falloff;
+  vec2 dir = normalize(toMouse + 0.0001) * ripple;
+
+  // chromatic aberration: sample R/G/B at progressively offset UVs
+  float r = texture(u_tex, uv + dir * 1.2).r;
+  float g = texture(u_tex, uv + dir * 0.6).g;
+  float b = texture(u_tex, uv + dir * 0.0).b;
+  vec3 col = vec3(r, g, b);
+
+  // duotone-leaning lift on hover (warmer, slight contrast bump — paper-print feel)
+  col = mix(col, col * 1.12 - 0.04, u_hover * 0.55);
+  outColor = vec4(col, 1.0);
+}`;
+
+function compile(gl, src, type) {
+  const s = gl.createShader(type);
+  gl.shaderSource(s, src); gl.compileShader(s);
+  if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(s));
+  return s;
+}
+
+function setupCanvas(canvas) {
+  // Reduced-motion fallback: show clean image as a <picture>-style background, skip WebGL entirely.
+  if (REDUCED) {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.decoding = 'async';
+    img.loading = 'eager';
+    img.src = canvas.dataset.src;
+    img.alt = '';
+    img.style.cssText = 'display:block;width:100%;height:100%;object-fit:cover;filter:contrast(1.02) saturate(0.92);';
+    canvas.replaceWith(img);
+    return;
+  }
+
+  const gl = canvas.getContext('webgl2', { antialias: true });
+  if (!gl) return;
+
+  const prog = gl.createProgram();
+  gl.attachShader(prog, compile(gl, vs, gl.VERTEX_SHADER));
+  gl.attachShader(prog, compile(gl, fs, gl.FRAGMENT_SHADER));
+  gl.linkProgram(prog); gl.useProgram(prog);
+
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(loc);
+  gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+  const uMouse  = gl.getUniformLocation(prog, 'u_mouse');
+  const uHover  = gl.getUniformLocation(prog, 'u_hover');
+  const uTime   = gl.getUniformLocation(prog, 'u_time');
+  const uAspect = gl.getUniformLocation(prog, 'u_aspect');
+  const uTex    = gl.getUniformLocation(prog, 'u_tex');
+
+  const tex = gl.createTexture();
+  gl.bindTexture(gl.TEXTURE_2D, tex);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+  gl.uniform1i(uTex, 0);
+
+  const img = new Image();
+  img.crossOrigin = 'anonymous';
+  img.onload = () => {
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+  };
+  img.src = canvas.dataset.src;
+
+  const state = { mouseX: 0.5, mouseY: 0.5, hover: 0 };
+  const target = { x: 0.5, y: 0.5 };
+  const figure = canvas.closest('.item');
+
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio, 1.5);
+    const w = canvas.clientWidth * dpr, h = canvas.clientHeight * dpr;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w; canvas.height = h;
+      gl.viewport(0, 0, w, h);
+    }
+    return { w, h };
+  }
+
+  figure.addEventListener('pointerenter', () => {
+    gsap.to(state, { hover: 1, duration: 0.6, ease: 'power2.out' });
+  });
+  figure.addEventListener('pointerleave', () => {
+    gsap.to(state, { hover: 0, duration: 0.6, ease: 'power2.out' });
+  });
+  figure.addEventListener('pointermove', e => {
+    const r = canvas.getBoundingClientRect();
+    target.x = (e.clientX - r.left) / r.width;
+    target.y = (e.clientY - r.top)  / r.height;
+    target.y = 1.0 - target.y;
+  });
+
+  const start = performance.now();
+  function render() {
+    const { w, h } = resize();
+    state.mouseX += (target.x - state.mouseX) * 0.13;
+    state.mouseY += (target.y - state.mouseY) * 0.13;
+    gl.uniform2f(uMouse, state.mouseX, state.mouseY);
+    gl.uniform1f(uHover, state.hover);
+    gl.uniform1f(uTime, (performance.now() - start) / 1000);
+    gl.uniform1f(uAspect, w / h);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render();
+}
+
+document.querySelectorAll('canvas[data-src]').forEach(setupCanvas);
+
+/* ===== stacked-stack hover dim (kept as JS for browsers without :has()) ===== */
+const gallery = document.querySelector('.gallery');
+document.querySelectorAll('.item').forEach(item => {
+  item.addEventListener('pointerenter', () => {
+    gallery.classList.add('is-hovering');
+    item.classList.add('is-hovered');
+  });
+  item.addEventListener('pointerleave', () => {
+    gallery.classList.remove('is-hovering');
+    item.classList.remove('is-hovered');
+  });
+});
+
+/* ===== custom cursor — skipped entirely under reduced-motion ===== */
+if (!REDUCED) {
+  const dot = document.querySelector('.cursor');
+  const ring = document.querySelector('.cursor-ring');
+  const dotX = gsap.quickTo(dot, 'x', { duration: 0.12, ease: 'power3' });
+  const dotY = gsap.quickTo(dot, 'y', { duration: 0.12, ease: 'power3' });
+  const ringX = gsap.quickTo(ring, 'x', { duration: 0.42, ease: 'power3' });
+  const ringY = gsap.quickTo(ring, 'y', { duration: 0.42, ease: 'power3' });
+  window.addEventListener('pointermove', e => {
+    dotX(e.clientX); dotY(e.clientY); ringX(e.clientX); ringY(e.clientY);
+  });
+  document.querySelectorAll('.item').forEach(el => {
+    el.addEventListener('mouseenter', () => ring.classList.add('on-image'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('on-image'));
+  });
+} else {
+  document.querySelector('.cursor')?.remove();
+  document.querySelector('.cursor-ring')?.remove();
+}
+
+/* ===== intro reveals — only when motion is allowed.
+   Plate reveals on scroll are handled by CSS view() timeline, not GSAP. ===== */
+if (!REDUCED) {
+  const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+  tl.from('.masthead > *', { y: -16, opacity: 0, duration: 0.7, stagger: 0.08 })
+    .from('.intro .eyebrow, .intro h1', { y: 30, opacity: 0, duration: 0.9, stagger: 0.1 }, '-=0.3')
+    .from('.intro .lede, .intro .filters', { y: 20, opacity: 0, duration: 0.8, stagger: 0.1 }, '-=0.5')
+    .from('.ornament', { opacity: 0, duration: 0.6 }, '-=0.3');
+}
+
+/* filter buttons (UI only — for demo) */
+document.querySelectorAll('.intro .filters button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.intro .filters button').forEach(b => b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+  });
+});
+</script>
+</body>
+</html>

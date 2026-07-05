@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cursor & Magnetism — Atelier Nord ⌖ 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=boska@500,700,700i&f[]=cabinet-grotesk@400,500,700&f[]=jetbrains-mono@400&display=swap" rel="stylesheet">
+<style>
+  /* ---------- OKLCH tokens — one brand color, everything else derived ---------- */
+  :root {
+    color-scheme: dark;
+
+    /* primary surface (warm noir) + ink */
+    --bg:     oklch(0.16 0.008 70);          /* warm near-black, ≈ #0A0907 */
+    --fg:     oklch(0.94 0.018 80);          /* warm bone, ≈ #F4EFE6 */
+
+    /* accent — the *only* hex declared as source-of-truth; derive the rest */
+    --accent: oklch(0.95 0.22 117);          /* electric chartreuse, ≈ #D4FF00 */
+
+    /* derived accent variants via Relative Color Syntax + color-mix(in oklch) */
+    --accent-muted: color-mix(in oklch, var(--accent) 55%, var(--bg) 45%);
+    --accent-glow:  oklch(from var(--accent) l calc(c * 0.6) h / 0.55);
+    --accent-soft:  color-mix(in oklch, var(--accent) 22%, transparent);
+
+    /* type system & rules — all derived from fg/accent in oklch */
+    --muted: color-mix(in oklch, var(--fg) 42%, transparent);
+    --rule:  color-mix(in oklch, var(--fg) 12%, transparent);
+    --hairline: color-mix(in oklch, var(--fg) 28%, transparent);
+
+    --serif: 'Boska', ui-serif, Georgia, serif;
+    --sans:  'Cabinet Grotesk', system-ui, sans-serif;
+    --mono:  'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg); color: var(--fg);
+    font-family: var(--sans);
+    min-height: 100vh; overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  body { cursor: none; }
+  a, button { cursor: none; }
+
+  ::selection { background: var(--accent); color: var(--bg); }
+
+  /* ---------- atmosphere: film grain (one atmosphere, ~5% opacity) ----------
+     SVG feTurbulence overlay; static — animation reserved for the hero gesture */
+  body::before {
+    content: ''; position: fixed; inset: 0; z-index: 1;
+    pointer-events: none; opacity: 0.05;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.9'/></svg>");
+    mix-blend-mode: overlay;
+  }
+
+  /* ---------- layout shell ---------- */
+  .shell {
+    position: relative; z-index: 2;
+    min-height: 100vh;
+    padding: 28px 40px 36px;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 0;
+  }
+
+  /* ---------- top bar ---------- */
+  .top {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .brand {
+    font-family: var(--serif); font-style: italic; font-weight: 500;
+    font-size: 22px; letter-spacing: -0.01em;
+  }
+  .brand sup {
+    font-family: var(--sans); font-style: normal;
+    font-size: 10px; letter-spacing: 0.2em; opacity: 0.5;
+  }
+  .nav {
+    display: flex; gap: 2rem; justify-content: center;
+    font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
+  }
+  .clock {
+    justify-self: end;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.05em; color: var(--muted);
+    display: flex; gap: 1rem; align-items: center;
+  }
+  /* compositor-only pulse: animate opacity + scale on a pseudo, not box-shadow */
+  .clock .dot {
+    position: relative;
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent);
+    will-change: transform, opacity;
+    animation: dot-blink 1.6s ease-in-out infinite;
+  }
+  @keyframes dot-blink {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%      { opacity: 0.35; transform: scale(0.7); }
+  }
+
+  /* ---------- hero ---------- */
+  .hero {
+    align-self: center;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 5vw;
+    padding: 10vh 0 6vh;
+  }
+  .title {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(3.2rem, 9.5vw, 11rem);
+    line-height: 0.92;
+    letter-spacing: -0.04em;
+    text-wrap: balance;          /* hero headline never orphans */
+  }
+  .title em {
+    font-style: italic; font-weight: 500;
+    color: var(--accent);
+    /* tiny accent glow — the one accent material, applied to display type only */
+    text-shadow: 0 0 32px var(--accent-glow);
+  }
+  .title .small {
+    display: inline-block;
+    font-family: var(--sans);
+    font-style: normal;
+    font-size: 0.18em;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    vertical-align: top;
+    padding-top: 1.2em;
+    margin-right: 0.5em;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .meta-col {
+    align-self: end;
+    display: flex; flex-direction: column; gap: 2.4rem;
+    padding-bottom: 0.6rem;
+  }
+  .meta-col h4 {
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em;
+    color: var(--muted); font-weight: 500; margin-bottom: 0.7rem;
+    text-wrap: balance;
+  }
+  .meta-col p {
+    font-size: 14.5px; line-height: 1.45; max-width: 32ch; opacity: 0.85;
+    text-wrap: pretty;           /* prose: no single-word last lines */
+  }
+
+  /* ---------- selected projects list with anchor-positioned meta popovers ---------- */
+  .projects { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+  .projects li {
+    font-family: var(--serif); font-weight: 500;
+    font-size: 18px; letter-spacing: -0.01em;
+  }
+  .projects a {
+    color: inherit; text-decoration: none;
+    display: inline-flex; align-items: baseline; gap: 0.5rem;
+    transition: color 0.4s cubic-bezier(0.7, 0, 0.3, 1);
+    /* each link declares an anchor-name so its tooltip can attach */
+    anchor-name: var(--anchor);
+  }
+  .projects a .num {
+    font-family: var(--mono); font-size: 10px; color: var(--muted);
+    letter-spacing: 0.05em;
+  }
+  .projects a:hover { color: var(--accent); }
+
+  /* project meta popover — Anchor Positioning + Popover API (no Floating UI) */
+  .proj-meta {
+    /* reset default <dialog>/popover chrome */
+    position: fixed;
+    inset: unset; margin: 0; padding: 10px 14px;
+    border: 1px solid var(--hairline);
+    background: color-mix(in oklch, var(--bg) 88%, var(--fg));
+    color: var(--fg);
+
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    white-space: nowrap;
+    pointer-events: none;     /* purely informational */
+
+    /* attach to whichever anchor is currently active */
+    position-anchor: var(--anchor);
+    left: anchor(right);
+    top:  anchor(center);
+    translate: 16px -50%;
+
+    /* fallback to the left side when right would clip */
+    position-try-fallbacks: --proj-flip-left;
+
+    /* entry/exit animation via @starting-style — compositor-only props */
+    opacity: 0;
+    transition:
+      opacity 280ms cubic-bezier(0.7, 0, 0.3, 1),
+      translate 280ms cubic-bezier(0.7, 0, 0.3, 1),
+      overlay 280ms allow-discrete,
+      display 280ms allow-discrete;
+  }
+  .proj-meta::before {
+    /* tiny rule connecting the popover to its anchor edge */
+    content: '';
+    position: absolute; top: 50%; left: -14px;
+    width: 12px; height: 1px;
+    background: var(--accent);
+  }
+  .proj-meta:popover-open { opacity: 1; translate: 22px -50%; }
+  @starting-style {
+    .proj-meta:popover-open { opacity: 0; translate: 12px -50%; }
+  }
+  @position-try --proj-flip-left {
+    left: auto;
+    right: anchor(left);
+    translate: -22px -50%;
+  }
+  .proj-meta .y { color: var(--accent); margin-right: 0.6em; }
+
+  /* ---------- bottom: pills + scroll cue + availability ---------- */
+  .bottom {
+    display: grid; grid-template-columns: auto 1fr auto;
+    align-items: end; gap: 2rem;
+    padding-top: 32px;
+    border-top: 1px solid var(--rule);
+  }
+  .actions { display: flex; gap: 0.8rem; }
+  .btn {
+    position: relative;
+    display: inline-flex; align-items: center; gap: 0.7rem;
+    padding: 1rem 1.8rem;
+    background: transparent;
+    color: var(--fg);
+    border: 1px solid color-mix(in oklch, var(--fg) 28%, transparent);
+    border-radius: 999px;
+    font: 500 13px/1 var(--sans);
+    letter-spacing: 0.04em; text-transform: uppercase;
+    text-decoration: none;
+    overflow: hidden; isolation: isolate;
+    transition: color 0.5s cubic-bezier(0.7, 0, 0.3, 1),
+                border-color 0.5s cubic-bezier(0.7, 0, 0.3, 1);
+    will-change: transform;
+  }
+  .btn--primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .btn::before {
+    content: ''; position: absolute;
+    left: var(--mx, 50%); top: var(--my, 50%);
+    width: 0; height: 0; background: var(--fg); border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.7s cubic-bezier(0.7, 0, 0.3, 1),
+                height 0.7s cubic-bezier(0.7, 0, 0.3, 1);
+    z-index: -1;
+  }
+  .btn--primary::before { background: var(--bg); }
+  .btn:hover { color: var(--bg); border-color: var(--fg); }
+  .btn--primary:hover { color: var(--fg); border-color: var(--bg); }
+  .btn:hover::before { width: 520px; height: 520px; }
+  .btn-content { display: inline-flex; align-items: center; gap: 0.6rem; }
+  .btn-arrow {
+    width: 14px; height: 14px;
+    transition: transform 0.5s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  .btn:hover .btn-arrow { transform: translate(3px, -3px); }
+
+  /* availability indicator — anchor-driven hover tooltip + compositor pulse */
+  .availability {
+    justify-self: center;
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.1em; color: var(--muted);
+    anchor-name: --availability-anchor;
+  }
+  .availability-dot {
+    position: relative;
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--accent);
+    will-change: transform, opacity;
+  }
+  /* compositor-only ripple: animate transform + opacity on a pseudo,
+     NOT box-shadow (which re-rasterizes). */
+  .availability-dot::after {
+    content: ''; position: absolute; inset: 0;
+    border-radius: 50%;
+    background: var(--accent);
+    transform-origin: center;
+    will-change: transform, opacity;
+    animation: dot-ripple 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  @keyframes dot-ripple {
+    0%   { transform: scale(1);   opacity: 0.55; }
+    70%  { transform: scale(3.6); opacity: 0;    }
+    100% { transform: scale(3.6); opacity: 0;    }
+  }
+  /* availability tooltip — Anchor Positioning + Popover, no JS positioning */
+  .availability-pop {
+    position: fixed;
+    inset: unset; margin: 0; padding: 10px 14px;
+    background: var(--fg); color: var(--bg);
+    border: none;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    white-space: nowrap;
+    pointer-events: none;
+
+    position-anchor: --availability-anchor;
+    bottom: anchor(top);
+    left:   anchor(center);
+    translate: -50% -12px;
+    position-try-fallbacks: --avail-below;
+
+    opacity: 0;
+    transition:
+      opacity 240ms cubic-bezier(0.7, 0, 0.3, 1),
+      translate 240ms cubic-bezier(0.7, 0, 0.3, 1),
+      overlay 240ms allow-discrete,
+      display 240ms allow-discrete;
+  }
+  .availability-pop:popover-open { opacity: 1; translate: -50% -16px; }
+  @starting-style {
+    .availability-pop:popover-open { opacity: 0; translate: -50% -8px; }
+  }
+  @position-try --avail-below {
+    bottom: auto; top: anchor(bottom);
+    translate: -50% 16px;
+  }
+
+  .scroll-cue {
+    justify-self: end;
+    font-family: var(--mono); font-size: 10px;
+    color: var(--muted); letter-spacing: 0.15em;
+    writing-mode: vertical-rl; transform: rotate(180deg);
+    display: inline-flex; align-items: center; gap: 0.8rem;
+  }
+  .scroll-cue::after {
+    content: ''; width: 1px; height: 36px;
+    background: linear-gradient(to bottom, var(--muted), transparent);
+    animation: scrollLine 2s ease-in-out infinite;
+    will-change: transform;
+  }
+  @keyframes scrollLine {
+    0%, 100% { transform: scaleY(0.3); transform-origin: top; }
+    50%      { transform: scaleY(1); }
+  }
+
+  /* ---------- link with draw-on underline ---------- */
+  .link {
+    position: relative; text-decoration: none; color: inherit; padding-bottom: 3px;
+    display: inline-block;
+  }
+  .link::after {
+    content: ''; position: absolute; left: 0; bottom: 0; right: 0;
+    height: 1px; background: currentColor;
+    transform: scaleX(0); transform-origin: right;
+    transition: transform 0.55s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  .link:hover::after { transform: scaleX(1); transform-origin: left; }
+
+  /* ---------- custom cursor (3 states: default / view / cta) ----------
+     JS quickTo controls transform; CSS does NOT preset transform on cursor.
+     mix-blend-mode: difference makes the dot legible on any background. */
+  .cursor, .cursor-ring {
+    position: fixed; top: 0; left: 0;
+    pointer-events: none; z-index: 9999;
+    will-change: transform;
+    mix-blend-mode: difference;
+  }
+  .cursor { width: 7px; height: 7px; background: #fff; border-radius: 50%; transform: translate(-50%, -50%); }
+  .cursor-ring {
+    width: 36px; height: 36px;
+    border: 1px solid #fff; border-radius: 50%;
+    transform: translate(-50%, -50%);
+    display: grid; place-items: center;
+    font-family: var(--sans); font-size: 9px;
+    color: #fff; text-transform: uppercase; letter-spacing: 0.15em;
+    transition: width 0.4s cubic-bezier(0.7, 0, 0.3, 1),
+                height 0.4s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  .cursor-ring span { opacity: 0; transition: opacity 0.3s ease; }
+
+  /* ---------- hover image preview (kept JS-driven: needs magnetic lag) ---------- */
+  .preview {
+    position: fixed; top: 0; left: 0;
+    width: 240px; height: 320px;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.85) rotate(-3deg);
+    overflow: hidden;
+    background: color-mix(in oklch, var(--bg) 60%, var(--fg));
+    will-change: transform, opacity;
+  }
+  .preview img {
+    width: 100%; height: 100%; object-fit: cover;
+    filter: grayscale(0.15) contrast(1.05) saturate(0.92);
+  }
+
+  /* ---------- scroll-driven CSS reveals (compositor-thread, 0 JS for the work) ----
+     Used for items below the fold; the hero still uses GSAP intro for choreography.
+     Wrapped in @supports so Firefox (until 144) keeps the static state. */
+  @supports (animation-timeline: view()) {
+    .reveal-up {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+  }
+  @keyframes reveal-up {
+    from { opacity: 0; translate: 0 24px; filter: blur(6px); }
+    to   { opacity: 1; translate: 0 0;   filter: blur(0);    }
+  }
+
+  /* ---------- reduced motion — designed static state, not degraded ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    .cursor, .cursor-ring, .preview { display: none; }
+    body, a, button { cursor: auto; }
+    /* collapse magnetic / pulse / ripple / scroll cue to static designed state */
+    .clock .dot { animation: none; opacity: 0.85; }
+    .availability-dot::after { animation: none; opacity: 0; }
+    .scroll-cue::after { animation: none; transform: scaleY(0.5); transform-origin: top; }
+    .title em { text-shadow: none; }   /* keep accent color, drop the glow */
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+  @media (hover: none) {
+    .cursor, .cursor-ring, .preview { display: none; }
+    body, a, button { cursor: auto; }
+    .proj-meta, .availability-pop { display: none; }
+  }
+
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; gap: 3rem; padding: 4vh 0; }
+    .bottom { grid-template-columns: 1fr; gap: 1.5rem; }
+    .scroll-cue, .availability { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="shell">
+
+  <header class="top">
+    <div class="brand">Atelier <em>Nord</em><sup>· EST. 2019</sup></div>
+    <nav class="nav">
+      <a href="#" class="link">Index</a>
+      <a href="#" class="link">Studio</a>
+      <a href="#" class="link">Journal</a>
+      <a href="#" class="link">Contact</a>
+    </nav>
+    <div class="clock"><span class="dot"></span><span id="now">— : — : —</span><span>Berlin</span></div>
+  </header>
+
+  <section class="hero">
+    <h1 class="title">
+      <span class="small">— 01 / Manifesto</span><br>
+      Tactile<br>
+      <em>cursors</em>,<br>
+      magnetic<br>
+      <em>geometry</em>.
+    </h1>
+    <aside class="meta-col">
+      <div class="reveal-up">
+        <h4>— Selected</h4>
+        <ul class="projects">
+          <li>
+            <a href="#" data-img="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=600&q=80"
+               style="--anchor: --proj-1;"
+               popovertarget="meta-1" popovertargetaction="show">
+              <span class="num">01</span> Bottega Helix
+            </a>
+          </li>
+          <li>
+            <a href="#" data-img="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=600&q=80"
+               style="--anchor: --proj-2;"
+               popovertarget="meta-2" popovertargetaction="show">
+              <span class="num">02</span> Migra Foundation
+            </a>
+          </li>
+          <li>
+            <a href="#" data-img="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80"
+               style="--anchor: --proj-3;"
+               popovertarget="meta-3" popovertargetaction="show">
+              <span class="num">03</span> Quartz Records
+            </a>
+          </li>
+          <li>
+            <a href="#" data-img="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=600&q=80"
+               style="--anchor: --proj-4;"
+               popovertarget="meta-4" popovertargetaction="show">
+              <span class="num">04</span> Form &amp; Foundry
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="reveal-up">
+        <h4>— Disciplines</h4>
+        <p>Brand identity, motion systems, editorial sites, and the occasional shader. Eight people; one room; no department names.</p>
+      </div>
+    </aside>
+  </section>
+
+  <footer class="bottom">
+    <div class="actions">
+      <a href="#" class="btn btn--primary" data-magnetic data-cursor="cta">
+        <span class="btn-content">
+          Start a project
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </span>
+      </a>
+      <a href="#" class="btn" data-magnetic data-cursor="cta">
+        <span class="btn-content">View index</span>
+      </a>
+    </div>
+    <div class="availability"
+         popovertarget="avail-pop" popovertargetaction="show"
+         tabindex="0">
+      <span class="availability-dot"></span>
+      <span>Available — Q3 2026</span>
+    </div>
+    <div class="scroll-cue">Scroll</div>
+  </footer>
+
+</div>
+
+<!-- Anchor-positioned popovers (declarative, no JS for positioning) -->
+<div id="meta-1" popover="manual" class="proj-meta" style="--anchor: --proj-1;">
+  <span class="y">2024</span>Identity · Web · Editorial
+</div>
+<div id="meta-2" popover="manual" class="proj-meta" style="--anchor: --proj-2;">
+  <span class="y">2025</span>Brand · Motion · Print
+</div>
+<div id="meta-3" popover="manual" class="proj-meta" style="--anchor: --proj-3;">
+  <span class="y">2025</span>Cover Art · Type · Sleeve
+</div>
+<div id="meta-4" popover="manual" class="proj-meta" style="--anchor: --proj-4;">
+  <span class="y">2026</span>Type Foundry · Specimens
+</div>
+<div id="avail-pop" popover="manual" class="availability-pop">
+  Two slots — Aug → Oct
+</div>
+
+<div class="cursor"></div>
+<div class="cursor-ring"><span id="cursor-label"></span></div>
+<div class="preview"><img id="preview-img" alt=""></div>
+
+<script type="module">
+import { gsap } from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm';
+
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const noHover = window.matchMedia('(hover: none)').matches;
+
+/* ---- live clock (Berlin time) ---- */
+const nowEl = document.getElementById('now');
+function tickClock() {
+  nowEl.textContent = new Date().toLocaleString('en-GB', {
+    timeZone: 'Europe/Berlin',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+  });
+}
+setInterval(tickClock, 1000); tickClock();
+
+if (!reducedMotion && !noHover) {
+  /* ---- cursor: dot + ring + optional label (JS-driven for the magnetic lag) ---- */
+  const dot   = document.querySelector('.cursor');
+  const ring  = document.querySelector('.cursor-ring');
+  const label = document.getElementById('cursor-label');
+  const dotX  = gsap.quickTo(dot,  'x', { duration: 0.12, ease: 'power3' });
+  const dotY  = gsap.quickTo(dot,  'y', { duration: 0.12, ease: 'power3' });
+  const ringX = gsap.quickTo(ring, 'x', { duration: 0.45, ease: 'power3' });
+  const ringY = gsap.quickTo(ring, 'y', { duration: 0.45, ease: 'power3' });
+
+  window.addEventListener('pointermove', e => {
+    dotX(e.clientX); dotY(e.clientY);
+    ringX(e.clientX); ringY(e.clientY);
+  });
+
+  /* states: default | view | cta */
+  const states = {
+    default: { w: 36, h: 36, label: '' },
+    view:    { w: 96, h: 96, label: 'View' },
+    cta:     { w: 64, h: 64, label: '' },
+  };
+  function setCursor(state) {
+    const s = states[state] || states.default;
+    gsap.to(ring, { width: s.w, height: s.h, duration: 0.4, ease: 'power3.out' });
+    label.textContent = s.label;
+    gsap.to(label, { opacity: s.label ? 1 : 0, duration: 0.25 });
+  }
+  document.querySelectorAll('a, button').forEach(el => {
+    const state = el.dataset.cursor || 'view';
+    el.addEventListener('mouseenter', () => setCursor(state));
+    el.addEventListener('mouseleave', () => setCursor('default'));
+  });
+
+  /* ---- magnetic buttons ---- */
+  document.querySelectorAll('[data-magnetic]').forEach(btn => {
+    const strength = 0.45;
+    const inner = btn.querySelector('.btn-content') || btn;
+    const xTo  = gsap.quickTo(btn,   'x', { duration: 0.65, ease: 'elastic.out(1, 0.3)' });
+    const yTo  = gsap.quickTo(btn,   'y', { duration: 0.65, ease: 'elastic.out(1, 0.3)' });
+    const ixTo = gsap.quickTo(inner, 'x', { duration: 0.65, ease: 'elastic.out(1, 0.3)' });
+    const iyTo = gsap.quickTo(inner, 'y', { duration: 0.65, ease: 'elastic.out(1, 0.3)' });
+
+    btn.addEventListener('mousemove', e => {
+      const r = btn.getBoundingClientRect();
+      const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+      const dx = e.clientX - cx, dy = e.clientY - cy;
+      xTo(dx * strength); yTo(dy * strength);
+      ixTo(dx * strength * 0.5); iyTo(dy * strength * 0.5);
+      btn.style.setProperty('--mx', `${e.clientX - r.left}px`);
+      btn.style.setProperty('--my', `${e.clientY - r.top}px`);
+    });
+    btn.addEventListener('mouseleave', () => { xTo(0); yTo(0); ixTo(0); iyTo(0); });
+  });
+
+  /* ---- hover image preview on project links ----
+     KEPT JS-driven: the magnetic lag (quickTo duration 0.85) gives the preview
+     its "companion" feel that Anchor Positioning cannot reproduce — anchor()
+     locks to a fixed point on the source element, not to the cursor's velocity-
+     interpolated position. Per-link metadata uses Anchor + Popover (below). */
+  const preview    = document.querySelector('.preview');
+  const previewImg = document.getElementById('preview-img');
+  const pxTo = gsap.quickTo(preview, 'x', { duration: 0.85, ease: 'power3' });
+  const pyTo = gsap.quickTo(preview, 'y', { duration: 0.85, ease: 'power3' });
+  document.addEventListener('pointermove', e => { pxTo(e.clientX); pyTo(e.clientY); });
+
+  /* ---- project link hover: image preview + anchor-positioned meta popover ---- */
+  document.querySelectorAll('[data-img]').forEach(link => {
+    const popId = link.getAttribute('popovertarget');
+    const pop = popId && document.getElementById(popId);
+
+    link.addEventListener('mouseenter', () => {
+      previewImg.src = link.dataset.img;
+      setCursor('view');
+      gsap.to(preview, {
+        opacity: 1, scale: 1, rotate: 0,
+        duration: 0.55, ease: 'power3.out', overwrite: 'auto',
+      });
+      if (pop && !pop.matches(':popover-open')) {
+        try { pop.showPopover(); } catch (e) {}
+      }
+    });
+    link.addEventListener('mouseleave', () => {
+      setCursor('default');
+      gsap.to(preview, {
+        opacity: 0, scale: 0.85, rotate: -3,
+        duration: 0.4, ease: 'power3.out', overwrite: 'auto',
+      });
+      if (pop && pop.matches(':popover-open')) {
+        try { pop.hidePopover(); } catch (e) {}
+      }
+    });
+  });
+
+  /* ---- availability dot tooltip (anchor + popover, hover-driven) ---- */
+  const availEl = document.querySelector('.availability');
+  const availPop = document.getElementById('avail-pop');
+  if (availEl && availPop) {
+    const show = () => { try { availPop.showPopover(); } catch (e) {} };
+    const hide = () => { try { availPop.hidePopover(); } catch (e) {} };
+    availEl.addEventListener('mouseenter', show);
+    availEl.addEventListener('mouseleave', hide);
+    availEl.addEventListener('focus', show);
+    availEl.addEventListener('blur', hide);
+  }
+}
+
+/* ---- intro choreography ---- */
+if (!reducedMotion) {
+  const intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
+  intro
+    .from('.top > *',      { y: -20, opacity: 0, duration: 0.8, stagger: 0.1 })
+    .from('.title',        { y: 60,  opacity: 0, duration: 1.2 }, '-=0.4')
+    .from('.meta-col > *', { x: 30,  opacity: 0, duration: 0.9, stagger: 0.1 }, '-=0.8')
+    .from('.bottom > *',   { y: 30,  opacity: 0, duration: 0.8, stagger: 0.1 }, '-=0.5');
+}
+</script>
+</body>
+</html>

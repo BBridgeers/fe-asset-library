@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Atlas Cinema — Selected Works, MMXXVI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://api.fontshare.com/v2/css?f[]=boska@500,700,500i,700i&f[]=cabinet-grotesk@400,500,700&f[]=jetbrains-mono@400&display=swap" rel="stylesheet">
+<style>
+  /* OKLCH color system — one brand anchor, all else derived */
+  :root {
+    color-scheme: dark;
+
+    /* Primary anchors */
+    --midnight:      oklch(0.13 0.018 252);   /* #0B0E14 deep cinema blue-black */
+    --amber:         oklch(0.68 0.14  52);    /* #E8985C warm cinematic amber   */
+    --cream:         oklch(0.90 0.016 74);    /* #EDE5D6 warm parchment cream   */
+
+    /* Derived via relative color syntax — no manual picking */
+    --midnight-alt:  oklch(from var(--midnight) calc(l + 0.05) c h);
+    --amber-deep:    oklch(from var(--amber)    calc(l - 0.14) c h);
+    --amber-glow:    oklch(from var(--amber)    calc(l + 0.10) calc(c * 0.6) h);
+    --amber-hover:   oklch(from var(--amber)    calc(l + 0.06) c h);
+
+    /* Tints via color-mix in oklch — perceptually clean */
+    --glass-dark:    color-mix(in oklch, var(--midnight) 82%, var(--amber) 18%);
+    --rule:          color-mix(in oklch, var(--cream) 14%, transparent);
+    --muted:         color-mix(in oklch, var(--cream) 52%, transparent);
+    --tag-bg:        color-mix(in oklch, var(--amber) 10%, transparent);
+
+    /* Typography */
+    --serif: 'Boska', ui-serif, Georgia, serif;
+    --sans:  'Cabinet Grotesk', system-ui, sans-serif;
+    --mono:  'JetBrains Mono', ui-monospace, monospace;
+
+    /* Spotlight radial — volumetric god-ray alternative */
+    --spotlight: radial-gradient(
+      ellipse 70% 55% at 38% 42%,
+      oklch(from var(--amber) l c h / 0.09) 0%,
+      oklch(from var(--amber) l c h / 0.03) 42%,
+      transparent 70%
+    );
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: var(--midnight); color: var(--cream);
+    font-family: var(--sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ::selection in amber */
+  ::selection { background: var(--amber); color: var(--midnight); text-shadow: none; }
+
+  /* Focus rings — keyboard nav must be visible at premium tier */
+  :focus-visible {
+    outline: 1px solid var(--amber);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* ---- animated film grain overlay — Tier B, 6.5% ---- */
+  /* Primary material: dark cinema surface. Atmosphere: animated grain. */
+  body::before {
+    content: ''; position: fixed; inset: 0; z-index: 9; pointer-events: none;
+    opacity: 0.065;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    animation: grain 0.14s steps(8) infinite;
+  }
+  @keyframes grain {
+    0%   { transform: translate(0, 0); }
+    20%  { transform: translate(-2%, 1%); }
+    40%  { transform: translate(1%, -2%); }
+    60%  { transform: translate(-1%, 2%); }
+    80%  { transform: translate(2%, -1%); }
+    100% { transform: translate(0, 0); }
+  }
+
+  /* ---- top frame / masthead ---- */
+  .frame-top {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 8;
+    display: grid; grid-template-columns: auto 1fr auto;
+    align-items: center; gap: 2rem;
+    padding: 18px 32px;
+    font-family: var(--mono); font-size: 10.5px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--muted);
+    background: linear-gradient(to bottom, color-mix(in oklch, var(--midnight) 88%, transparent), transparent);
+    backdrop-filter: blur(1px);
+  }
+  .frame-top .logo {
+    font-family: var(--serif); font-style: italic; font-weight: 500;
+    text-transform: none; letter-spacing: 0; font-size: 17px;
+    color: var(--cream); white-space: nowrap;
+  }
+  /* Masthead strip — GPS, vol, zone */
+  .frame-top .masthead {
+    display: flex; gap: 1.4rem; justify-content: center;
+    font-size: 10px; letter-spacing: 0.18em; flex-wrap: wrap;
+  }
+  .frame-top .right {
+    display: flex; align-items: center; gap: 1rem; text-align: right;
+  }
+  /* LA live clock */
+  .clock { display: inline-flex; gap: 0.4rem; align-items: center; }
+  .clock-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--amber); flex-shrink: 0;
+    animation: pulse-dot 2.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  @keyframes pulse-dot {
+    0%   { box-shadow: 0 0 0 0 color-mix(in oklch, var(--amber) 65%, transparent); }
+    60%  { box-shadow: 0 0 0 8px transparent; }
+    100% { box-shadow: 0 0 0 0 transparent; }
+  }
+
+  /* ---- running head ---- */
+  .running-head {
+    position: fixed; top: 60px; left: 0; right: 0; z-index: 7;
+    display: flex; justify-content: center;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--amber); pointer-events: none;
+    transition: opacity 0.4s;
+    opacity: 0;
+  }
+  .running-head.visible { opacity: 1; }
+
+  /* ---- vertical side label — ATLAS · MMXXVI ---- */
+  .side-label {
+    position: fixed; right: 20px; top: 50%; z-index: 6;
+    transform: translateY(-50%);
+    writing-mode: vertical-rl;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted); pointer-events: none;
+    opacity: 0.7;
+  }
+
+  /* ---- intro section ---- */
+  .intro {
+    min-height: 100vh; padding: 18vh 6vw 12vh;
+    display: grid; grid-template-rows: 1fr auto;
+    border-bottom: 1px solid var(--rule);
+    position: relative; overflow: hidden;
+  }
+  /* Volumetric spotlight — CSS pseudo-element, behind type */
+  .intro::after {
+    content: ''; position: absolute; inset: 0;
+    background: var(--spotlight);
+    pointer-events: none; z-index: 0;
+  }
+  .intro > * { position: relative; z-index: 1; }
+
+  .intro .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    margin-bottom: 3vh;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .intro .eyebrow .num { color: var(--amber); font-weight: 500; }
+  .intro .eyebrow .sep { opacity: 0.45; font-size: 8px; }
+
+  .intro h1 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2.8rem, 8.5vw, 9.5rem);
+    line-height: 0.96; letter-spacing: -0.035em;
+    max-width: 14ch;
+    text-wrap: balance;
+    text-rendering: geometricPrecision;
+  }
+  .intro h1 em { font-style: italic; color: var(--amber); }
+
+  .intro .meta {
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem; padding-top: 6vh;
+    border-top: 1px solid var(--rule);
+  }
+  .intro .meta div h4 {
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 0.6rem; font-weight: 400;
+  }
+  .intro .meta div p { font-size: 14px; line-height: 1.55; max-width: 28ch; text-wrap: pretty; }
+
+  /* ---- horizontal section ---- */
+  /* INP-conscious: pin track stays on its own compositor layer */
+  .horizontal { height: 100vh; overflow: hidden; position: relative; contain: layout paint; }
+  .horizontal__track {
+    height: 100%; display: flex; flex-wrap: nowrap;
+    will-change: transform;
+    transform: translateZ(0);   /* force own layer, avoid main-thread relayout during scrub */
+  }
+  .panel {
+    flex: 0 0 90vw; height: 100%;
+    margin-right: 2vw;
+    position: relative; overflow: hidden; display: flex;
+    contain: layout paint;
+  }
+  .panel--first { flex: 0 0 calc(90vw + 6vw); padding-left: 6vw; }
+
+  /* photo panel base */
+  .panel__photo-bg {
+    position: absolute; inset: -5%;
+    width: 110%; height: 110%;
+    background-size: cover; background-position: center;
+    will-change: transform;
+    filter: contrast(1.05) saturate(0.85);
+  }
+  .panel__photo-bg::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(180deg,
+      color-mix(in oklch, var(--midnight) 25%, transparent) 0%,
+      color-mix(in oklch, var(--midnight) 85%, transparent) 100%
+    );
+  }
+
+  .panel__content {
+    position: relative; z-index: 2;
+    padding: 4vw; width: 100%; height: 100%;
+    display: grid; grid-template-rows: auto 1fr auto;
+  }
+
+  .panel__top {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  /* tag chips — rounded pill, amber-tint bg */
+  .tag {
+    display: inline-block;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    margin-right: 0.4rem;
+    background: var(--tag-bg);
+    font-size: 10px; letter-spacing: 0.12em;
+    transition: border-color 0.3s, background 0.3s;
+  }
+  .tag:hover { border-color: var(--amber); background: color-mix(in oklch, var(--amber) 18%, transparent); }
+
+  /* panel eyebrow — § I · OVERTURE */
+  .panel__eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--amber); margin-bottom: 0.6rem;
+  }
+
+  .panel__title {
+    align-self: end;
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2rem, 5vw, 5.5rem);
+    line-height: 0.98; letter-spacing: -0.03em;
+    max-width: 18ch;
+    text-wrap: balance;
+    text-rendering: geometricPrecision;
+  }
+  .panel__title .italic { font-style: italic; color: var(--amber); }
+  .panel__title .stack { display: block; }
+
+  .panel__bottom {
+    display: grid; grid-template-columns: 1fr auto;
+    align-items: end; gap: 2rem;
+  }
+  .panel__bottom .lede {
+    max-width: 42ch; font-size: 14.5px; line-height: 1.55;
+    color: var(--muted); text-wrap: pretty;
+  }
+  .panel__index {
+    font-family: var(--serif); font-style: italic;
+    font-size: clamp(3rem, 6vw, 6.5rem);
+    line-height: 0.9; color: var(--amber);
+    letter-spacing: -0.02em;
+  }
+
+  /* type-only panel */
+  .panel--type { background: var(--midnight-alt); align-items: center; }
+  .panel--type .panel__content { grid-template-rows: 1fr auto; padding: 6vw; }
+  .panel--type .huge {
+    align-self: center;
+    font-family: var(--serif); font-weight: 500; font-style: italic;
+    font-size: clamp(3.5rem, 11vw, 13rem);
+    line-height: 0.92; letter-spacing: -0.04em;
+    text-rendering: geometricPrecision;
+  }
+  .panel--type .huge .ampersand { color: var(--amber); font-weight: 700; font-style: normal; }
+  .panel--type .panel__bottom { padding-top: 3rem; border-top: 1px solid var(--rule); }
+
+  /* spec-sheet panel */
+  .panel--spec { background: var(--midnight-alt); }
+  .panel--spec .panel__content { grid-template-rows: auto 1fr; }
+  .panel--spec .spec-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4vw; align-self: center;
+  }
+  .panel--spec .spec-grid h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2rem, 5vw, 5rem);
+    line-height: 0.98; letter-spacing: -0.025em;
+    margin-bottom: 1.5rem;
+    text-wrap: balance; text-rendering: geometricPrecision;
+  }
+  .panel--spec .spec-grid h2 em { font-style: italic; color: var(--amber); }
+  .panel--spec .spec-grid p { font-size: 14.5px; line-height: 1.6; color: var(--muted); max-width: 42ch; text-wrap: pretty; }
+  .panel--spec dl {
+    display: grid; grid-template-columns: auto 1fr;
+    gap: 0.7rem 1.5rem; font-family: var(--sans); font-size: 13px;
+    align-self: center;
+  }
+  .panel--spec dt { color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; font-size: 10.5px; padding-top: 0.25rem; }
+  .panel--spec dd { color: var(--cream); }
+
+  /* panel counter / progress */
+  .progress {
+    position: absolute; bottom: 24px; left: 4vw; right: 4vw;
+    height: 1px; background: var(--rule);
+  }
+  .progress__bar {
+    height: 100%; background: var(--amber);
+    transform: scaleX(0); transform-origin: left; will-change: transform;
+  }
+  .progress__counter {
+    position: absolute; right: 0; top: -2rem;
+    font-family: var(--mono); font-size: 11px;
+    color: var(--muted); letter-spacing: 0.1em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---- closing section ---- */
+  .closing {
+    min-height: 100vh; padding: 18vh 6vw 10vh;
+    display: grid; grid-template-rows: 1fr auto; gap: 6vh;
+    border-top: 1px solid var(--rule);
+    position: relative; overflow: hidden;
+  }
+  .closing::after {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(
+      ellipse 60% 50% at 20% 30%,
+      color-mix(in oklch, var(--amber) 6%, transparent) 0%,
+      transparent 65%
+    );
+    pointer-events: none;
+  }
+  .closing > * { position: relative; z-index: 1; }
+
+  .closing .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    margin-bottom: 3vh;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .closing .eyebrow .num { color: var(--amber); }
+  .closing .eyebrow .sep { opacity: 0.45; font-size: 8px; }
+
+  .closing h2 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(2.2rem, 6vw, 6.5rem);
+    line-height: 1.0; letter-spacing: -0.025em;
+    max-width: 18ch;
+    text-wrap: balance; text-rendering: geometricPrecision;
+  }
+  .closing h2 em { font-style: italic; color: var(--amber); }
+
+  .closing .actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+  /* Closing imprint — masthead-mirroring footer line */
+  .closing-imprint {
+    margin-top: 4vh;
+    display: flex; gap: 1.2rem; flex-wrap: wrap;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Magnetic CTA — data-magnetic hook, JS handles the pull */
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.7rem;
+    padding: 1rem 1.8rem;
+    border: 1px solid var(--rule); border-radius: 999px;
+    color: var(--cream); text-decoration: none;
+    font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase;
+    font-weight: 500; position: relative; overflow: hidden;
+    transition: background 0.45s cubic-bezier(0.7, 0, 0.3, 1),
+                color       0.45s cubic-bezier(0.7, 0, 0.3, 1),
+                border-color 0.45s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  .btn--primary { background: var(--amber); color: var(--midnight); border-color: var(--amber); }
+  .btn:not(.btn--primary):hover { background: var(--cream); color: var(--midnight); border-color: var(--cream); }
+  .btn--primary:hover { background: var(--amber-hover); border-color: var(--amber-hover); }
+
+  /* Footnote markers — editorial cross-references */
+  sup.fn {
+    font-family: var(--mono); font-size: 0.55em;
+    letter-spacing: 0.05em;
+    color: var(--amber);
+    margin-left: 0.15em;
+    cursor: help;
+    font-variant-numeric: tabular-nums;
+  }
+  sup.fn a { color: inherit; text-decoration: none; }
+
+  /* Native Popover + Anchor Positioning footnote preview (Chrome 125+ / Safari 18.4+) */
+  .fn-pop {
+    position: fixed; /* lifted to top-layer by [popover] */
+    inset: auto;
+    max-width: 32ch;
+    padding: 14px 16px;
+    background: var(--midnight-alt);
+    border: 1px solid var(--rule);
+    color: var(--cream);
+    font-family: var(--mono); font-size: 11px; line-height: 1.55;
+    letter-spacing: 0.04em;
+    box-shadow: 0 18px 40px -20px color-mix(in oklch, black 80%, transparent);
+    opacity: 0; translate: 0 -6px;
+    transition: opacity 0.25s, translate 0.25s, overlay 0.25s allow-discrete, display 0.25s allow-discrete;
+  }
+  .fn-pop:popover-open { opacity: 1; translate: 0 0; }
+  @starting-style { .fn-pop:popover-open { opacity: 0; translate: 0 -6px; } }
+  @supports (position-anchor: --x) {
+    .fn-pop { position: absolute; }
+    .fn-pop[anchor] {
+      position-anchor: var(--anchor);
+      top: anchor(bottom); left: anchor(center);
+      translate: -50% 8px;
+    }
+  }
+
+  /* Ornamental diamond rule between sections */
+  .rule-diamond {
+    display: flex; align-items: center; gap: 18px;
+    color: var(--rule); margin: 4vh 0;
+    font-family: var(--serif);
+  }
+  .rule-diamond::before, .rule-diamond::after {
+    content: ''; flex: 1; height: 1px; background: currentColor;
+  }
+  .rule-diamond span { color: var(--amber); font-size: 12px; opacity: 0.8; }
+
+  /* Underline draw-on for text links */
+  a.link {
+    position: relative; text-decoration: none; color: inherit;
+  }
+  a.link::after {
+    content: ''; position: absolute;
+    left: 0; right: 0; bottom: -2px; height: 1px;
+    background: currentColor;
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    transition: transform 0.4s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+  a.link:hover::after { transform: scaleX(1); }
+  a.link:not(:hover)::after { transform-origin: 100% 50%; }
+
+  /* ---- CSS scroll-driven reveals (non-pinned sections) ---- */
+  /* Replaces IntersectionObserver for .closing elements */
+  @supports (animation-timeline: view()) {
+    @keyframes reveal-up {
+      from { opacity: 0; translate: 0 32px; filter: blur(4px); }
+      to   { opacity: 1; translate: 0 0;    filter: blur(0); }
+    }
+    @keyframes reveal-fade {
+      from { opacity: 0; translate: 0 18px; }
+      to   { opacity: 1; translate: 0 0; }
+    }
+    .closing .eyebrow {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+    .closing h2 {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 70%;
+    }
+    .closing .actions {
+      animation: reveal-fade linear both;
+      animation-timeline: view();
+      animation-range: entry 20% entry 80%;
+    }
+    .closing .rule-diamond {
+      animation: reveal-fade linear both;
+      animation-timeline: view();
+      animation-range: entry 15% entry 75%;
+    }
+    .closing-imprint {
+      animation: reveal-fade linear both;
+      animation-timeline: view();
+      animation-range: entry 30% entry 95%;
+    }
+  }
+
+  /* Reduced-motion: replace pinned horizontal with vertical stack */
+  @media (prefers-reduced-motion: reduce) {
+    body::before { animation: none; }         /* stop grain flicker    */
+    .clock-dot   { animation: none; }         /* stop pulse            */
+    .pulse-dot   { animation: none; }
+
+    /* Disable the pin — show panels vertically */
+    .horizontal { height: auto; overflow: visible; }
+    .horizontal__track {
+      flex-wrap: wrap; flex-direction: column;
+    }
+    .panel {
+      flex: 0 0 auto; width: 100%; height: 80vh;
+      margin-right: 0; margin-bottom: 2px;
+    }
+    .panel--first { flex: 0 0 auto; padding-left: 6vw; }
+    .progress { display: none; }
+
+    /* Re-enable scroll-driven CSS reveals on panels in reduced motion mode */
+    @supports (animation-timeline: view()) {
+      .panel {
+        animation: reveal-fade linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 50%;
+      }
+    }
+  }
+
+  /* Responsive */
+  @media (max-width: 760px) {
+    .intro .meta { grid-template-columns: 1fr 1fr; }
+    .panel { flex: 0 0 92vw; }
+    .panel--type .huge { font-size: clamp(2.5rem, 14vw, 5rem); }
+    .panel--spec .spec-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .side-label { display: none; }
+    .frame-top .masthead { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── TOP FRAME / MASTHEAD ─────────────────────────────── -->
+<header class="frame-top">
+  <div class="logo">Atlas <em>Cinema</em></div>
+  <div class="masthead">
+    <span>Atlas Cinema · MMXXVI · Vol. 04</span>
+    <span>·</span>
+    <span>Los Angeles 34.05° N</span>
+    <span>·</span>
+    <span>118.24° W</span>
+  </div>
+  <div class="right">
+    <span class="clock">
+      <span class="clock-dot"></span>
+      <span id="clock-time">00:00:00</span>
+      <span style="opacity:0.5"> LA</span>
+    </span>
+  </div>
+</header>
+
+<!-- ── RUNNING HEAD ─────────────────────────────────────── -->
+<div class="running-head" id="running-head">&nbsp;</div>
+
+<!-- ── VERTICAL SIDE LABEL ──────────────────────────────── -->
+<aside class="side-label" aria-hidden="true">ATLAS · MMXXVI · LOS ANGELES</aside>
+
+<!-- ── INTRO SECTION ────────────────────────────────────── -->
+<section class="intro" data-panel-name="§ I · OVERTURE">
+  <div>
+    <div class="eyebrow">
+      <span class="num">§ I</span>
+      <span class="sep">◆</span>
+      <span>OVERTURE</span>
+    </div>
+    <h1>The page,<br>the camera,<br>the <em>cut</em>.</h1>
+  </div>
+  <div class="meta">
+    <div><h4>— Vol.</h4><p>Four</p></div>
+    <div><h4>— Year</h4><p>2026</p></div>
+    <div><h4>— Discipline</h4><p>Brand, film, web</p></div>
+    <div><h4>— Format</h4><p>Pinned horizontal sequence</p></div>
+  </div>
+</section>
+
+<!-- ── PINNED HORIZONTAL SEQUENCE ───────────────────────── -->
+<!-- GSAP ScrollTrigger pin+horizontal — the hero gesture, untouched by reduced-motion logic is handled in CSS -->
+<div class="horizontal" id="horizontal-stage">
+  <div class="horizontal__track" id="horizontal-track">
+
+    <!-- § II · ACT ONE — photo panel -->
+    <article class="panel panel--first" data-panel-index="0" data-panel-name="§ II · ACT ONE">
+      <div class="panel__photo-bg" data-img="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1600&q=80"></div>
+      <div class="panel__content">
+        <header class="panel__top">
+          <div>
+            <div class="panel__eyebrow">§ II <span style="opacity:0.45;font-size:8px">◆</span> ACT ONE</div>
+            <span class="tag">Identity</span><span class="tag">Editorial</span>
+          </div>
+          <div>FIELD-001 · 2025</div>
+        </header>
+        <h2 class="panel__title"><span class="stack">Aurora</span><span class="stack italic">Capital</span></h2>
+        <footer class="panel__bottom">
+          <p class="lede">A wealth manager rebuilt around photography of the places it funds.<sup class="fn"><a id="fn1-ref" popovertarget="fn1-pop" style="anchor-name:--fn1">¹</a></sup> We replaced the spreadsheet aesthetic with a sense of horizon.</p>
+          <div class="fn-pop" popover id="fn1-pop" anchor="fn1-ref" style="--anchor:--fn1">¹ &nbsp;Photography commissioned in Patagonia, Q3 2025. AD: M. Voss.</div>
+          <div class="panel__index">01<span style="font-family:var(--mono);font-size:0.2em;letter-spacing:0.2em;vertical-align:super;color:var(--muted);"> / 05</span></div>
+        </footer>
+      </div>
+    </article>
+
+    <!-- § III · ACT TWO — type-only panel -->
+    <article class="panel panel--type" data-panel-index="1" data-panel-name="§ III · ACT TWO">
+      <div class="panel__content">
+        <header class="panel__top">
+          <div>
+            <div class="panel__eyebrow">§ III <span style="opacity:0.45;font-size:8px">◆</span> ACT TWO</div>
+            <span class="tag">Studio</span>
+          </div>
+          <div>WORDMARK · 2025</div>
+        </header>
+        <div class="huge">Form &<br><span class="ampersand">—</span><br><em>Foundry</em>.</div>
+        <footer class="panel__bottom">
+          <p class="lede">A type foundry's wordmark, lived-in over six months of stress-testing in editorial layouts before final delivery.</p>
+          <div class="panel__index">02<span style="font-family:var(--mono);font-size:0.2em;letter-spacing:0.2em;vertical-align:super;color:var(--muted);"> / 05</span></div>
+        </footer>
+      </div>
+    </article>
+
+    <!-- § III · ACT THREE — photo panel -->
+    <article class="panel" data-panel-index="2" data-panel-name="§ III · ACT THREE">
+      <div class="panel__photo-bg" data-img="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=1600&q=80"></div>
+      <div class="panel__content">
+        <header class="panel__top">
+          <div>
+            <div class="panel__eyebrow">§ III <span style="opacity:0.45;font-size:8px">◆</span> ACT THREE</div>
+            <span class="tag">Web</span><span class="tag">3D</span>
+          </div>
+          <div>HELIX · 2024</div>
+        </header>
+        <h2 class="panel__title"><span class="stack">Helix</span><span class="stack italic">Studio</span></h2>
+        <footer class="panel__bottom">
+          <p class="lede">A scroll-driven product page for a furniture studio in Copenhagen. WebGL hero, photography-led case studies, restrained motion.</p>
+          <div class="panel__index">03<span style="font-family:var(--mono);font-size:0.2em;letter-spacing:0.2em;vertical-align:super;color:var(--muted);"> / 05</span></div>
+        </footer>
+      </div>
+    </article>
+
+    <!-- § IV · DENOUEMENT — spec-sheet panel -->
+    <article class="panel panel--spec" data-panel-index="3" data-panel-name="§ IV · DENOUEMENT">
+      <div class="panel__content">
+        <header class="panel__top">
+          <div>
+            <div class="panel__eyebrow">§ IV <span style="opacity:0.45;font-size:8px">◆</span> DENOUEMENT</div>
+            <span class="tag">Editorial</span>
+          </div>
+          <div>QUARTERLY · 2024</div>
+        </header>
+        <div class="spec-grid">
+          <div>
+            <h2>The <em>Quarterly</em> — a print and screen object.</h2>
+            <p>Sixteen issues to date. Designed in InDesign, set in Söhne and Boska, printed in Riso<sup class="fn"><a id="fn2-ref" popovertarget="fn2-pop" style="anchor-name:--fn2">²</a></sup> by a press in Lisbon. We art-direct each issue; the writing is invited.</p>
+            <div class="fn-pop" popover id="fn2-pop" anchor="fn2-ref" style="--anchor:--fn2">² &nbsp;Three passes: fluorescent pink, federal blue, soft black. Set with Munken Pure 120g/m².</div>
+          </div>
+          <dl>
+            <dt>Format</dt><dd>240 × 330 mm</dd>
+            <dt>Pages</dt><dd>96 (saddle-stitched)</dd>
+            <dt>Paper</dt><dd>Munken Pure 120 g/m²</dd>
+            <dt>Type</dt><dd>Söhne, Boska, JetBrains Mono</dd>
+            <dt>Print</dt><dd>Riso, three passes</dd>
+            <dt>Ed.</dt><dd>1,200 copies / issue</dd>
+            <dt>Years</dt><dd>2022 — ongoing</dd>
+          </dl>
+        </div>
+      </div>
+    </article>
+
+    <!-- § V · FINALE — photo panel -->
+    <article class="panel" data-panel-index="4" data-panel-name="§ V · FINALE">
+      <div class="panel__photo-bg" data-img="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1600&q=80"></div>
+      <div class="panel__content">
+        <header class="panel__top">
+          <div>
+            <div class="panel__eyebrow">§ V <span style="opacity:0.45;font-size:8px">◆</span> FINALE</div>
+            <span class="tag">Brand</span><span class="tag">Film</span>
+          </div>
+          <div>QUARTZ · 2023</div>
+        </header>
+        <h2 class="panel__title"><span class="stack">Quartz</span><span class="stack italic">Records</span></h2>
+        <footer class="panel__bottom">
+          <p class="lede">A record label's identity, designed to survive five years of poster runs and one-color reprints without softening.</p>
+          <div class="panel__index">05<span style="font-family:var(--mono);font-size:0.2em;letter-spacing:0.2em;vertical-align:super;color:var(--muted);"> / 05</span></div>
+        </footer>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="progress">
+    <div class="progress__counter"><span id="panel-counter">01</span> / 05</div>
+    <div class="progress__bar" id="progress-bar"></div>
+  </div>
+</div>
+
+<!-- ── CLOSING SECTION ───────────────────────────────────── -->
+<section class="closing" data-panel-name="§ VI · EPILOGUE">
+  <div>
+    <div class="eyebrow">
+      <span class="num">§ VI</span>
+      <span class="sep">◆</span>
+      <span>EPILOGUE</span>
+    </div>
+    <h2>The thing we sell<br>is <em>attention</em> —<br>ours, on yours.</h2>
+  </div>
+  <div class="rule-diamond" aria-hidden="true"><span>◆ ◇ ◆</span></div>
+  <div class="actions">
+    <a href="#" class="btn btn--primary" data-magnetic>Begin a project</a>
+    <a href="#" class="btn" data-magnetic>Read the journal</a>
+  </div>
+  <div class="closing-imprint" aria-hidden="true">
+    <span>Atlas Cinema</span>
+    <span>·</span>
+    <span>MMXXVI</span>
+    <span>·</span>
+    <span>34.05° N / 118.24° W</span>
+    <span>·</span>
+    <span>Last revised <span id="rev-date">14 May 2026</span></span>
+  </div>
+</section>
+
+<script type="module">
+import { gsap } from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/+esm';
+import ScrollTrigger from 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js/+esm';
+import Lenis from 'https://cdn.jsdelivr.net/npm/lenis@1.1.13/+esm';
+
+gsap.registerPlugin(ScrollTrigger);
+
+/* ── Reduced-motion check — skip GSAP pin if prefers-reduced-motion ── */
+const noMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ── Lenis smooth scroll ── */
+const lenis = new Lenis({ duration: 1.2 });
+lenis.on('scroll', ScrollTrigger.update);
+gsap.ticker.add(t => lenis.raf(t * 1000));
+gsap.ticker.lagSmoothing(0);
+
+/* ── Load photo backgrounds ── */
+document.querySelectorAll('[data-img]').forEach(el => {
+  el.style.backgroundImage = `url(${el.dataset.img})`;
+});
+
+/* ── LA live clock ── */
+const clockEl  = document.getElementById('clock-time');
+const fmtClock = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'America/Los_Angeles',
+  hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+});
+function tick() { clockEl.textContent = fmtClock.format(new Date()); }
+tick(); setInterval(tick, 1000);
+
+/* ── Running head — Intersection Observer (required: pinned context) ── */
+const runHead = document.getElementById('running-head');
+const runSections = document.querySelectorAll('[data-panel-name]');
+const runObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      runHead.textContent = e.target.dataset.panelName;
+      runHead.classList.add('visible');
+    }
+  });
+}, { rootMargin: '-20% 0px -60% 0px', threshold: 0 });
+runSections.forEach(s => runObs.observe(s));
+
+/* ── Scroll-velocity skew on main content ── */
+const skewTo = gsap.quickTo('main', 'skewY', { duration: 0.5, ease: 'power3.out' });
+lenis.on('scroll', ({ velocity }) => {
+  if (noMotion) return;
+  const v = Math.max(-2.5, Math.min(2.5, velocity * 0.025));
+  skewTo(v);
+});
+
+/* ── Magnetic CTA buttons ── */
+document.querySelectorAll('[data-magnetic]').forEach(el => {
+  const xTo = gsap.quickTo(el, 'x', { duration: 0.55, ease: 'elastic.out(1, 0.3)' });
+  const yTo = gsap.quickTo(el, 'y', { duration: 0.55, ease: 'elastic.out(1, 0.3)' });
+  el.addEventListener('mousemove', e => {
+    const r = el.getBoundingClientRect();
+    xTo((e.clientX - (r.left + r.width  / 2)) * 0.28);
+    yTo((e.clientY - (r.top  + r.height / 2)) * 0.28);
+  });
+  el.addEventListener('mouseleave', () => { xTo(0); yTo(0); });
+});
+
+/* HERO GESTURE: GSAP pin + horizontal scroll (untouched) */
+if (!noMotion) {
+  const track   = document.getElementById('horizontal-track');
+  const stage   = document.getElementById('horizontal-stage');
+  const bar     = document.getElementById('progress-bar');
+  const counter = document.getElementById('panel-counter');
+  const panels  = gsap.utils.toArray('.panel');
+
+  const dist = () => track.scrollWidth - window.innerWidth;
+
+  const tl = gsap.timeline({
+    scrollTrigger: {
+      trigger: stage,
+      pin: true, scrub: 1,
+      anticipatePin: 1,
+      end: () => `+=${dist()}`,
+      invalidateOnRefresh: true,
+      /*
+        Panel counter stays JS-driven, NOT migrated to CSS counter-increment +
+        animation-timeline: scroll(). Reason: we need discrete integer steps
+        (01 → 02 → 03 …) snapped to panel boundaries, not a continuous tween.
+        CSS animation-timeline interpolates a single property linearly; you can
+        approximate with steps() easing on an integer custom property, but the
+        running-head sync below also needs the same snapped index, and doing
+        both from one onUpdate is cheaper than two parallel scroll-tied
+        animations. Keep as JS.
+      */
+      onUpdate: self => {
+        const i = Math.min(panels.length, Math.floor(self.progress * panels.length) + 1);
+        counter.textContent = String(i).padStart(2, '0');
+        /* sync running head to active panel during pin */
+        const pi = Math.min(panels.length - 1, Math.floor(self.progress * panels.length));
+        const name = panels[pi].dataset.panelName;
+        if (name) { runHead.textContent = name; runHead.classList.add('visible'); }
+      },
+    },
+  });
+  tl.to(track, { x: () => -dist(), ease: 'none' })
+    .to(bar,   { scaleX: 1,        ease: 'none' }, 0);
+
+  /* Per-panel photo parallax */
+  gsap.utils.toArray('.panel__photo-bg').forEach(img => {
+    gsap.to(img, {
+      xPercent: -8, ease: 'none',
+      scrollTrigger: {
+        trigger: stage, scrub: 1,
+        start: 'top top', end: () => `+=${dist()}`,
+      },
+    });
+  });
+
+  /* Panels fade-scale in as section enters viewport */
+  gsap.from('.panel', {
+    opacity: 0, scale: 0.97,
+    duration: 1.0, ease: 'power3.out', stagger: 0.08,
+    scrollTrigger: { trigger: '#horizontal-stage', start: 'top 70%' },
+  });
+}
+
+/* ── Intro choreography (always runs — safe even for reduced motion at lower intensity) ── */
+const introTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+introTl
+  .from('.frame-top > *',    { y: -14, opacity: 0, duration: 0.7, stagger: 0.07 })
+  .from('.intro .eyebrow',   { y: 20,  opacity: 0, duration: 0.8 }, '-=0.3')
+  .from('.intro h1',         { y: 48,  opacity: 0, duration: 1.1 }, '-=0.5')
+  .from('.intro .meta div',  { y: 28,  opacity: 0, duration: 0.7, stagger: 0.09 }, '-=0.5');
+
+/* ── Closing section: CSS scroll-driven handles reveals via @supports.
+      GSAP fallback for Firefox (no animation-timeline support yet) ── */
+if (!CSS.supports('animation-timeline', 'view()')) {
+  gsap.from('.closing .eyebrow', {
+    y: 40, opacity: 0, duration: 0.9, ease: 'power3.out',
+    scrollTrigger: { trigger: '.closing', start: 'top 75%' },
+  });
+  gsap.from('.closing h2', {
+    y: 55, opacity: 0, duration: 1.1, ease: 'power3.out',
+    scrollTrigger: { trigger: '.closing', start: 'top 70%' },
+  });
+  gsap.from('.closing .btn', {
+    y: 20, opacity: 0, duration: 0.7, ease: 'power3.out', stagger: 0.1,
+    scrollTrigger: { trigger: '.closing', start: 'top 62%' },
+  });
+  gsap.from('.closing .rule-diamond, .closing-imprint', {
+    opacity: 0, duration: 0.9, ease: 'power3.out', stagger: 0.15,
+    scrollTrigger: { trigger: '.closing', start: 'top 55%' },
+  });
+}
+
+window.addEventListener('resize', () => ScrollTrigger.refresh());
+</script>
+</body>
+</html>
