@@ -1,78 +1,115 @@
 ---
 name: clone-website
-description: Reverse-engineer and clone any website as a pixel-perfect replica in Next.js 16 + shadcn/ui + Tailwind v4. Multi-phase pipeline: reconnaissance, foundation, component specs, parallel build, assembly + QA.
+description: Reverse-engineer and clone any website as a pixel-perfect replica in Next.js 16 + shadcn/ui + Tailwind v4. Runs designlang extraction FIRST (feeding the asset library), then browser recon, component specs, parallel build, assembly + QA. Dual output: a cloned site AND a full design system entry in the asset library.
 ---
 
 # clone-website
 
 ## What This Does
 
-Takes one or more target URLs and produces a pixel-perfect Next.js 16 codebase that reproduces the target site's design, layout, content, and interactions.
+Takes one or more target URLs and produces TWO outputs:
+1. A pixel-perfect Next.js 16 codebase (the clone)
+2. A full design system extraction deposited into the DFW Asset Library (for future builds)
 
 ## Pipeline
 
-### Phase 1 — Reconnaissance
+### Phase 1 — Designlang Extraction (Asset Library Deposit)
 
-For each target URL:
+Run designlang CLI on the target URL FIRST. Extracts the complete design language and deposits artifacts into the asset library for both THIS build and future builds.
 
-1. **Screenshot capture** — desktop (1440×900), tablet (768×1024), mobile (390×844)
-   - Every distinct page type (home, about, services, contact, blog, etc.)
-   - Key interaction states (hover, active, open menus, modals)
-   - Dark/light mode variants if applicable
-   - Save to `docs/design-references/`
+**Step 1a: Raw full-page screenshots**
+```bash
+designlang --screenshots --responsive-shots --dark \
+  --width 1440 --height 900 \
+  -o /root/workspace/dfw-web-design-now/staging/asset-library/{donor-id}/phase1 \
+  <target-url>
+```
 
-2. **Design token extraction** — use browser DevTools `getComputedStyle()`:
-   - Colors: background, text (primary/secondary/muted), accent, border, hover, error
-   - Typography: font families, sizes (h1-h6, body, caption), weights, line-heights, letter-spacing
-   - Spacing: padding/margin patterns (identify the scale — 4px? 8px? 12px?)
-   - Border radius: buttons, cards, avatars, inputs
-   - Shadows/elevation: card shadows, dropdown shadows, modal overlay
-   - Breakpoints: when does layout shift?
-   - Write to `docs/research/DESIGN_TOKENS.md`
+**Step 1b: Full design system extraction**
+```bash
+designlang --full --deep-interact --dark --responsive-shots \
+  --framework shadcn --pages 5 --emit-agent-rules \
+  --width 1440 --height 900 \
+  -o /root/workspace/dfw-web-design-now/staging/asset-library/{donor-id}/phase2 \
+  <target-url>
+```
 
-3. **Component inventory** — for each distinct UI component:
-   - Name, structure (HTML elements/children), variants, states
-   - Responsive behavior at each breakpoint
-   - Interactions (click, hover, focus, keyboard)
-   - Animations (transitions, entrance/exit, micro-interactions)
+**What this produces (30+ files in asset library):**
+- `design-tokens.json` — colors, typography, spacing, radius, shadows
+- `DESIGN.md` — agent-native design system doc (8 sections, YAML frontmatter)
+- `AGENT.md` — AI agent build instructions
+- `tailwind.config.js` — drop-in Tailwind config
+- `tailwind-v4.css` — Tailwind v4 CSS theme
+- `shadcn-theme.css` — shadcn/ui theme mapping
+- `motion.gsap.js` — GSAP animation config
+- `motion.framer.js` — Framer Motion config (reference only)
+- `motion.waapi.js` — Web Animations API config
+- `variables.css` — CSS custom properties
+- `gradients.css` + `gradients.json` — gradient definitions
+- `voice.json` — brand voice and tone
+- `visual-dna.json` — visual identity fingerprint
+- `library.json` — auto-detected component inventory
+- `responsive.json` — breakpoint system
+- `anatomy.tsx` — component anatomy reference
+- `tokens.d.ts` — TypeScript token definitions
+- `prompts/` — AI prompts for v0, Cursor, Lovable, Claude
+- `screenshots/` — component shots + responsive at 4 breakpoints × light/dark
+
+**Step 1c: Copy artifacts into the clone project**
+```bash
+cp .../phase2/design-tokens.json  clone-project/docs/research/DESIGN_TOKENS.json
+cp .../phase2/DESIGN.md          clone-project/docs/research/DESIGN_SYSTEM.md
+cp .../phase2/motion.gsap.js     clone-project/docs/research/MOTION_REFERENCE.js
+cp .../phase2/voice.json         clone-project/docs/research/VOICE.json
+cp .../phase2/visual-dna.json    clone-project/docs/research/VISUAL_DNA.json
+cp .../phase2/library.json       clone-project/docs/research/COMPONENT_INVENTORY.json
+cp -r .../phase2/screenshots/    clone-project/docs/design-references/
+cp -r .../phase1/                clone-project/docs/design-references/full-page/
+```
+
+### Phase 2 — Browser Recon (Interaction Capture)
+
+Use browser-harness for what designlang can't capture:
+
+1. **Interaction screenshots** — hover states, open menus, modals, form fills, custom cursor
+   - Save to `docs/design-references/interactions/`
+
+2. **Manual component inventory** — cross-reference with designlang `library.json`
+   - Add components designlang missed
+   - Document interaction behaviors not captured by `--deep-interact`
    - Write to `docs/research/COMPONENT_INVENTORY.md`
 
-4. **Layout architecture**:
-   - Grid system (CSS Grid? Flexbox? Fixed?)
-   - Column layout per breakpoint
-   - Max-width, sticky elements, z-index layers
-   - Scroll behavior (infinite, pagination, virtual)
+3. **Layout architecture** — use designlang `responsive.json` as base, verify manually
+   - Grid system, columns, max-width, sticky, z-index, scroll behavior
    - Write to `docs/research/LAYOUT_ARCHITECTURE.md`
 
-5. **Tech stack analysis**:
-   - Framework detection (React? Vue? Next.js? Check `__NEXT_DATA__`)
-   - CSS approach (Tailwind? CSS Modules? Styled Components?)
-   - Animation library (GSAP? Framer Motion? CSS only?)
-   - Font loading strategy (Google Fonts? Self-hosted? System?)
-   - Image strategy (CDN? Lazy loading? WebP/AVIF?)
+4. **Tech stack analysis**: framework, CSS approach, animation lib, fonts, images
    - Write to `docs/research/TECH_STACK_ANALYSIS.md`
 
-6. **Asset download**:
-   - All images → `public/images/`
-   - All videos → `public/videos/`
-   - Favicons, OG images → `public/seo/`
-   - Font files (if self-hosted)
-   - Custom SVG icons → `src/components/icons.tsx`
+5. **Asset download**: images, videos, favicons, fonts, SVG icons
+   - `public/images/`, `public/videos/`, `public/seo/`, `src/components/icons.tsx`
 
-### Phase 2 — Foundation
+### Phase 3 — Foundation (Token Injection)
 
-1. **Update `globals.css`** with extracted design tokens using oklch color space
-2. **Update `tailwind.config`** with extracted spacing, typography, breakpoint values
-3. **Install fonts** — use `next/font` with extracted font families, or download self-hosted fonts
-4. **Set up color system** — map extracted colors to shadcn/ui token system (background, foreground, primary, secondary, muted, accent, border, etc.)
-5. **Configure dark mode** if the target has it
+1. Read `DESIGN.md` — the complete design system spec
+2. Read `design-tokens.json` — map to shadcn/ui token system in `globals.css` (oklch)
+3. Read `tailwind.config.js` — adapt for Tailwind v4
+4. Install fonts via `next/font` with extracted families (VERIFY actual loading)
+5. Read `motion.gsap.js` — use as animation reference
+6. Configure dark mode if target has it
+7. Read `voice.json` — adopt brand voice in copy
 
-### Phase 3 — Component Specs
+### Phase 4 — Component Specs
 
-For each component from the inventory, write a detailed spec file to `docs/research/components/`:
+For each component from `library.json` + manual inventory, write spec files to `docs/research/components/`:
 
 ```markdown
 # [ComponentName]
+
+## Source
+- designlang library.json entry: [reference]
+- Screenshot: [path from phase2/screenshots/]
+- Anatomy: [from anatomy.tsx]
 
 ## Structure
 - HTML tree with exact computed CSS values
@@ -88,11 +125,11 @@ For each component from the inventory, write a detailed spec file to `docs/resea
 - Disabled: [screenshot path] + [changed CSS]
 
 ## Responsive
-- Mobile (390px): [layout description + CSS changes]
-- Tablet (768px): [layout description + CSS changes]
-- Desktop (1440px): [layout description + CSS changes]
+- Mobile (390px): [layout + CSS changes]
+- Tablet (768px): [layout + CSS changes]
+- Desktop (1440px): [layout + CSS changes]
 
-## Animations
+## Animations (from motion.gsap.js)
 - Entrance: [timing, easing, properties]
 - Hover: [timing, easing, properties]
 - Exit: [timing, easing, properties]
@@ -103,40 +140,43 @@ For each component from the inventory, write a detailed spec file to `docs/resea
 - Keyboard: [behavior]
 ```
 
-### Phase 4 — Parallel Build
+### Phase 5 — Parallel Build
 
-Build components in parallel using subagent delegation:
+Use delegate_task for parallel component building:
+- Each subagent gets: one component spec + relevant DESIGN.md section + motion.gsap.js snippet
+- Output: `.tsx` using shadcn/ui primitives + Tailwind v4
+- **GSAP only** for animations (never Framer Motion)
+- TypeScript strict, named exports, no `any`
+- Components → `src/components/{category}/{ComponentName}.tsx`
 
-1. Each builder gets one component spec inline
-2. Builder produces a `.tsx` file using shadcn/ui primitives + Tailwind v4
-3. All animations use GSAP (never Framer Motion — Hermes policy)
-4. TypeScript strict, named exports, no `any`
-5. Each component goes to `src/components/{category}/{ComponentName}.tsx`
+### Phase 6 — Assembly & QA
 
-### Phase 5 — Assembly & QA
+1. Wire components into `src/app/page.tsx` and routes
+2. `npm run build` must exit 0
+3. `npm run typecheck` must pass
+4. Visual diff against designlang screenshots
+5. `npm run dev` → verify at localhost:3000
+6. Verify font loading (grep for next/font imports or @font-face)
+7. Verify all design tokens are used (no hardcoded colors/spacing)
 
-1. Wire all components into `src/app/page.tsx` (and other routes)
-2. Run `npm run build` — must exit 0
-3. Run `npm run typecheck` — must pass
-4. Visual diff against original screenshots
-5. Fix discrepancies
-6. Run `npm run dev` and verify at localhost:3000
+## Dual Output
 
-## Hermes-Specific Adaptations
+| Output | Location | Purpose |
+|---|---|---|
+| Cloned site | clone-project/ | The pixel-perfect Next.js codebase |
+| Asset library entry | staging/asset-library/{donor-id}/phase1/ + phase2/ | Design system for future builds |
 
-- **Browser inspection**: use browser-harness for screenshots and DevTools extraction
-- **Parallel build**: use delegate_task for component builders
-- **Animation**: GSAP only, never Framer Motion (oh-my-web policy)
-- **Fonts**: verify actual font loading via next/font or @font-face — never just CSS variable declarations
-- **Design tokens**: use oklch color space in globals.css (Tailwind v4 native)
-- **Verification**: run build + typecheck + visual diff before claiming completion
+## Hermes-Specific Rules
 
-## Command
-
-```
-clone-website <target-url1> [<target-url2> ...]
-```
+- Designlang runs FIRST — extraction engine for both clone AND asset library
+- Browser-harness for interaction capture that designlang can't get
+- Animation: GSAP only, use motion.gsap.js as reference
+- Fonts: verify actual loading — never just CSS variable declarations
+- Design tokens: oklch color space (Tailwind v4 native)
+- Verification: build + typecheck + visual diff before claiming done
+- Never clone a site Blake hasn't approved as inspo (check memory)
+- Asset library deposit is MANDATORY — every clone run feeds the library
 
 ## Arguments
 
-$ARGUMENTS — one or more target URLs to clone. If multiple URLs are provided, the first is the primary target and additional URLs are reference/merge sources.
+$ARGUMENTS — one or more target URLs to clone. First is primary target, additional URLs are reference/merge sources.
