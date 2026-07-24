@@ -1,0 +1,1 @@
+let start = centroid.len() * 0.2;let duration = (Math.random() * 0.3 + 0.3);start= start + Math.random() * 0.1

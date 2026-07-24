@@ -1,0 +1,1 @@
+points.forEach((body, i) => {        v0.copy(body.position)        v0.mult(-0.01, v0)        body.applyImpulse(v0, vZero)      })

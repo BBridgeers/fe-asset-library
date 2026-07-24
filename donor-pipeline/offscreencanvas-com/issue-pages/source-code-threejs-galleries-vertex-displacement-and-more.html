@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>Source code: threejs galleries, vertex displacement and more</title>
+<meta name="description" content="Insight in why oGL and more demo source code." />
+<link rel="canonical" href=/issues/source-code-threejs-galleries-vertex-displacement-and-more//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="Source code: threejs galleries, vertex displacement and more" />
+<meta property="og:url" content="/issues/source-code-threejs-galleries-vertex-displacement-and-more/" />
+<meta property="og:description" content="Insight in why oGL and more demo source code." />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/029/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="Source code: threejs galleries, vertex displacement and more">
+<meta name="twitter:description" content="Insight in why oGL and more demo source code.">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/029/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+
+
+
+
+<div data-taxi-view="issue" data-index="029" class="issue">
+  <div class="paddingWrapper issue-inner">
+	<div class="issue-header">
+
+    <h2 class="issue-mainTitle">Source code: threejs galleries, vertex displacement and more</h2>
+		<p  class="issue-mainDescription">Insight in why oGL and more demo source code.</p><div class="issuePreview-imageWrapper issue-thumbnail">
+      <div class="issuePreview-inner"
+           style="
+                  --BG: var(--BGLight );
+                  background-image: url('/images/issues/029/card.jpeg')"
+           role="img"
+           aria-label="Source code: threejs galleries, vertex displacement and more Cover Image"
+           >
+      </div>
+    </div>
+
+	<div class='btn-wrapper  '><a class='btn btn-withIcon btn-auto btn-toRender ' href="/renders/in-circles-and-spheres"  >see Render
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+    <div class="content">
+      <div class="issue-content">
+        <div class="issue-content-inner">
+          
+
+		
+		
+		
+		<p class="issue-text">The WebGL in offscreen canvas is made in oGL, unlike the source code of these demos which is in ThreeJS. A lot of people asked about that last week.</p>
+<hr>
+<p class="issue-text">If you want to get started with shaders, <a href="https://offscreencanvas.com/courses/intro-to-shaders" class="external-link" target="_blank">today I've officially released a 6-part "Intro to shaders for web developers" email course</a> for you.</p>
+<p class="issue-text">Math can be complicated, but shaders are very visual. We are going to see the math's through colors and gradients, instead of symbols and numbers.</p>
+<p class="issue-text">Learn the very basics of shaders, build a good foundation of the most used functions in shaders, and make <a href="https://twitter.com/Anemolito/status/1721609681079042134" class="external-link" target="_blank">two fun sketches</a> while going through the course. <a href="https://offscreencanvas.com/courses/intro-to-shaders" class="external-link" target="_blank">Register here if you are interested!</a></p>
+<hr>
+<p class="issue-text">oGL is my library of choice when I want something very slim. However, for Offscreen Canvas I chose oGL because I wanted to explore. A lot of people ask, so let me explain.</p>
+<p class="issue-text">There's a lot of incredibly useful stuff in threeJS. A lot of hidden things that the library does for you mostly to keep you sane and focused on what you want to build. However, I wanted to dig deeper to see what I took for granted and what was essential.</p>
+<p class="issue-text"><em><strong>It has been incredibly inconvenient.</strong></em> But by moving away from threeJS, I've learned a lot about why the threeJS's renderer takes care of compiling everything in the renderer instead in the meshes, or why the ThreeJS incredibly confusing shadeChunk system was made. I've also made my own PBR shaders, that was a hell of a ride.</p>
+<p class="issue-text">oGL is pretty good and fun, but when you randomly find yourself needing a <strong>QuaternionLinearInterpolant</strong> or some other random thing that comes with threeJS by default, you'll wish you were coding in threeJS.</p>
+<p class="issue-text">While some have taken their own <a href="http://threejs-journey.com/" class="external-link" target="_blank">ThreeJs Journey</a>, I've definitely been on that oGL pilgrimage. And it's only made me appreciate the work and love the threeJS folks put into the library. This exploration was very inspired by my favorite quote in the American classic "Walden":</p>
+<p class="issue-text"><em><strong>I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.</strong></em></p>
+<h4 class="issue-sectionTitle">Subscribe to get the source code!<a href="#subscribe-to-get-the-source-code!" class="issue-titleAnchor" id="subscribe-to-get-the-source-code!"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text"><div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div><br>
+If you are subscribed, you already have the download links in this newsletter email!</p>
+<h2 class="issue-title">In circle and spheres<a href="#in-circle-and-spheres" class="issue-titleAnchor" id="in-circle-and-spheres"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">By itself, this demo is uninteresting, a bunch of boxes placed in the shape of a torus. However, it was brought to life with the rounded corners on the boxes and the camera movement.</p>
+<p class="issue-text">The camera always looks at the center, however, it is moved in circles by the mouse. This rotation is driven with quartetions' slerp instead of using Euler rotations. Euler rotation caused a camera jump once the mouse angle went over the loop point of the angle PI * 2.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://offscreencanvas.com/renders/in-circles-and-spheres" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/029/Bg-SWZdDVj-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/029/Bg-SWZdDVj-1200.webp 1200w" sizes="1200"><img alt="In circles and spheres demo" loading="lazy" decoding="async" src="/images/issues/029/Bg-SWZdDVj-1200.jpeg" width="1200" height="810"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://offscreencanvas.com/renders/in-circles-and-spheres">See live</a>
+			
+		</div>
+		<a href="https://offscreencanvas.com/renders/in-circles-and-spheres" target="_blank">
+			<figcaption class="image-caption h6">In circles and spheres demo </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Vertex shader displacement<a href="#vertex-shader-displacement" class="issue-titleAnchor" id="vertex-shader-displacement"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Making fun distortion to complex shapes is a matter of breaking them down into simpler shapes. Tube Geometries we can think of like a series of circles on top of each other.</p>
+<p class="issue-text">With circles we can work more easily, so in the shader we break the tube into its main components:</p>
+<ul class="issue-list list-unordered">
+<li>The radius → from <strong>transformed.xz</strong></li>
+<li>The angle → from <strong>transformed.xz</strong></li>
+<li>The height of the point → from <strong>transformed.y or uv.y</strong></li>
+</ul>
+<p class="issue-text">Then, we can play with it similar to how we distort circles. The <strong>height</strong> is the most important parameter because you use it to drive the underlying <strong>cosine</strong> function that bends each section.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://offscreencanvas.com/renders/vertex-shader-displacement/" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/029/34DvQwXuWJ-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/029/34DvQwXuWJ-1200.webp 1200w" sizes="1200"><img alt="webgl vertex displacement demo" loading="lazy" decoding="async" src="/images/issues/029/34DvQwXuWJ-1200.jpeg" width="1200" height="800"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://offscreencanvas.com/renders/vertex-shader-displacement/">See live</a>
+			
+		</div>
+		<a href="https://offscreencanvas.com/renders/vertex-shader-displacement/" target="_blank">
+			<figcaption class="image-caption h6">webgl vertex displacement demo </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Webgl Glass and refraction<a href="#webgl-glass-and-refraction" class="issue-titleAnchor" id="webgl-glass-and-refraction"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Refraction in games, unless raytraced, is mostly an illusion. It's either done with cube map tricks or with screen space reflections, both of which are used in games like <a href="https://www.youtube.com/watch?v=sznYLrbcwHM" class="external-link" target="_blank">Hitman 3</a>. So, you can mix and match, not just choose one.</p>
+<p class="issue-text">In my demo, I'm using Screen Space reflections (SSR) on both sides of the icosphere. A double-sided refraction requires three renders. Once, for the background, once for the first back refraction, and the other one for the second front refraction.</p>
+<p class="issue-text">Screen Space reflection samples what's currently in view so it's not a real reflection, but it gives the illusion.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://offscreencanvas.com/renders/webgl-glass-and-refraction/" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/029/PeaB00ay8--1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/029/PeaB00ay8--1200.webp 1200w" sizes="1200"><img alt="webg glass demo" loading="lazy" decoding="async" src="/images/issues/029/PeaB00ay8--1200.jpeg" width="1200" height="800"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://offscreencanvas.com/renders/webgl-glass-and-refraction/">See live</a>
+			
+		</div>
+		<a href="https://offscreencanvas.com/renders/webgl-glass-and-refraction/" target="_blank">
+			<figcaption class="image-caption h6">webg glass demo </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">WebGL Galleries and sliders<a href="#webgl-galleries-and-sliders" class="issue-titleAnchor" id="webgl-galleries-and-sliders"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">My trick for circular sliders like these is to arrange each slide next to each other using their <code>mesh.position.x</code>. Then, in the shader, calculate the <code>modelPosition</code> with the <code>modelMatrix</code>, to get its actual world position.</p>
+<p class="issue-text">With the world position, I can use the X coordinate as an angle to calculate the new X and Z coordinates.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://offscreencanvas.com/renders/webgl-galleries-and-sliders" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/029/tSxIbhJO35-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/029/tSxIbhJO35-1200.webp 1200w" sizes="1200"><img alt="webgl slider demo" loading="lazy" decoding="async" src="/images/issues/029/tSxIbhJO35-1200.jpeg" width="1200" height="800"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://offscreencanvas.com/renders/webgl-galleries-and-sliders">See live</a>
+			
+		</div>
+		<a href="https://offscreencanvas.com/renders/webgl-galleries-and-sliders" target="_blank">
+			<figcaption class="image-caption h6">webgl slider demo </figcaption> 
+		
+		</a>
+
+	</figure>
+
+
+        </div>
+      </div>
+
+    </div>
+
+	<div class="nextup">
+		<h5 class="nextup-title">Next up</h5>
+<div class="issuePreview " >
+	<div class="issuePreview-imageWrapper"><a class="issuePreview-inner border-black" 
+		 href="/issues/cel-toon-shading/"style="
+			--cardOpacity: 0;
+			--BG: var(--BGLight );
+				background-image: url('/images/issues/015/card.jpeg')"
+				role="img"
+				aria-label="Cel/Toon Shading Cover Image"
+		></a></div><a class="issuePreview-content"  href="/issues/cel-toon-shading/" >
+		
+    <h3 class="issuePreview-title">Cel/Toon Shading</h3>
+		<p  class="read-more">Read More</p>
+	</a></div>
+	</div>
+  </div>
+  
+
+<footer class="footer paddingWrapper">
+  <div class="footer-first">
+    <div class="footer-links">
+      <ul class="footer-column">
+        <a class="footer-title h5"> LEARN </a>
+        <a class="footer-link h5" href="/courses/intro-to-shaders"><li >FREE Intro To Shaders</li></a>
+        <a class="footer-link h5" href="/courses/mastering-instancing"><li>Mastering Instancing</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> NEWSLETTER </a>
+        <a class="footer-link h5" href="/renders/webgl-particle-systems"><li >Renders</li></a>
+        <a class="footer-link h5" href="/issues"><li >Issues</li></a>
+        <a class="footer-link h5" href="/courses"><li >Courses</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> ABOUT </a>
+        <a class="footer-link h5" href="/FAQ"><li >FAQ</li></a>
+        <a class="footer-link h5" href="/sponsor"><li>Sponsor</li></a>
+        <a class="footer-link h5" href="malito:velasquezdanield@gmail.com"><li>Contact</li></a>
+      </ul>
+    </div>
+    <div class="footer-signup">
+      <div class="footer-signup-info">
+        <h5 class="footer-signup-title">
+          Learn creative front-end development techniques!
+        </h5>
+        <p class="footer-signup-text p2">
+        A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials.
+        </p>
+      </div>
+      <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+  <div class="footer-signature">
+
+    <h5 class="footer-logo h5">© offscreen canvas</h5>
+
+      <h6 class="footer-terms h5"> Terms and Conditions </h6>
+      <h6 class="footer-made h5">
+        Written and Directed by<br/>Daniel Velasquez
+      </h6>
+  </div>
+  <!-- <div class="footer-inner"> -->
+  <!--   <div class="footer-left"> -->
+  <!--     <div> -->
+  <!--       <h5 class="footer-signup-title"> -->
+  <!--         Learn creative front-end development techniques! -->
+  <!--       </h5> -->
+  <!--       <p class="footer-signup-text p2"> -->
+  <!--         A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials. -->
+  <!--       </p> -->
+  <!--       <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div> -->
+  <!--     </div> -->
+  <!---->
+  <!--     <div class="footer-links"> -->
+  <!--       <div class="footer-links-inner"> -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >About</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Articles</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link"  href="/about" -->
+  <!--           >Issues</li -->
+  <!--         > -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           target="_blank" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >Twitter</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Sponsors</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" target="_blank" href="/about" -->
+  <!--           >Instagram</li -->
+  <!--         > -->
+  <!--       </div> -->
+  <!--     </div> -->
+  <!--   </div> -->
+  <!--   <div class="footer-extra"> -->
+  <!--     <h5 class="footer-logo h5">offscreen<br />canvas</h5> -->
+  <!---->
+  <!--     <h6 class="footer-copyright h6"> -->
+  <!--       © 2024<br class="footer-copyright--separation" /> -->
+  <!--       Daniel Velasquez. -->
+  <!--     </h6> -->
+  <!--   </div> -->
+  </div>
+</footer>
+
+</div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

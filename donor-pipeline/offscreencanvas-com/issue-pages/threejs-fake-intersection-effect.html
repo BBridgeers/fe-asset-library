@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>ThreeJS Fake Intersection Effect</title>
+<meta name="description" content="A breakdown of how to create an intersection effect" />
+<link rel="canonical" href=/issues/threejs-fake-intersection-effect//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="ThreeJS Fake Intersection Effect" />
+<meta property="og:url" content="/issues/threejs-fake-intersection-effect/" />
+<meta property="og:description" content="A breakdown of how to create an intersection effect" />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/030/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="ThreeJS Fake Intersection Effect">
+<meta name="twitter:description" content="A breakdown of how to create an intersection effect">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/030/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+
+
+
+
+<div data-taxi-view="issue" data-index="030" class="issue">
+  <div class="paddingWrapper issue-inner">
+	<div class="issue-header">
+
+    <h2 class="issue-mainTitle">ThreeJS Fake Intersection Effect</h2>
+		<p  class="issue-mainDescription">A breakdown of how to create an intersection effect</p><div class="issuePreview-imageWrapper issue-thumbnail">
+      <div class="issuePreview-inner"
+           style="
+                  --BG: var(--BGLight );
+                  background-image: url('/images/issues/030/card.jpeg')"
+           role="img"
+           aria-label="ThreeJS Fake Intersection Effect Cover Image"
+           >
+      </div>
+    </div>
+
+	<div class='btn-wrapper  '><a class='btn btn-withIcon btn-auto btn-toRender ' href="/renders/light-hand"  >see Render
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+    <div class="content">
+      <div class="issue-content">
+        <div class="issue-content-inner">
+          
+
+		
+		
+		
+		<p class="issue-text">I wasn't quite sure how to make this demo work. It was very last minute, and I was running out of time. But I knew the task of the demo was to somehow get the intersection of the hand and an invisible wall.</p>
+<hr>
+<p class="issue-text">If you are a creative developer looking to learn instancing and making demos like the <a href="offscreencanvas.com/renders/shaders-and-gradients" class="external-link" target="_blank">Shaders and gradients demo</a>. I'm pre-releasing the first half of my <a href="https://offscreencanvas.gumroad.com/l/mastering-threejs-instancing" class="external-link" target="_blank">"Mastering Instancing for Creative developers"</a> course for newsletter subscribers.</p>
+<p class="issue-text">It's an excersize heavy course were we'll be making the two demos above while learning about instancing. For the early birds, who get the full course before it officially releases next week, you get a discount of 20%. <a href="https://offscreencanvas.gumroad.com/l/mastering-threejs-instancing" class="external-link" target="_blank">Get the course here!</a></p>
+<hr>
+<p class="issue-text">At first, I thought, and tried, a classic outline technique would help. It was quickly apparent it would not. The problem was that if I rendered the part of the hand in front of the wall, and then got the outline, then I would have the outline of everything in front, not just a specific wall intersection.</p>
+<p class="issue-text">That failed experiment gave me the key insight. To begin, I needed a second render. Then, I needed that render to only keep the intersection, both the front and back needed to be removed. Very roughly, I did just that <strong>in the hand's fragment shader, clipped based on depth.</strong></p>
+<p class="issue-text">Then exclaimed, "That worked!". Soon followed by the realization of the folly of my overengineering <strong>"Isn't this what the camera's near/far already do?</strong></p>
+<h4 class="issue-sectionTitle">Inspiration<a href="#inspiration" class="issue-titleAnchor" id="inspiration"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text">Usually, I refrain from doing full black-and-white things. But this time I wanted to do something with lines and contrast with small big significant splashes of color.</p>
+<p class="issue-text">The first demo I made was very inspired by the first image on the left. But when the topic of the newsletter changed, I decided on the hand-through wall idea.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 37.5%"></div><picture><source type="image/avif" srcset="/images/issues/030/4LNn8xbQWx-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/030/4LNn8xbQWx-1200.webp 1200w" sizes="1200"><img alt="merge.png" loading="lazy" decoding="async" src="/images/issues/030/4LNn8xbQWx-1200.jpeg" width="1200" height="450"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">merge.png </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Become a sponsor with your sponsor spot here!<a href="#become-a-sponsor-with-your-sponsor-spot-here!" class="issue-titleAnchor" id="become-a-sponsor-with-your-sponsor-spot-here!"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Promote your product/company in this spot to hundreds of creative developers interested in learning and creating. One spot per issue!</p>
+<h2 class="issue-title">Case study<a href="#case-study" class="issue-titleAnchor" id="case-study"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<h4 class="issue-sectionTitle">Fake wall Intersection<a href="#fake-wall-intersection" class="issue-titleAnchor" id="fake-wall-intersection"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text">This demo has only two meshes. The hand, and a plane acting as the "wall". However, the meshes don't interact with each other.</p>
+<p class="issue-text">Here you can see that even without the wall, the hand effect still applies. The Wall exists only as a surface to draw color GPGPU effects.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 50.083333333333336%"></div><picture><source type="image/avif" srcset="/images/issues/030/e8Oj32jWz--1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/030/e8Oj32jWz--1200.webp 1200w" sizes="1200"><img alt="merge-23.png" loading="lazy" decoding="async" src="/images/issues/030/e8Oj32jWz--1200.jpeg" width="1200" height="601"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">merge-23.png </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">Depth coloring<a href="#depth-coloring" class="issue-titleAnchor" id="depth-coloring"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text">The hand handles the "intersection color" itself in the shader via a quick and dirty depth check inside it's own shader. I just changed the value til it matched with the wall.</p>
+<pre class="language-glsl"><code class="language-glsl"><span class="token keyword">if</span><span class="token punctuation">(</span>vDepth <span class="token operator">&lt;</span> <span class="token number">0.4</span><span class="token punctuation">)</span><span class="token punctuation">{</span><br>   <span class="token comment">// Fade the side behind the wall.</span><br><span class="token punctuation">}</span></code></pre>
+
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 50.083333333333336%"></div><picture><source type="image/avif" srcset="/images/issues/030/2LpPyMrVJV-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/030/2LpPyMrVJV-1200.webp 1200w" sizes="1200"><img alt="merge-28.png" loading="lazy" decoding="async" src="/images/issues/030/2LpPyMrVJV-1200.jpeg" width="1200" height="601"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">merge-28.png </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">Clipped rendering<a href="#clipped-rendering" class="issue-titleAnchor" id="clipped-rendering"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text">The scene is rendered twice, with a GPGPU simulation in between.</p>
+<p class="issue-text">The first render is an orthographic camera that represents the "wall". It has a really tight rendering space: its <strong>near</strong> is 2.501, and its <strong>far</strong> is 2.6. This camera only sees objects a really small slice of the world in between the 2.5 and 2.6. This is the exact point where the wall intersects with the hand.</p>
+<p class="issue-text">This slide is what "sort-of" gives us the edges of the geometry at the wall intersection point. This is what that camera sees:</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 50.083333333333336%"></div><picture><source type="image/avif" srcset="/images/issues/030/-yW43zjbPw-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/030/-yW43zjbPw-1200.webp 1200w" sizes="1200"><img alt="merge-39.png" loading="lazy" decoding="async" src="/images/issues/030/-yW43zjbPw-1200.jpeg" width="1200" height="601"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">merge-39.png </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">GPGPU Expansion<a href="#gpgpu-expansion" class="issue-titleAnchor" id="gpgpu-expansion"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text">Then, with the edges extracted, the GP-GPU step takes the texture, blends nearby pixels to "expand" the color, and also fades it over time to avoid the whole screen being filled with color.</p>
+<pre class="language-glsl"><code class="language-glsl"><span class="token keyword">vec4</span> current <span class="token operator">=</span> <span class="token function">texture2D</span><span class="token punctuation">(</span>tMap<span class="token punctuation">,</span> vUv <span class="token punctuation">)</span><span class="token punctuation">;</span><br>      average <span class="token operator">+=</span> current<span class="token punctuation">;</span><br>      average <span class="token operator">+=</span> <span class="token function">texture2D</span><span class="token punctuation">(</span>tMap<span class="token punctuation">,</span> vUv <span class="token operator">+</span> <span class="token keyword">vec2</span><span class="token punctuation">(</span><span class="token number">0.</span><span class="token punctuation">,</span> texel<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br>      average <span class="token operator">+=</span> <span class="token function">texture2D</span><span class="token punctuation">(</span>tMap<span class="token punctuation">,</span> vUv <span class="token operator">+</span> <span class="token keyword">vec2</span><span class="token punctuation">(</span><span class="token number">0.</span><span class="token punctuation">,</span> <span class="token operator">-</span>texel<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br>      average <span class="token operator">+=</span> <span class="token function">texture2D</span><span class="token punctuation">(</span>tMap<span class="token punctuation">,</span> vUv <span class="token operator">+</span> <span class="token keyword">vec2</span><span class="token punctuation">(</span> texel<span class="token punctuation">,</span> <span class="token number">0.</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br>      average <span class="token operator">+=</span> <span class="token function">texture2D</span><span class="token punctuation">(</span>tMap<span class="token punctuation">,</span> vUv <span class="token operator">+</span> <span class="token keyword">vec2</span><span class="token punctuation">(</span> <span class="token operator">-</span>texel<span class="token punctuation">,</span> <span class="token number">0.</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br>      average <span class="token operator">/=</span> <span class="token number">5.</span><span class="token punctuation">;</span></code></pre>
+
+<p class="issue-text">The result itself looks like a whole lote of nothing. But when combined with color and then the hand model, it starts to shine</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 33.33333333333333%"></div><picture><source type="image/avif" srcset="/images/issues/030/lwwKNBQugM-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/030/lwwKNBQugM-1200.webp 1200w" sizes="1200"><img alt="merge-49.png" loading="lazy" decoding="async" src="/images/issues/030/lwwKNBQugM-1200.jpeg" width="1200" height="400"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">merge-49.png </figcaption> 
+		
+		</a>
+
+	</figure>
+
+
+        </div>
+      </div>
+
+    </div>
+
+	<div class="nextup">
+		<h5 class="nextup-title">Next up</h5>
+<div class="issuePreview " >
+	<div class="issuePreview-imageWrapper"><a class="issuePreview-inner border-black" 
+		 href="/issues/loops-and-repetition/"style="
+			--cardOpacity: 0;
+			--BG: var(--BGLight );
+				background-image: url('/images/issues/014/card.jpeg')"
+				role="img"
+				aria-label="Loops and Repetition Cover Image"
+		></a></div><a class="issuePreview-content"  href="/issues/loops-and-repetition/" >
+		
+    <h3 class="issuePreview-title">Loops and Repetition</h3>
+		<p  class="read-more">Read More</p>
+	</a></div>
+	</div>
+  </div>
+  
+
+<footer class="footer paddingWrapper">
+  <div class="footer-first">
+    <div class="footer-links">
+      <ul class="footer-column">
+        <a class="footer-title h5"> LEARN </a>
+        <a class="footer-link h5" href="/courses/intro-to-shaders"><li >FREE Intro To Shaders</li></a>
+        <a class="footer-link h5" href="/courses/mastering-instancing"><li>Mastering Instancing</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> NEWSLETTER </a>
+        <a class="footer-link h5" href="/renders/webgl-particle-systems"><li >Renders</li></a>
+        <a class="footer-link h5" href="/issues"><li >Issues</li></a>
+        <a class="footer-link h5" href="/courses"><li >Courses</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> ABOUT </a>
+        <a class="footer-link h5" href="/FAQ"><li >FAQ</li></a>
+        <a class="footer-link h5" href="/sponsor"><li>Sponsor</li></a>
+        <a class="footer-link h5" href="malito:velasquezdanield@gmail.com"><li>Contact</li></a>
+      </ul>
+    </div>
+    <div class="footer-signup">
+      <div class="footer-signup-info">
+        <h5 class="footer-signup-title">
+          Learn creative front-end development techniques!
+        </h5>
+        <p class="footer-signup-text p2">
+        A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials.
+        </p>
+      </div>
+      <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+  <div class="footer-signature">
+
+    <h5 class="footer-logo h5">© offscreen canvas</h5>
+
+      <h6 class="footer-terms h5"> Terms and Conditions </h6>
+      <h6 class="footer-made h5">
+        Written and Directed by<br/>Daniel Velasquez
+      </h6>
+  </div>
+  <!-- <div class="footer-inner"> -->
+  <!--   <div class="footer-left"> -->
+  <!--     <div> -->
+  <!--       <h5 class="footer-signup-title"> -->
+  <!--         Learn creative front-end development techniques! -->
+  <!--       </h5> -->
+  <!--       <p class="footer-signup-text p2"> -->
+  <!--         A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials. -->
+  <!--       </p> -->
+  <!--       <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div> -->
+  <!--     </div> -->
+  <!---->
+  <!--     <div class="footer-links"> -->
+  <!--       <div class="footer-links-inner"> -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >About</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Articles</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link"  href="/about" -->
+  <!--           >Issues</li -->
+  <!--         > -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           target="_blank" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >Twitter</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Sponsors</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" target="_blank" href="/about" -->
+  <!--           >Instagram</li -->
+  <!--         > -->
+  <!--       </div> -->
+  <!--     </div> -->
+  <!--   </div> -->
+  <!--   <div class="footer-extra"> -->
+  <!--     <h5 class="footer-logo h5">offscreen<br />canvas</h5> -->
+  <!---->
+  <!--     <h6 class="footer-copyright h6"> -->
+  <!--       © 2024<br class="footer-copyright--separation" /> -->
+  <!--       Daniel Velasquez. -->
+  <!--     </h6> -->
+  <!--   </div> -->
+  </div>
+</footer>
+
+</div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

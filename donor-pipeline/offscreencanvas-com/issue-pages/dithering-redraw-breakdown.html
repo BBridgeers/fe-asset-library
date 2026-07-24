@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>Dithering redraw breakdown</title>
+<meta name="description" content="Learn how to use preserve drawing canvas to create a dithering effect" />
+<link rel="canonical" href=/issues/dithering-redraw-breakdown//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="Dithering redraw breakdown" />
+<meta property="og:url" content="/issues/dithering-redraw-breakdown/" />
+<meta property="og:description" content="Learn how to use preserve drawing canvas to create a dithering effect" />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/043/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="Dithering redraw breakdown">
+<meta name="twitter:description" content="Learn how to use preserve drawing canvas to create a dithering effect">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/043/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+
+
+
+
+<div data-taxi-view="issue" data-index="043" class="issue">
+  <div class="paddingWrapper issue-inner">
+	<div class="issue-header">
+
+    <h2 class="issue-mainTitle">Dithering redraw breakdown</h2>
+		<p  class="issue-mainDescription">Learn how to use preserve drawing canvas to create a dithering effect</p><div class="issuePreview-imageWrapper issue-thumbnail">
+      <div class="issuePreview-inner"
+           style="
+                  --BG: var(--BGLight );
+                  background-image: url('/images/issues/043/card.jpeg')"
+           role="img"
+           aria-label="Dithering redraw breakdown Cover Image"
+           >
+      </div>
+    </div>
+
+	<div class='btn-wrapper  '><a class='btn btn-withIcon btn-auto btn-toRender ' href="/renders/perserving-renders/"  >see Render
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+    <div class="content">
+      <div class="issue-content">
+        <div class="issue-content-inner">
+          
+
+		
+		
+		
+		<p class="issue-text">Not clearing the drawing buffer might seem like a gimmicky way of creating an effect. But in a lot of games it is used extensively to squeeze a little performance.</p>
+<p class="issue-text">When you went flying out of the skybox of old games, <a href="https://preview.redd.it/skybox-broken-help-v0-ma60td17nf7a1.jpg?width=1920&amp;format=pjpg&amp;auto=webp&amp;s=d7ecd5250eddc8f9a4a175942c62a272f2399f53" class="external-link" target="_blank">or had a bug,</a> you'll notice this <a href="https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fskybox-broken-help-v0-ma60td17nf7a1.jpg%3Fwidth%3D1920%26format%3Dpjpg%26auto%3Dwebp%26s%3Dd7ecd5250eddc8f9a4a175942c62a272f2399f53" class="external-link" target="_blank">really weird effect</a> where things keeps drawing and <a href="https://i.ytimg.com/vi/1gM8CfW2DxY/maxresdefault.jpg" class="external-link" target="_blank">not clearing the previous result.</a> Looks like an obvious issue, but it was an <em>intended feature</em></p>
+<p class="issue-text">They leveraged the fact that you always needed to be inside the skybox to avoid having to clear the previous result. After all, the skybox will draw over everything that was drawn before. So, there was no need to clear the previous result.</p>
+<p class="issue-text">Also, you can see how they didn't clear the buffer in the <a href="https://mrdoob.com/lab/javascript/effects/solitaire/" class="external-link" target="_blank">solitaire winning effect</a>!</p>
+<h4 class="issue-sectionTitle">Inspiration<a href="#inspiration" class="issue-titleAnchor" id="inspiration"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text">The demo, and the entire issue was inspired by loackme's dithering sketches: <a href="https://twitter.com/loackme_/status/1762456611279241501" class="external-link" target="_blank">First</a>, <a href="https://twitter.com/loackme_/status/1762203513411522662" class="external-link" target="_blank">Second</a>, <a href="https://twitter.com/loackme_/status/1762064264699756739" class="external-link" target="_blank">third</a> . The way that the dithering looks as you keep drawing on top of it looked super interesting so I decided to create my own version of it!</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 33.33333333333333%"></div><picture><source type="image/avif" srcset="/images/issues/043/sCGFUjnshi-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/043/sCGFUjnshi-1200.webp 1200w" sizes="1200"><img alt="Dithering artwork by Loackme" loading="lazy" decoding="async" src="/images/issues/043/sCGFUjnshi-1200.jpeg" width="1200" height="400"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Dithering artwork by Loackme </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">sponsor<a href="#sponsor" class="issue-titleAnchor" id="sponsor"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<div class="sponsor">
+  	<div class="sponsor-image">
+    <figure class="image-wrapper">
+		<div class='image image-square image-cover'><a href="/sponsor" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/vSx1yolLBw-799.avif 799w" sizes="1200"><source type="image/webp" srcset="/images/vSx1yolLBw-799.webp 799w" sizes="1200"><img alt="Your sponsor here!" loading="lazy" decoding="async" src="/images/vSx1yolLBw-799.jpeg" width="799" height="799"></picture></a>
+		</div>
+		<a href="/sponsor" target="_blank">
+			<figcaption class="image-caption h6">Your sponsor here! </figcaption> 
+		
+		</a>
+
+	</figure>
+  </div>
+  <div class="sponsor-content">
+    <h4 class="sponsor-title">Become a sponsor with your sponsor spot here!</h4>
+    <p class="sponsor-info">Promote your product/company in this spot to hundreds of creative developers interested in learning and creating. One spot per issue!</p>
+    <a href="/sponsor" class="external-link">Learn More!</a>
+  </div>
+</div>
+
+<h2 class="issue-title">Preserving the last render.<a href="#preserving-the-last-render." class="issue-titleAnchor" id="preserving-the-last-render."><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">While you can create this effect with <strong>preserveDrawingBuffer=true</strong>, I created a second framebuffer to draw to and then draw that framebuffer to the screen. Then, each renders samples that framebuffer to get the previous behind its current drawing. Works the same as with preserveDrawingBuffer = true</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 50%"></div><picture><source type="image/avif" srcset="/images/issues/043/NNbDaQ4CHu-800.avif 800w" sizes="1200"><source type="image/webp" srcset="/images/issues/043/NNbDaQ4CHu-800.webp 800w" sizes="1200"><img alt="merge-3.png" loading="lazy" decoding="async" src="/images/issues/043/NNbDaQ4CHu-800.jpeg" width="800" height="400"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">merge-3.png </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Drawing Lines<a href="#drawing-lines" class="issue-titleAnchor" id="drawing-lines"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">This demo has 4 uniforms to draw 4  lines. Each uniform is a vec4 that has the starting position on the xy, and the end position of the line on zw.</p>
+<p class="issue-text">Then, for each line we calculate the sdf and the minimum-distance to the line along it's length. We use the SDF to draw the line, and the minimum-distance to help the dithering travel along the line length later on.</p>
+<pre class="language-glsl"><code class="language-glsl"><span class="token keyword">uniform</span> <span class="token keyword">vec4</span> uMouse0<span class="token punctuation">;</span><br><span class="token keyword">uniform</span> <span class="token keyword">vec4</span> uMouse1<span class="token punctuation">;</span><br><span class="token keyword">uniform</span> <span class="token keyword">vec4</span> uMouse2<span class="token punctuation">;</span><br><span class="token keyword">uniform</span> <span class="token keyword">vec4</span> uMouse3<span class="token punctuation">;</span><br><br><span class="token keyword">void</span> main <span class="token punctuation">{</span><br>   <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span><br>   <span class="token keyword">float</span> d0 <span class="token operator">=</span>  <span class="token function">minimum_distance</span><span class="token punctuation">(</span> uMouse0<span class="token punctuation">.</span>xy<span class="token punctuation">,</span> uMouse0<span class="token punctuation">.</span>zw<span class="token punctuation">,</span> uv<span class="token punctuation">)</span><span class="token punctuation">;</span><br>   <span class="token keyword">float</span> sdf0 <span class="token operator">=</span> <span class="token function">line_segment</span><span class="token punctuation">(</span>uv <span class="token punctuation">,</span> uMouse0<span class="token punctuation">.</span>xy<span class="token punctuation">,</span> uMouse0<span class="token punctuation">.</span>zw<span class="token punctuation">)</span><span class="token punctuation">;</span><br>   <span class="token comment">// ... repeated for each uniform</span><br><br><span class="token punctuation">}</span></code></pre>
+
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 50%"></div><picture><source type="image/avif" srcset="/images/issues/043/hB5TdGueUg-800.avif 800w" sizes="1200"><source type="image/webp" srcset="/images/issues/043/hB5TdGueUg-800.webp 800w" sizes="1200"><img alt="On the left, the minimum distance along it's length. On the right, the SDF step." loading="lazy" decoding="async" src="/images/issues/043/hB5TdGueUg-800.jpeg" width="800" height="400"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">On the left, the minimum distance along it&#39;s length. On the right, the SDF step. </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Line Mode and Cursor Mode<a href="#line-mode-and-cursor-mode" class="issue-titleAnchor" id="line-mode-and-cursor-mode"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">The default is the line mode. All the lines follow the mouse but rotate its position by 45 degrees and are slowly rotated over time so none of them reach the exact position of the mouse. This mode was an accident. I was trying to make a mouse follower but incorrectly set the <strong>uMouse.wz</strong> and it created these lines that covered the whole screen but produced interesting results.</p>
+<p class="issue-text">The cursor mode, when you click it makes all 4 lines follow the mouse with different spring speeds and dampening to offset their movement.</p>
+<pre class="language-glsl"><code class="language-glsl"><span class="token keyword">const</span> settings <span class="token operator">=</span> <span class="token punctuation">{</span><br>  spring<span class="token operator">:</span> <span class="token number">0.05</span><span class="token punctuation">,</span><br>  damping<span class="token operator">:</span> <span class="token number">0.9</span><span class="token punctuation">,</span><br>  friction<span class="token operator">:</span> <span class="token number">0.99</span><span class="token punctuation">,</span><br>  snapThreshold<span class="token operator">:</span> <span class="token number">0.00000001</span><br><span class="token punctuation">}</span><br><span class="token keyword">this</span><span class="token punctuation">.</span>uMouse0<span class="token punctuation">.</span>value<span class="token punctuation">.</span>x <span class="token operator">+=</span> <span class="token function">spring</span><span class="token punctuation">(</span><br>  current<span class="token punctuation">,</span><br>  <span class="token char">'x'</span><span class="token punctuation">,</span><br>  <span class="token keyword">this</span><span class="token punctuation">.</span>state <span class="token operator">==</span> <span class="token char">'cursor'</span> <span class="token operator">?</span> <span class="token keyword">this</span><span class="token punctuation">.</span>uMouse<span class="token punctuation">.</span>value<span class="token punctuation">.</span>x <span class="token operator">:</span> target<span class="token punctuation">.</span>x<span class="token punctuation">,</span><br>  settings<br><span class="token punctuation">)</span><br><br><span class="token comment">// DO the same for each component (x,y,z,w)</span><br><span class="token comment">// of each cursor (uMouse0, uMouse1, uMouse2, uMouse3)</span></code></pre>
+
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 50%"></div><picture><source type="image/avif" srcset="/images/issues/043/hUZxxFmKmq-800.avif 800w" sizes="1200"><source type="image/webp" srcset="/images/issues/043/hUZxxFmKmq-800.webp 800w" sizes="1200"><img alt="Left: Line Mode. Right: Cursor Mode" loading="lazy" decoding="async" src="/images/issues/043/hUZxxFmKmq-800.jpeg" width="800" height="400"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Left: Line Mode. Right: Cursor Mode </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Line Dithering<a href="#line-dithering" class="issue-titleAnchor" id="line-dithering"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">For the dithering, use the minimum distance to give the line a different pattern along it length. This can be done with the SDF, but the minimum-distance gives a slightly better result when on movement.</p>
+<pre class="language-glsl"><code class="language-glsl"><span class="token keyword">float</span> d <span class="token operator">=</span> d0 <span class="token operator">*</span> d1 <span class="token operator">*</span> d2 <span class="token operator">*</span> d3<span class="token punctuation">;</span><br><span class="token keyword">float</span> diffuse <span class="token operator">=</span> <span class="token function">dither8x8</span><span class="token punctuation">(</span>uv  <span class="token operator">*</span> ditherSize<span class="token punctuation">,</span> <span class="token function">sin</span><span class="token punctuation">(</span>uTime <span class="token operator">*</span> <span class="token number">0.0093</span> <span class="token operator">+</span> d <span class="token operator">*</span> <span class="token number">100.</span><span class="token punctuation">)</span> <span class="token operator">*</span> <span class="token number">0.5</span> <span class="token operator">+</span> <span class="token number">0.5</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+
+<p class="issue-text">Notice how without minimum-distance, the image the line has the dither pattern along its length</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 50%"></div><picture><source type="image/avif" srcset="/images/issues/043/FVcDsKBXw2-800.avif 800w" sizes="1200"><source type="image/webp" srcset="/images/issues/043/FVcDsKBXw2-800.webp 800w" sizes="1200"><img alt="Left: No minimum-distance offset. Right: Using Minimum-distance to offset the dithering." loading="lazy" decoding="async" src="/images/issues/043/FVcDsKBXw2-800.jpeg" width="800" height="400"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Left: No minimum-distance offset. Right: Using Minimum-distance to offset the dithering. </figcaption> 
+		
+		</a>
+
+	</figure>
+
+
+        </div>
+      </div>
+
+    </div>
+
+	<div class="nextup">
+		<h5 class="nextup-title">Next up</h5>
+<div class="issuePreview " >
+	<div class="issuePreview-imageWrapper"><a class="issuePreview-inner border-black" 
+		 href="/issues/webgl-particle-systems/"style="
+			--cardOpacity: 0;
+			--BG: var(--BGLight );
+				background-image: url('/images/issues/001/card.jpeg')"
+				role="img"
+				aria-label="Webgl Particle Systems Cover Image"
+		></a></div><a class="issuePreview-content"  href="/issues/webgl-particle-systems/" >
+		
+    <h3 class="issuePreview-title">Webgl Particle Systems</h3>
+		<p  class="read-more">Read More</p>
+	</a></div>
+	</div>
+  </div>
+  
+
+<footer class="footer paddingWrapper">
+  <div class="footer-first">
+    <div class="footer-links">
+      <ul class="footer-column">
+        <a class="footer-title h5"> LEARN </a>
+        <a class="footer-link h5" href="/courses/intro-to-shaders"><li >FREE Intro To Shaders</li></a>
+        <a class="footer-link h5" href="/courses/mastering-instancing"><li>Mastering Instancing</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> NEWSLETTER </a>
+        <a class="footer-link h5" href="/renders/webgl-particle-systems"><li >Renders</li></a>
+        <a class="footer-link h5" href="/issues"><li >Issues</li></a>
+        <a class="footer-link h5" href="/courses"><li >Courses</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> ABOUT </a>
+        <a class="footer-link h5" href="/FAQ"><li >FAQ</li></a>
+        <a class="footer-link h5" href="/sponsor"><li>Sponsor</li></a>
+        <a class="footer-link h5" href="malito:velasquezdanield@gmail.com"><li>Contact</li></a>
+      </ul>
+    </div>
+    <div class="footer-signup">
+      <div class="footer-signup-info">
+        <h5 class="footer-signup-title">
+          Learn creative front-end development techniques!
+        </h5>
+        <p class="footer-signup-text p2">
+        A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials.
+        </p>
+      </div>
+      <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+  <div class="footer-signature">
+
+    <h5 class="footer-logo h5">© offscreen canvas</h5>
+
+      <h6 class="footer-terms h5"> Terms and Conditions </h6>
+      <h6 class="footer-made h5">
+        Written and Directed by<br/>Daniel Velasquez
+      </h6>
+  </div>
+  <!-- <div class="footer-inner"> -->
+  <!--   <div class="footer-left"> -->
+  <!--     <div> -->
+  <!--       <h5 class="footer-signup-title"> -->
+  <!--         Learn creative front-end development techniques! -->
+  <!--       </h5> -->
+  <!--       <p class="footer-signup-text p2"> -->
+  <!--         A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials. -->
+  <!--       </p> -->
+  <!--       <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div> -->
+  <!--     </div> -->
+  <!---->
+  <!--     <div class="footer-links"> -->
+  <!--       <div class="footer-links-inner"> -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >About</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Articles</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link"  href="/about" -->
+  <!--           >Issues</li -->
+  <!--         > -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           target="_blank" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >Twitter</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Sponsors</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" target="_blank" href="/about" -->
+  <!--           >Instagram</li -->
+  <!--         > -->
+  <!--       </div> -->
+  <!--     </div> -->
+  <!--   </div> -->
+  <!--   <div class="footer-extra"> -->
+  <!--     <h5 class="footer-logo h5">offscreen<br />canvas</h5> -->
+  <!---->
+  <!--     <h6 class="footer-copyright h6"> -->
+  <!--       © 2024<br class="footer-copyright--separation" /> -->
+  <!--       Daniel Velasquez. -->
+  <!--     </h6> -->
+  <!--   </div> -->
+  </div>
+</footer>
+
+</div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

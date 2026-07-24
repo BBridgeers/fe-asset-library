@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>WebGL Line Rendering</title>
+<meta name="description" content="Time to stop using Tube Geometries." />
+<link rel="canonical" href=/issues/webgl-line-rendering//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="WebGL Line Rendering" />
+<meta property="og:url" content="/issues/webgl-line-rendering/" />
+<meta property="og:description" content="Time to stop using Tube Geometries." />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/020/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="WebGL Line Rendering">
+<meta name="twitter:description" content="Time to stop using Tube Geometries.">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/020/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+
+
+
+
+<div data-taxi-view="issue" data-index="020" class="issue">
+  <div class="paddingWrapper issue-inner">
+	<div class="issue-header">
+
+    <h2 class="issue-mainTitle">WebGL Line Rendering</h2>
+		<p  class="issue-mainDescription">Time to stop using Tube Geometries.</p><div class="issuePreview-imageWrapper issue-thumbnail">
+      <div class="issuePreview-inner"
+           style="
+                  --BG: var(--BGLight );
+                  background-image: url('/images/issues/020/card.jpeg')"
+           role="img"
+           aria-label="WebGL Line Rendering Cover Image"
+           >
+      </div>
+    </div>
+
+	<div class='btn-wrapper  '><a class='btn btn-withIcon btn-auto btn-toRender ' href="/renders/webgl-line-rendering"  >see Render
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+    <div class="content">
+      <div class="issue-content">
+        <div class="issue-content-inner">
+          
+
+		
+		
+		
+		<p class="issue-text">2019 was my <strong>Text Rendering hater</strong> year. Text is so innate to the web, yet <a href="https://i0.wp.com/css-tricks.com/wp-content/uploads/2019/11/webgl-07.png?ssl=1" class="external-link" target="_blank">so weird in WebGL</a> that I couldn't wrap my head around it. Nowadays, I'm more <strong>Line Rendering denier</strong>. (<em>Slaps a tube geometry)</em> Look at my amazing lines.</p>
+<p class="issue-text">We can render <a href="https://threejs.org/examples/webgl_loader_gltf.html" class="external-link" target="_blank">high-tech physically-based space helmets</a>. So why do I resort to using a TubeGeometry instead of rendering a simple line?</p>
+<p class="issue-text">WebGL actually has line support with things like <code>gl.LINES</code>. However, either the width doesn't work, or it's very inconsistent across devices, or you can't modify the line cap/connection. To circumvent all these issues, a common approach is to triangulate the lines. In short, making the whole thing programmatically by yourself. A <a href="https://github.com/spite/THREE.MeshLine/tree/master" class="external-link" target="_blank">Mesh Line.</a></p>
+<p class="issue-text">Mesh Lines are made by creating two vertices for each point in your line. Then, <a href="https://wwwtyro.net/media/instanced-lines/segment-vertex-shader.svg" class="external-link" target="_blank">expand each vertex perpendicular</a> to the direction of the line to create the width. And all the other features, like screen <a href="https://github.com/spite/THREE.MeshLine/blob/b49ae600898a88bdb3486a3674d5887ca1b61ff6/src/THREE.MeshLine.js#L439" class="external-link" target="_blank">space width</a>, need to be math-ed into existence.</p>
+<h4 class="issue-sectionTitle">Getting started<a href="#getting-started" class="issue-titleAnchor" id="getting-started"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<ul class="issue-list list-unordered">
+<li><a href="https://mattdesl.svbtle.com/drawing-lines-is-hard" class="external-link" target="_blank">Learn why drawing lines is hard by Matt Deslauriers</a></li>
+<li><a href="https://www.youtube.com/watch?v=fplfxXVDIdU" class="external-link" target="_blank">How to use MeshLine in threeJS tutorial</a></li>
+<li><a href="https://varun.ca/three-js-particles/" class="external-link" target="_blank">Creating a particle effect with lines by Varun Vachhar</a></li>
+<li><a href="https://wwwtyro.net/2019/11/18/instanced-lines.html" class="external-link" target="_blank">The nighty gritty of how to create and connect lines</a></li>
+</ul>
+<h4 class="issue-sectionTitle">sponsor<a href="#sponsor" class="issue-titleAnchor" id="sponsor"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<div class="sponsor">
+  	<div class="sponsor-image">
+    <figure class="image-wrapper">
+		<div class='image image-square image-cover'><a href="/sponsor" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/vSx1yolLBw-799.avif 799w" sizes="1200"><source type="image/webp" srcset="/images/vSx1yolLBw-799.webp 799w" sizes="1200"><img alt="Your sponsor here!" loading="lazy" decoding="async" src="/images/vSx1yolLBw-799.jpeg" width="799" height="799"></picture></a>
+		</div>
+		<a href="/sponsor" target="_blank">
+			<figcaption class="image-caption h6">Your sponsor here! </figcaption> 
+		
+		</a>
+
+	</figure>
+  </div>
+  <div class="sponsor-content">
+    <h4 class="sponsor-title">Become a sponsor with your sponsor spot here!</h4>
+    <p class="sponsor-info">Promote your product/company in this spot to hundreds of creative developers interested in learning and creating. One spot per issue!</p>
+    <a href="/sponsor" class="external-link">Learn More!</a>
+  </div>
+</div>
+
+<h2 class="issue-title">Mesh Line confetti<a href="#mesh-line-confetti" class="issue-titleAnchor" id="mesh-line-confetti"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Something I'm really guilty of needlessly getting distracted by the technicalities of the effects. This demo by Jeremie captures how with a simple premise you can create something beautiful, engaging, and fun to look at. There aren't even that many lines and that is perfect as is!</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://tympanus.net/Development/AnimatedMeshLines/demo2.html" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/020/hWiHg8QdPO-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/020/hWiHg8QdPO-1200.webp 1200w" sizes="1200"><img alt="Confetti by Jeremie" loading="lazy" decoding="async" src="/images/issues/020/hWiHg8QdPO-1200.jpeg" width="1200" height="780"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://tympanus.net/Development/AnimatedMeshLines/demo2.html">See live</a>
+			
+		</div>
+		<a href="https://tympanus.net/Development/AnimatedMeshLines/demo2.html" target="_blank">
+			<figcaption class="image-caption h6">Confetti by Jeremie </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Lines with texture<a href="#lines-with-texture" class="issue-titleAnchor" id="lines-with-texture"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">ThreeJS MeshLine also accepts a texture map as a parameter like <a href="https://twitter.com/thespite" class="external-link" target="_blank">Jaume</a> does in this demo. However, to give it that painty look he has a render with <a href="https://github.com/spite/looper/blob/master/modules/painted.js#L112" class="external-link" target="_blank">a bunch of post-processing</a>,</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://spite.github.io/looper/#212" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/020/4Biwgql5L0-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/020/4Biwgql5L0-1200.webp 1200w" sizes="1200"><img alt="Looper by Jaume" loading="lazy" decoding="async" src="/images/issues/020/4Biwgql5L0-1200.jpeg" width="1200" height="780"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://spite.github.io/looper/#212">See live</a>
+			
+		</div>
+		<a href="https://spite.github.io/looper/#212" target="_blank">
+			<figcaption class="image-caption h6">Looper by Jaume </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Lines following a point<a href="#lines-following-a-point" class="issue-titleAnchor" id="lines-following-a-point"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">This demo by <a href="https://twitter.com/Samsyyyy" class="external-link" target="_blank">Samsy</a> looks to be a GPU computation of particles and lines. But digging into the compiled code reveals more than meets the eye.</p>
+<p class="issue-text">This is a sort of particle engine. When running the following command in the console, the outline of cars and spheres (it takes 30 seconds or so):</p>
+<pre class="language-jsx"><code class="language-jsx">window<span class="token punctuation">.</span>w3<span class="token punctuation">.</span><span class="token function">automate</span><span class="token punctuation">(</span><span class="token punctuation">)</span></code></pre>
+
+<p class="issue-text">And, If you add the <a href="https://samsy.ninja/lineengine/index.html?debug=true" class="external-link" target="_blank">?debug=true parameter to the url</a>,  you can activate the controls for the particle simulation settings <a href="https://twitter.com/Samsyyyy" class="external-link" target="_blank">(do not tell Samsy</a> who told you about this 👀<a href="https://twitter.com/Samsyyyy" class="external-link" target="_blank">)</a></p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://samsy.ninja/lineengine/index.html" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/020/lljcZawBUg-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/020/lljcZawBUg-1200.webp 1200w" sizes="1200"><img alt="lineengine by Samsy" loading="lazy" decoding="async" src="/images/issues/020/lljcZawBUg-1200.jpeg" width="1200" height="780"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://samsy.ninja/lineengine/index.html">See live</a>
+			
+		</div>
+		<a href="https://samsy.ninja/lineengine/index.html" target="_blank">
+			<figcaption class="image-caption h6">lineengine by Samsy </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Line Explosion<a href="#line-explosion" class="issue-titleAnchor" id="line-explosion"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Sometimes the best line is a tube, not a mesh line. Tubes are a lot more vertices, thus more expensive to render. But, you can achieve a nice looking shaded look if you mix it with PBR.</p>
+<p class="issue-text">However, it could be an interesting idea to explore creating fake tube normals for a 2D line. Then you would get the benefit of less vertices while having some nice shading. However, I'm not sure if this would work when looking at the line from the side.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://yiwenl.github.io/Sketches/exps/67/" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/020/d4oBQsp7sh-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/020/d4oBQsp7sh-1200.webp 1200w" sizes="1200"><img alt="Line explosion by yiwenl" loading="lazy" decoding="async" src="/images/issues/020/d4oBQsp7sh-1200.jpeg" width="1200" height="780"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://yiwenl.github.io/Sketches/exps/67/">See live</a>
+			
+		</div>
+		<a href="https://yiwenl.github.io/Sketches/exps/67/" target="_blank">
+			<figcaption class="image-caption h6">Line explosion by yiwenl </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">Further reading / Inspiration<a href="#further-reading-/-inspiration" class="issue-titleAnchor" id="further-reading-/-inspiration"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<ul class="issue-list list-unordered">
+<li><a href="https://www.youtube.com/watch?v=okRtklVJjWY" class="external-link" target="_blank">Creating spaghetti lines inside a model using Houdini</a></li>
+<li><a href="https://roberthodgin.com/project/embroidery" class="external-link" target="_blank">Amazing line artwork with different widths and types by Robert Hodgin</a></li>
+<li><a href="https://codepen.io/scottkellum/pen/gOvXodv?editors=1100" class="external-link" target="_blank">Really cool CSS only line Apple clock</a></li>
+<li><a href="https://twitter.com/FreyaHolmer/status/1255210515321761796?lang=en" class="external-link" target="_blank">Line transparency / aliasing rendering by Freya Holmer</a> which works like <a href="https://www.humus.name/index.php?page=3D&amp;ID=89" class="external-link" target="_blank">Humus Wire AA</a></li>
+<li><a href="https://dustinpfister.github.io/2018/04/19/threejs-line/" class="external-link" target="_blank">Working with WebGL default lines</a></li>
+<li><a href="http://www.code-spot.co.za/2020/11/10/procedural-meshes-for-lines-in-unity/" class="external-link" target="_blank">In depth (unity) explanation of mesh lines</a></li>
+<li><a href="https://www.khronos.org/assets/uploads/developers/presentations/Crazy_Panda_How_to_draw_lines_in_WebGL.pdf" class="external-link" target="_blank">Presentation on the Webgl Line Drawing Landscape and how to do it in PIXI</a></li>
+<li><a href="https://github.com/rreusser/regl-gpu-lines" class="external-link" target="_blank">REGL Mesh Lines implementation</a></li>
+<li><a href="https://www.pinterest.com/pin/341921796722762177/" class="external-link" target="_blank">Inpiration for this week's demo</a></li>
+</ul>
+
+
+        </div>
+      </div>
+
+    </div>
+
+	<div class="nextup">
+		<h5 class="nextup-title">Next up</h5>
+<div class="issuePreview " >
+	<div class="issuePreview-imageWrapper"><a class="issuePreview-inner border-black" 
+		 href="/issues/webgl-color-management/"style="
+			--cardOpacity: 0;
+			--BG: var(--BGLight );
+				background-image: url('/images/issues/024/card.jpeg')"
+				role="img"
+				aria-label="WebGL Color Management Cover Image"
+		></a></div><a class="issuePreview-content"  href="/issues/webgl-color-management/" >
+		
+    <h3 class="issuePreview-title">WebGL Color Management</h3>
+		<p  class="read-more">Read More</p>
+	</a></div>
+	</div>
+  </div>
+  
+
+<footer class="footer paddingWrapper">
+  <div class="footer-first">
+    <div class="footer-links">
+      <ul class="footer-column">
+        <a class="footer-title h5"> LEARN </a>
+        <a class="footer-link h5" href="/courses/intro-to-shaders"><li >FREE Intro To Shaders</li></a>
+        <a class="footer-link h5" href="/courses/mastering-instancing"><li>Mastering Instancing</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> NEWSLETTER </a>
+        <a class="footer-link h5" href="/renders/webgl-particle-systems"><li >Renders</li></a>
+        <a class="footer-link h5" href="/issues"><li >Issues</li></a>
+        <a class="footer-link h5" href="/courses"><li >Courses</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> ABOUT </a>
+        <a class="footer-link h5" href="/FAQ"><li >FAQ</li></a>
+        <a class="footer-link h5" href="/sponsor"><li>Sponsor</li></a>
+        <a class="footer-link h5" href="malito:velasquezdanield@gmail.com"><li>Contact</li></a>
+      </ul>
+    </div>
+    <div class="footer-signup">
+      <div class="footer-signup-info">
+        <h5 class="footer-signup-title">
+          Learn creative front-end development techniques!
+        </h5>
+        <p class="footer-signup-text p2">
+        A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials.
+        </p>
+      </div>
+      <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+  <div class="footer-signature">
+
+    <h5 class="footer-logo h5">© offscreen canvas</h5>
+
+      <h6 class="footer-terms h5"> Terms and Conditions </h6>
+      <h6 class="footer-made h5">
+        Written and Directed by<br/>Daniel Velasquez
+      </h6>
+  </div>
+  <!-- <div class="footer-inner"> -->
+  <!--   <div class="footer-left"> -->
+  <!--     <div> -->
+  <!--       <h5 class="footer-signup-title"> -->
+  <!--         Learn creative front-end development techniques! -->
+  <!--       </h5> -->
+  <!--       <p class="footer-signup-text p2"> -->
+  <!--         A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials. -->
+  <!--       </p> -->
+  <!--       <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div> -->
+  <!--     </div> -->
+  <!---->
+  <!--     <div class="footer-links"> -->
+  <!--       <div class="footer-links-inner"> -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >About</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Articles</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link"  href="/about" -->
+  <!--           >Issues</li -->
+  <!--         > -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           target="_blank" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >Twitter</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Sponsors</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" target="_blank" href="/about" -->
+  <!--           >Instagram</li -->
+  <!--         > -->
+  <!--       </div> -->
+  <!--     </div> -->
+  <!--   </div> -->
+  <!--   <div class="footer-extra"> -->
+  <!--     <h5 class="footer-logo h5">offscreen<br />canvas</h5> -->
+  <!---->
+  <!--     <h6 class="footer-copyright h6"> -->
+  <!--       © 2024<br class="footer-copyright--separation" /> -->
+  <!--       Daniel Velasquez. -->
+  <!--     </h6> -->
+  <!--   </div> -->
+  </div>
+</footer>
+
+</div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

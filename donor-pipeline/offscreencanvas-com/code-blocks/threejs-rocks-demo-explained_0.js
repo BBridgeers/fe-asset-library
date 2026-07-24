@@ -1,0 +1,1 @@
+float circularNoise(float angle, float radius, float offset){	vec2 circle = vec2(cos(angle * PI * 2.), sin(angle * PI * 2.)) * radius;  return noise(vec3(circle, offset) ) * 0.5 + 0.5;}

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>Interactive ThreeJS Cloth Breakdown</title>
+<meta name="description" content="A breakdown of all the steps to make a ThreeJS Cloth interative effect with cannonjs. Learn the main techniques of this demo." />
+<link rel="canonical" href=/issues/interactive-threejs-cloth-breakdown//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="Interactive ThreeJS Cloth Breakdown" />
+<meta property="og:url" content="/issues/interactive-threejs-cloth-breakdown/" />
+<meta property="og:description" content="A breakdown of all the steps to make a ThreeJS Cloth interative effect with cannonjs. Learn the main techniques of this demo." />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/041/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="Interactive ThreeJS Cloth Breakdown">
+<meta name="twitter:description" content="A breakdown of all the steps to make a ThreeJS Cloth interative effect with cannonjs. Learn the main techniques of this demo.">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/041/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+
+
+
+
+<div data-taxi-view="issue" data-index="041" class="issue">
+  <div class="paddingWrapper issue-inner">
+	<div class="issue-header">
+
+    <h2 class="issue-mainTitle">Interactive ThreeJS Cloth Breakdown</h2>
+		<p  class="issue-mainDescription">A breakdown of all the steps to make a ThreeJS Cloth interative effect with cannonjs. Learn the main techniques of this demo.</p><div class="issuePreview-imageWrapper issue-thumbnail">
+      <div class="issuePreview-inner"
+           style="
+                  --BG: var(--BGLight );
+                  background-image: url('/images/issues/041/card.jpeg')"
+           role="img"
+           aria-label="Interactive ThreeJS Cloth Breakdown Cover Image"
+           >
+      </div>
+    </div>
+
+	<div class='btn-wrapper  '><a class='btn btn-withIcon btn-auto btn-toRender ' href="/renders/cloth-simulation-in-threejs"  >see Render
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+    <div class="content">
+      <div class="issue-content">
+        <div class="issue-content-inner">
+          
+
+		
+		
+		
+		<p class="issue-text">This week's demo was meant to be a ballon (see at the end), one cloth per each face of a cube. But that was too expensive. Too many meshes, too many points, and too many constraints.</p>
+<p class="issue-text">Physic simulations in the CPU get slow fast, at least with CanonJS. There are other libraries like <a href="https://rapier.rs/docs/user_guides/javascript/getting_started_js/" class="external-link" target="_blank">Rapier</a>, which would probably perform better. And some techniques also help, like animating the bones of a mesh instead of all of its vertices. But for the sake of the demo, I pivoted to the fullscreen cloth interaction.</p>
+<h4 class="issue-sectionTitle">Inspiration<a href="#inspiration" class="issue-titleAnchor" id="inspiration"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text">As mentioned before, my idea was to make a balloon similar to the one shown in this <a href="youtube.com/watch?v=r0z1ucz2wsy" class="external-link" target="_blank">blender tutorial</a>. But that was too expensive to run and went with something more like the <a href="https://www.behance.net/gallery/117581381/Xfinity-Xfi" class="external-link" target="_blank">left cloth</a> simulation.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 42.5%"></div><picture><source type="image/avif" srcset="/images/issues/041/c_n4YKl1cC-800.avif 800w" sizes="1200"><source type="image/webp" srcset="/images/issues/041/c_n4YKl1cC-800.webp 800w" sizes="1200"><img alt="Untitled" loading="lazy" decoding="async" src="/images/issues/041/c_n4YKl1cC-800.jpeg" width="800" height="340"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Untitled </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">course<a href="#course" class="issue-titleAnchor" id="course"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<div class="sponsor">
+  	<div class="sponsor-image">
+    <figure class="image-wrapper">
+		<div class='image image-square image-cover'><a href="https://threejsinstancing.com/?discount=newyear2024" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/041/koGnze8wF_-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/041/koGnze8wF_-1200.webp 1200w" sizes="1200"><img alt="Mastering Instancing" loading="lazy" decoding="async" src="/images/issues/041/koGnze8wF_-1200.jpeg" width="1200" height="675"></picture></a>
+		</div>
+		<a href="https://threejsinstancing.com/?discount=newyear2024" target="_blank">
+			<figcaption class="image-caption h6">Mastering Instancing </figcaption> 
+		
+		</a>
+
+	</figure>
+  </div>
+  <div class="sponsor-content">
+    <h4 class="sponsor-title">Mastering ThreeJS Instancing for Creative Developers</h4>
+    <p class="sponsor-info">Learn how to make amazing projects in ThreeJS using the power of instances to draw millions of objects. The Mastering ThreeJS Course is 40%!  A Project-based course to learn instancing through a lot of fun project based lessons!</p>
+    <a href="https://threejsinstancing.com/?discount=newyear2024" class="external-link">Learn More!</a>
+  </div>
+</div>
+
+<h2 class="issue-title">Connecting the cloth mesh<a href="#connecting-the-cloth-mesh" class="issue-titleAnchor" id="connecting-the-cloth-mesh"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Starting with a plane mesh, each vertex is connected to its neighbors by distance. Loop through each point, create the physic's body, and connect it to its 4 neighbors by a distance of <code>1 / nSegements</code></p>
+<p class="issue-text">The points are only connected with their vertical and horizontal nieghtbors.</p>
+<p class="issue-text">Originally I made the mistake of connecting them diagonally. This doesn't work because the diagonal distance is greater than the vertical/horizontal distance.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 68%"></div><picture><source type="image/avif" srcset="/images/issues/041/WZeQLy-9Ap-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/041/WZeQLy-9Ap-1200.webp 1200w" sizes="1200"><img alt="Cloth connections" loading="lazy" decoding="async" src="/images/issues/041/WZeQLy-9Ap-1200.jpeg" width="1200" height="816"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Cloth connections </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Relaxing the cloth<a href="#relaxing-the-cloth" class="issue-titleAnchor" id="relaxing-the-cloth"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">If you create the simulation in the exact position of the plane and the exact distance constraints, then nothing is likely to happen. All the constraints are already met, and the points don't have leeway to relax and move.</p>
+<p class="issue-text">To give some relaxation to the points I made the edges static and also scaled them down closer to the center. The closer to the center the edges were (closer to each other), the more distance the other points can use to expand and relax.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 32.25%"></div><picture><source type="image/avif" srcset="/images/issues/041/btqu786HDn-800.avif 800w" sizes="1200"><source type="image/webp" srcset="/images/issues/041/btqu786HDn-800.webp 800w" sizes="1200"><img alt="Multiple versions of the cloth with the edges closer to the center" loading="lazy" decoding="async" src="/images/issues/041/btqu786HDn-800.jpeg" width="800" height="258"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Multiple versions of the cloth with the edges closer to the center </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Wind and mouse interaction<a href="#wind-and-mouse-interaction" class="issue-titleAnchor" id="wind-and-mouse-interaction"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Usually wind in cloth simulations is done by sampling noise. I went with a simpler approach, just pushing everything from the center.</p>
+<pre class="language-jsx"><code class="language-jsx">points<span class="token punctuation">.</span><span class="token function">forEach</span><span class="token punctuation">(</span><span class="token punctuation">(</span><span class="token parameter">body<span class="token punctuation">,</span> i</span><span class="token punctuation">)</span> <span class="token operator">=></span> <span class="token punctuation">{</span><br>        v0<span class="token punctuation">.</span><span class="token function">copy</span><span class="token punctuation">(</span>body<span class="token punctuation">.</span>position<span class="token punctuation">)</span><br><br>        v0<span class="token punctuation">.</span><span class="token function">mult</span><span class="token punctuation">(</span><span class="token operator">-</span><span class="token number">0.01</span><span class="token punctuation">,</span> v0<span class="token punctuation">)</span><br><br>        body<span class="token punctuation">.</span><span class="token function">applyImpulse</span><span class="token punctuation">(</span>v0<span class="token punctuation">,</span> vZero<span class="token punctuation">)</span><br>      <span class="token punctuation">}</span><span class="token punctuation">)</span></code></pre>
+
+<p class="issue-text">Because the edges are static, the mesh is not going to move around to much and just relax and stretch in the middle.</p>
+<p class="issue-text">And the interaction is a hidden sphere that moves around with the mouse. The physics simulation does the rest from here!</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 70.16666666666667%"></div><picture><source type="image/avif" srcset="/images/issues/041/yrpueXT3u4-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/041/yrpueXT3u4-1200.webp 1200w" sizes="1200"><img alt="sphere interacting with cloth" loading="lazy" decoding="async" src="/images/issues/041/yrpueXT3u4-1200.jpeg" width="1200" height="842"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">sphere interacting with cloth </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Cloth Balloon<a href="#cloth-balloon" class="issue-titleAnchor" id="cloth-balloon"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">The initial idea was a cloth balloon. Bounce it around the screen. Throw some objects at it. Something fun.</p>
+<p class="issue-text">However, fun is expensive. And my CPU wasn't too keen on the type of fun that runs at 3fps. So I pivoted to the final demo.</p>
+<p class="issue-text">I've been recommended RapierJS which seems to run with better performance, but for a future demo, I want to explore cloth simulation in the GPU similar to <a href="https://www.adultswim.com/etcetera/elastic-man/" class="external-link" target="_blank">David Li's Elastic Man</a></p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 68.08333333333333%"></div><picture><source type="image/avif" srcset="/images/issues/041/_HpKvnqVe4-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/041/_HpKvnqVe4-1200.webp 1200w" sizes="1200"><img alt="cloth ballon" loading="lazy" decoding="async" src="/images/issues/041/_HpKvnqVe4-1200.jpeg" width="1200" height="817"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">cloth ballon </figcaption> 
+		
+		</a>
+
+	</figure>
+
+
+        </div>
+      </div>
+
+    </div>
+
+	<div class="nextup">
+		<h5 class="nextup-title">Next up</h5>
+<div class="issuePreview " >
+	<div class="issuePreview-imageWrapper"><a class="issuePreview-inner border-black" 
+		 href="/issues/points-lines-and-people/"style="
+			--cardOpacity: 0;
+			--BG: var(--BGLight );
+				background-image: url('/images/issues/003/card.jpeg')"
+				role="img"
+				aria-label="Points, Lines and People Cover Image"
+		></a></div><a class="issuePreview-content"  href="/issues/points-lines-and-people/" >
+		
+    <h3 class="issuePreview-title">Points, Lines and People</h3>
+		<p  class="read-more">Read More</p>
+	</a></div>
+	</div>
+  </div>
+  
+
+<footer class="footer paddingWrapper">
+  <div class="footer-first">
+    <div class="footer-links">
+      <ul class="footer-column">
+        <a class="footer-title h5"> LEARN </a>
+        <a class="footer-link h5" href="/courses/intro-to-shaders"><li >FREE Intro To Shaders</li></a>
+        <a class="footer-link h5" href="/courses/mastering-instancing"><li>Mastering Instancing</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> NEWSLETTER </a>
+        <a class="footer-link h5" href="/renders/webgl-particle-systems"><li >Renders</li></a>
+        <a class="footer-link h5" href="/issues"><li >Issues</li></a>
+        <a class="footer-link h5" href="/courses"><li >Courses</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> ABOUT </a>
+        <a class="footer-link h5" href="/FAQ"><li >FAQ</li></a>
+        <a class="footer-link h5" href="/sponsor"><li>Sponsor</li></a>
+        <a class="footer-link h5" href="malito:velasquezdanield@gmail.com"><li>Contact</li></a>
+      </ul>
+    </div>
+    <div class="footer-signup">
+      <div class="footer-signup-info">
+        <h5 class="footer-signup-title">
+          Learn creative front-end development techniques!
+        </h5>
+        <p class="footer-signup-text p2">
+        A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials.
+        </p>
+      </div>
+      <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+  <div class="footer-signature">
+
+    <h5 class="footer-logo h5">© offscreen canvas</h5>
+
+      <h6 class="footer-terms h5"> Terms and Conditions </h6>
+      <h6 class="footer-made h5">
+        Written and Directed by<br/>Daniel Velasquez
+      </h6>
+  </div>
+  <!-- <div class="footer-inner"> -->
+  <!--   <div class="footer-left"> -->
+  <!--     <div> -->
+  <!--       <h5 class="footer-signup-title"> -->
+  <!--         Learn creative front-end development techniques! -->
+  <!--       </h5> -->
+  <!--       <p class="footer-signup-text p2"> -->
+  <!--         A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials. -->
+  <!--       </p> -->
+  <!--       <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div> -->
+  <!--     </div> -->
+  <!---->
+  <!--     <div class="footer-links"> -->
+  <!--       <div class="footer-links-inner"> -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >About</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Articles</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link"  href="/about" -->
+  <!--           >Issues</li -->
+  <!--         > -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           target="_blank" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >Twitter</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Sponsors</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" target="_blank" href="/about" -->
+  <!--           >Instagram</li -->
+  <!--         > -->
+  <!--       </div> -->
+  <!--     </div> -->
+  <!--   </div> -->
+  <!--   <div class="footer-extra"> -->
+  <!--     <h5 class="footer-logo h5">offscreen<br />canvas</h5> -->
+  <!---->
+  <!--     <h6 class="footer-copyright h6"> -->
+  <!--       © 2024<br class="footer-copyright--separation" /> -->
+  <!--       Daniel Velasquez. -->
+  <!--     </h6> -->
+  <!--   </div> -->
+  </div>
+</footer>
+
+</div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

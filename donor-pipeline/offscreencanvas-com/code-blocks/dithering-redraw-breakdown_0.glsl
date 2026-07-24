@@ -1,0 +1,1 @@
+uniform vec4 uMouse0;uniform vec4 uMouse1;uniform vec4 uMouse2;uniform vec4 uMouse3;void main {   ...   float d0 =  minimum_distance( uMouse0.xy, uMouse0.zw, uv);   float sdf0 = line_segment(uv , uMouse0.xy, uMouse0.zw);   // ... repeated for each uniform}

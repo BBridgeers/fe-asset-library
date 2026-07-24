@@ -1,0 +1,1 @@
+if(this.isDown){        let a = this.centerMesh.body.position.clone()        let pos = mesh.body.position.clone()        pos.mult(-1, pos)        a.vadd(pos, a)        a.mult(4, a)        mesh.body.velocity.copy(a)}

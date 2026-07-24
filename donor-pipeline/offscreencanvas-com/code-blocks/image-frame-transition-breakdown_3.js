@@ -1,0 +1,1 @@
+transformed += cubicBezier(aCentroid, aControl0, aControl1, aCentroid, progress);

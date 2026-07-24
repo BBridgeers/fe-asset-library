@@ -1,0 +1,1 @@
+float offset = uIndex + dot(vNormal, vec3(0.,0.,1.)) * 0.2;

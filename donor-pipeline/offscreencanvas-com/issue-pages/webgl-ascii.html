@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>WebGL ASCII</title>
+<meta name="description" content="Learning how to render 3D with letters and glyphs." />
+<link rel="canonical" href=/issues/webgl-ascii//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="WebGL ASCII" />
+<meta property="og:url" content="/issues/webgl-ascii/" />
+<meta property="og:description" content="Learning how to render 3D with letters and glyphs." />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/018/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="WebGL ASCII">
+<meta name="twitter:description" content="Learning how to render 3D with letters and glyphs.">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/018/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+
+
+
+
+<div data-taxi-view="issue" data-index="018" class="issue">
+  <div class="paddingWrapper issue-inner">
+	<div class="issue-header">
+
+    <h2 class="issue-mainTitle">WebGL ASCII</h2>
+		<p  class="issue-mainDescription">Learning how to render 3D with letters and glyphs.</p><div class="issuePreview-imageWrapper issue-thumbnail">
+      <div class="issuePreview-inner"
+           style="
+                  --BG: var(--BGLight );
+                  background-image: url('/images/issues/018/card.jpeg')"
+           role="img"
+           aria-label="WebGL ASCII Cover Image"
+           >
+      </div>
+    </div>
+
+	<div class='btn-wrapper  '><a class='btn btn-withIcon btn-auto btn-toRender ' href="/renders/webgl-ascii"  >see Render
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+    <div class="content">
+      <div class="issue-content">
+        <div class="issue-content-inner">
+          
+
+		
+		
+		
+		<p class="issue-text"><a href="https://www.instagram.com/p/CR8p2ZcAUSF/" class="external-link" target="_blank">The tower of loops by andreasgysin</a> is my favorite ASCII render. The characters somehow clearly and beautifully express the depth and rotation of the tower. These renders are done (as far as I'm aware) with this <a href="https://play.ertdfgcvb.xyz/#/src/basics/coordinates_xy" class="external-link" target="_blank">Javascript ASCII tool</a>.</p>
+<p class="issue-text">To make ASCII in webGL: First, you render your complete scene but in black and white (or in color if you are up for the challenge).</p>
+<p class="issue-text">Then in a post-processing step, you take that white and black result and match it to an ASCII character. So, light/white pixels map to really dense characters like "@", and darker\black pixels might map to a less dense character like the dot. "."</p>
+<h4 class="issue-sectionTitle">Getting started<a href="#getting-started" class="issue-titleAnchor" id="getting-started"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<ul class="issue-list list-unordered">
+<li><a href="https://threejs.org/examples/?q=ascii#webgl_effects_ascii" class="external-link" target="_blank">ThreeJS ASCII Effect example</a></li>
+<li><a href="https://jmswrnr.com/blog/creating-my-websites-3d-header" class="external-link" target="_blank">How to create ASCII Header (and much more)</a></li>
+<li><a href="https://www.youtube.com/watch?v=uO_r3wDfAWo&amp;ab_channel=YuriArtiukh" class="external-link" target="_blank">How to render a video into ASCII in threeJS</a></li>
+<li><a href="https://www.youtube.com/watch?v=55iwMYv8tGI&amp;ab_channel=TheCodingTrain" class="external-link" target="_blank">Rendering ASCII images with p5</a></li>
+<li><a href="https://play.ertdfgcvb.xyz/" class="external-link" target="_blank">Ascii Javascript playground</a></li>
+</ul>
+<h4 class="issue-sectionTitle">sponsor<a href="#sponsor" class="issue-titleAnchor" id="sponsor"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<div class="sponsor">
+  	<div class="sponsor-image">
+    <figure class="image-wrapper">
+		<div class='image image-square image-contain'><a href="https://click.postapex.com/5ulPkFj802mFXobWP_WGqApoz_Z" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/018/s_P0FSeEKw-352.avif 352w" sizes="1200"><source type="image/webp" srcset="/images/issues/018/s_P0FSeEKw-352.webp 352w" sizes="1200"><img alt="Babbel Logo" loading="lazy" decoding="async" src="/images/issues/018/s_P0FSeEKw-352.jpeg" width="352" height="77"></picture></a>
+		</div>
+		<a href="https://click.postapex.com/5ulPkFj802mFXobWP_WGqApoz_Z" target="_blank">
+			<figcaption class="image-caption h6">Babbel Logo </figcaption> 
+		
+		</a>
+
+	</figure>
+  </div>
+  <div class="sponsor-content">
+    <h4 class="sponsor-title">Meet new people and explore the world with Babbel</h4>
+    <p class="sponsor-info">If you&#39;ve always wanted to learn a new language, Babbel will be the most productive 10 minutes of your day. Trusted by over 10 million subscribers worldwide, the subscription-based language learning platform can get you confidently conversing in a new tongue in just three weeks. This isn&#39;t your grade school textbook: the bite-sized lessons, available in 14 languages, teach you localized vocabulary you&#39;ll actually use in the real world. Plus, speech recognition technology helps you perfect your accent. Sign up today and get up to 60 percent off your subscription.</p>
+    <a href="https://click.postapex.com/5ulPkFj802mFXobWP_WGqApoz_Z" class="external-link">Learn More!</a>
+  </div>
+</div>
+
+<h2 class="issue-title">Single color ASCII<a href="#single-color-ascii" class="issue-titleAnchor" id="single-color-ascii"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">In this demo by Marco instead of changing the color of the ASCII, this site (mostly) lets the white space around the character give the impression of light/dark. Some characters like "w" cover more space than the "/", resulting in a darker/lighter impression.</p>
+<p class="issue-text">Marco mentioned he creates the glyphs directly in the shader for this demo for fun's sake, like characters were designed in the Commodore64. However, the more performant and standard approach is to pre-create (with a canvas2D for example) a glyph texture used to sample the glyphs from.</p>
+<p class="issue-text">Like <a href="https://i.stack.imgur.com/x05mo.png" class="external-link" target="_blank">a font spite sheet</a>, but the texture should be evenly spaced and, for easy math in the shader, ordered from lighter to denser glyphs.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://thecodetherapy.com/view/60a8f17d533bb8002716eaa6" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/018/yUUqW4eE1k-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/018/yUUqW4eE1k-1200.webp 1200w" sizes="1200"><img alt="ASCII BY MARCO" loading="lazy" decoding="async" src="/images/issues/018/yUUqW4eE1k-1200.jpeg" width="1200" height="750"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://thecodetherapy.com/view/60a8f17d533bb8002716eaa6">See live</a>
+			
+		</div>
+		<a href="https://thecodetherapy.com/view/60a8f17d533bb8002716eaa6" target="_blank">
+			<figcaption class="image-caption h6">ASCII BY MARCO </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Multi-color ASCII<a href="#multi-color-ascii" class="issue-titleAnchor" id="multi-color-ascii"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Once you have your texture ready, you need to sample it based on the lightness of the current cell. To get the cell lightness, you either need to render at a low resolution or lower the resolution in the shader like so:</p>
+<pre class="language-glsl"><code class="language-glsl"><span class="token keyword">vec2</span> grid <span class="token operator">=</span>  <span class="token keyword">vec2</span><span class="token punctuation">(</span>uResolution <span class="token operator">/</span> <span class="token number">10.</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br><span class="token keyword">vec2</span> gridUV <span class="token operator">=</span> <span class="token function">floor</span><span class="token punctuation">(</span>uv <span class="token operator">*</span> grid<span class="token punctuation">)</span><span class="token operator">/</span>grid<span class="token punctuation">;</span> <br><span class="token keyword">float</span> dist <span class="token operator">=</span><span class="token function">step</span><span class="token punctuation">(</span> <span class="token function">distance</span><span class="token punctuation">(</span> gridUV <span class="token operator">*</span> aspect<span class="token punctuation">,</span> uMouse <span class="token operator">*</span> aspect<span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token number">0.1</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br><span class="token keyword">vec4</span> renderColor  <span class="token operator">=</span> <span class="token function">texture2D</span><span class="token punctuation">(</span>uTex<span class="token punctuation">,</span> gridUV<span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+
+<p class="issue-text">This site by 0+X as the shade gets darker, so does the color. You can see it more if you focus on dark to black transition. And there's even some blue light added to the result.</p>
+<p class="issue-text">The mouse has some mouse trains like <a href="https://tympanus.net/codrops/2019/09/24/crafting-stylised-mouse-trails-with-ogl/" class="external-link" target="_blank">Nathan made in this article</a> but rendered in ASCII.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://0x.se/" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/018/mt6h1Butqk-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/018/mt6h1Butqk-1200.webp 1200w" sizes="1200"><img alt="0X by 0X" loading="lazy" decoding="async" src="/images/issues/018/mt6h1Butqk-1200.jpeg" width="1200" height="750"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://0x.se/">See live</a>
+			
+		</div>
+		<a href="https://0x.se/" target="_blank">
+			<figcaption class="image-caption h6">0X by 0X </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Site-wide ASCII<a href="#site-wide-ascii" class="issue-titleAnchor" id="site-wide-ascii"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Once you have your pixelated render, you need to sample the correct glyph based on the lightness of the cell, in this case I have 8 glyphs in my texture one next to the other. So depending on the red channel of the render, I'll jump to the next one:</p>
+<pre class="language-glsl"><code class="language-glsl"><span class="token keyword">float</span> glyphCount <span class="token operator">=</span> <span class="token number">8.</span><span class="token punctuation">;</span><br><span class="token keyword">vec2</span> fAsciiGrid <span class="token operator">=</span> <span class="token function">fract</span><span class="token punctuation">(</span>uv <span class="token operator">*</span> grid<span class="token punctuation">)</span><span class="token punctuation">;</span><br>fAsciiGrid<span class="token punctuation">.</span>x <span class="token operator">/=</span> glyphCount<span class="token punctuation">;</span><br><span class="token keyword">vec2</span> jump <span class="token operator">=</span> <span class="token keyword">vec2</span><span class="token punctuation">(</span><span class="token function">floor</span><span class="token punctuation">(</span>renderColor<span class="token punctuation">.</span>r <span class="token operator">*</span> glyphCount<span class="token punctuation">)</span> <span class="token operator">/</span> glyphCount<span class="token punctuation">,</span> <span class="token number">0.</span><span class="token punctuation">)</span> <span class="token punctuation">;</span><br><span class="token keyword">vec4</span> character <span class="token operator">=</span> <span class="token function">texture2D</span><span class="token punctuation">(</span>uASCII<span class="token punctuation">,</span> fAsciiGrid <span class="token operator">+</span> jump <span class="token punctuation">)</span><span class="token punctuation">;</span><br><span class="token keyword">vec4</span> result <span class="token operator">=</span> character<span class="token punctuation">;</span></code></pre>
+
+<p class="issue-text">This site by <strong>STUDIO FREIGHT</strong> is the perfect example of a striking yet subtle ASCII effect. They've even made a great <a href="https://aniso.studiofreight.com/?characters=+*%2C++++.%2FO%23SF&amp;granularity=8&amp;charactersLimit=16&amp;fontSize=72&amp;matrix=false&amp;invert=false&amp;greyscale=false&amp;fillPixels=false&amp;color=ffffff" class="external-link" target="_blank">ASCII tool in React</a> (which is also on the site) where you can lower the resolution and the glyphs real time.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://www.dragonfly.xyz/" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/018/LydpFbMEly-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/018/LydpFbMEly-1200.webp 1200w" sizes="1200"><img alt="Dragonfly by studio Freight" loading="lazy" decoding="async" src="/images/issues/018/LydpFbMEly-1200.jpeg" width="1200" height="750"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://www.dragonfly.xyz/">See live</a>
+			
+		</div>
+		<a href="https://www.dragonfly.xyz/" target="_blank">
+			<figcaption class="image-caption h6">Dragonfly by studio Freight </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Fluid Ascii art<a href="#fluid-ascii-art" class="issue-titleAnchor" id="fluid-ascii-art"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">I wanted to show Aino's agency website as an amazing combination of two WebGL effects, the ASCII rendering and a fluid dynamic. However, there is no WebGL on this website. This ASCII is pure HTML updated in every frame.</p>
+<p class="issue-text">This approach can be used in <a href="https://aino.agency/careers" class="external-link" target="_blank">other parts of the site</a> where the canvas wouldn't work because of layering. Plus, you don't need to sync the canvas to the scroll.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://aino.agency/" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/018/EgyJvn_5FH-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/018/EgyJvn_5FH-1200.webp 1200w" sizes="1200"><img alt="Aino by Aino" loading="lazy" decoding="async" src="/images/issues/018/EgyJvn_5FH-1200.jpeg" width="1200" height="750"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://aino.agency/">See live</a>
+			
+		</div>
+		<a href="https://aino.agency/" target="_blank">
+			<figcaption class="image-caption h6">Aino by Aino </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">My Favorite Dev website<a href="#my-favorite-dev-website" class="issue-titleAnchor" id="my-favorite-dev-website"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">James's portfolio/blog is beautiful, and loads instantly, and James even wrote <a href="https://jmswrnr.com/blog/creating-my-websites-3d-header" class="external-link" target="_blank">an article on the step-by-step process</a> of making a similar ASCII scene.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://jmswrnr.com/" target="_blank"></a>
+			<a class='btn image-btn' target="_blank" href="https://jmswrnr.com/">See live</a>
+			
+		</div>
+		<a href="https://jmswrnr.com/" target="_blank">
+			<figcaption class="image-caption h6">Jame Warner&#39;s portfolio by himself </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">Further reading / Inspiration<a href="#further-reading-/-inspiration" class="issue-titleAnchor" id="further-reading-/-inspiration"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<ul class="issue-list list-unordered">
+<li><a href="https://codesandbox.io/s/ascii-renderer-5jvdu3" class="external-link" target="_blank">R3F Ascii effect</a></li>
+<li><a href="https://twitter.com/luruke/status/1055885648408797184" class="external-link" target="_blank">Ascii Bunny in the terminal</a></li>
+<li><a href="https://www.instagram.com/p/CR8p2ZcAUSF/" class="external-link" target="_blank">Lots of amazing ASCII art by andreasgysin</a></li>
+<li><a href="https://thecodetherapy.com/view/6181f4d04f4eb30027b3a992" class="external-link" target="_blank">Another amazing ASCII demo with transparency by Marco</a></li>
+<li><a href="https://github.com/kigiri/ascii-engine" class="external-link" target="_blank">A WebGL ASCII-specific engine</a></li>
+<li><a href="https://aniso.studiofreight.com/?characters=+*%2C++++.%2FO%23SF&amp;granularity=8&amp;charactersLimit=16&amp;fontSize=72&amp;matrix=false&amp;invert=false&amp;greyscale=false&amp;fillPixels=false&amp;color=ffffff" class="external-link" target="_blank">ASCII React Tool by Studio Freight</a></li>
+</ul>
+
+
+        </div>
+      </div>
+
+    </div>
+
+	<div class="nextup">
+		<h5 class="nextup-title">Next up</h5>
+<div class="issuePreview " >
+	<div class="issuePreview-imageWrapper"><a class="issuePreview-inner border-black" 
+		 href="/issues/threejs-rocks-demo-explained/"style="
+			--cardOpacity: 0;
+			--BG: var(--BGLight );
+				background-image: url('/images/issues/026/card.jpeg')"
+				role="img"
+				aria-label="ThreeJS Rocks Demo Explained Cover Image"
+		></a></div><a class="issuePreview-content"  href="/issues/threejs-rocks-demo-explained/" >
+		
+    <h3 class="issuePreview-title">ThreeJS Rocks Demo Explained</h3>
+		<p  class="read-more">Read More</p>
+	</a></div>
+	</div>
+  </div>
+  
+
+<footer class="footer paddingWrapper">
+  <div class="footer-first">
+    <div class="footer-links">
+      <ul class="footer-column">
+        <a class="footer-title h5"> LEARN </a>
+        <a class="footer-link h5" href="/courses/intro-to-shaders"><li >FREE Intro To Shaders</li></a>
+        <a class="footer-link h5" href="/courses/mastering-instancing"><li>Mastering Instancing</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> NEWSLETTER </a>
+        <a class="footer-link h5" href="/renders/webgl-particle-systems"><li >Renders</li></a>
+        <a class="footer-link h5" href="/issues"><li >Issues</li></a>
+        <a class="footer-link h5" href="/courses"><li >Courses</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> ABOUT </a>
+        <a class="footer-link h5" href="/FAQ"><li >FAQ</li></a>
+        <a class="footer-link h5" href="/sponsor"><li>Sponsor</li></a>
+        <a class="footer-link h5" href="malito:velasquezdanield@gmail.com"><li>Contact</li></a>
+      </ul>
+    </div>
+    <div class="footer-signup">
+      <div class="footer-signup-info">
+        <h5 class="footer-signup-title">
+          Learn creative front-end development techniques!
+        </h5>
+        <p class="footer-signup-text p2">
+        A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials.
+        </p>
+      </div>
+      <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+  <div class="footer-signature">
+
+    <h5 class="footer-logo h5">© offscreen canvas</h5>
+
+      <h6 class="footer-terms h5"> Terms and Conditions </h6>
+      <h6 class="footer-made h5">
+        Written and Directed by<br/>Daniel Velasquez
+      </h6>
+  </div>
+  <!-- <div class="footer-inner"> -->
+  <!--   <div class="footer-left"> -->
+  <!--     <div> -->
+  <!--       <h5 class="footer-signup-title"> -->
+  <!--         Learn creative front-end development techniques! -->
+  <!--       </h5> -->
+  <!--       <p class="footer-signup-text p2"> -->
+  <!--         A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials. -->
+  <!--       </p> -->
+  <!--       <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div> -->
+  <!--     </div> -->
+  <!---->
+  <!--     <div class="footer-links"> -->
+  <!--       <div class="footer-links-inner"> -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >About</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Articles</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link"  href="/about" -->
+  <!--           >Issues</li -->
+  <!--         > -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           target="_blank" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >Twitter</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Sponsors</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" target="_blank" href="/about" -->
+  <!--           >Instagram</li -->
+  <!--         > -->
+  <!--       </div> -->
+  <!--     </div> -->
+  <!--   </div> -->
+  <!--   <div class="footer-extra"> -->
+  <!--     <h5 class="footer-logo h5">offscreen<br />canvas</h5> -->
+  <!---->
+  <!--     <h6 class="footer-copyright h6"> -->
+  <!--       © 2024<br class="footer-copyright--separation" /> -->
+  <!--       Daniel Velasquez. -->
+  <!--     </h6> -->
+  <!--   </div> -->
+  </div>
+</footer>
+
+</div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

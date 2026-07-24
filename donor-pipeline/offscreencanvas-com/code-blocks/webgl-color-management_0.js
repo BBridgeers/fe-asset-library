@@ -1,0 +1,1 @@
+texture.colorEncoding = THREE.SRGBColorEncoding

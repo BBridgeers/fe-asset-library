@@ -1,0 +1,1 @@
+let aCentroid = new Float32Array(index.count * 3);let aControl0 = new Float32Array(index.count * 3);let aControl1 = new Float32Array(index.count * 3);

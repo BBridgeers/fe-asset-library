@@ -1,0 +1,1 @@
+let world = new CANNON.World();let sphere = new CANNON.Body({   mass: 1,   position: new CANNON.Vec3(0,0,0),	shape: new CANNON.Sphere(centerSize)});mesh.userData.body = sphere;world.addBody(sphere)

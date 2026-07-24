@@ -1,0 +1,1 @@
+vec3 hue = rgb2hsb(powerColor);     hue.x = mod(time/10.,1.);     hue.y = 0.5;    float d = 1.-distance(vec2(.5),st)*2.;   	    fragColor = vec4( (hsb2rgb(hue)*d )+(powerColor*d*0.),1.0);

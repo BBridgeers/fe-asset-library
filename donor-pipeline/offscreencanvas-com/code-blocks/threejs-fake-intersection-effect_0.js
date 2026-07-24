@@ -1,0 +1,1 @@
+if(vDepth  0.4){   // Fade the side behind the wall.}

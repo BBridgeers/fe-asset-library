@@ -1,0 +1,1 @@
+const constraint = new CANNON.DistanceConstraint(          currentBody,          lastMainBody,          1 * 1.12        )

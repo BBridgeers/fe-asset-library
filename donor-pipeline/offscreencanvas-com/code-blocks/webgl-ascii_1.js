@@ -1,0 +1,1 @@
+float glyphCount = 8.;vec2 fAsciiGrid = fract(uv * grid);fAsciiGrid.x /= glyphCount;vec2 jump = vec2(floor(renderColor.r * glyphCount) / glyphCount, 0.) ;vec4 character = texture2D(uASCII, fAsciiGrid + jump );vec4 result = character;

@@ -1,0 +1,1 @@
+float greyAnim = (anim.r + anim.g + anim.b)/3.;float blendIntoBackground = smoothstep(0.,greyAnim, (1.-uVisibility))

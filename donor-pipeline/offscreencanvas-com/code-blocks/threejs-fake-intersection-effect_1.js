@@ -1,0 +1,1 @@
+vec4 current = texture2D(tMap, vUv );      average += current;      average += texture2D(tMap, vUv + vec2(0., texel));      average += texture2D(tMap, vUv + vec2(0., -texel));      average += texture2D(tMap, vUv + vec2( texel, 0.));      average += texture2D(tMap, vUv + vec2( -texel, 0.));      average /= 5.;

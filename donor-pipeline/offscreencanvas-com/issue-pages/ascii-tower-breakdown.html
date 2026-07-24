@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>ASCII Tower Breakdown</title>
+<meta name="description" content="Learn how to use deferred rendering with ascii by packing values into color channels." />
+<link rel="canonical" href=/issues/ascii-tower-breakdown//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="ASCII Tower Breakdown" />
+<meta property="og:url" content="/issues/ascii-tower-breakdown/" />
+<meta property="og:description" content="Learn how to use deferred rendering with ascii by packing values into color channels." />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/045/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="ASCII Tower Breakdown">
+<meta name="twitter:description" content="Learn how to use deferred rendering with ascii by packing values into color channels.">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/045/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+
+
+
+
+<div data-taxi-view="issue" data-index="045" class="issue">
+  <div class="paddingWrapper issue-inner">
+	<div class="issue-header">
+
+    <h2 class="issue-mainTitle">ASCII Tower Breakdown</h2>
+		<p  class="issue-mainDescription">Learn how to use deferred rendering with ascii by packing values into color channels.</p><div class="issuePreview-imageWrapper issue-thumbnail">
+      <div class="issuePreview-inner"
+           style="
+                  --BG: var(--BGLight );
+                  background-image: url('/images/issues/045/card.jpeg')"
+           role="img"
+           aria-label="ASCII Tower Breakdown Cover Image"
+           >
+      </div>
+    </div>
+
+	<div class='btn-wrapper  '><a class='btn btn-withIcon btn-auto btn-toRender ' href="/renders/advanced-ascii-rendering/"  >see Render
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+    <div class="content">
+      <div class="issue-content">
+        <div class="issue-content-inner">
+          
+
+		
+		
+		
+		<p class="issue-text">When you draw pixels on the screen with a shader, you give each object a very specific color. You pick the three numbers for each color:  R, G, and B (RGB). You make sure they are <a href="https://twitter.com/ilithya_rocks/status/1646481993452994563/photo/1" class="external-link" target="_blank">the most vibrant and beautiful color you can imagine</a>. You are elated. You've completed your purpose.</p>
+<p class="issue-text">After all, the shader says <strong><code>gl_fragColor</code></strong> . Who are you to not provide the shader with what it asks from you?</p>
+<p class="issue-text">Turns out that colors, RGB, is just a bunch of numbers. It's number data that represents a color. What. A. Surprise.</p>
+<p class="issue-text"><strong>And if you are not rendering to the screen</strong>, you can store whatever you want in these numbers and use it however you want. As long as you render color to the screen at the very end.  This is what I did for this demo.</p>
+<p class="issue-text">Since I'm going to be talking about placing data where color should be, I want you to keep in mind <strong>I'm not talking about the color, but the place where that color component is usually stored</strong>:</p>
+<p class="issue-text">When I say Red Channel, you say <strong><code>color.r = somevalue</code></strong></p>
+<p class="issue-text">When I say Green Channel, you say <strong><code>color.g = somevalue</code></strong></p>
+<p class="issue-text">When I say Blue Channel, you say <strong><code>color.b = somevalue</code></strong></p>
+<p class="issue-text">When I say RGB, you say <a href="https://twitter.com/intent/tweet?text=BEEP%20BOOP%20BEEP.%20%0A%0A%40anemolito%20&amp;url=" class="external-link" target="_blank"><em>BEEP</em> BOOP <em>BEEP</em>.</a></p>
+<h4 class="issue-sectionTitle">Inspiration<a href="#inspiration" class="issue-titleAnchor" id="inspiration"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<p class="issue-text">All my ASCII love comes from Andreas Gysin. In their case, it's all HTML. Changing the set of characters in HTML is trivial because you don't have to pre-render anything. Text is native to HTML.</p>
+<p class="issue-text">In WebGL, this little change involved a bunch more trickery.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 62.5%"></div><picture><source type="image/avif" srcset="/images/issues/045/VEZ4SeBQdI-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/045/VEZ4SeBQdI-1200.webp 1200w" sizes="1200"><img alt="Towers #5 by Andreas Gysin" loading="lazy" decoding="async" src="/images/issues/045/VEZ4SeBQdI-1200.jpeg" width="1200" height="750"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Towers #5 by Andreas Gysin </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">sponsor<a href="#sponsor" class="issue-titleAnchor" id="sponsor"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<div class="sponsor">
+  	<div class="sponsor-image">
+    <figure class="image-wrapper">
+		<div class='image image-square image-cover'><a href="/sponsor" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/vSx1yolLBw-799.avif 799w" sizes="1200"><source type="image/webp" srcset="/images/vSx1yolLBw-799.webp 799w" sizes="1200"><img alt="Your sponsor here!" loading="lazy" decoding="async" src="/images/vSx1yolLBw-799.jpeg" width="799" height="799"></picture></a>
+		</div>
+		<a href="/sponsor" target="_blank">
+			<figcaption class="image-caption h6">Your sponsor here! </figcaption> 
+		
+		</a>
+
+	</figure>
+  </div>
+  <div class="sponsor-content">
+    <h4 class="sponsor-title">Become a sponsor with your sponsor spot here!</h4>
+    <p class="sponsor-info">Promote your product/company in this spot to hundreds of creative developers interested in learning and creating. One spot per issue!</p>
+    <a href="/sponsor" class="external-link">Learn More!</a>
+  </div>
+</div>
+
+<h2 class="issue-title">Base Scene and Deferred Rendering<a href="#base-scene-and-deferred-rendering" class="issue-titleAnchor" id="base-scene-and-deferred-rendering"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">The base scene is simple a couple of tubes on top of each other, and other tubes around them to create animated lines.</p>
+<p class="issue-text">Instead of rendering color, these tubes send specific data about how they want to be rendered in the second render pass, in this case, the ASCII pass.</p>
+<p class="issue-text">The <strong>red channel</strong> becomes: Ascii Selection</p>
+<p class="issue-text">The <strong>green channel</strong> becomes: Color Inversing</p>
+<p class="issue-text">The <strong>blue Channel</strong> becomes: Cosine palette color selection.</p>
+<p class="issue-text">The ASCII post-process will read the first render, get the data, and compute the final color result.</p>
+<p class="issue-text">This is what a <a href="https://www.adriancourreges.com/blog/2015/11/02/gta-v-graphics-study/" class="external-link" target="_blank">deferred renderer does in games like GTA5</a> but for Physically Based Rendering.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 63.24999999999999%"></div><picture><source type="image/avif" srcset="/images/issues/045/89O9R1XfWU-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/045/89O9R1XfWU-1200.webp 1200w" sizes="1200"><img alt="First render pass without pixelation" loading="lazy" decoding="async" src="/images/issues/045/89O9R1XfWU-1200.jpeg" width="1200" height="759"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">First render pass without pixelation </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Encoded Color data<a href="#encoded-color-data" class="issue-titleAnchor" id="encoded-color-data"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">If I'm not using the RGB values to send what they are supposed to send, that being color. How do you give color to the final result?</p>
+<p class="issue-text"><strong>Every object encodes a cosine palette offset in the blue channel</strong>. The post-processing pass reads the blue channel <code>color.b</code> and generates the color with a cosine color palette.</p>
+<p class="issue-text">But, you can do the same trick but with a texture holding all your object's colors instead and use the blue channel as UVs instead.</p>
+<p class="issue-text">To give some variation in the flying lines, the green channel <code>color.g</code> holds a value to invert the color. I could have packed these two in a single value, but this was enough for my sketch.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 63.24999999999999%"></div><picture><source type="image/avif" srcset="/images/issues/045/-7xkaPPg5s-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/045/-7xkaPPg5s-1200.webp 1200w" sizes="1200"><img alt="Color data in the blue and red channel without ascii" loading="lazy" decoding="async" src="/images/issues/045/-7xkaPPg5s-1200.jpeg" width="1200" height="759"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Color data in the blue and red channel without ascii </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">ASCII selection<a href="#ascii-selection" class="issue-titleAnchor" id="ascii-selection"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Instead of having a single set of ASCII characters. The ASCII texture holds multiple sets of characters. This allows for every object to select a specific set of characters to select from.</p>
+<p class="issue-text">In my sketch the change is simple, every other cylinder says YES or NO and the top of every cylinder selects a completely different set of ASCII characters. But you can use whichever characters you want.</p>
+<pre class="language-javascript"><code class="language-javascript"><span class="token keyword">const</span> glyphs <span class="token operator">=</span> <span class="token punctuation">[</span><br>  <span class="token punctuation">[</span><span class="token string">'.'</span><span class="token punctuation">,</span> <span class="token string">'·'</span><span class="token punctuation">,</span> <span class="token string">'°'</span><span class="token punctuation">,</span> <span class="token string">'°'</span><span class="token punctuation">,</span> <span class="token string">'*'</span><span class="token punctuation">,</span> <span class="token string">'*'</span><span class="token punctuation">,</span> <span class="token string">'='</span><span class="token punctuation">,</span> <span class="token string">'$'</span><span class="token punctuation">,</span> <span class="token string">'E'</span><span class="token punctuation">,</span> <span class="token string">'@'</span><span class="token punctuation">]</span><span class="token punctuation">,</span><br>  <span class="token punctuation">[</span><span class="token string">'N'</span><span class="token punctuation">,</span> <span class="token string">'O'</span><span class="token punctuation">,</span> <span class="token string">'N'</span><span class="token punctuation">,</span> <span class="token string">'O'</span><span class="token punctuation">,</span> <span class="token string">'N'</span><span class="token punctuation">,</span> <span class="token string">'O'</span><span class="token punctuation">,</span> <span class="token string">'N'</span><span class="token punctuation">,</span> <span class="token string">'O'</span><span class="token punctuation">,</span> <span class="token string">'N'</span><span class="token punctuation">,</span> <span class="token string">'O'</span><span class="token punctuation">]</span><span class="token punctuation">,</span><br>  <span class="token punctuation">[</span><span class="token string">'Y'</span><span class="token punctuation">,</span> <span class="token string">'E'</span><span class="token punctuation">,</span> <span class="token string">'S'</span><span class="token punctuation">,</span> <span class="token string">'Y'</span><span class="token punctuation">,</span> <span class="token string">'E'</span><span class="token punctuation">,</span> <span class="token string">'S'</span><span class="token punctuation">,</span> <span class="token string">'Y'</span><span class="token punctuation">,</span> <span class="token string">'E'</span><span class="token punctuation">,</span> <span class="token string">'S'</span><span class="token punctuation">,</span> <span class="token string">'S'</span><span class="token punctuation">]</span><span class="token punctuation">,</span><br>  <span class="token punctuation">[</span><span class="token string">'T'</span><span class="token punctuation">,</span> <span class="token string">'U'</span><span class="token punctuation">,</span> <span class="token string">'T'</span><span class="token punctuation">,</span> <span class="token string">'U'</span><span class="token punctuation">,</span> <span class="token string">'T'</span><span class="token punctuation">,</span> <span class="token string">'U'</span><span class="token punctuation">,</span> <span class="token string">'T'</span><span class="token punctuation">,</span> <span class="token string">'U'</span><span class="token punctuation">,</span> <span class="token string">'T'</span><span class="token punctuation">,</span> <span class="token string">'U'</span><span class="token punctuation">]</span><span class="token punctuation">,</span><br>  <span class="token punctuation">[</span><span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">,</span> <span class="token string">'█'</span><span class="token punctuation">]</span><br><span class="token punctuation">]</span><br><br><span class="token comment">// Draw it onto a texture</span></code></pre>
+
+<p class="issue-text">However, a 2D array/texture means I need X and Y position to sample the correct character. This is a problem because we already used the Green and Blue channel, and only have the Red channel left. We don't have enough space.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 63.24999999999999%"></div><picture><source type="image/avif" srcset="/images/issues/045/k2_ai0YLCt-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/045/k2_ai0YLCt-1200.webp 1200w" sizes="1200"><img alt="Tower cylinders rendering a different set of characters" loading="lazy" decoding="async" src="/images/issues/045/k2_ai0YLCt-1200.jpeg" width="1200" height="759"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Tower cylinders rendering a different set of characters </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Packing numbers in GLSL<a href="#packing-numbers-in-glsl" class="issue-titleAnchor" id="packing-numbers-in-glsl"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text"><strong>The green channel is for the color inversion</strong> and <strong>the blue channel is the cosine palette color</strong>. We need two values to select our ASCII character ( X and Y), but <strong>we only have one spot left, the red channel.</strong> What do we do?</p>
+<p class="issue-text">Packing and unpacking. Make the two values into one, and unpack them before use.</p>
+<p class="issue-text">Packing is short. Multiply the Y axis by the number of X cells, and add the values together, in this case, 10.</p>
+<p class="issue-text">Unpacking is tricky. The X axis is the leftover numbers after every multiple of 10. The Y axis is the number of 10s in the number, so we divide by 10 to count the number of 10s.</p>
+<p class="issue-text">The value 23 is:</p>
+<p class="issue-text">X = 3 because when we remove the 20s we have the 3 left. This is what mod does.</p>
+<p class="issue-text">Y = 2 because we have two 10s in 23. We use division to count the 10s.</p>
+<pre class="language-glsl"><code class="language-glsl"><span class="token keyword">float</span> <span class="token function">packASCII</span><span class="token punctuation">(</span><span class="token keyword">float</span> X<span class="token punctuation">,</span> <span class="token keyword">float</span> Y<span class="token punctuation">)</span> <span class="token punctuation">{</span><br>  <span class="token comment">// Make sure both numbers are within their respective ranges</span><br>  X <span class="token operator">=</span> <span class="token function">clamp</span><span class="token punctuation">(</span>X<span class="token punctuation">,</span> <span class="token number">0.0</span><span class="token punctuation">,</span> <span class="token number">9.9</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br>  Y <span class="token operator">=</span> <span class="token function">clamp</span><span class="token punctuation">(</span>Y<span class="token punctuation">,</span> <span class="token number">0.0</span><span class="token punctuation">,</span> <span class="token number">4.0</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br> <br>  <span class="token comment">// Pack the numbers into one float</span><br>  <span class="token keyword">float</span> packedValue <span class="token operator">=</span> X <span class="token operator">+</span> Y <span class="token operator">*</span> <span class="token number">10.</span> <span class="token punctuation">;</span><br>  <br>  <span class="token comment">// Convert to a float to return</span><br>  <span class="token keyword">return</span> packedValue <span class="token operator">/</span> <span class="token number">50.</span><span class="token punctuation">;</span><br><span class="token punctuation">}</span><br><br><span class="token keyword">vec2</span> <span class="token function">unpackASCII</span><span class="token punctuation">(</span><span class="token keyword">float</span> packedValue<span class="token punctuation">)</span> <span class="token punctuation">{</span><br><br>    <span class="token keyword">float</span> big <span class="token operator">=</span> packedValue <span class="token operator">*</span> <span class="token number">50.</span><span class="token punctuation">;</span><br><br>    <span class="token keyword">float</span> packedNumber1 <span class="token operator">=</span> <span class="token function">mod</span><span class="token punctuation">(</span>big <span class="token punctuation">,</span> <span class="token number">10.0</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br>    <span class="token keyword">float</span> packedNumber2 <span class="token operator">=</span> <span class="token function">floor</span><span class="token punctuation">(</span>big <span class="token operator">/</span> <span class="token number">10.</span> <span class="token punctuation">)</span> <span class="token punctuation">;</span><br>    <br>    <span class="token comment">// Convert to a float to return</span><br>    <span class="token keyword">return</span> <span class="token keyword">vec2</span><span class="token punctuation">(</span>packedNumber1<span class="token punctuation">,</span> packedNumber2<span class="token punctuation">)</span><span class="token punctuation">;</span><br><span class="token punctuation">}</span><br><br><span class="token keyword">void</span> <span class="token function">main</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">{</span><br> <span class="token comment">// ...</span><br> color<span class="token punctuation">.</span>r <span class="token operator">=</span> <span class="token function">packASCII</span><span class="token punctuation">(</span>x<span class="token punctuation">,</span>y<span class="token punctuation">)</span><br><span class="token punctuation">}</span></code></pre>
+
+<p class="issue-text">You can pack with complete precision but this was good enough for me.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 63.24999999999999%"></div><picture><source type="image/avif" srcset="/images/issues/045/xCkuV0GLKf-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/045/xCkuV0GLKf-1200.webp 1200w" sizes="1200"><img alt="Advanced ASCII rendering (8).png" loading="lazy" decoding="async" src="/images/issues/045/xCkuV0GLKf-1200.jpeg" width="1200" height="759"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">Advanced ASCII rendering (8).png </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Background selection<a href="#background-selection" class="issue-titleAnchor" id="background-selection"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">If the previous values are 0, meaning no objects are rendered in that pixel. Then, I render a background created directly in the ASCII post-process.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><div class="image-spacer" style="--aspect: 63.24999999999999%"></div><picture><source type="image/avif" srcset="/images/issues/045/12pSqp-Zhy-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/045/12pSqp-Zhy-1200.webp 1200w" sizes="1200"><img alt="First render pass pixelated with ascii in the background" loading="lazy" decoding="async" src="/images/issues/045/12pSqp-Zhy-1200.jpeg" width="1200" height="759"></picture>
+		</div>
+		<a href="" target="_blank">
+			<figcaption class="image-caption h6">First render pass pixelated with ascii in the background </figcaption> 
+		
+		</a>
+
+	</figure>
+
+
+        </div>
+      </div>
+
+    </div>
+
+	<div class="nextup">
+		<h5 class="nextup-title">Next up</h5>
+<div class="issuePreview " >
+	<div class="issuePreview-imageWrapper"><a class="issuePreview-inner border-black" 
+		 href="/issues/advanced-ascii-rendering/"style="
+			--cardOpacity: 0;
+			--BG: var(--BGLight );
+				background-image: url('/images/issues/044/card.jpeg')"
+				role="img"
+				aria-label="Advanced ASCII Rendering Cover Image"
+		></a></div><a class="issuePreview-content"  href="/issues/advanced-ascii-rendering/" >
+		
+    <h3 class="issuePreview-title">Advanced ASCII Rendering</h3>
+		<p  class="read-more">Read More</p>
+	</a></div>
+	</div>
+  </div>
+  
+
+<footer class="footer paddingWrapper">
+  <div class="footer-first">
+    <div class="footer-links">
+      <ul class="footer-column">
+        <a class="footer-title h5"> LEARN </a>
+        <a class="footer-link h5" href="/courses/intro-to-shaders"><li >FREE Intro To Shaders</li></a>
+        <a class="footer-link h5" href="/courses/mastering-instancing"><li>Mastering Instancing</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> NEWSLETTER </a>
+        <a class="footer-link h5" href="/renders/webgl-particle-systems"><li >Renders</li></a>
+        <a class="footer-link h5" href="/issues"><li >Issues</li></a>
+        <a class="footer-link h5" href="/courses"><li >Courses</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> ABOUT </a>
+        <a class="footer-link h5" href="/FAQ"><li >FAQ</li></a>
+        <a class="footer-link h5" href="/sponsor"><li>Sponsor</li></a>
+        <a class="footer-link h5" href="malito:velasquezdanield@gmail.com"><li>Contact</li></a>
+      </ul>
+    </div>
+    <div class="footer-signup">
+      <div class="footer-signup-info">
+        <h5 class="footer-signup-title">
+          Learn creative front-end development techniques!
+        </h5>
+        <p class="footer-signup-text p2">
+        A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials.
+        </p>
+      </div>
+      <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+  <div class="footer-signature">
+
+    <h5 class="footer-logo h5">© offscreen canvas</h5>
+
+      <h6 class="footer-terms h5"> Terms and Conditions </h6>
+      <h6 class="footer-made h5">
+        Written and Directed by<br/>Daniel Velasquez
+      </h6>
+  </div>
+  <!-- <div class="footer-inner"> -->
+  <!--   <div class="footer-left"> -->
+  <!--     <div> -->
+  <!--       <h5 class="footer-signup-title"> -->
+  <!--         Learn creative front-end development techniques! -->
+  <!--       </h5> -->
+  <!--       <p class="footer-signup-text p2"> -->
+  <!--         A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials. -->
+  <!--       </p> -->
+  <!--       <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div> -->
+  <!--     </div> -->
+  <!---->
+  <!--     <div class="footer-links"> -->
+  <!--       <div class="footer-links-inner"> -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >About</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Articles</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link"  href="/about" -->
+  <!--           >Issues</li -->
+  <!--         > -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           target="_blank" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >Twitter</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Sponsors</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" target="_blank" href="/about" -->
+  <!--           >Instagram</li -->
+  <!--         > -->
+  <!--       </div> -->
+  <!--     </div> -->
+  <!--   </div> -->
+  <!--   <div class="footer-extra"> -->
+  <!--     <h5 class="footer-logo h5">offscreen<br />canvas</h5> -->
+  <!---->
+  <!--     <h6 class="footer-copyright h6"> -->
+  <!--       © 2024<br class="footer-copyright--separation" /> -->
+  <!--       Daniel Velasquez. -->
+  <!--     </h6> -->
+  <!--   </div> -->
+  </div>
+</footer>
+
+</div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

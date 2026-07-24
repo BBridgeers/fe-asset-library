@@ -1,0 +1,1 @@
+vec2 triUV = vec2(abs(uv.x - 0.5), uv.y);float amp = ((-triUV.x + 1.)  + triUV.y) -1.;amp = smoothstep(0., 1., amp);

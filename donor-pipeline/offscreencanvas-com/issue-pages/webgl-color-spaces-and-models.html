@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>WebGL Color Spaces and models</title>
+<meta name="description" content="Exploring the intricacies of color spaces and color models" />
+<link rel="canonical" href=/issues/webgl-color-spaces-and-models//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="WebGL Color Spaces and models" />
+<meta property="og:url" content="/issues/webgl-color-spaces-and-models/" />
+<meta property="og:description" content="Exploring the intricacies of color spaces and color models" />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/023/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="WebGL Color Spaces and models">
+<meta name="twitter:description" content="Exploring the intricacies of color spaces and color models">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/023/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+
+
+
+
+<div data-taxi-view="issue" data-index="023" class="issue">
+  <div class="paddingWrapper issue-inner">
+	<div class="issue-header">
+
+    <h2 class="issue-mainTitle">WebGL Color Spaces and models</h2>
+		<p  class="issue-mainDescription">Exploring the intricacies of color spaces and color models</p><div class="issuePreview-imageWrapper issue-thumbnail">
+      <div class="issuePreview-inner"
+           style="
+                  --BG: var(--BGLight );
+                  background-image: url('/images/issues/023/card.jpeg')"
+           role="img"
+           aria-label="WebGL Color Spaces and models Cover Image"
+           >
+      </div>
+    </div>
+
+	<div class='btn-wrapper  '><a class='btn btn-withIcon btn-auto btn-toRender ' href="/renders/webgl-color-spaces-and-models"  >see Render
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+    <div class="content">
+      <div class="issue-content">
+        <div class="issue-content-inner">
+          
+
+		
+		
+		
+		<p class="issue-text">I've had the same problem in too many of my projects. Using photoshop to slightly modify a texture, a normal map, or a light map, magically makes the texture slightly different and my render doesn't look it's supposed to look. So, what is happening to my images?</p>
+<p class="issue-text">Turns out there's more to color than meets the eye. And there's definitely more color than meets your computer screen.</p>
+<p class="issue-text">Color <strong>spaces</strong> are like the range of colors. Some spaces can represent more colors than others: sRGB represents the range of colors most screens use, while Adobe RGB represents a larger range commonly used for printing.</p>
+<p class="issue-text">Color <strong>models</strong> are different ways of representing colors: RGB, HSL, HSB, CMYK. They may represent the same color but in different ways.</p>
+<p class="issue-text"><strong>For example:</strong> sRGB is a color space that uses RGB as it's color model.  Hella confusing, but they are slightly different things, terminology is important.</p>
+<p class="issue-text"><strong>Another Example:</strong> Adobe RGB is a color space that has a larger color range which works well for the CMYK color model(used for printing).</p>
+<h4 class="issue-sectionTitle">Getting started<a href="#getting-started" class="issue-titleAnchor" id="getting-started"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<ul class="issue-list list-unordered">
+<li><a href="https://programmingdesignsystems.com/color/color-models-and-color-spaces/index.html" class="external-link" target="_blank">Amazing article on Color spaces and color models</a></li>
+<li><a href="https://observablehq.com/@cimbul/color-spaces" class="external-link" target="_blank">Common color spaces explained by Tim Yates</a></li>
+<li><a href="https://observablehq.com/@mjbo/perceptually-uniform-color-models" class="external-link" target="_blank">In-depth color spaces history and explanation notebook by Max Bo</a></li>
+<li><a href="https://observablehq.com/@mattdesl/perceptually-smooth-multi-color-linear-gradients" class="external-link" target="_blank">Smooth linear gradients by "Mattdesl</a></li>
+<li><a href="https://www.shadertoy.com/view/lsS3Wc" class="external-link" target="_blank">HSV and HSL functions</a></li>
+<li><a href="https://github.com/tobspr/GLSL-Color-Spaces/blob/master/ColorSpaces.inc.glsl" class="external-link" target="_blank">All color space glsl functions</a></li>
+</ul>
+<h4 class="issue-sectionTitle">sponsor<a href="#sponsor" class="issue-titleAnchor" id="sponsor"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<div class="sponsor">
+  	<div class="sponsor-image">
+    <figure class="image-wrapper">
+		<div class='image image-square image-cover'><a href="/sponsor" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/vSx1yolLBw-799.avif 799w" sizes="1200"><source type="image/webp" srcset="/images/vSx1yolLBw-799.webp 799w" sizes="1200"><img alt="Your sponsor here!" loading="lazy" decoding="async" src="/images/vSx1yolLBw-799.jpeg" width="799" height="799"></picture></a>
+		</div>
+		<a href="/sponsor" target="_blank">
+			<figcaption class="image-caption h6">Your sponsor here! </figcaption> 
+		
+		</a>
+
+	</figure>
+  </div>
+  <div class="sponsor-content">
+    <h4 class="sponsor-title">Become a sponsor with your sponsor spot here!</h4>
+    <p class="sponsor-info">Promote your product/company in this spot to hundreds of creative developers interested in learning and creating. One spot per issue!</p>
+    <a href="/sponsor" class="external-link">Learn More!</a>
+  </div>
+</div>
+
+<h2 class="issue-title">sRGB vs Linear sRGB Color spaces<a href="#srgb-vs-linear-srgb-color-spaces" class="issue-titleAnchor" id="srgb-vs-linear-srgb-color-spaces"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text"><strong>sRGB color space is the most common space used for monitors</strong>, it looks good our viewing experience, and is good for storage. So, most color images (png, jpg, etc..) are in the sRGB color space.</p>
+<p class="issue-text"><strong>Linear-sRGB</strong> represents the same color range as sRGB, but without the gamma correction that makes it look good to us. <strong>Linear-sRGB is best suited for lighting calculations</strong> and other render math.  <a href="https://www.shadertoy.com/view/3l2SRD" class="external-link" target="_blank">You can see the difference here. The top is sRGB and the bottom is Linear-sRGB</a></p>
+<p class="issue-text">So when calculating lighting for an object in a shader, all sRGB textures usually transformed to Linear-sRGB when used in light calculations and the result of the shader is transformed into sRGB as a final step on the shader.</p>
+<p class="issue-text">In short, <strong>The bulk of the work is done in Linear-sRGB</strong> for light calculations to look correctly, but at the end <strong>our renderer should output sRGB</strong> (in most cases)</p>
+<p class="issue-text">In ThreeJS this is handled all for yollu. But once in a while, you will run into your textures looking weird. Understanding the difference helps a lot to fix the issue.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://www.shadertoy.com/view/NdyyW3" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/023/vNDnVzDdzS-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/023/vNDnVzDdzS-1200.webp 1200w" sizes="1200"><img alt="Shadertoy demo by rasterbars" loading="lazy" decoding="async" src="/images/issues/023/vNDnVzDdzS-1200.jpeg" width="1200" height="750"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://www.shadertoy.com/view/NdyyW3">See live</a>
+			
+		</div>
+		<a href="https://www.shadertoy.com/view/NdyyW3" target="_blank">
+			<figcaption class="image-caption h6">Shadertoy demo by rasterbars </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Photoshop messes with images.<a href="#photoshop-messes-with-images." class="issue-titleAnchor" id="photoshop-messes-with-images."><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">By default, photoshop is a program used to modify color images, and output color images, usually using sRGB.</p>
+<p class="issue-text">Some of the textures we use for 3D aren't color at all images (roughness maps) or they use Linear-sRGB directly instead of sRGB.</p>
+<p class="issue-text">So, if you open those images in Photoshop, it may incorrectly assume they use sRGB (if the color profile is missing). And it may incorrectly assume that you want them exported in sRGB as well.</p>
+<p class="issue-text">To fix these issues, make sure when you import to Photoshop select the correct color format. And when exporting make sure the "convert to sRGB" isn't checked if not needed.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://www.shadertoy.com/view/ld3SRr" target="_blank"></a>
+			<a class='btn image-btn' target="_blank" href="https://www.shadertoy.com/view/ld3SRr">See live</a>
+			
+		</div>
+		<a href="https://www.shadertoy.com/view/ld3SRr" target="_blank">
+			<figcaption class="image-caption h6">Image PBR material by Bers </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">RGB Cosine Palettes<a href="#rgb-cosine-palettes" class="issue-titleAnchor" id="rgb-cosine-palettes"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">Cosine palettes are function made by <a href="https://iquilezles.org/articles/palettes/" class="external-link" target="_blank">Inigo Quilez</a> that creates a palette in the RGB color space. They are an easy and performant way to create infinite color palettes with a wide or short range of change.</p>
+<pre class="language-jsx"><code class="language-jsx">vec3 <span class="token function">palette</span><span class="token punctuation">(</span> <span class="token parameter"><span class="token keyword">in</span> float t<span class="token punctuation">,</span> <span class="token keyword">in</span> vec3 a<span class="token punctuation">,</span> <span class="token keyword">in</span> vec3 b<span class="token punctuation">,</span> <span class="token keyword">in</span> vec3 c<span class="token punctuation">,</span> <span class="token keyword">in</span> vec3 d</span> <span class="token punctuation">)</span><br><span class="token punctuation">{</span><br>    <span class="token keyword">return</span> a <span class="token operator">+</span> b<span class="token operator">*</span><span class="token function">cos</span><span class="token punctuation">(</span> <span class="token number">6.28318</span><span class="token operator">*</span><span class="token punctuation">(</span>c<span class="token operator">*</span>t<span class="token operator">+</span>d<span class="token punctuation">)</span> <span class="token punctuation">)</span><span class="token punctuation">;</span><br><span class="token punctuation">}</span></code></pre>
+
+<p class="issue-text">I'm a big fan of these cosine palettes, they are all over my demos. They are just easy to use, and get some decent results with.</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://www.shadertoy.com/view/ll2GD3" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/023/3hppUPbLfu-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/023/3hppUPbLfu-1200.webp 1200w" sizes="1200"><img alt="Cosine Palettes by iq" loading="lazy" decoding="async" src="/images/issues/023/3hppUPbLfu-1200.jpeg" width="1200" height="750"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://www.shadertoy.com/view/ll2GD3">See live</a>
+			
+		</div>
+		<a href="https://www.shadertoy.com/view/ll2GD3" target="_blank">
+			<figcaption class="image-caption h6">Cosine Palettes by iq </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">Audio Reactive HSV<a href="#audio-reactive-hsv" class="issue-titleAnchor" id="audio-reactive-hsv"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">(If the demo doesn't play right away for you, click on the play icon on iChannel0 square)</p>
+<p class="issue-text">While RGB is the color model for sRGB, we most commonly use HSV/HSB as our color pickers because they are more intuitive to use. However, internally each image still uses RGB.</p>
+<p class="issue-text">This demo by <strong><a href="https://www.shadertoy.com/user/airtight" class="external-link" target="_blank">airtight</a></strong> places points around the circle and uses HSV to give each dot its colors sequentially. Then, he increases and decreases the size of the dots using the music</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://www.shadertoy.com/view/MdsXWM" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/023/Xwlnx_xdCD-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/023/Xwlnx_xdCD-1200.webp 1200w" sizes="1200"><img alt="Audio visualizer by Airtight" loading="lazy" decoding="async" src="/images/issues/023/Xwlnx_xdCD-1200.jpeg" width="1200" height="750"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://www.shadertoy.com/view/MdsXWM">See live</a>
+			
+		</div>
+		<a href="https://www.shadertoy.com/view/MdsXWM" target="_blank">
+			<figcaption class="image-caption h6">Audio visualizer by Airtight </figcaption> 
+		
+		</a>
+
+	</figure>
+<h2 class="issue-title">HSB Analogous colors<a href="#hsb-analogous-colors" class="issue-titleAnchor" id="hsb-analogous-colors"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h3>
+<p class="issue-text">In <a href="https://www.shadertoy.com/user/beervgeer" class="external-link" target="_blank">beervgeer</a>'s demo, he creates the color in RGB space. Then, transformes it to HSB to change the hue of the color with time, and keeps the saturation at 0.5. Then, transforms the HSB back into RGB. And merges the initial, and modified color together.</p>
+<pre class="language-jsx"><code class="language-jsx">vec3 hue <span class="token operator">=</span> <span class="token function">rgb2hsb</span><span class="token punctuation">(</span>powerColor<span class="token punctuation">)</span><span class="token punctuation">;</span><br>     hue<span class="token punctuation">.</span>x <span class="token operator">=</span> <span class="token function">mod</span><span class="token punctuation">(</span>time<span class="token operator">/</span><span class="token number">10.</span><span class="token punctuation">,</span><span class="token number">1.</span><span class="token punctuation">)</span><span class="token punctuation">;</span><br>     hue<span class="token punctuation">.</span>y <span class="token operator">=</span> <span class="token number">0.5</span><span class="token punctuation">;</span><br>    float d <span class="token operator">=</span> <span class="token number">1.</span><span class="token operator">-</span><span class="token function">distance</span><span class="token punctuation">(</span><span class="token function">vec2</span><span class="token punctuation">(</span><span class="token number">.5</span><span class="token punctuation">)</span><span class="token punctuation">,</span>st<span class="token punctuation">)</span><span class="token operator">*</span><span class="token number">2.</span><span class="token punctuation">;</span><br>   	<br>    fragColor <span class="token operator">=</span> <span class="token function">vec4</span><span class="token punctuation">(</span> <span class="token punctuation">(</span><span class="token function">hsb2rgb</span><span class="token punctuation">(</span>hue<span class="token punctuation">)</span><span class="token operator">*</span>d <span class="token punctuation">)</span><span class="token operator">+</span><span class="token punctuation">(</span>powerColor<span class="token operator">*</span>d<span class="token operator">*</span><span class="token number">0.</span><span class="token punctuation">)</span><span class="token punctuation">,</span><span class="token number">1.0</span><span class="token punctuation">)</span><span class="token punctuation">;</span></code></pre>
+
+<p class="issue-text">Giving the HSB the same hue makes the color have the same color, but varying brightness. And adding the RGB at the end makes it vary slightly creating a mix of analogous colors.</p>
+<p class="issue-text">There's a lot more to say about actual color management which I'm going to focus on the next issue. More about color management in WebGL, how threeJS manages colors for you, and how to not be confused about what color format, or color output in your WebGL scenes anymore!</p>
+<figure class="image-wrapper">
+		<div class='image image-cover'><a href="https://www.shadertoy.com/view/MtKBRz" target="_blank"><div class="image-spacer" style=""></div><picture><source type="image/avif" srcset="/images/issues/023/O0dInK_E-S-1200.avif 1200w" sizes="1200"><source type="image/webp" srcset="/images/issues/023/O0dInK_E-S-1200.webp 1200w" sizes="1200"><img alt="Audio visualizer by beervgeer" loading="lazy" decoding="async" src="/images/issues/023/O0dInK_E-S-1200.jpeg" width="1200" height="750"></picture></a>
+			<a class='btn image-btn' target="_blank" href="https://www.shadertoy.com/view/MtKBRz">See live</a>
+			
+		</div>
+		<a href="https://www.shadertoy.com/view/MtKBRz" target="_blank">
+			<figcaption class="image-caption h6">Audio visualizer by beervgeer </figcaption> 
+		
+		</a>
+
+	</figure>
+<h4 class="issue-sectionTitle">Further reading / Inspiration<a href="#further-reading-/-inspiration" class="issue-titleAnchor" id="further-reading-/-inspiration"><svg aria-hidden="true" class="aal_svg" height="16" version="1.1" viewBox="0 0 16 16" width="16">
+					<path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+				</svg></a></h4>
+<ul class="issue-list list-unordered">
+<li><a href="https://www.shadertoy.com/view/MtKSWW" class="external-link" target="_blank">A sick looking FBM shader with depth</a></li>
+<li><a href="https://www.shadertoy.com/view/lsdGzN" class="external-link" target="_blank">Will it blend. Comparing different color space's blending</a></li>
+<li><a href="https://www.pinterest.com/pin/297096906683973613/" class="external-link" target="_blank">A pretty line gradient poster</a></li>
+<li><a href="https://paulethenriette.com/" class="external-link" target="_blank">Cool color inversion in the image shaders by Aristide</a></li>
+<li><a href="https://www.shadertoy.com/view/WdXGzl" class="external-link" target="_blank">Some different hue HSV functions comparisons</a></li>
+</ul>
+
+
+        </div>
+      </div>
+
+    </div>
+
+	<div class="nextup">
+		<h5 class="nextup-title">Next up</h5>
+<div class="issuePreview " >
+	<div class="issuePreview-imageWrapper"><a class="issuePreview-inner border-black" 
+		 href="/issues/webgl-intro-animations/"style="
+			--cardOpacity: 0;
+			--BG: var(--BGLight );
+				background-image: url('/images/issues/021/card.jpeg')"
+				role="img"
+				aria-label="WEBGL INTRO ANIMATIONS Cover Image"
+		></a></div><a class="issuePreview-content"  href="/issues/webgl-intro-animations/" >
+		
+    <h3 class="issuePreview-title">WEBGL INTRO ANIMATIONS</h3>
+		<p  class="read-more">Read More</p>
+	</a></div>
+	</div>
+  </div>
+  
+
+<footer class="footer paddingWrapper">
+  <div class="footer-first">
+    <div class="footer-links">
+      <ul class="footer-column">
+        <a class="footer-title h5"> LEARN </a>
+        <a class="footer-link h5" href="/courses/intro-to-shaders"><li >FREE Intro To Shaders</li></a>
+        <a class="footer-link h5" href="/courses/mastering-instancing"><li>Mastering Instancing</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> NEWSLETTER </a>
+        <a class="footer-link h5" href="/renders/webgl-particle-systems"><li >Renders</li></a>
+        <a class="footer-link h5" href="/issues"><li >Issues</li></a>
+        <a class="footer-link h5" href="/courses"><li >Courses</li></a>
+      </ul>
+      <ul class="footer-column">
+        <a class="footer-title h5"> ABOUT </a>
+        <a class="footer-link h5" href="/FAQ"><li >FAQ</li></a>
+        <a class="footer-link h5" href="/sponsor"><li>Sponsor</li></a>
+        <a class="footer-link h5" href="malito:velasquezdanield@gmail.com"><li>Contact</li></a>
+      </ul>
+    </div>
+    <div class="footer-signup">
+      <div class="footer-signup-info">
+        <h5 class="footer-signup-title">
+          Learn creative front-end development techniques!
+        </h5>
+        <p class="footer-signup-text p2">
+        A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials.
+        </p>
+      </div>
+      <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+  <div class="footer-signature">
+
+    <h5 class="footer-logo h5">© offscreen canvas</h5>
+
+      <h6 class="footer-terms h5"> Terms and Conditions </h6>
+      <h6 class="footer-made h5">
+        Written and Directed by<br/>Daniel Velasquez
+      </h6>
+  </div>
+  <!-- <div class="footer-inner"> -->
+  <!--   <div class="footer-left"> -->
+  <!--     <div> -->
+  <!--       <h5 class="footer-signup-title"> -->
+  <!--         Learn creative front-end development techniques! -->
+  <!--       </h5> -->
+  <!--       <p class="footer-signup-text p2"> -->
+  <!--         A weekly newsletter explaining creative front-end development and creative coding with lots of demos and tutorials. -->
+  <!--       </p> -->
+  <!--       <div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  ""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  "
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div> -->
+  <!--     </div> -->
+  <!---->
+  <!--     <div class="footer-links"> -->
+  <!--       <div class="footer-links-inner"> -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >About</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Articles</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link"  href="/about" -->
+  <!--           >Issues</li -->
+  <!--         > -->
+  <!--         <li -->
+  <!--           class="nav-link footer-link" -->
+  <!--           target="_blank" -->
+  <!--           href="https://twitter.com/Anemolito" -->
+  <!--           >Twitter</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" href="/sponsor" -->
+  <!--           >Sponsors</li -->
+  <!--         > -->
+  <!--         <li class="nav-link footer-link" target="_blank" href="/about" -->
+  <!--           >Instagram</li -->
+  <!--         > -->
+  <!--       </div> -->
+  <!--     </div> -->
+  <!--   </div> -->
+  <!--   <div class="footer-extra"> -->
+  <!--     <h5 class="footer-logo h5">offscreen<br />canvas</h5> -->
+  <!---->
+  <!--     <h6 class="footer-copyright h6"> -->
+  <!--       © 2024<br class="footer-copyright--separation" /> -->
+  <!--       Daniel Velasquez. -->
+  <!--     </h6> -->
+  <!--   </div> -->
+  </div>
+</footer>
+
+</div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

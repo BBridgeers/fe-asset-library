@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+<meta content="ie=edge" http-equiv="x-ua-compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- <link rel="preload" href="https://use.typekit.net/chx8uvk.css" as="style"> -->
+<link rel="preload" href="/app.css" as="style">
+<!-- <link rel="preload" href="/fonts/test-1/Thunder-BoldLC.ttf" as="font" crossorigin="anonymous" /> -->
+<!-- <link rel="stylesheet" href="https://use.typekit.net/chx8uvk.css" /> -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+<title>WebGL Color Spaces and models</title>
+<meta name="description" content="Rounded cubes, a plane, and a cylinder" />
+<link rel="canonical" href=/renders/webgl-color-spaces-and-models//>
+<meta name="robots" content="index, follow" />
+
+<meta property="og:title" content="WebGL Color Spaces and models" />
+<meta property="og:url" content="/renders/webgl-color-spaces-and-models/" />
+<meta property="og:description" content="Rounded cubes, a plane, and a cylinder" />
+
+<meta property="og:image" content="https://offscreencanvas.com/images/issues/023/metaImage.jpeg" />
+<meta property="og:type" content="article" />
+
+<!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+<!-- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+<!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet"> -->
+
+<meta name="twitter:title" content="WebGL Color Spaces and models">
+<meta name="twitter:description" content="Rounded cubes, a plane, and a cylinder">
+<meta name="twitter:image" content="https://offscreencanvas.com/images/issues/023/metaImage.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+  <!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="MYUFSZPR" defer></script>
+<!-- / Fathom -->
+
+<!-- FLODESK -->
+<script>
+  (function(w, d, t, h, s, n) {
+    w.FlodeskObject = n;
+    var fn = function() {
+      (w[n].q = w[n].q || []).push(arguments);
+    };
+    w[n] = w[n] || fn;
+    var f = d.getElementsByTagName(t)[0];
+    var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+    var sm = d.createElement(t);
+    sm.async = true;
+    sm.type = 'module';
+    sm.src = h + s + '.mjs' + v;
+    f.parentNode.insertBefore(sm, f);
+    var sn = d.createElement(t);
+    sn.async = true;
+    sn.noModule = true;
+    sn.src = h + s + '.js' + v;
+    f.parentNode.insertBefore(sn, f);
+  })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+</script>
+
+    </head>
+<body>
+<script>
+  (()=>{var b=Object.create;var l=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,G=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var s=(e,t,i,c)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!G.call(e,a)&&a!==i&&l(e,a,{get:()=>t[a],enumerable:!(c=v(t,a))||c.enumerable});return e};var p=(e,t,i)=>(i=e!=null?b(B(e)):{},s(t||!e||!e.__esModule?l(i,"default",{value:e,enumerable:!0}):i,e));var f=d((H,k)=>{k.exports={palettes:[{index:0,accentPalette:"black",id:"black",BG:"#100f10",BGLight:"#2a282a",text:"#b9bec2",highlightHover:"#cccccc",inactive:"#6d6d6d",highlight:"#ffffff"},{index:1,accentPalette:"black",id:"pink",text:"#f0dede",inactive:"#e39393",BG:"#db7676",highlightHover:"#f3c6c6",BGLight:"#d55f5f",highlight:"#ffffff"},{index:2,accentPalette:"black",id:"aquamarine",BGLight:"#66a2a5",text:"#e0f1f1",highlightHover:"#b5d6d8",inactive:"#56979b",BG:"#7fb9bc",highlight:"#ffffff"},{index:3,accentPalette:"black",id:"blue",BG:"#5963fa",BGLight:"#424bd3",highlight:"#f6f6f4",text:"#d2daf3",highlightHover:"#c1c3e9",inactive:"#7b82e7"},{index:4,accentPalette:"black",id:"darkblue",BGLight:"#2c4570",BG:"#446091",text:"#a4b8db",highlightHover:"#9fbae9",highlight:"#e7e6e4",inactive:"#6580ad"},{index:5,accentPalette:"white",id:"grey",inactive:"#7c8598",BG:"#ebebeb",BGLight:"#bcc2c9",highlight:"#122438",text:"#2a3e53",highlightHover:"#3c526a"},{index:6,accentPalette:"white",id:"white",BG:"#ffffff",BGLight:"#dfdfdf",text:"#3d3d3d",highlightHover:"#333333",inactive:"#8d8d8d",highlight:"#000000"},{index:7,accentPalette:"black",id:"orange",BG:"#f5e1ce",BGLight:"#f1d7c0",highlight:"#f04924",text:"#ff7657",highlightHover:"#fd6e4e",inactive:"#ebaf92"}],order:["black","pink","aquamarine","blue","darkblue","grey","white","orange"]}});var r=d((w,n)=>{var g=f(),u=g.palettes,P=g.order,m=["BG","BGLight","text","inactive","highlight","highlightHover"];n.exports={brandPalettes:u,paletteOrder:P,paletteKeys:m}});var h=p(r()),o=window.localStorage.getItem("color-mode");if(o!=null){let e=h.brandPalettes[o],t=document.documentElement;h.paletteKeys.forEach(i=>{t.style.setProperty("--"+i,e[i])}),document.body.classList.add("palette-"+e.id)}})();
+
+</script>
+        <div id="cursor">
+            <svg height="200" width="200">
+                <g id="cursor-wrapper--small">
+                    <circle id="cursor--small" cx="100" cy="100" r="10" stroke-width="2"></circle>
+                </g>
+                <circle id="cursor--big" cx="100" cy="100" r="10" stroke-width="0"></circle>
+            </svg>
+        </div>
+        <div id="root">
+            <div id='app-wrapper'>
+                <canvas id="app-canvas"></canvas>
+            </div>
+            <nav class="paddingWrapper">
+  <div class="nav">
+  <a href="/"><h1 class="logo">Offscreen<br/>/ Canvas.</h1></a>
+  <ul class="nav-links paddingWrapper">
+    <a href='/issues' class="nav-link">
+      <li>Posts</li>
+    </a>
+    
+    
+    <a href='/renders/webgl-particle-systems' class="nav-link is-active">
+      <li>Renders</li>
+    </a>
+    <a href="/courses" class="nav-link">
+      <li>Courses</li>
+    </a>
+  </ul>
+  <div class="nav-decoration"></div>
+
+	<button class="mobileButton mobileMenu-button nav-link">Menu</button>
+  </div>
+</nav>
+
+            <main data-taxi>
+                
+
+<!--  -->
+
+
+
+
+
+<div data-taxi-view="render" class='render' data-render-index="023">
+  <!-- <div style="position: absolute; top: 0; left: 0;"> -->
+  <!--   <img src=/images/issues/023/metaImage.jpeg > -->
+  <!-- </div> -->
+
+
+	<div class='render-loading'><p>LOADING</p></div>
+	<div class="renderUI paddingWrapper">
+		<div class='renderInfo'>
+			<div class="renderInfo-titles">
+				<h6 class="render-subtitle">Rounded cubes, a plane, and a cylinder</h6>
+				<h3 class="render-title"><span class='split-word'><span class=split-letter><span style=transition-delay:0ms>W</span></span><span class=split-letter><span style=transition-delay:10ms>e</span></span><span class=split-letter><span style=transition-delay:20ms>b</span></span><span class=split-letter><span style=transition-delay:30ms>G</span></span><span class=split-letter><span style=transition-delay:40ms>L</span></span><span class=split-letter space><span style=transition-delay:50ms> </span></span></span><span class='split-word'><span class=split-letter><span style=transition-delay:60ms>C</span></span><span class=split-letter><span style=transition-delay:70ms>o</span></span><span class=split-letter><span style=transition-delay:80ms>l</span></span><span class=split-letter><span style=transition-delay:90ms>o</span></span><span class=split-letter><span style=transition-delay:100ms>r</span></span><span class=split-letter space><span style=transition-delay:110ms> </span></span></span><span class='split-word'><span class=split-letter><span style=transition-delay:120ms>S</span></span><span class=split-letter><span style=transition-delay:130ms>p</span></span><span class=split-letter><span style=transition-delay:140ms>a</span></span><span class=split-letter><span style=transition-delay:150ms>c</span></span><span class=split-letter><span style=transition-delay:160ms>e</span></span><span class=split-letter><span style=transition-delay:170ms>s</span></span><span class=split-letter space><span style=transition-delay:180ms> </span></span></span><span class='split-word'><span class=split-letter><span style=transition-delay:190ms>a</span></span><span class=split-letter><span style=transition-delay:200ms>n</span></span><span class=split-letter><span style=transition-delay:210ms>d</span></span><span class=split-letter space><span style=transition-delay:220ms> </span></span></span><span class='split-word'><span class=split-letter><span style=transition-delay:230ms>m</span></span><span class=split-letter><span style=transition-delay:240ms>o</span></span><span class=split-letter><span style=transition-delay:250ms>d</span></span><span class=split-letter><span style=transition-delay:260ms>e</span></span><span class=split-letter><span style=transition-delay:270ms>l</span></span><span class=split-letter><span style=transition-delay:280ms>s</span></span></span></h3>
+			</div>
+			<div>
+			<a data-transition="renderToRender" data-index=022
+			class="btn btn-square render-prev" 
+			href=/renders/how-to-learn-threejs/><svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M5,0v10l-5-5Z"/>
+</svg>
+</a><a data-transition="renderToRender" data-index=024
+			class="btn btn-square render-next" 
+			href=/renders/webgl-color-management/><svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+</a>
+			</div>
+					
+		</div>
+		<button class="openControls">info & controls & source code
+		<div class="openControls-arrowWrapper">
+			<svg class="arrow openControls-arrow openControls-arrow--flipped" xmlns="http://www.w3.org/2000/svg" width="10" height="5" viewBox="0 0 10 5">
+  <path id="Path_43" data-name="Path 43" d="M0,0h10l-5,5Z"/>
+</svg>
+		</div>
+		
+		</button>
+	</div>
+	<div class="controls bg--accent ">
+		<div class="controls-overflow">
+			<div class="controls-inner">
+				<button class="openControls">Close controls
+				<div class="openControls-arrowWrapper">
+					<svg class="arrow openControls-arrow openControls-arrow--flipped" xmlns="http://www.w3.org/2000/svg" width="10" height="5" viewBox="0 0 10 5">
+  <path id="Path_43" data-name="Path 43" d="M0,0h10l-5,5Z"/>
+</svg>
+				</div>
+				
+				</button>
+				<div class="controls-quality">
+					<h6 class='reversed controls-title'>Quality</h6>
+					<div class='quality-radios reversed'>
+						<div class="radio-wrapper">
+						<label class="radio-label reversed" class="reversed" for="quality-low">
+								<input class="radio-input" type="radio" id="quality-low" name="quality" value="0"
+										checked/>
+								<span class='radio-circle'></span>
+							Low</label>
+						</div>
+						<div class="radio-wrapper">
+							<label class="radio-label reversed" class="reversed" for="quality-medium">
+								<input class="radio-input" type="radio" id="quality-medium" name="quality" value="1"
+									checked />
+								<span class='radio-circle'></span>
+							medium</label>
+						</div>
+						<div class="radio-wrapper">
+						<label class="radio-label reversed" class="reversed" for="quality-high">
+							<input class="radio-input" type="radio" id="quality-high" name="quality" value="2"
+									checked />
+								<span class='radio-circle'></span>
+
+							high</label>
+						</div>
+					</div>
+				</div>	
+				<div class="controls-options">
+          
+				</div>
+				<div class='controlsSignup'>
+					<h6 class='reversed controls-title'>Subscribe to know when the source code is out! (someday)</h6>
+					
+					<div
+  class="ff-63110ad4e336b8a8b0e6baeb form-flodesk form-flodesk  form-flodesk--full""
+  data-ff-el="root"
+  data-ff-version="3"
+  data-ff-type="inline"
+  data-ff-name="inlineNoImage"
+>
+  <div
+    data-ff-el="config"
+    data-ff-config="eyJ0cm...NlfQ=="
+    style="display: none"
+  ></div>
+  <form
+    class="ff-63110ad4e336b8a8b0e6baeb__form ffooter-signup"
+    action="https://form.flodesk.com/forms/63110ad4e336b8a8b0e6baeb/submit"
+    method="post"
+    data-ff-el="form"
+  >
+    <div class="form-inner">
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__content fd-form-content"
+        data-ff-el="content"
+      >
+        <div class="signup-fields">
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__fields fd-fields"
+            data-ff-el="fields"
+          >
+            <div
+              class="ff-63110ad4e336b8a8b0e6baeb__field fd-form-group inputBox  inputBox--full"
+            >
+              <label
+                class="ff-63110ad4e336b8a8b0e6baeb__label fd-form-label inputBox-label h6"
+                ></label
+              >
+              <input
+                class="ff-63110ad4e336b8a8b0e6baeb__control fd-form-control inputBox-input"
+                type="text"
+                maxlength="255"
+                name="email"
+                placeholder="Email address"
+                data-ff-tab="email::submit"
+                required
+              />
+            </div>
+          </div>
+
+          <div
+            class="ff-63110ad4e336b8a8b0e6baeb__footer fd-form-footer"
+            data-ff-el="footer"
+          >
+            <button
+              type="submit"
+              class="ff-63110ad4e336b8a8b0e6baeb__button btn"
+              data-ff-el="submit"
+              data-ff-tab="submit"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__success fd-form-success"
+        data-ff-el="success"
+      >
+        <div data-paragraph="true">Almost done! I've sent you an email to confirm your subscription!</div>
+      </div>
+      <div
+        class="ff-63110ad4e336b8a8b0e6baeb__error fd-form-error"
+        data-ff-el="error"
+      ></div>
+    </div>
+  </form>
+</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+
+	<div class="issueUI">
+		<h3  class="issueUI-index thunder"><span class=split-letter><span style=transition-delay:0ms>0</span></span><span class=split-letter><span style=transition-delay:120ms>2</span></span><span class=split-letter><span style=transition-delay:240ms>3</span></span></h3>
+		<div class='btn-wrapper  '><a class='btn btn-withIcon issueUI-changeView ' href="/issues/webgl-color-spaces-and-models"  >see Issue
+		
+			<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="5" height="10" viewBox="0 0 5 10">
+  <path id="Path_43" data-name="Path 43" d="M0,0v10l5-5Z"/>
+</svg>
+
+		</a></div>
+	</div>
+		<script id="current-render-script" class='render-script' async data-index=023 src="/renders/023/index.js" data-taxi-reload ></script></div>
+
+            </main>
+            <div class="palette-list palette-list--left">
+                <button class="palette-item" data-palette="0" style="background-color: #1d1c1d"></button>
+                <button class="palette-item" data-palette="1" style="background-color: #db7676"></button>
+                <button class="palette-item" data-palette="2" style="background-color: #7fb9bc"></button>
+                <button class="palette-item" data-palette="3" style="background-color: #5963fa"></button>
+            </div>
+            <div class="palette-list palette-list--right">
+                <button class="palette-item" data-palette="4" style="background-color: #446091"></button>
+                <button class="palette-item" data-palette="5" style="background-color: #ebebeb"></button>
+                <button class="palette-item" data-palette="6" style="background-color: #ffffff"></button>
+                <button class="palette-item" data-palette="7" style="background-color: #F04924"></button>
+            </div>
+			<div class="mobileMenu">
+				<div class="mobileMenu-inner">
+					<ul class="mobileMenu-links">
+						<a class="mobileMenu-link" href="/issues"><li >Issues</li></a>
+						<a class="mobileMenu-link" href="/renders/001"><li >Renders</li></a>
+						<a class="mobileMenu-link" href="/about"><li >About</li></a>
+					</ul>
+					<div class="mobileMenu-social">
+						<a class="nav-link" href="https://twitter.com/Anemolito">Twitter</a>
+					</div>
+				</div>
+			</div>
+        </div>
+		<div id="transitionWrapper">
+		</div>
+        
+    	
+		
+
+    	<!-- <script src="/index.js"></script> -->
+		<!-- <script src="/index.js" data-taxi-reload ></script> -->
+		<script src="/index.js" ></script>
+
+    </body>
+</html>

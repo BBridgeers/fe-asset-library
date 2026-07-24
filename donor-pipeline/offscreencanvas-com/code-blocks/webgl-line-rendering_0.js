@@ -1,0 +1,1 @@
+window.w3.automate()

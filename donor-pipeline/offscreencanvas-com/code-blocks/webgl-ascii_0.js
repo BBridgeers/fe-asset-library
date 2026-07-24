@@ -1,0 +1,1 @@
+vec2 grid =  vec2(uResolution / 10.);vec2 gridUV = floor(uv * grid)/grid; float dist =step( distance( gridUV * aspect, uMouse * aspect), 0.1);vec4 renderColor  = texture2D(uTex, gridUV);

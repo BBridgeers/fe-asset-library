@@ -1,0 +1,1 @@
+tempVec.copy(mesh.body.position)tempVec.vsub(this.centerMesh.body.position, tempVec)tempVec.mult(-4., tempVec)mesh.body.applyForce(tempVec, new CANNON.Vec3(0,0,0))

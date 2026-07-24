@@ -1,0 +1,1 @@
+float d = d0 * d1 * d2 * d3;float diffuse = dither8x8(uv  * ditherSize, sin(uTime * 0.0093 + d * 100.) * 0.5 + 0.5);

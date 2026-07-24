@@ -1,0 +1,1 @@
+const settings = {  spring: 0.05,  damping: 0.9,  friction: 0.99,  snapThreshold: 0.00000001}this.uMouse0.value.x += spring(  current,  'x',  this.state == 'cursor' ? this.uMouse.value.x : target.x,  settings)// DO the same for each component (x,y,z,w)// of each cursor (uMouse0, uMouse1, uMouse2, uMouse3)

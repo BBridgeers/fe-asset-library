@@ -1,0 +1,1 @@
+window.doggg.dogMaterial.wireframe = true

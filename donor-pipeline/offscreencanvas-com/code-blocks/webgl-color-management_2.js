@@ -1,0 +1,1 @@
+renderer.outputEncoding = THREE.NoColorSpace

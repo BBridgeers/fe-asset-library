@@ -1,0 +1,1 @@
+float n3 = noise(vec3(uv * 2.5 , amp * 6. -uTime * 0.001 +   float(i) * 0.1));
